@@ -46,3 +46,17 @@ jobs:
           cp android/app/build/outputs/apk/debug/app-debug.apk TaxBite.apk
           gh release view android-preview >/dev/null 2>&1 || gh release create android-preview --title "TaxBite Android preview" --notes "Test build for Android phones. Install TaxBite.apk directly; not for the Play Store." --prerelease
           gh release upload android-preview TaxBite.apk --clobber
+      - name: Build signed Play Store bundle (.aab)
+        if: hashFiles('mobile/upload-keystore.jks.enc') != ''
+        env:
+          P: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in upload-keystore.jks.enc -out ks.jks -pass env:P
+          (cd android && ./gradlew --no-daemon bundleRelease)
+          cp android/app/build/outputs/bundle/release/app-release.aab TaxBite.aab
+          jarsigner -keystore ks.jks -storepass "$P" -keypass "$P" TaxBite.aab upload
+          jarsigner -verify TaxBite.aab | tail -1
+          rm ks.jks
+          gh release view android-play >/dev/null 2>&1 || gh release create android-play --title "TaxBite for Google Play" --notes "Signed bundle to upload in Play Console." --prerelease
+          gh release upload android-play TaxBite.aab --clobber
