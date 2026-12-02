@@ -45,18 +45,24 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: https://accavikash-cyber.github.io/taxbite/
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
       - name: Build site
         run: bash webapp/build.sh
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Retry deploy once if GitHub hiccuped
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5
 
   # GitHub's cron is often late or slow to start, so each run also queues the next one.
   next:
