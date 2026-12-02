@@ -51,7 +51,7 @@ jobs:
           ref: main
       - name: Build site
         run: bash webapp/build.sh
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: site
       - id: deployment
