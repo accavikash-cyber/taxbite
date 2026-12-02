@@ -47,6 +47,8 @@ def main():
     if not args.fetch_only and not (os.environ.get("ANTHROPIC_API_KEY") or "").strip():
         log.warning("ANTHROPIC_API_KEY not set: fetching only, no summaries")
         args.fetch_only = True
+    for f in (args.db, args.out):
+        Path(f).parent.mkdir(parents=True, exist_ok=True)
     db = store.connect(args.db)
     while True:
         cycle(db, args)
