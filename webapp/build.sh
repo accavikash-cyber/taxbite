@@ -11,5 +11,5 @@ rm -rf site && mkdir site
   cat webapp/index.html
   echo '</body></html>'
 } > site/index.html
-cp webapp/manifest.json webapp/icon.svg site/
+cp webapp/manifest.json webapp/icon.svg webapp/privacy.html site/
 cp data/feed.json site/feed.json
