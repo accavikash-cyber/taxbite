@@ -18,8 +18,8 @@ def gnews(query: str) -> str:
 SOURCES = [
     # --- Specialist tax/compliance publishers ---
     {"name": "TaxGuru", "url": "https://taxguru.in/feed/", "hint": None},
-    {"name": "Taxscan", "url": "https://www.taxscan.in/feed", "hint": None},
-    {"name": "CAclubindia", "url": "https://www.caclubindia.com/rss/news.xml", "hint": None},
+    {"name": "Taxscan", "url": gnews("site:taxscan.in"), "hint": None},
+    {"name": "CAclubindia", "url": gnews("site:caclubindia.com"), "hint": None},
     {"name": "ET Wealth Tax", "url": "https://economictimes.indiatimes.com/wealth/tax/rssfeeds/47119912.cms", "hint": None},
     # --- Regulators with their own RSS ---
     {"name": "SEBI", "url": "https://www.sebi.gov.in/sebirss.xml", "hint": "SEBI/RBI"},
