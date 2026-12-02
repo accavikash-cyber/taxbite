@@ -2,7 +2,7 @@ name: News engine
 
 on:
   schedule:
-    - cron: "*/5 * * * *"   # every 5 minutes (GitHub's shortest schedule; runs can start a few minutes late)
+    - cron: "2-59/5 * * * *"   # every 5 minutes, off the busy top of the hour (backup for the chain below)
   workflow_dispatch:
 
 concurrency:
@@ -13,6 +13,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write
 
 jobs:
   run:
@@ -56,3 +57,16 @@ jobs:
           path: site
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # GitHub's cron is often late or slow to start, so each run also queues the next one.
+  next:
+    needs: deploy
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Queue the next run in about 4 minutes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 240
+          gh workflow run news-engine.yml --repo "${{ github.repository }}" --ref main
