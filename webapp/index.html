@@ -1,0 +1,147 @@
+<title>TaxBite</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday news app, calm and quick
+   IDEA an Inshorts-style stack: one story per screen, swipe up for the next
+   PICTURE the card itself, large and complete, category colour across its top
+   COLOUR white ground, ink, deep ledger green leads, saffron "bite" accent, one tint per category
+   TYPE Instrument Sans headlines + Inter text
+   LAYOUT phone: bar, category chips, full-height cards. laptop: same feed in a 560px column beside a short about panel */
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f5,#0c1311);--card:light-dark(#ffffff,#16201d);--ink:light-dark(#101816,#eef3f1);--mute:light-dark(#55625e,#9fb0aa);--line:light-dark(#dde4e1,#26332f);--green:light-dark(#0b5d4b,#3fc29c);--bite:#ffb703;--chip:light-dark(#e7eeeb,#1d2a26)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow:hidden}
+.app{height:100%;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr)}
+.bar{display:flex;align-items:center;gap:12px;padding:calc(env(safe-area-inset-top,0px) + 12px) max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));background:var(--green);color:#fff}
+.logo{font:700 24px/1 'Instrument Sans',sans-serif;letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.logo svg{flex:none}
+.bar .count{margin-left:auto;font-size:13px;opacity:.85;white-space:nowrap}
+.bar input{font:16px Inter,sans-serif;width:min(220px,38vw);padding:7px 12px;border-radius:999px;border:0;background:rgba(255,255,255,.16);color:#fff}
+.bar input::placeholder{color:rgba(255,255,255,.75)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px max(16px,env(safe-area-inset-left,0px));background:var(--bg);border-bottom:1px solid var(--line);scrollbar-width:none}
+.chips button{flex:none;font:500 14px Inter,sans-serif;padding:8px 14px;min-height:38px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--ink);cursor:pointer;white-space:nowrap}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips b{font-weight:600;opacity:.6;margin-left:6px}
+.main{display:grid;grid-template-columns:minmax(0,1fr);min-height:0}
+.feed{overflow-y:auto;scroll-snap-type:y mandatory;height:100%;padding:0 max(12px,env(safe-area-inset-right,0px)) 0 max(12px,env(safe-area-inset-left,0px));overscroll-behavior:contain}
+.card{scroll-snap-align:start;height:100%;padding:12px 0;display:flex}
+.in{flex:1;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.tag{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 20px;color:#fff;font:600 14px Inter,sans-serif}
+.tag time{font-weight:500;opacity:.9;white-space:nowrap}
+.body{padding:22px 20px 0;flex:1;display:flex;flex-direction:column;gap:16px;overflow:auto}
+.body h2{margin:0;font:600 clamp(24px,6.4vw,32px)/1.12 'Instrument Sans',sans-serif;letter-spacing:-.02em}
+.body p{margin:0;font-size:17px;line-height:1.6;color:var(--ink)}
+.src{font-size:14px;color:var(--mute)}
+.foot{display:flex;gap:10px;align-items:center;padding:16px 20px calc(16px + env(safe-area-inset-bottom,0px))}
+.read{flex:1;text-align:center;text-decoration:none;font:600 16px Inter,sans-serif;padding:13px;border-radius:12px;background:var(--green);color:#fff}
+.read:focus-visible,.chips button:focus-visible,.nav button:focus-visible{outline:3px solid var(--bite);outline-offset:2px}
+.nav{display:flex;gap:6px}
+.nav button{width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:var(--chip);color:var(--ink);font-size:20px;cursor:pointer}
+.hint{position:absolute;left:0;right:0;bottom:6px;text-align:center;font-size:13px;color:var(--mute)}
+.empty{height:100%;display:grid;place-items:center;text-align:center;color:var(--mute);padding:24px}
+.about{display:none}
+@media(min-width:900px){
+.main{grid-template-columns:minmax(0,1fr) minmax(0,560px) minmax(0,1fr)}
+.feed{grid-column:2}
+.about{display:block;grid-column:3;padding:28px 32px;align-self:start;max-width:360px;color:var(--mute);font-size:15px}
+.about h3{margin:0 0 8px;font:600 20px/1.2 'Instrument Sans',sans-serif;color:var(--ink)}
+.about p{margin:0 0 12px}
+}
+@media(max-width:480px){.bar .count{display:none}.bar input{width:44vw;margin-left:auto}}
+</style>
+
+<div class="app">
+  <header class="bar">
+    <div class="logo"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M3 5h22v14l-4 4H3z" fill="#fff"/><path d="M25 19h-4v4" fill="#cfe6de"/><circle cx="25" cy="5" r="5" fill="#ffb703"/><path d="M7 10h12M7 14h9" stroke="#0b5d4b" stroke-width="2.2" stroke-linecap="round"/></svg>TaxBite</div>
+    <span class="count" id="count"></span>
+    <input id="q" type="search" placeholder="Search GST, ITAT, 194J…" aria-label="Search stories">
+  </header>
+  <nav class="chips" id="chips" aria-label="Categories"></nav>
+  <div class="main">
+    <section class="feed" id="feed" aria-live="polite"><div class="empty">Loading the latest stories…</div></section>
+    <aside class="about">
+      <h3>Tax news in 60 words</h3>
+      <p>Every story from CBDT, CBIC, MCA, ICAI, SEBI, RBI, the tribunals and courts, summarised so you know what changed and who it affects.</p>
+      <p>Scroll or use the arrow keys for the next story. Tap “Read full story” for the source.</p>
+      <p>Preview with a snapshot of real stories collected on 3 Dec 2026. The live app will update every few minutes.</p>
+    </aside>
+  </div>
+</div>
+
+<script>
+{
+const CAT = {"Direct Tax":"#0b5d4b","GST/Indirect":"#c2410c","MCA/Company Law":"#1d4ed8","Audit/ICAI":"#7c3aed","Judgments":"#9f1239","SEBI/RBI":"#0e7490","Due Dates":"#b45309","Other":"#475569"};
+const ORDER = ["All","Due Dates","Direct Tax","GST/Indirect","Judgments","MCA/Company Law","Audit/ICAI","SEBI/RBI"];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const feedEl = document.getElementById("feed"), chipsEl = document.getElementById("chips"), qEl = document.getElementById("q"), countEl = document.getElementById("count");
+let all = [], cat = "All";
+try { cat = localStorage.getItem("tb-cat") || "All"; } catch (e) {}
+
+const ago = iso => {
+  if (!iso) return "";
+  const m = Math.max(1, Math.round((Date.now() - new Date(iso)) / 60000));
+  if (m < 60) return m + " min ago";
+  const h = Math.round(m / 60);
+  if (h < 48) return h + (h === 1 ? " hour ago" : " hours ago");
+  return new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "short" });
+};
+const safeLink = u => /^https?:\/\//i.test(u || "") ? u : "#";
+
+function chips() {
+  const n = c => c === "All" ? all.length : all.filter(x => x.category === c).length;
+  chipsEl.innerHTML = ORDER.filter(c => n(c) > 0).map(c =>
+    `<button type="button" data-c="${esc(c)}" aria-pressed="${c === cat}">${esc(c)}<b>${n(c)}</b></button>`).join("");
+}
+
+function render() {
+  const q = qEl.value.trim().toLowerCase();
+  const list = all.filter(x => (cat === "All" || x.category === cat) &&
+    (!q || (x.headline + " " + x.summary + " " + x.source).toLowerCase().includes(q)));
+  countEl.textContent = list.length + (list.length === 1 ? " story" : " stories");
+  if (!list.length) { feedEl.innerHTML = `<div class="empty">No stories match “${esc(q)}” in ${esc(cat)}.</div>`; return; }
+  feedEl.innerHTML = list.map((x, i) => `
+    <article class="card" id="s${i}">
+      <div class="in">
+        <div class="tag" style="background:${CAT[x.category] || CAT.Other}"><span>${esc(x.category)}</span><time>${esc(ago(x.published_at || x.fetched_at))}</time></div>
+        <div class="body">
+          <h2>${esc(x.headline)}</h2>
+          <p>${esc(x.summary)}</p>
+          <div class="src">Source: ${esc(x.source)} · ${i + 1} of ${list.length}</div>
+        </div>
+        <div class="foot">
+          <a class="read" href="${esc(safeLink(x.link))}" target="_blank" rel="noopener">Read full story</a>
+          <div class="nav"><button type="button" data-go="-1" aria-label="Previous story">↑</button><button type="button" data-go="1" aria-label="Next story">↓</button></div>
+        </div>
+      </div>
+    </article>`).join("");
+  feedEl.scrollTop = 0;
+}
+
+function step(d) {
+  const h = feedEl.clientHeight, i = Math.round(feedEl.scrollTop / h) + d;
+  feedEl.scrollTo({ top: Math.max(0, i) * h, behavior: "smooth" });
+}
+
+chipsEl.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  cat = b.dataset.c; try { localStorage.setItem("tb-cat", cat); } catch (err) {}
+  chips(); render();
+});
+feedEl.addEventListener("click", e => { const b = e.target.closest("[data-go]"); if (b) step(+b.dataset.go); });
+qEl.addEventListener("input", render);
+document.addEventListener("keydown", e => {
+  if (e.target === qEl) return;
+  if (e.key === "ArrowDown" || e.key === "j") { e.preventDefault(); step(1); }
+  if (e.key === "ArrowUp" || e.key === "k") { e.preventDefault(); step(-1); }
+});
+
+fetch("feed.json").then(r => r.json()).then(d => {
+  all = d.filter(x => x && x.summary).sort((a, b) => String(b.published_at || b.fetched_at).localeCompare(String(a.published_at || a.fetched_at)));
+  if (!ORDER.includes(cat) || (cat !== "All" && !all.some(x => x.category === cat))) cat = "All";
+  chips(); render();
+}).catch(() => { feedEl.innerHTML = '<div class="empty">Couldn’t load stories. Please refresh.</div>'; });
+}
+</script>
