@@ -42,7 +42,7 @@ def main():
     p.add_argument("--once", action="store_true")
     p.add_argument("--every", type=int, default=180, help="seconds between cycles")
     p.add_argument("--fetch-only", action="store_true")
-    p.add_argument("--limit", type=int, default=200, help="max stories to summarise per cycle")
+    p.add_argument("--limit", type=int, default=60, help="max stories to summarise per cycle")
     args = p.parse_args()
     if not args.fetch_only and not (os.environ.get("ANTHROPIC_API_KEY") or "").strip():
         log.warning("ANTHROPIC_API_KEY not set: fetching only, no summaries")
