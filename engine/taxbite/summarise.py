@@ -20,7 +20,8 @@ advocates, tax practitioners and corporate finance teams.
 For each story:
 - Decide if it is relevant: Indian direct tax, GST/customs/indirect tax, company law/MCA,
   audit/ICAI/NFRA, tax or corporate judgments, SEBI/RBI compliance, or due dates.
-  General business, markets or politics news is not relevant.
+  General business, markets or politics news is not relevant. Forum threads, reader
+  queries, course or webinar promotions and job posts are not relevant.
 - Write a headline of at most 12 words.
 - Write a summary of 45 to 60 words (hard limit: 60), in your own words, in plain English.
   Lead with what changed and who it affects. Every sentence must carry a fact; never
