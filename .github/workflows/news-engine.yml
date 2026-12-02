@@ -1,0 +1,38 @@
+name: News engine
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # every 5 minutes (GitHub's shortest schedule; runs can start a few minutes late)
+  workflow_dispatch:
+
+concurrency:
+  group: news-engine
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: engine/requirements.txt
+      - run: pip install -r engine/requirements.txt
+      - name: Fetch and summarise
+        working-directory: engine
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python run.py --once --db ../data/taxbite.db --out ../data/feed.json
+      - name: Save results
+        run: |
+          git config user.name "taxbite-bot"
+          git config user.email "taxbite-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Update news feed"
+          git pull --rebase -X ours origin main && git push
