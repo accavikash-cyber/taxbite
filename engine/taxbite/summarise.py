@@ -11,6 +11,7 @@ from .sources import CATEGORIES, SOURCES
 
 log = logging.getLogger(__name__)
 MODEL = os.environ.get("TAXBITE_MODEL", "claude-haiku-5-5")
+MAX_WORDS = 65
 HINTS = {s["name"]: s["hint"] for s in SOURCES}
 
 SYSTEM = """You write news cards for TaxBite, an app for Indian chartered accountants,
@@ -21,8 +22,10 @@ For each story:
   audit/ICAI/NFRA, tax or corporate judgments, SEBI/RBI compliance, or due dates.
   General business, markets or politics news is not relevant.
 - Write a headline of at most 12 words.
-- Write a summary of 45 to 60 words, in your own words, in plain English. Lead with what
-  changed and who it affects. Keep section numbers, notification/circular numbers,
+- Write a summary of 45 to 60 words (hard limit: 60), in your own words, in plain English.
+  Lead with what changed and who it affects. Every sentence must carry a fact; never
+  comment on the source itself (no "the source text is brief", "details are not
+  available", "this is commentary"). Keep section numbers, notification/circular numbers,
   case names, amounts and dates exactly as given. Never invent a fact that is not in
   the source text; if a detail is missing, leave it out.
 - Pick one category."""
@@ -41,17 +44,28 @@ def _card(client, r):
         f"Source: {r['source']}" + (f" (usually {hint})" if hint else "")
         + f"\nTitle: {r['title']}\nText: {r['raw_text'] or '(title only)'}\nLink: {r['link']}"
     )
-    resp = client.messages.parse(
-        model=MODEL,
-        max_tokens=2000,
-        system=SYSTEM,
-        messages=[{"role": "user", "content": prompt}],
-        output_format=Card,
-        output_config={"effort": "low"},
-    )
-    if resp.stop_reason == "refusal":
-        return None
-    return resp.parsed_output
+    messages = [{"role": "user", "content": prompt}]
+    card = None
+    for _ in range(2):  # one retry if the summary runs long
+        resp = client.messages.parse(
+            model=MODEL,
+            max_tokens=2000,
+            system=SYSTEM,
+            messages=messages,
+            output_format=Card,
+            output_config={"effort": "low"},
+        )
+        if resp.stop_reason == "refusal" or resp.parsed_output is None:
+            return card
+        card = resp.parsed_output
+        n = len(card.summary.split())
+        if n <= MAX_WORDS:
+            return card
+        messages = messages + [
+            {"role": "assistant", "content": resp.content},
+            {"role": "user", "content": f"That summary is {n} words. Rewrite the card with a summary of 45 to 60 words."},
+        ]
+    return card
 
 
 def summarise_pending(db, client: anthropic.Anthropic | None = None, limit: int = 50,
@@ -62,6 +76,12 @@ def summarise_pending(db, client: anthropic.Anthropic | None = None, limit: int 
         "SELECT * FROM stories WHERE status='new'"
         " ORDER BY COALESCE(published_at, fetched_at) DESC LIMIT ?", (limit,)
     ).fetchall()
+    if len(rows) < limit:  # spare capacity: tidy up older cards that ran long
+        recent = db.execute(
+            "SELECT * FROM stories WHERE status='summarised'"
+            " ORDER BY COALESCE(published_at, fetched_at) DESC LIMIT 500"
+        ).fetchall()
+        rows += [r for r in recent if len((r["summary"] or "").split()) > MAX_WORDS][: limit - len(rows)]
     done = 0
     with ThreadPoolExecutor(max_workers=workers) as pool:
         futures = {pool.submit(_card, client, r): r for r in rows}
