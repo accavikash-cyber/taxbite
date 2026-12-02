@@ -1,0 +1,8 @@
+{
+  "appId": "in.taxbite.app",
+  "appName": "TaxBite",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#0a2540"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "taxbite-mobile",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build:web": "bash build-www.sh"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/core": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.0.0"
+  }
+}

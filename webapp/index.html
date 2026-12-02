@@ -220,7 +220,7 @@ document.addEventListener("keydown", e => {
   if (e.key === "ArrowUp") { e.preventDefault(); step(-1); }
 });
 
-fetch("feed.json").then(r => r.json()).then(d => {
+fetch(window.TAXBITE_FEED || "feed.json", {cache: "no-store"}).then(r => r.json()).then(d => {
   all = d.filter(x => x && x.summary).sort((a, b) => String(b.published_at || b.fetched_at).localeCompare(String(a.published_at || a.fetched_at)));
   if (!ORDER.includes(cat) || (cat !== "All" && !count(cat))) cat = "All";
   tabs(); render();

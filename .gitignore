@@ -3,3 +3,7 @@ __pycache__/
 engine/feed.json
 webapp/feed.json
 site/
+mobile/www/
+mobile/android/
+mobile/node_modules/
+mobile/package-lock.json
