@@ -49,7 +49,7 @@ def _card(client, r):
     for _ in range(2):  # one retry if the summary runs long
         resp = client.messages.parse(
             model=MODEL,
-            max_tokens=2000,
+            max_tokens=4000,
             system=SYSTEM,
             messages=messages,
             output_format=Card,
@@ -92,8 +92,8 @@ def summarise_pending(db, client: anthropic.Anthropic | None = None, limit: int 
             except anthropic.RateLimitError:
                 log.warning("rate limited on %s; will retry next cycle", r["id"])
                 continue
-            except anthropic.APIStatusError as exc:
-                log.error("story %s failed: %s", r["id"], exc)
+            except Exception as exc:  # bad JSON, API error etc.: skip this story, keep going
+                log.error("story %s failed: %s", r["id"], str(exc)[:200])
                 db.execute("UPDATE stories SET status='error' WHERE id=?", (r["id"],))
                 continue
             if c is None:
