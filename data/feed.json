@@ -1,1 +1,1812 @@
-[]
+[
+  {
+    "id": "dab125adf7e186ed8bf4",
+    "headline": "RBI drafts wilful defaulter rules, proposes ₹50 lakh threshold from April 2027",
+    "summary": "RBI has released a draft Directions on treatment of wilful defaulters and large defaulters for commercial banks, seeking public comments. It proposes raising the wilful defaulter classification threshold from ₹25 lakh to ₹50 lakh, prospectively from April 1, 2027. The two-stage Identification and Review Committee process would be replaced by a single-stage Competent Authority with natural justice safeguards, and a Board Special Committee would review material cases. Comments are due by December 28, 2026.",
+    "category": "SEBI/RBI",
+    "source": "RBI Press",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:37.714688+00:00"
+  },
+  {
+    "id": "bf68aa069047a9c6a5c0",
+    "headline": "RBI issues new licensing framework for Urban Co-operative Banks, 2026",
+    "summary": "RBI has issued new Guidelines for licensing Urban Co-operative Banks, replacing its 2004 freeze on fresh licences. Credit co-operative societies with at least 10 years in existence can now apply on an on-tap basis. Applicants must show a progressive trend over five years, CRAR of at least 12 per cent, Net NPA not above 3 per cent, deposits of at least ₹10,000 crore and net worth of at least ₹300 crore. Shareholding is capped at 5 per cent per member.",
+    "category": "SEBI/RBI",
+    "source": "RBI Notifications",
+    "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:36.878145+00:00"
+  },
+  {
+    "id": "5f34e320804d4f863c82",
+    "headline": "SEBI clarifies media reports on MII governance consultation paper",
+    "summary": "SEBI has issued a clarification on certain media reports concerning its consultation paper on strengthening governance of Market Infrastructure Institutions (MIIs). The press release, dated November 2026, responds to press coverage of that paper. The source gives only the title, so specific points clarified cannot be confirmed. Exchanges, depositories and clearing corporations should check SEBI's full release.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/clarification-on-certain-media-reports-regarding-consultation-paper-on-strengthening-the-governance-of-market-infrastructure-institutions-miis-_105978.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822418+00:00"
+  },
+  {
+    "id": "fad9d9dfabccb8288496",
+    "headline": "SEBI enforcement appeal No. 7168 of 2026 filed by Ravi",
+    "summary": "A new appeal, numbered 7168 of 2026, has been filed by Ravi and listed on SEBI's enforcement orders page under November 2026. The source gives no further details about the underlying order, grounds of appeal, or any outcome. Compliance teams following SEBI enforcement matters should check the full order on the SEBI website for specifics.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7168-of-2026-filed-by-ravi_105979.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822398+00:00"
+  },
+  {
+    "id": "4f87c8914c19e8f519ae",
+    "headline": "SEBI Appeal No. 7169 of 2026 Listed Among Enforcement Orders",
+    "summary": "SEBI has listed Appeal No. 7169 of 2026 among its enforcement orders, dated November 2026 according to the link. The source gives no further details on the parties, the order appealed against, or the outcome. Compliance teams and advocates handling SEBI matters should open the linked page to read the full appeal and check whether it affects their clients.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7169-of-2026_105981.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822385+00:00"
+  },
+  {
+    "id": "9440604793b1d1172c3a",
+    "headline": "SEBI Circular on FPI Participation in Exchange Traded Commodity Derivatives",
+    "summary": "SEBI has issued a circular on participation by foreign portfolio investors (FPIs) in exchange traded commodity derivatives (ETCDs). The supplied text holds only the title, so conditions, limits and effective dates are not stated. FPIs, custodians and compliance teams should read the full circular on SEBI's website before acting.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822372+00:00"
+  },
+  {
+    "id": "08cad30c61ec7cb4e259",
+    "headline": "SEBI Recovery Certificate Completed for S Nagarajan in Arvind Remedies Matter",
+    "summary": "SEBI has issued a notice that Recovery Certificate No. 7696 of 2024, dated November 27, 2026, issued to S Nagarajan in the matter of Arvind Remedies Ltd, is now complete. Compliance and enforcement teams tracking matters involving Arvind Remedies Ltd may want to update their records. The source gives no further particulars.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/completion-of-recovery-certificate-no-7696-of-2024-dated-november-27-2026-issued-to-s-nagarajan-in-the-matter-of-arvind-remedies-ltd-_105992.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822357+00:00"
+  },
+  {
+    "id": "724288464e0df8cbe45e",
+    "headline": "SEBI releases recovery certificate against S Nagarajan in Arvind Remedies matter",
+    "summary": "SEBI has issued a release order for Recovery Certificate No. 7696 of 2024 against S Nagarajan (PAN ARHPN2907P), in the matter of Arvind Remedies Limited. The order releases the recovery certificate, so the named individual and parties tracking SEBI recovery actions are affected. Practitioners handling connected matters should review the full order on SEBI's website.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-for-recovery-certificate-no-7696-of-2024-against-s-nagarajan-pan-arhpn2907p-in-the-matter-of-arvind-remedies-limited_105994.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822337+00:00"
+  },
+  {
+    "id": "ca670436f8356a420b46",
+    "headline": "SEBI issues attachment notice against three individuals in Liberty Phosphate matter",
+    "summary": "SEBI has issued a notice of attachment dated November 27, 2026 under recovery certificate RC 3488 of 2021. It targets M.L. Nagda (AAOPN7420K), A.R. Shingewar (AABPS3329R) and Madangopal Murllidhar Mundhra (AKBPM2697N) in the matter of Liberty Phosphate Limited. Those named, and advisers handling their affairs, should note this recovery action against their assets.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-attachment-dated-november-27-2026-issued-under-rc-3488-of-2021-drawn-against-m-l-nagda-aaopn7420k-a-r-shingewar-aabps3329r-and-madangopal-murllidhar-mundhra-akbpm2697n-in-the-matter-_106013.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822315+00:00"
+  },
+  {
+    "id": "803c78cafda25efb64c1",
+    "headline": "SEBI Issues Attachment Notice Against Active Rural Development India Ltd and Four Individuals",
+    "summary": "SEBI has issued a notice of attachment dated November 27, 2026, under recovery certificate RC 4759 of 2022. The attachment is drawn against Active Rural Development India Limited and four individuals, namely Dilip Kumar Diwakar, Polanki Umashankar Rao, Ganesh Kumar Singh and Vandana Saha, in the matter of Active Rural Development Limited. Compliance teams and advisors dealing with these entities should review the notice and its implications for any assets or dealings involved.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-attachment-dated-november-27-2026-issued-under-rc-4759-of-2022-drawn-against-active-rural-development-india-limited-aajca8863d-dilip-kumar-diwakar-abgpd2004e-polanki-umashankar-rao-a-_106015.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822290+00:00"
+  },
+  {
+    "id": "baaf4bd48d5e1b8495d4",
+    "headline": "SEBI issues attachment notice against Vinayak Homes and three Bisay individuals",
+    "summary": "SEBI has issued a notice of attachment dated November 27, 2026, under recovery certificate RC 3166 of 2020. The notice is drawn against Phool Chand Bisay, Vinayak Homes and Real Estate Limited, Jitendra Bisay and Yogendra Bisay, all named in the matter of Vinayak Homes and Real Estate Limited. It is a recovery step affecting these named entities and individuals, and compliance teams dealing with them should review the attached notice and its implications for their assets and dealings.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-attachment-dated-november-27-2026-issued-under-rc-3166-of-2020-drawn-against-phool-chand-bisay-aiqpb4211l-vinayak-homes-and-real-estate-aadcv4004b-jitendra-bisay-afzpb2659a-and-yog-_106019.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822261+00:00"
+  },
+  {
+    "id": "a98bcf77465cfeb732cb",
+    "headline": "SEBI Issues Adjudication Order on Alleged Front Running by Kanodia Stock Broking",
+    "summary": "SEBI has issued an adjudication order concerning alleged front running by Kanodia Stock Broking Private Limited. Front running involves trading ahead of client orders to gain an advantage, a practice SEBI monitors closely. The order is relevant to stock brokers, compliance teams and advisers handling broker enforcement matters. The source text provided is only the title, so the specific findings, penalties and directions in the order are not described here. Readers should consult the full order on the SEBI website for details.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-alleged-front-running-by-kanodia-stock-broking-private-limited_105997.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822233+00:00"
+  },
+  {
+    "id": "7d2cd188e09a89858a6c",
+    "headline": "SEBI Order Against Anil Gurjar Over Unregistered Investment Advisory Activity",
+    "summary": "SEBI has issued an enforcement order against Mr. Anil Gurjar over alleged unregistered investment advisory activity linked to Insight Research. The order concerns operating as an investment adviser without SEBI registration, which is mandatory for providing investment advice. Available text does not state penalties or directions. Compliance teams should verify adviser registrations.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-respect-of-mr-anil-gurjar-in-the-matter-of-unregistered-investment-adviser-insight-research_105999.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822216+00:00"
+  },
+  {
+    "id": "498d4b0c7f79f0173c26",
+    "headline": "SEBI issues recovery demand notice to Indrajeet Dey over unregistered investment advisory",
+    "summary": "SEBI has issued a Notice of Demand under Recovery Certificate No. 9327 of 2026, dated November 30, 2026, to Mr. Indrajeet Dey, proprietor of Tradex Incorporation, identified as a defaulter. The notice arises from unregistered investment advisory activity carried out by him. It is relevant to compliance teams and practitioners tracking SEBI enforcement, recovery proceedings and action against unregistered investment advisers operating in India.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-demand-under-recovery-certificate-number-9327-of-2026-dated-november-30-2026-issued-to-mr-indrajeet-dey-proprietor-of-tradex-incorporation-pan-batpd5150q-defaulter-in-the-matter-of-_106000.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822198+00:00"
+  },
+  {
+    "id": "0afbf03c9a999003dde1",
+    "headline": "SEBI issues recovery demand notice to Indrajeet Dey over unregistered investment advisory",
+    "summary": "SEBI has issued a Notice of Demand under Recovery Certificate No. 9328 of 2026, dated November 30, 2026, to Mr. Indrajeet Dey, proprietor of Tradex Incorporation, as a defaulter. The notice relates to unregistered investment advisory activity carried on by him. It is a recovery step, so the named individual and his proprietorship concern are directly affected. Compliance advisers and firms dealing with unregistered advisers should note the enforcement action and its recovery route.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-demand-under-recovery-certificate-number-9328-of-2026-dated-november-30-2026-issued-to-mr-indrajeet-dey-proprietor-of-tradex-incorporation-pan-batpd5150q-defaulter-in-the-matter-of-_106001.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822167+00:00"
+  },
+  {
+    "id": "ecfcf6dd64af410b233b",
+    "headline": "SEBI Adjudication Order in the Matter of Lyka Labs Limited",
+    "summary": "SEBI has published an adjudication order in the matter of Lyka Labs Limited, posted in its enforcement orders section. The feed provides only the title, so the findings, alleged violations and any penalty are not stated here. Compliance teams should review the full order via the link to understand the outcome and any obligations before acting.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-lyka-labs-limited_106002.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822135+00:00"
+  },
+  {
+    "id": "550a5a24175ff8d741a1",
+    "headline": "SEBI enforcement order in the matter of GB Global Limited",
+    "summary": "SEBI has issued an enforcement order in the matter of GB Global Limited, earlier known as Mandhana Industries Limited. The available text gives only the title, so the order's findings, directions and any penalties are not described here. Listed entities, promoters and compliance teams should read the full order for details.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-the-matter-of-gb-global-limited-earlier-known-as-mandhana-industries-limited-_106006.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822121+00:00"
+  },
+  {
+    "id": "70ae000741e59ab7d184",
+    "headline": "SEBI issues attachment notice against Investowryght Research Analytics Private Limited",
+    "summary": "SEBI has issued a Notice of Attachment dated November 30, 2026, under RC No. 9319 of 2026 against Investowryght Research Analytics Private Limited. It is a recovery proceeding under SEBI's enforcement process. Advisers to the company should note the action and check for related dues or compliance exposure. The source omits the attached amount; see the linked notice.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-attachment-dated-november-30-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-in-the-matter-of-investowryght-research-analytics-private-l-_106035.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822104+00:00"
+  },
+  {
+    "id": "fc421b3972daae04f53e",
+    "headline": "SEBI issues technology governance framework for MII subsidiaries",
+    "summary": "SEBI has issued a circular setting out a technology governance framework for subsidiaries of Market Infrastructure Institutions (MIIs). The framework applies to these subsidiaries and their technology operations, which fall under SEBI's regulatory oversight. The source text available to us gives only the title, so specific requirements, timelines and compliance obligations are not detailed here. Compliance teams and advisers working with MIIs or their subsidiaries should review the full circular on SEBI's website for the exact obligations and effective date.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822080+00:00"
+  },
+  {
+    "id": "13a14b9b4790aff50cfd",
+    "headline": "SEBI Adjudication Order in Apoorva Leasing Finance and Investment Examination Matter",
+    "summary": "SEBI has issued an adjudication order arising from its examination of Apoorva Leasing Finance and Investment Company Limited. It matters to compliance teams tracking SEBI enforcement actions. The available source gives only the title, so penalties, directions and specific violations are not stated here. The full order on SEBI's website sets out the findings.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-examination-in-apoorva-leasing-finance-and-investment-company-limited_106007.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822064+00:00"
+  },
+  {
+    "id": "3689e8a73f881679ceb3",
+    "headline": "SEBI issues remittance order in Eltrol Ltd recovery certificate case",
+    "summary": "SEBI has issued a general remittance order dated 01.12.2026 for compliance in Recovery Certificate No. 1521 of 2018 against Dipak Kumar Shah, in the Eltrol Ltd matter. It concerns SEBI recovery proceedings and affects Shah and parties tracking enforcement recovery. The source gives no details on amounts, remittance terms or timelines, so readers should check the full order.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-general-remittance-order-dated-01-12-2026-in-recovery-certificate-no-1521-of-2018-issued-against-dipak-kumar-shah-in-the-matter-of-eltrol-ltd-_106009.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822046+00:00"
+  },
+  {
+    "id": "7ea71670caca486e3f71",
+    "headline": "SEBI Settlement Order in the Matter of Varun Beverages Limited",
+    "summary": "SEBI has issued a settlement order in the matter of Varun Beverages Limited, under its enforcement proceedings. The source provided contains only the title, so the specific violations, settlement amount and directions are not available here. Compliance teams and advisers should open the SEBI order itself to confirm the terms and any obligations it imposes.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-varun-beverages-limited_106017.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.822026+00:00"
+  },
+  {
+    "id": "f4234ef6a5935e177fa9",
+    "headline": "SEBI Settlement Order Involving Augusta Investments and Marina Entities",
+    "summary": "SEBI has issued a settlement order involving Augusta Investments I Pte. Ltd., Marina IV LP and Marina V Holdings LP. The available text gives only the title, so the violations and settlement terms are not stated. Compliance teams handling foreign portfolio investors or similar holdings should open the full order on SEBI's website to review the findings and obligations.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-augusta-investments-i-pte-ltd-marina-iv-lp-and-marina-v-holdings-lp_106021.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.821996+00:00"
+  },
+  {
+    "id": "ada2b9d84db36b729dcc",
+    "headline": "SEBI Marks Recovery Certificate 7699 of 2024 Against M Sasikala as Complete",
+    "summary": "SEBI has announced completion of Recovery Certificate No. 7699 of 2024, issued to M Sasikala in the matter of Arvind Remedies Ltd. The notice appears under SEBI's recovery proceedings section, indicating the recovery process tied to this certificate is finished. Advocates, practitioners and compliance teams tracking SEBI enforcement against Arvind Remedies Ltd or parties should note the closure.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-7699-of-2024-issued-to-m-sasikala-in-the-matter-of-arvind-remedies-ltd-_106023.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.821978+00:00"
+  },
+  {
+    "id": "e955f1ed2f66b7bedd34",
+    "headline": "SEBI notes completion of recovery certificate against Raja P",
+    "summary": "SEBI has published a notice that Recovery Certificate No. 7704 of 2024, issued to Raja P in the matter of Arvind Remedies Ltd, has been completed. The notice concerns recovery proceedings under SEBI's enforcement process, so it matters for practitioners tracking enforcement outcomes and compliance status involving Arvind Remedies Ltd.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-7704-of-2024-issued-to-raja-p-in-the-matter-of-arvind-remedies-ltd-_106025.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.821959+00:00"
+  },
+  {
+    "id": "7f7cd5528735a40001df",
+    "headline": "SEBI Issues Release Order for Defaulter M Sasikala in Arvind Remedies Matter",
+    "summary": "SEBI has issued a release order concerning M Sasikala, listed as a defaulter with PAN BSBPM8534R, in the matter of Arvind Remedies Limited under Certificate No. 7699 of 2024. It sits under SEBI's recovery proceedings. The source gives no amounts, dates or release terms, so compliance teams should review the full order on SEBI's website.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-m-sasikala-defaulter-pan-bsbpm8534r-in-the-matter-of-arvind-remedies-limited-under-certificate-no-7699-of-2024_106027.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.821920+00:00"
+  },
+  {
+    "id": "bcc44b5fd0d687e57376",
+    "headline": "SEBI Releases Raja P Recovery Order in Arvind Remedies Matter",
+    "summary": "SEBI has issued a release order for Raja P, a defaulter with PAN BKDPR6611L, in the matter of Arvind Remedies Limited. The order is issued under Certificate No. 7704 of 2024 and falls under SEBI's recovery proceedings. Compliance teams and advisers tracking SEBI recovery actions linked to Arvind Remedies Limited should review the release order directly on SEBI's website.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-raja-p-defaulter-pan-bkdpr6611l-in-the-matter-of-arvind-remedies-limited-under-certificate-no-7704-of-2024_106029.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.821896+00:00"
+  },
+  {
+    "id": "42521f0dab3f4d7f423e",
+    "headline": "SEBI Posts Appeal No. 7170 of 2026 by Ashok Kumar Jain",
+    "summary": "SEBI has posted a document titled Appeal No. 7170 of 2026 filed by Ashok Kumar Jain, listed under its enforcement orders. The source gives no details of the grounds of appeal, the order being challenged, or any decision. Practitioners tracking SEBI enforcement proceedings may want to review the full document at the linked page.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7170-of-2026-filed-by-ashok-kumar-jain_82621.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.821845+00:00"
+  },
+  {
+    "id": "c24678822a0e53d40d19",
+    "headline": "SEBI Attaches Shroff's Bank Account Under RC 9324 of 2026",
+    "summary": "SEBI has issued a notice of attachment dated December 2, 2026, attaching a bank account of Rushabh Pradeep Shroff (PAN: ATZPS8741C). It was issued under RC 9324 of 2026 in SEBI recovery proceedings. Advisers handling SEBI recovery matters or clients named in such notices should review the full notice on SEBI's website.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-account-dated-december-02-2026-issued-under-rc-9324-of-2026-drawn-against-rushabh-pradeep-shroff-pan-atzps8741c-_106031.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.821830+00:00"
+  },
+  {
+    "id": "330a420d31911769c8df",
+    "headline": "SEBI attaches Rushabh Pradeep Shroff's demat account under RC 9324 of 2026",
+    "summary": "SEBI has issued a notice of attachment of the demat account of Rushabh Pradeep Shroff (PAN: ATZPS8741C), dated December 02, 2026. It is issued under recovery certificate RC 9324 of 2026. The notice affects the named account holder and parties dealing with the account. Compliance teams should review the full notice on SEBI's website.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demt-account-dated-december-02-2026-issued-under-rc-9324-of-2026-drawn-against-rushabh-pradeep-shroff-pan-atzps8741c-_106033.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.821799+00:00"
+  },
+  {
+    "id": "617ed732b026d09ea69a",
+    "headline": "SEBI advises investors on risks of unregulated products, including foreign securities",
+    "summary": "SEBI has issued an advisory warning investors about putting money into unregulated products, including foreign securities. Such products are not overseen by Indian market regulators, so investors may have limited recourse if things go wrong. The advisory is aimed at retail investors and market participants who may be considering these instruments. The source text provided is only the title, so specific terms, conditions and any compliance requirements are not available in this card. Readers should refer to the full SEBI press release linked below for details.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/advisory-regarding-investment-in-unregulated-products-including-foreign-securities_106036.html",
+    "published_at": null,
+    "fetched_at": "2026-12-02T19:15:35.821409+00:00"
+  },
+  {
+    "id": "5483b7a530f1eb040ba1",
+    "headline": "Allahabad HC Quashes GST Order Passed Without Fresh Hearing Notice",
+    "summary": "The Allahabad High Court has quashed a GST order that was passed without issuing a fresh hearing notice to the taxpayer. The ruling is relevant to GST practitioners and taxpayers, as it reinforces that authorities must give proper hearing notice before passing an order. The source text provided is limited to the headline, so further details of the case, the parties, and the reasoning of the court are not available in this card.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-order-passed-without-fresh-hearing-notice-quashed-allahabad-hc.html",
+    "published_at": "2026-12-02T18:31:26+00:00",
+    "fetched_at": "2026-12-02T19:15:32.951620+00:00"
+  },
+  {
+    "id": "6f3bd68a83e09ce574bb",
+    "headline": "Supreme Court: Extended Limitation Requires Wilful Suppression of Facts",
+    "summary": "The Supreme Court has held that the extended limitation period for excise duty demands cannot be invoked unless there is wilful suppression of facts. The ruling affects excise assessees and the department, since a demand raised beyond the normal limitation period needs proof of deliberate suppression. The source text provided is only a headline and a link to the full TaxGuru article, so further details such as the case name, bench, or specific facts are not available in this summary.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/excise-duty/extended-limitation-cannot-apply-without-wilful-suppression-facts-supreme-court.html",
+    "published_at": "2026-12-02T18:27:05+00:00",
+    "fetched_at": "2026-12-02T19:15:32.951794+00:00"
+  },
+  {
+    "id": "fd83e36be2652cee0277",
+    "headline": "Madras HC: Section 50C Assessable Stamp Duty Amendment Applies Prospectively Only",
+    "summary": "The Madras High Court has held that the amendment to Section 50C, which introduced the concept of assessable stamp duty value, applies prospectively and not retrospectively. This means the revised valuation rules cannot be used to tax property transactions that took place before the amendment took effect. Tax practitioners and advisors handling capital gains assessments on immovable property sales should note this ruling when reviewing earlier transactions. The source text is brief, so further details of the judgment are not available in this card.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-50c-amendment-introducing-assessable-stamp-duty-applies-prospectively-madras-hc.html",
+    "published_at": "2026-12-02T18:25:12+00:00",
+    "fetched_at": "2026-12-02T19:15:32.951821+00:00"
+  },
+  {
+    "id": "30ddab050aee0d48f638",
+    "headline": "ITAT Chennai Quashes Rs. 67.01 Lakh Penalty Under Section 271D",
+    "summary": "The Income Tax Appellate Tribunal, Chennai, has quashed a penalty of Rs. 67.01 lakh imposed under Section 271D of the Income Tax Act. The tribunal held that the penalty could not stand because the underlying reassessment was invalid. The ruling is relevant to taxpayers facing Section 271D penalties linked to reassessment proceedings, and to their advisers handling such appeals. The source text provides no further detail on the facts or reasoning of the order.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-chennai-quashes-rs-67-01-lakh-penalty-section-271d-due-invalid-reassessment.html",
+    "published_at": "2026-12-02T18:24:16+00:00",
+    "fetched_at": "2026-12-02T19:15:32.951842+00:00"
+  },
+  {
+    "id": "9cd989d98eecbf3e3cb8",
+    "headline": "Kerala HC: Government Corporation Cannot Deny GST Payment Against Express Tender Terms",
+    "summary": "The Kerala High Court held that a government corporation cannot refuse to pay GST on a contract where the express tender conditions required GST to be paid. The ruling affects bidders, contractors and government bodies that deal with tender-based supplies. The source text provides only the headline and a link, so the reasoning, facts of the dispute and the amounts involved are not available here. Readers should consult the full judgment before relying on it for advice.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/government-corporation-cannot-deny-gst-payment-contrary-express-tender-conditions-kerala-hc.html",
+    "published_at": "2026-12-02T18:11:27+00:00",
+    "fetched_at": "2026-12-02T19:15:32.951875+00:00"
+  },
+  {
+    "id": "cbb987062f97b3b280e4",
+    "headline": "Kerala HC: Contractor Gets Separate GST Payment Where Tender Excludes GST",
+    "summary": "The Kerala High Court has held that a contractor is entitled to receive GST separately over and above the contract price where the tender specifically excludes GST. The source text is limited to the headline and a link, so further details of the case, parties, or reasoning are not available. The ruling is relevant to contractors bidding on government and private tenders, as well as to their clients and the accounting and tax teams who manage GST billing on such contracts.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/contractor-entitled-separate-gst-payment-tender-specifically-excludes-gst-kerala-hc.html",
+    "published_at": "2026-12-02T18:10:47+00:00",
+    "fetched_at": "2026-12-02T19:15:32.951894+00:00"
+  },
+  {
+    "id": "f75a24a2c848e9a43702",
+    "headline": "ITAT Kolkata Holds Section 56(2)(x) Addition Without DVO Reference Unsustainable",
+    "summary": "The Income Tax Appellate Tribunal at Kolkata has held that an addition under Section 56(2)(x) made without referring the valuation to the Departmental Valuation Officer is unsustainable. The ruling matters for taxpayers and practitioners facing income from property transactions where the assessing officer has adjusted the consideration without obtaining a DVO valuation. The source article is a brief summary and does not set out further facts, such as the parties, amounts or the full reasoning of the Tribunal.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-56-2-addition-without-reference-dvo-unsustainable-itat-kolkata.html",
+    "published_at": "2026-12-02T18:09:27+00:00",
+    "fetched_at": "2026-12-02T19:15:32.951912+00:00"
+  },
+  {
+    "id": "db4c7d0715537af77e63",
+    "headline": "SC: Mere Sole Distributorship Does Not Establish Related-Party Status Under Customs Valuation",
+    "summary": "The Supreme Court has held that a mere sole distributorship arrangement does not, by itself, establish related-party status for the purposes of the Customs Valuation Rules. This matters for importers and their advisers who rely on related-party transaction value under customs assessment. Where the importer and foreign supplier are linked only through a distributorship, the relationship alone should not be treated as making the parties related. The source text provided is brief, so further details of the judgment, case name and bench are not covered here.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/mere-sole-distributorship-not-establish-related-party-status-customs-valuation-rules-sc.html",
+    "published_at": "2026-12-02T18:05:54+00:00",
+    "fetched_at": "2026-12-02T19:15:32.951931+00:00"
+  },
+  {
+    "id": "4e75090a60dbabbc884f",
+    "headline": "CESTAT Bangalore Quashes Rs. 37.40 Crore Customs Duty Demand on Royalty",
+    "summary": "The CESTAT Bangalore has set aside a customs duty demand of Rs. 37.40 crore that had been raised on royalty and advertisement expenses. The ruling is a relief for importers facing similar demands where such payments were added to the assessable value. The source text is a brief teaser, so the reasoning and the specific provisions relied on are not available here. Customs teams should review the full order before applying it to their own assessments and appeals.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/cestat-quashes-rs-37-40-crore-customs-duty-demand-royalty-advertisement-expenses.html",
+    "published_at": "2026-12-02T18:05:22+00:00",
+    "fetched_at": "2026-12-02T19:15:32.951960+00:00"
+  },
+  {
+    "id": "1cbab0f46e6ce4b5f89e",
+    "headline": "SC: Domestic Royalty Not Customs Value Unless Payment Is Sale Condition",
+    "summary": "The Supreme Court has held that royalty paid for domestic manufacturing is not includible in customs value unless the payment is a condition of sale of the imported goods. This clarifies the valuation position for importers who pay royalties on locally made products. Importers and customs compliance teams should review their royalty arrangements and sale contracts to confirm whether any payment is tied to the sale. The source text provided is brief, so further details on the case name, parties and reasoning should be checked in the full judgment.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/royalty-domestic-manufacturing-not-includible-customs-unless-payment-condition-sale-sc.html",
+    "published_at": "2026-12-02T18:02:39+00:00",
+    "fetched_at": "2026-12-02T19:15:32.951980+00:00"
+  },
+  {
+    "id": "bafc6953cfde3572adf7",
+    "headline": "Belated Objection to AO's Pecuniary Jurisdiction Cannot Prevent Fresh Assessment: Karnataka HC",
+    "summary": "The Karnataka High Court has held that a belated objection to the Assessing Officer's pecuniary jurisdiction cannot prevent a fresh assessment. The ruling matters for income tax practitioners and taxpayers facing reassessment disputes over which officer has jurisdiction. The source provides only the headline, so facts, sections and reasoning are not stated here.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/belated-objection-aos-pecuniary-jurisdiction-cannot-prevent-fresh-assessment-karnataka-hc.html",
+    "published_at": "2026-12-02T18:01:55+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952013+00:00"
+  },
+  {
+    "id": "11e20133ebba1448ba66",
+    "headline": "Allahabad HC: Section 148 Notice Not Invalid Merely Due to ITO Pecuniary Limit Breach",
+    "summary": "The Allahabad High Court has held that a notice issued under Section 148 of the Income Tax Act does not become invalid merely because the Income Tax Officer exceeded his pecuniary jurisdiction limit. The ruling matters for taxpayers challenging reassessment notices on jurisdictional grounds and for practitioners handling income tax reassessment proceedings. The source article provides only the headline, so further details of the facts, reasoning and the specific case are not available in this card.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-148-notice-not-invalid-ito-exceeded-pecuniary-limit-allahabad-hc.html",
+    "published_at": "2026-12-02T18:01:07+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952033+00:00"
+  },
+  {
+    "id": "4a986bea9780fa0d777a",
+    "headline": "ITAT Bangalore: No TDS on Year-End Provisions With Unidentifiable Payees",
+    "summary": "The ITAT Bangalore has held that tax deducted at source is not required on year-end expense provisions where the payees are genuinely unidentifiable. The ruling, reported by TaxGuru, is relevant to companies and their finance teams who book such provisions at year end and must decide whether TDS applies. The source text provided is only a headline and a link, so the reasoning, case name and specific facts are not available here. Practitioners should read the full order before relying on this position in their own cases.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/no-tds-year-expense-provisions-payees-genuinely-unidentifiable-itat-bangalore.html",
+    "published_at": "2026-12-02T18:00:26+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952052+00:00"
+  },
+  {
+    "id": "0e0694840b80df040e21",
+    "headline": "Karnataka HC Allows MEIS Benefits Despite Inadvertent EDI Shipping Bill Error",
+    "summary": "The Karnataka High Court has allowed MEIS benefits to an exporter despite an inadvertent error in EDI shipping bills. The ruling matters to exporters, customs practitioners and advisers handling Merchandise Exports from India Scheme claims where shipping bill data has mistakes. The source gives only the headline so case details are unavailable; check the full judgment.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/dgft/karnataka-hc-meis-benefits-inadvertent-error-edi-shipping-bills.html",
+    "published_at": "2026-12-02T17:58:17+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952069+00:00"
+  },
+  {
+    "id": "87113ad2832e0c71dc2b",
+    "headline": "Madras HC: RoSCTL Export Benefits Cannot Be Denied for Inadvertent Shipping Bill Error",
+    "summary": "The Madras High Court has held that RoSCTL export benefits cannot be denied merely because of an inadvertent error in a shipping bill. The ruling matters for exporters claiming Remission of State and Central Taxes and Levies, and for their advisors handling export incentive claims and shipping documentation. The source text is a short teaser only, so specific facts about the case, parties, error details and the court's reasoning are not available and are not included here.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/dgft/rosctl-export-benefits-cannot-denied-due-inadvertent-error-shipping-bill-madras-hc.html",
+    "published_at": "2026-12-02T17:57:41+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952087+00:00"
+  },
+  {
+    "id": "ad78b1b15a9b0a5724ba",
+    "headline": "Supreme Court Upholds MEIS Benefits Despite Inadvertent Error in Shipping Bills",
+    "summary": "The Supreme Court has held that exporters can retain Merchandise Exports from India Scheme (MEIS) benefits even where an inadvertent error appeared in shipping bills. The ruling matters for exporters, their advisors and customs practitioners handling MEIS claims. The source report is a brief headline-level post, so the full reasoning, the parties involved and the specific error details are not available here. Readers should consult the full judgment before relying on it for a particular claim or appeal.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/supreme-court-upholds-meis-benefits-inadvertent-error-shipping-bills.html",
+    "published_at": "2026-12-02T17:54:40+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952105+00:00"
+  },
+  {
+    "id": "8d6b04ae90b8618751db",
+    "headline": "Kerala HC: MEIS Benefits Cannot Be Denied for Inadvertent Shipping Bill Errors",
+    "summary": "The Kerala High Court has held that Merchandise Exports from India Scheme (MEIS) benefits cannot be denied merely because of an inadvertent error in shipping bills. The ruling is relevant to exporters claiming MEIS incentives and to their customs and tax advisers handling shipping bill corrections. The source text available is limited to the headline and a link, so further details of the case, parties and reasoning are not included here. Readers should refer to the full judgment before relying on it.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/meis-benefits-cannot-denied-inadvertent-error-shipping-bills-kerala-high-court.html",
+    "published_at": "2026-12-02T17:54:22+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952123+00:00"
+  },
+  {
+    "id": "90c519734a7360bab779",
+    "headline": "ITAT Bengaluru rules for jeweller in income tax dispute after search",
+    "summary": "The Income Tax Appellate Tribunal (ITAT) Bengaluru has ruled in favour of a jeweller in an income tax dispute. The dispute arose after a search found gold and silver worth ₹1.89 crore and cash of ₹2.11 lakh. The report does not detail the reasoning or relief granted. Practitioners with jeweller clients facing search cases may find it useful.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVEpkUzUyNWMwc2g2b2tGYWM1YWY0Q203RFdFV0hWWnEzOHhRNnpZaG9rdnJ5M3JZbXEwUjZreXIwSTZWQkViUmdFZGQxdVRqZkRobXJRZWhMTGo2RV92NGx1WjJjTFZMQ1FrLVNGSEJRZTA1amZaZFRodkxRRHloSzJFRUMtR1ktTWlWVmZ1Ylp0VXY1N2gwT3pfZDJ6ejRJRlRKR1ZZdHlFV21IWm1xS3hMc28zUVVHS2Y3cjQ2QklFM0VTWUdNTXdwQV9BVWVCckt4dE9hUU9LQk5vMDZITFVOdmhOUzNvZ0pLODdWck5STWJnVC1EYVd4Q0rSAYICQVVfeXFMUHRUdHJieWZEaGg2TG5ObHM3S3VoWTVBLVlKdXJneVV4X3J3TTdNWXJ0U2dkVEZIMHJhcEVNYVpZWmlvMnJVTnJNSVpGcjczNVlsanRfQUd6M09UUTJWNkRNamR5c0MxSXd4amhEdkhXajJkNW1ybjBzUEk0M3BCRU1WRTZacnZCQ1dfb05UNmpCaGR5RFo3WHBFOEZyVXJqNE5LUUpUM3RKYm1kSTZ0RjNGV2tLLWl3dzZwTWEtMTYxS283ZFN2YkhnUENSSzZwY1Y4aW1JeGNBcV9Rd3l5YVU1TmM2SHY3b0hsR1lNZ2FmWHJJTWkxVF9rS0R1XzdvdzFR?oc=5",
+    "published_at": "2026-12-02T17:36:53+00:00",
+    "fetched_at": "2026-12-02T19:15:39.812254+00:00"
+  },
+  {
+    "id": "52f9e53b9d40ce53632b",
+    "headline": "CAAR Mumbai Classifies Medical Imaging ADPM Servers Under Tariff Item 84715000",
+    "summary": "The Customs Authority for Advance Rulings in Mumbai has ruled that Advanced Data Processing Module servers used in medical imaging are classifiable under Customs Tariff Item 84715000. The ruling matters for importers of such medical imaging equipment, as it fixes the tariff classification and therefore the applicable customs duty treatment for these goods. Practitioners advising importers and healthcare equipment suppliers should note the classification position. The source text provided is limited to the headline, so further reasoning details are not available here.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/medical-imaging-adpm-servers-classifiable-customs-tariff-item-84715000-caar-mumbai.html",
+    "published_at": "2026-12-02T17:23:37+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952140+00:00"
+  },
+  {
+    "id": "1a9bcdf64cb615e23825",
+    "headline": "ITAT Delhi Condones 36-Day Delay in Section 12AB Renewal Over AY-FY Confusion",
+    "summary": "The Delhi Income Tax Appellate Tribunal has condoned a 36-day delay in a Section 12AB registration renewal filing. The tribunal accepted that the delay arose from a bona fide confusion between assessment year and financial year. The ruling is relevant to charitable and religious trusts that seek renewal of their Section 12AB registration and face late filing issues. The source text provided is limited to the headline, so further details such as the case name and specific filing dates are not available.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-delhi-condones-36-day-delay-section-12ab-renewal-due-bona-fide-ay-fy-confusion.html",
+    "published_at": "2026-12-02T17:11:42+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952159+00:00"
+  },
+  {
+    "id": "3a30b135d4f3594abebd",
+    "headline": "ITAT Delhi Quashes Third-Party Search Reassessment Lacking Satisfaction and Prior Approval",
+    "summary": "The Income Tax Appellate Tribunal, Delhi, has held that a reassessment based on a third-party search is invalid where the mandatory satisfaction note and prior approval were absent. The ruling matters for assessing officers and taxpayers facing reassessment notices that rely on material gathered from searches conducted on other persons. Practitioners should check whether the reopening record contains the required satisfaction and approval before responding. The source text available is limited to the headline, so further case details such as the assessment year and parties involved are not confirmed here.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/party-search-reassessment-invalid-without-mandatory-satisfaction-prior-approval-itat-delhi.html",
+    "published_at": "2026-12-02T17:10:11+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952177+00:00"
+  },
+  {
+    "id": "e9982815e432244840e3",
+    "headline": "India Extends Anti-Dumping Duty on Chinese Flat Rolled Aluminium for Five Years",
+    "summary": "India has extended anti-dumping duty on specified flat rolled aluminium products imported from China for five years. Customs Notification No. 31/2026-Customs (ADD) imposes the duty at USD 449 per MT. Importers and traders bringing these Chinese aluminium products into India will bear the higher cost, and customs compliance teams should update their landed-cost calculations and classification checks accordingly for the duration of the measure.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/india-extends-anti-dumping-duty-chinese-flat-rolled-aluminium-products-years.html",
+    "published_at": "2026-12-02T16:55:45+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952198+00:00"
+  },
+  {
+    "id": "feedb6ad4d93c9aa1c7c",
+    "headline": "CBIC Prescribes Duty-Free Fish Landing Rules for Indian-Flagged Vessels From 2027",
+    "summary": "CBIC has prescribed regulations for fish harvested by Indian-flagged fishing vessels beyond India's territorial waters. From 1 January 2027, the regulations cover duty-free landing of fish, export declarations, electronic filing, verification and record keeping. Customs compliance teams, fishing vessel operators and exporters dealing in such catch should review the new requirements and prepare their documentation and filing processes ahead of the effective date.",
+    "category": "Other",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/fish-harvested-indian-flagged-fishing-vessels-territorial-waters-india-regulations-2026.html",
+    "published_at": "2026-12-02T16:54:18+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952222+00:00"
+  },
+  {
+    "id": "6c85a7db175485c659eb",
+    "headline": "Supreme Court: Courts Cannot Substitute Tendering Authorities' Commercial and Technical Decisions",
+    "summary": "The Supreme Court has held that courts cannot substitute their own view for the commercial and technical decisions taken by tendering authorities. The source gives only the headline, so parties, tender details and reasoning are not available here. Practitioners handling tender disputes should read the full judgment before relying on this point.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/courts-cannot-substitute-commercial-technical-decisions-tendering-authorities-supreme-court.html",
+    "published_at": "2026-12-02T16:38:06+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952241+00:00"
+  },
+  {
+    "id": "5c0508bebedf09ed1511",
+    "headline": "Telangana HC Rules Income Tax Addition Invalid Without Cross-Examining Creditors",
+    "summary": "The Telangana High Court has held that an income tax addition cannot stand when the assessing officer fails to cross-examine the creditors whose loans or deposits were treated as unexplained. The ruling matters for assessees facing addition under section 68 type scrutiny, as it highlights that creditor verification must be properly carried out. Practitioners handling assessments should note that the tribunal's reasoning rests on the lack of cross-examination, and the source text does not provide further details of the case.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/income-tax-addition-invalid-without-cross-examination-creditors-telangana-hc.html",
+    "published_at": "2026-12-02T16:37:01+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952258+00:00"
+  },
+  {
+    "id": "7f24ffd4ccd0d1a87914",
+    "headline": "ITAT Hyderabad Holds Section 148 Notice Beyond Six Years Invalid for AY 2015-16",
+    "summary": "The Income Tax Appellate Tribunal at Hyderabad has held that a reassessment notice under Section 148 issued after the six-year limitation period is invalid for Assessment Year 2015-16. The ruling benefits taxpayers facing reopened assessments beyond the statutory window, and it is relevant to tax practitioners and advocates handling reassessment challenges. The source text provided is only a headline and link, so further details of the reasoning, parties involved and the exact dates are not available here.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-148-notice-year-limitation-invalid-ay-2015-16-itat-hyderabad.html",
+    "published_at": "2026-12-02T16:36:29+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952275+00:00"
+  },
+  {
+    "id": "b578fdab0ebd246d66ac",
+    "headline": "ITAT Hyderabad Holds Section 148 Notice Beyond Six-Year Limit Invalid for AY 2015-16",
+    "summary": "The Income Tax Appellate Tribunal at Hyderabad has held that a notice under Section 148 issued after the six-year limitation period for Assessment Year 2015-16 is invalid. The ruling affects taxpayers facing reassessment proceedings for that year, who can challenge such notices on limitation grounds. Practitioners handling reopened assessments for AY 2015-16 should review the issue date of the notice against the limitation period. The source text available is limited to the headline, so further details of the reasoning are not included here.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeDVtQ3dWVVNNcmhmVWhPOGVOVTFvODMweGs5S1VhY2sxRklGWW5ZU1UyWkdkeVUwYmdtdGMzME5rZXNJWjNiekdYZmtWcGFZNFVnS2FFUzRGVmRzb1hjZWw1OHB1ajB2VkJYZ19mcWM0ZWFFSnFuaDJvQUVKYTJwc1Y1MlJHM2JHcnlxR2pkcFprNXR2LU1lMjVuYjg3cGw1Q3pnUERB?oc=5",
+    "published_at": "2026-12-02T16:36:29+00:00",
+    "fetched_at": "2026-12-02T19:15:39.812679+00:00"
+  },
+  {
+    "id": "b1e89ec62c4cdb36d6a5",
+    "headline": "Madras HC: CESTAT Cannot Disregard Binding Coordinate Bench Decisions",
+    "summary": "The Madras High Court has held that the Customs, Excise and Service Tax Appellate Tribunal (CESTAT) cannot ignore binding decisions of its coordinate benches. The ruling reinforces judicial discipline in tribunal proceedings and affects service tax litigants, their advocates and tax practitioners who rely on consistent tribunal precedent. The source text provided is brief and does not give further details of the facts or the reasoning of the court.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/service-tax/cestat-cannot-disregard-binding-coordinate-bench-decisions-madras-high-court.html",
+    "published_at": "2026-12-02T16:30:09+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952292+00:00"
+  },
+  {
+    "id": "3561a5e3d7d588d82a6d",
+    "headline": "Madras HC: CESTAT Cannot Disregard Binding Coordinate Bench Decisions",
+    "summary": "The Madras High Court has held that CESTAT cannot disregard decisions of a coordinate bench that are binding on it. This matters for tax practitioners and litigants appearing before the tribunal, as it reinforces the weight of binding precedent. Case name, facts and reasoning are not available in the source. Check the full judgment before relying on it.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGJYRjVJZFlUYWVGREsyV09ucUFSRmpIY0pudFRHeEc4bl9ZaHhrQWxPZHIxRE41TG14aml3aXYwYlNMenRqVWE3elRZVnZQcGcwYTMxVVhOSlQ0YlRBTV9rSDNwd2NXMi1KUlJVM0VDcDBoTHRLU01NV0d2bnUyS2lBX1ZUR3RUM01PTXg5SEpzS1E0T1pTblZISVpyNmhZY2Q3LWlPcnBhMDBPR1A0Z2NB?oc=5",
+    "published_at": "2026-12-02T16:30:09+00:00",
+    "fetched_at": "2026-12-02T19:15:39.812513+00:00"
+  },
+  {
+    "id": "2415ea061aad225621e0",
+    "headline": "AI Agents in Audit: Seven Skills CAs Need to Stay Relevant",
+    "summary": "A TaxGuru article explains how agentic AI is transforming audit, GST, taxation and financial reporting work. It sets out seven essential skills that chartered accountants need to remain relevant as these tools spread. The piece is aimed at practising CAs and audit teams who will need to adapt their workflows and capabilities. It is a commentary rather than a regulatory change, so no new compliance obligation or deadline is announced in the source text.",
+    "category": "Audit/ICAI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/chartered-accountant/ai-agents-audit-essential-skills-chartered-accountants-stay-relevant.html",
+    "published_at": "2026-12-02T16:28:44+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952313+00:00"
+  },
+  {
+    "id": "4887b8c10dd14e6bb366",
+    "headline": "AI Agents in Audit: Seven Essential Skills for Chartered Accountants",
+    "summary": "TaxGuru has published an article on AI agents in audit, presenting seven skills chartered accountants may need to stay relevant. The source provided contains only the headline, so the individual skills are not described here. The piece is relevant to chartered accountants and audit professionals preparing for AI-driven audit work.",
+    "category": "Audit/ICAI",
+    "source": "ICAI",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd01SRGYtekxZS2ljdWdQRHU2dWw3ZFNIZ1UwN3ItaTFsY2pLcXdzWk1xeGNqVWpJTU8yUTdIYTZIdVh6Vks4NndwU0xYa2xxcHpOZ1Brc2JaQzdxLXJsZXY1UDAzaVNtazdTSFM1QzRDZkcxRm9OTjBvTnBFU0VhSkNNRWhkYjh5STJXQ2I3Zk9xSGRVVE9BTlI2Mnp4VkxhSV9wYkJpZFJsQnhxOE50VmVxbw?oc=5",
+    "published_at": "2026-12-02T16:28:44+00:00",
+    "fetched_at": "2026-12-02T19:15:39.371906+00:00"
+  },
+  {
+    "id": "4ac2a67101e8eaf9b45e",
+    "headline": "GST ITC Denial on Retrospective Supplier Registration Cancellation: Precedents and Appeal Strategy",
+    "summary": "TaxGuru discusses whether input tax credit can be denied when a supplier's GST registration is cancelled retrospectively. The article reviews judicial precedents and Section 155 of the CGST Act, which places the burden on the claimant to prove eligibility. It also sets out practical grounds for appeal that practitioners can use when representing taxpayers facing such ITC denials. The piece is useful for GST advisers, advocates and corporate tax teams handling supplier-registration disputes and related assessment orders.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-itc-denial-retrospective-cancellation-suppliers-registration-judicial-precedents-appeal-strategy.html",
+    "published_at": "2026-12-02T16:27:46+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952349+00:00"
+  },
+  {
+    "id": "441902586e0bc7a28a94",
+    "headline": "FAST-DS 2026 Explained: 12 Questions on Foreign Assets and Penalties",
+    "summary": "A TaxGuru explainer compares the FAST-DS 2026 foreign asset disclosure scheme with revised ITR filing and Black Money Act relief. It works through 12 FAQs covering Schedule FA reporting, valuation of foreign assets, eligibility, payment of tax, and immunity from prosecution. The piece is useful for practitioners advising clients holding undisclosed or under-reported foreign assets who need to choose between the available routes.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/fast-ds-2026-12-key-questions-foreign-assets-tax-penalties-alternatives.html",
+    "published_at": "2026-12-02T16:25:48+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952375+00:00"
+  },
+  {
+    "id": "4a337622269a1470aeb5",
+    "headline": "Delhi HC: Withdrawing Demand Notice Does Not Bar Section 154 Rectification",
+    "summary": "The Delhi High Court has held that withdrawing a demand notice does not prevent the Assessing Officer from rectifying an assessment under Section 154 of the Income Tax Act. The ruling affects taxpayers and practitioners dealing with rectification proceedings after a demand has been withdrawn. The source text provided is limited to the headline, so the reasoning, facts of the case and any order details are not available in this summary and should be checked in the full judgment before relying on them.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/withdrawal-demand-notice-not-bar-rectification-assessment-section-154-delhi-hc.html",
+    "published_at": "2026-12-02T16:24:30+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952395+00:00"
+  },
+  {
+    "id": "daceaf308cfbadc90f8e",
+    "headline": "UK Seeks Deal on Indian Accounting Qualifications Amid Auditor Shortage",
+    "summary": "The UK is seeking a deal with India on recognising Indian accounting qualifications, as British accountants struggle with a shortage of auditors. Reported by Luxembourg Times, the source text is only a headline, so no terms, timelines or parties' positions are available. Indian chartered accountants with UK audit interests may find this relevant.",
+    "category": "Audit/ICAI",
+    "source": "ICAI",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcGNIQk55Tzc5Q1Y0YXN6QVZteFBRcFpxSWx5T3h4SkU3aHFmeU12d0d5S0xMQ01MSmtBaFVUT3JTcVJMRGtqbTNEd0dIMXlQUGtyWFEybXdNMjQxSmMzd3pNaHU1ZVhSalFNRGl5bWZlTGNtLVd3YVJJbDR2NGY4dk05a3dtWmxsX1A3bGFKX19DRFFuNHVXMkxoaGR1VlFQdFBtSWJPRlM1SGluLXRiVVA1YTctNHZUY0w1bFdkYXJpMEg3TVZpTE85U0F5OV9U?oc=5",
+    "published_at": "2026-12-02T16:20:59+00:00",
+    "fetched_at": "2026-12-02T19:15:39.372074+00:00"
+  },
+  {
+    "id": "a64402c3afe2bf820887",
+    "headline": "REIT and InvIT investors to get TDS relief on dividends under new CBDT rule",
+    "summary": "The CBDT has introduced a new rule that will give relief from tax deducted at source on dividends received by investors in REITs and InvITs. Experts have explained the change, which affects unitholders receiving distributions from these trusts and the entities that manage or pay them. The source article is a brief Livemint piece, so the full notification details, section references and effective date are not available from the text provided. Practitioners should check the official CBDT notification before advising clients.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYmlrY1hpa2JpNDE3X252SnlyWWh0c1FqZHp2WjdidWpIaGtoUmVneWdQLVM1REpsTFk4YUlhZjJhSy1pZG1ZeDdma3pVclV3RHlxMmZPRmJ4cXIwenFGUEtDTFJDdkZJblFGZklFS05FMnc1blJlSXNmZnZVUFlvaFFNeXFzTUJkWmh5V0NDblIwZkRyT0MxeDlYTWQyN3p6dWdtY0JUeS1VdDBZdi13WmQ0X3pBanM5cTg2TWNOWldpMHhHLTNWamFrRzNtYnRwT2FLcnVzbHNuV09oNVVlbTJod9IB6AFBVV95cUxQM3NsVHhuZWpqbDQtQjE1bmZPcUhiYzdqZFhFRGhFUlZBX1JWR3lpQTBHR2Vqb3dNOGZQTFFGX0Y5RUFZdlhlTW9WUmZZYmxVd01UcnR4RkdFYTdjVUJMb29YUTc5N1h4bk5IX0gzYnVqeU5tQ3Y5N01fVGlpN255dXdiV0UxQVd0N3N2VjdlaEdrZTVQSm4yNGhGU2pLRk11OGgtczZsYnVXUzdtMXhyVVA0ZFZKbnZZVGk2TzEzWFBUSHV5TDh2Q3dlS0JHeUx5U3dxUHF0bi1fdHJpNmpVcFhtWHRBckNK?oc=5",
+    "published_at": "2026-12-02T15:23:54+00:00",
+    "fetched_at": "2026-12-02T19:15:38.077915+00:00"
+  },
+  {
+    "id": "a7f599f1bdec4894d3cb",
+    "headline": "UK seeks government deal letting Indian CAs register for audit work",
+    "summary": "The UK government is reportedly seeking a government-level agreement that would allow Indian chartered accountants to register for audit work in the United Kingdom. The move is aimed at addressing a shortage of auditors there. The available report is brief, so specific conditions, eligibility criteria and timelines are not yet clear from the source.",
+    "category": "Audit/ICAI",
+    "source": "ICAI",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQm5OaEkwMk5udGNhdV9GMG5Jd2FvaTB6T2Z1WHlGQlJvc3VjMGcyMGcxNG93WkRJcXIxYW8tQnRmbkx5RFhYOS1ON1BTbkluXzZNZ05DUXVncUwtVFgxQlRNVU5yMXJ3akdqOUJvLWtDWWkxQlZydHFXWkNJbnJtWXpBTnVGS0FqT0hNU3lLVEFYTEFTYVhfQUt3R1F4cDFQN3RZenl0aGtaM24weDFNdFVyTUZHRXlhczZwWUg0a1ptcWtMV1lxMzJfZ1hBQkN5c25IeUwxMGUtT29MZy1VV2p5RmMwelVYWnAtcDBNTng2U03SAfgBQVVfeXFMTkJFTS0wM3ZGOGpNcmhXQWdLWGtoLUNtXzl2anFPaGhfaWZlWEs5QWVFQjJjVks4Z3YwdV9xRG42QVVOcE9GbmJMWjlka1NVSmQwbVhvOHJ4V1pGWjlFRHdvSWxwWUhWc09TeUZuRFRhVDR3MDZZdWJhNEJ0X3RPOEhwVGpPWTJCVUk4aTRIM3Axelpjc21VTWc3d3dwQ2x2TDJkSnZsOUJqcnNKYjlwOXlCUWI3dWtfOE5lZ2J4VDFFU2NkRm5FXzRZOXJQMEhNVjhXUTdpWm9xMGoyRElmYnp1YjhVaGp3YlhZM0YzRGlnUzBIUHZNSUk?oc=5",
+    "published_at": "2026-12-02T15:23:46+00:00",
+    "fetched_at": "2026-12-02T19:15:39.371964+00:00"
+  },
+  {
+    "id": "61bdefb92e7b9c3dc416",
+    "headline": "ITAT Upholds Taxability of BSNL Ex-Gratia Received by Employee",
+    "summary": "The Income Tax Appellate Tribunal has upheld the tax department's treatment of Rs 7.96 lakh received as ex-gratia from BSNL as taxable income. The taxman had treated the amount as taxable, and the taxpayer's appeal failed before the ITAT. The ruling is relevant for employees receiving ex-gratia or voluntary retirement related payments from public sector employers, and for tax practitioners advising them on the head of income and treatment of such receipts. Readers should check the full ITAT order for the reasoning behind the decision.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZ1dSRDcwTXVHTmgzT3kyLVBRRlNUX2RoWU9TREtSVHhaNmVTUXRTR3MybWhQRGl4Q3JZRkxQMVZaYjFkR0FKbkxWcWtKU3VkVkwzenRlaGQzLXg4ZUdiTHljTE9zYzdmUVZFdjNESWFpdUxkQXV4VTlDOEMwOEMtUkxEUTZ5eUhwZGpCRE81UDlXaTc4eHUyakFrX05nNkRlTlRmUW9qYnQtTmFWUkRhZ0dUSTZBc0ZadWhjS3lteWs1TlpYSXhQWm9CVnFpVWt1RkF0UDJwX3B2dkt5UTNzcGIwU2FCeG9wMVhkaTlweWFhWU9ySHZfX3JCcXJzMlpJNlhzRHZMUHc?oc=5",
+    "published_at": "2026-12-02T15:11:32+00:00",
+    "fetched_at": "2026-12-02T19:15:39.812471+00:00"
+  },
+  {
+    "id": "a4bb2dc53d1ebbd38a75",
+    "headline": "A2Z Taxcorp roundup of latest GST case laws dated 02.12.2026",
+    "summary": "A2Z Taxcorp LLP has published a roundup of the latest GST case laws dated 02.12.2026. The feed item contains only the title and a repeated heading, so the individual judgments, courts, issues and outcomes are not listed. Practitioners wanting the decisions should open the original article to review each case and check the orders directly.",
+    "category": "Judgments",
+    "source": "Customs",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRkRSLTd2Z01NNmxqc3dOX2llTFJvM1V5eTRFMHJSaGp5aUVmRkV6eDBVNVdqS2dUUjJ1dTl2ZUJZREF3RXUtYjBORnp4Nm1HRERCWXlNWlh6MnJyZDRnblg5LUlzTVdaMGQ0cjBSNllySEU2S2NVLW1CbTBNd2JURVVTTQ?oc=5",
+    "published_at": "2026-12-02T14:19:04+00:00",
+    "fetched_at": "2026-12-02T19:15:38.767315+00:00"
+  },
+  {
+    "id": "6e672a8005d6806edbca",
+    "headline": "Company Discloses 31 Untraceable Historical RoC Filings",
+    "summary": "A company has disclosed 31 historical Registrar of Companies filings that it cannot trace, according to a report carried by Multibagg AI. The source text is brief and does not name the company, the filing types, the years involved or any regulatory response. Practitioners handling legacy RoC records may want to verify their own historical filings.",
+    "category": "MCA/Company Law",
+    "source": "MCA",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcEFRNURiN0ZYcFRNeWwwS0hpd2NrWGJWUjNrRHg4Wk1yM09tQmlvZGd2WXJxaGJSZVBXbjYzajNob2lfVC1udkZxeGdHYWM3ODNMWkFCUEhhemhNRzJSRnAtLVRFNW5LRkdrWV9qTW42NU1wc04wblZTMFhGaEJMYkVqd0JWd0FPbkxYa2VHNmdUN2s2d2ZCXzZ5Zmtub2gxTU4weF9MYXQxX0dLN05rdw?oc=5",
+    "published_at": "2026-12-02T14:06:27+00:00",
+    "fetched_at": "2026-12-02T19:15:39.072854+00:00"
+  },
+  {
+    "id": "716bd1160826994430da",
+    "headline": "Cloudd Interiors discloses recurring compliance delays",
+    "summary": "Cloudd Interiors has disclosed recurring compliance delays, according to a Multibagg AI report. The item gives no details on which filings were delayed, the periods involved, or any penalties or regulatory action. Company secretaries and corporate finance teams may wish to review their own statutory filing calendars to ensure timely compliance with MCA requirements and avoid similar lapses.",
+    "category": "MCA/Company Law",
+    "source": "MCA",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFAyb3g0alBLZjd3ODJOR0FsNnZrU0NheWFvTkhXdmlRRHpmNHEzUXN2bFhIeVdnWHhEMVBkYlpXY3dJWW92a0R3b0VPYjFuMHBnOHVBOFlOVXNQYjNUNGZjbE5ob1U3VWZlQ3hfMTFmVjJDbkVaWThxNFpXUG52LU9WVkdsM3ROYzVEQ0Fvd1duS256UGp5bDZsZ3Fhc3drMG5NSGhheU9Idnl4aC1YR0l3cFBycnBWWmw0cjZ2WUdGTXhY?oc=5",
+    "published_at": "2026-12-02T13:40:03+00:00",
+    "fetched_at": "2026-12-02T19:15:39.072635+00:00"
+  },
+  {
+    "id": "9535c8543a0817fcab8b",
+    "headline": "CBDT Notifies Statue of Unity Authority for Section 10(46A) Tax Exemption",
+    "summary": "The CBDT has notified the Statue of Unity Area Development and Tourism Governance Authority as a body eligible for tax exemption under Section 10(46A) of the Income Tax Act, effective for Assessment Year 2026-27. The notification benefits the authority itself, which is covered by the exemption for the relevant assessment year. Practitioners advising government bodies, tourism authorities, or entities in the Kevadia area should note this status and confirm the authority's exempt treatment in their compliance and return-filing work for AY 2026-27.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLVJlOFdhcmdKdW80bGhsTFBnVTN6Yl9sSkUtWDkyanY0SE1BXzZNcXBtcGxZVmVicXRVWVlTRUw3QmdrSGFCTnVoV2s4ZUZVeGtJU2o2UUZDbS1WMmhZYTBwazJYYUJGRW5kRU1adFgwT1p4SEVBZFpGQy0yOHFvSkViR3BtdWxqcVJUZnhQLTRxQ3JDdlpyZm9wTzdRZnA3NHNkTEdHYldvSmtTYlE?oc=5",
+    "published_at": "2026-12-02T13:36:42+00:00",
+    "fetched_at": "2026-12-02T19:15:38.077770+00:00"
+  },
+  {
+    "id": "b44a697b204c70b7e758",
+    "headline": "Delhi HC Upholds NFRA's Validity but Quashes Disciplinary Orders for Institutional Bias",
+    "summary": "The Delhi High Court has upheld the statutory validity of the National Financial Reporting Authority (NFRA) but set aside its disciplinary orders on the ground of institutional bias. The court's ruling means NFRA's constitution remains intact, while the specific disciplinary orders against the affected auditors or firms are invalidated. Audit firms, chartered accountants and practitioners facing NFRA proceedings should review the judgment closely, as it addresses how fairness requirements apply to the authority's enforcement actions going forward.",
+    "category": "Judgments",
+    "source": "ICAI",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa3gyemd1bXYtRHN6VlEtWC1Oa3dMVlVDZzAwejBnYThNTmJvNGlkWG5uNDZnR1R4SVlEWkFRQ2U5TGM1RjhfRDFHN0dqaEJlNHpFZ0xQeEFYWUNZWUd5NHprVnFGNzdleW5vaEhsS3FIcGVMdXZsMkE0ZmlmUmIzc09sU1puTENCTU83QU9zRVZTQm5PcFNURGNsWGRoNkxmcW9oZ0otX2VJVGZ4elE?oc=5",
+    "published_at": "2026-12-02T13:36:40+00:00",
+    "fetched_at": "2026-12-02T19:15:39.372000+00:00"
+  },
+  {
+    "id": "af5cd4821cfc271b7031",
+    "headline": "Bombay HC Ruling in Idea Cellular on Telecom Revenue Share Deductibility",
+    "summary": "The Bombay High Court has issued a ruling in the Idea Cellular case on tax deductibility of telecom revenue share and advances to subsidiaries. The commentary examines how these items are treated for tax purposes, relevant to telecom operators and tax advisers. The source provided is only a headline, so the holding and reasoning are not stated here.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb09JSFM1S2N6MnNYSnNleGNIYkxobXVXb1NtNjB3U1VhS2tLOFg4T0lUaTk0NWQxdVFUczhTUFJLMk1NdFNoMXk1UEdaODVvN2ZYMmlMXzJDdm9jOGkzT3FTWGxxR3p5NHN3Zks1dmFHbnFmTy1ucHlUak5IRlBzYXgyNU9XSjNNUlNRYXU1d0s3SjkwREVVaXJBV3ZDeXFfYkN1bkU5Nlhhdw?oc=5",
+    "published_at": "2026-12-02T13:36:40+00:00",
+    "fetched_at": "2026-12-02T19:15:39.812540+00:00"
+  },
+  {
+    "id": "655bfc0a1389e92e0329",
+    "headline": "GSTN Enables Auto-Processing of GST Registration Cancellation Applications Under Rule 20",
+    "summary": "GSTN has enabled automatic processing of applications for cancellation of GST registration. The change covers applications filed under Rule 20 of the CGST Rules and sets out key conditions that must be met for auto-processing to apply. Taxpayers who plan to surrender or cancel their GST registration, and the practitioners who file for them, should review these conditions before filing. The source report is brief and does not give further detail on the specific conditions, so readers should check the official GSTN or CBIC notification for the full requirements.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMlBQaEk2X25aQjl5SlBockVoQWh5dEJLVGI1Sjl1ZDRHSWJGNFFPR2tWMWFLSWVhdFpqaU05OVNGUUh6SG14WjV0anpDeU5BRTRlS1FwLWVfX21hNFN2U2JxWC1ueUUyOGtMdklKQ2ktMl9PZWZwazFSWnRrbmU3ZWw0QTh3NFN1Y0hKZGFrVXJPc3k4a1hVZWRSd3BfX01XSUpsa1hlb3NydWZY?oc=5",
+    "published_at": "2026-12-02T13:36:36+00:00",
+    "fetched_at": "2026-12-02T19:15:38.443938+00:00"
+  },
+  {
+    "id": "2cefc3cb67bb61058457",
+    "headline": "CBDT Issues Corrigendum Annulling Notification G.S.R. 1016(E) of November 2026",
+    "summary": "The CBDT has issued a corrigendum annulling Notification G.S.R. 1016(E) of November 2026. Professionals who tracked this notification should review the corrigendum and check its effect on client matters. The source provides only the headline, so the notification's subject and effective date are not stated. Refer to the official CBDT publication for wording before acting on it.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdm12eDNhTnVpNDliVnVNODFnaGhDUll5ZnhVWjludEpySjFsY2tXZktfQWNsNnkwMDMwa3gwYVJRT0gzQ1VTejV5X21RcjdLcjhVUEctMmw4ZTZ2dWN1QTU0Z0k3VXRxcUJuT0xreEFSeG1TT0pRdVAtV2FhWGdZVHUtYWtPU0ktanNpcHdUOWpla0tyeURmVEtSb3FSYVprSmRkNg?oc=5",
+    "published_at": "2026-12-02T13:36:33+00:00",
+    "fetched_at": "2026-12-02T19:15:38.077715+00:00"
+  },
+  {
+    "id": "fd1ffedf02a548ebe1c2",
+    "headline": "Madras HC: Section 40A(3) Disallowance Not Automatic for Justified Cash Payments",
+    "summary": "The Madras High Court held that disallowance under Section 40A(3) of the Income-tax Act is not automatic where cash payments were made under trade practice and business exigency. The ruling provides relief to taxpayers whose cash payments above the prescribed limit can be shown to be genuine and justified by commercial circumstances. Tax practitioners and assessees facing Section 40A(3) disallowances may rely on this judgment when arguing against additions in assessment proceedings.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0dodlA0dXR3MjlWc2NpajF4VFNtSlhwVWZPS0NGZGxZZDJUcTNtWERpYkppYThuaHNLSExheHBkTnF3Sl9wUjV6N3hkcF9EY29YMV9uMVpJNDZWM2FCWU9tLVJBZjJTMjVGRktCcGVOZ2hDeTUzbWtsTWtVLU9RZFVOVnhxb2cwcm5yZmM2TFltWE9sbmlOaTRrMUowaGxkNVVIN181T0pwZUVsMmc?oc=5",
+    "published_at": "2026-12-02T13:36:33+00:00",
+    "fetched_at": "2026-12-02T19:15:39.812701+00:00"
+  },
+  {
+    "id": "cf8fa6d3adee3a13eb2a",
+    "headline": "ITAT Bangalore: Rule 7B(1) Not Applicable to Coffee Growers Who Only Pulp and Dry",
+    "summary": "The ITAT Bangalore, in Thomas Ronald Prakash Pinto vs ITO, held that Rule 7B(1) does not apply to coffee growers who only pulp and dry their coffee without curing. The ruling clarifies the scope of the rule for coffee growers claiming agricultural income treatment under the Income-tax Act. Growers whose processing stops at pulping and drying, without curing, may therefore not be subject to the Rule 7B(1) computation. Tax practitioners advising coffee growers should review the ruling for its application to their processing activities and assessment history.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUE5yQkROZjZzVEpGS3pxanpacWRlQ3lpbWJNMll2OF9xT1VtQTVqaC1QT3FMN0RIQm5LQ3VaOU96NV9xM3F5QkhQLXpvV1hCa0NlNmF6TDFVOVBXVUlnVWIyYmpscHI3cWg5dFlHZTFoazMtRF9BNVZ4Q29UNG81ODVMZU5WUFRUamhMOFl2NVhhQndYV0xpak9fejhzMUdpa1JqTm1yX0dkQQ?oc=5",
+    "published_at": "2026-12-02T13:36:32+00:00",
+    "fetched_at": "2026-12-02T19:15:39.812723+00:00"
+  },
+  {
+    "id": "1b4870ec7e4bd712247c",
+    "headline": "ITAT Delhi Deletes Section 14A Disallowance Where No Exempt Income Earned",
+    "summary": "The Delhi bench of the Income Tax Appellate Tribunal held that a disallowance under Section 14A cannot stand where the assessee earned no exempt income during the year. In ACIT vs Era Infrastructure (India) Ltd., the tribunal set aside the addition. The ruling is relevant to companies and tax practitioners handling disallowance of expenditure attributable to exempt income, and to assessing officers applying Section 14A. The source text provides no further details on the figures involved or the reasoning in the order.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT0p5RWVhbkJVTGs5Uk9Sa1FaX1kwQVBKMDRtbWdHcHV1ZENqcWY2T1RKWUJuVEVGT0pUazYydEV6cDNLcHprQmFQX2UxWGVUOWxwY21kVm9VMlhVNkZGU3ZzdUdXOEVpWDlhd0xxbUdIUHFyVk5lcjFKdkN6OWtqenFaUlFnbXlrYzRVT1JNaHZEZzBjZ3VETlpidVpUZ2tCa19kcTBlclZVRS1wN0E?oc=5",
+    "published_at": "2026-12-02T13:36:26+00:00",
+    "fetched_at": "2026-12-02T19:15:39.812619+00:00"
+  },
+  {
+    "id": "3ef76a987e2d951edf55",
+    "headline": "CBDT Introduces Rule 281B and Form 173B for Non-Resident Tax Exemption Claims",
+    "summary": "The CBDT has introduced a new Rule 281B and Form 173B for non-residents seeking to claim tax exemption under the Income Tax Act. The headline and source text confirm the introduction of these provisions, which set out the procedure non-residents must follow when claiming such an exemption. Tax practitioners advising non-resident clients should review the new rule and form to understand the filing requirements. The source text provided is brief, so further details on eligibility, deadlines or specific procedural steps are not covered in this card and should be checked against the official CBDT notification.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYXljcEs3WVNyeDdKZFpTeEtnQnBkMTJlS3JpX1lRN3VZZzlEN3FicVYyUGk3Y2M5RzU0LXZfZ214QnVzM2Z0Y3JseW1EN3lRd3RzT21iLXgyaktmbVFmekZIY0dBOUtjU3pNTlE5WTZNZzhYME5wNmo2ZUVYUFlVeFdxSWxCNHR3QVpRTG1YZ2hWZ05wdTBwUHl0OVQtclBMMjBN?oc=5",
+    "published_at": "2026-12-02T13:32:15+00:00",
+    "fetched_at": "2026-12-02T19:15:38.077517+00:00"
+  },
+  {
+    "id": "bc0128e1034434b0ea61",
+    "headline": "ITAT Delhi: Section 153C Ten-Year Period Runs From Handing Over Seized Material",
+    "summary": "The Delhi Income Tax Appellate Tribunal has held that the ten-year limitation period under Section 153C of the Income Tax Act is reckoned from the date the seized material is handed over to the Assessing Officer, not from the date of seizure. The ruling affects taxpayers facing search-related assessments under Section 153C and the practitioners representing them. The source text provided is limited to the headline, so further details of the case are not available.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-153c-ten-year-period-reckoned-handing-seized-material-itat-delhi.html",
+    "published_at": "2026-12-02T13:17:24+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952442+00:00"
+  },
+  {
+    "id": "dacbd3bbf23cc6d287a6",
+    "headline": "ITAT Delhi: Section 153C Ten-Year Period Runs From Handover of Seized Material",
+    "summary": "The ITAT Delhi has held that the ten-year limitation period under Section 153C of the Income-tax Act is reckoned from the date the seized material is handed over to the Assessing Officer of the other person, not from the date of the search. The ruling matters for assessing officers and taxpayers facing Section 153C proceedings, as it affects whether notices issued for earlier years are time-barred. The source text is brief, so further details of the bench, facts and reasoning are not reported here.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVzVqV1owT1VpQlZTaGN6ZElxaFFBQkJYbUxoamxIQ0ttRURiY2NOLUs3YnNCeEtmeWJnZjl2THBrSFJiUzV2RTN6eHFTZWFnT1I3czJpRlhnUmNSZnVTcW9BVDBqd19pN2pkT256MUdYNHI2OXRHY0ZRdUlmcE9IZkY4YkhKdUJxbHk3X0VCSEFqWkxpb0tsSEtoMlJiRUdaZm41enNLLUdldms?oc=5",
+    "published_at": "2026-12-02T13:17:24+00:00",
+    "fetched_at": "2026-12-02T19:15:39.812761+00:00"
+  },
+  {
+    "id": "6126d02a5a5db4fc0fd3",
+    "headline": "ITAT Ranchi: Stamp Duty Value Difference Must Be Examined in Purchaser's Hands",
+    "summary": "The Income Tax Appellate Tribunal in Ranchi has held that any difference between the stamp duty value and the actual sale consideration of a property must be examined in the hands of the actual purchaser. The ruling matters for practitioners handling assessments where the assessing officer has proposed adding the stamp duty difference to the income of the seller. The source text provides only the headline and a link to the full order, so the reasoning, facts of the case and parties involved are not available from this summary.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/stamp-duty-difference-examined-actual-purchasers-hands-itat-ranchi.html",
+    "published_at": "2026-12-02T13:11:45+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952464+00:00"
+  },
+  {
+    "id": "4c4790e9e3d7b7a5bd3a",
+    "headline": "ITAT Delhi: Bank Payments and TDS Alone Don't Prove Bus Hire Expenses",
+    "summary": "The Income Tax Appellate Tribunal in Delhi has held that bank payments and TDS deductions by themselves are not enough to establish bus hire expenses claimed by a taxpayer. The ruling means assessees claiming such business expenses must produce further evidence supporting the genuineness and business purpose of the payments. Tax practitioners handling expense disallowance disputes and assessment appeals should note that the tribunal looked beyond payment records alone. The source text provided is a brief excerpt, so further details of the case are not available.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/bank-payments-tds-cannot-establish-bus-hire-expenses-itat-delhi.html",
+    "published_at": "2026-12-02T12:52:54+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952482+00:00"
+  },
+  {
+    "id": "090dbc6df260fd0532e1",
+    "headline": "GSTN Revises Principal Place of Business Amendment Process for Rule 14A Taxpayers",
+    "summary": "The GST Network (GSTN) has revised the process for amending the principal place of business for taxpayers registered under Rule 14A of the GST framework. The change affects GST-registered persons who need to update their principal place of business on the portal. The source report is brief and does not spell out the new steps, so practitioners should check the GSTN portal or the official advisory for the revised procedure before filing any amendment on behalf of a client.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSFJuUXh1eG54X3JxUV9tZjN3OHBnTFVJQURENlUxYnJ3UHRjalMwMndtVlBmc3JGT0d4cG5wY0NHVk5EdUdSN2h0b3lGQnVpbEtBSldkQmJfVnFrRXhXMlRxRFRCdXhWSWlsSktoVW1kX0RNaVJianBXdUIzeXBHdUhHTEpnRG9CdTZZcHh1NlowZjZXU2MxOGpNclpuTTNXTUlWTUVtem5kV3RDMmlDUWREUQ?oc=5",
+    "published_at": "2026-12-02T12:44:34+00:00",
+    "fetched_at": "2026-12-02T19:15:38.444198+00:00"
+  },
+  {
+    "id": "e1eb36efb7520c50d416",
+    "headline": "ITAT Delhi Holds Faceless Scrutiny Invalid Where CBDT Guidelines Require Jurisdictional AO",
+    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal has held that a faceless scrutiny assessment is invalid where CBDT guidelines mandate that the jurisdictional Assessing Officer should handle the case. The ruling matters for taxpayers and practitioners challenging assessments that were routed through the faceless system without following those guidelines. The source text provided is only a headline and a link, so the specific facts, case details and reasoning are not available here and should be checked in the full judgment before relying on them.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/faceless-scrutiny-invalid-cbdt-guidelines-mandate-jurisdictional-ao-itat-delhi.html",
+    "published_at": "2026-12-02T12:44:20+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952499+00:00"
+  },
+  {
+    "id": "a9ceaf5890ea0a5ed5a5",
+    "headline": "GSTN Enables Electronic Processing of GST Cancellation Applications Subject to Conditions",
+    "summary": "GSTN has enabled electronic processing of GST cancellation applications, but subject to certain conditions. The short report does not specify those conditions, the effective date, or the exact procedure, so practitioners should check the official GSTN or CBIC notification for details before advising clients. Taxpayers and practitioners filing cancellation applications are affected.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGxWSXhCd2VxUEdXeHFtck5RbGJCdE5MeFJMWEdHLWc5RUo3Z1NQbGh1NTlPbHRfaTN3M3I5czFyNlhhUXJwb2ZzUzhaS0pMRXY4NlVtMnVlQ3BDd185blhKcTBUSlBKQzJacnRGTVhDNFVtOWRCalkxR0Jfd3htbU1MQ3dKWlVjZGJRY3FjWUh3QUVjbWF3N21Oc25YaFpsY0lBRXhucm03T0lVMERvS3lTdVhjYU5pSG51eUpXUQ?oc=5",
+    "published_at": "2026-12-02T12:36:18+00:00",
+    "fetched_at": "2026-12-02T19:15:38.444175+00:00"
+  },
+  {
+    "id": "339b0821230a47361395",
+    "headline": "ITAT Delhi: Booking vs Agreement Price Gap Not On-Money Without Evidence",
+    "summary": "The Income Tax Appellate Tribunal in Delhi held that a difference between booking price and agreement price in a property deal cannot be treated as on-money without supporting evidence. The ruling protects buyers and sellers from additions based only on price variance. The source text is limited to the headline, so the case details, parties, assessment year and reasoning are not available here. Practitioners should read the full TaxGuru article before relying on the ruling in any submission or assessment response.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/booking-agreement-price-difference-not-money-without-evidence-itat-delhi.html",
+    "published_at": "2026-12-02T12:32:39+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952516+00:00"
+  },
+  {
+    "id": "4a010075f8206d4bccfc",
+    "headline": "Maharashtra appellate authority upholds ₹3.65 crore GST demand against GSK Pharma",
+    "summary": "A Maharashtra appellate authority has issued a GST demand order of ₹3.65 crore against GSK Pharma, according to a report from A2Z Taxcorp LLP. The order matters to pharmaceutical companies and their tax advisers handling GST disputes in Maharashtra. The source text is brief and does not explain the grounds for the demand, the period covered, or the specific tax provisions involved. Practitioners representing pharma clients may want to review the original order once it is available to understand the basis of the demand and any available remedies.",
+    "category": "GST/Indirect",
+    "source": "Customs",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGs0Vm1GdnpwMThobWJVY1hhS0ZURHlhb1ZNdWFuSjU4UHNLS1JPYmpQZXB6djZrcDcwdS1PTTV3eklpdHVPMk51MGtUNFY3emlKN004M1Q1Nko0YWFydnF5bTRXQ0tQVWE1OURKR293a3dGd29YQUszMWZpdWxvSUR2ak56UWRybXJDUUVMRGtLdnFaaENVVWdSeXdPeE52T2Z4eDBuUk11cGJmdWswRmpn?oc=5",
+    "published_at": "2026-12-02T12:23:28+00:00",
+    "fetched_at": "2026-12-02T19:15:38.767527+00:00"
+  },
+  {
+    "id": "56a9076a9e1a311bbe1d",
+    "headline": "UK Seeks Recognition of Indian Audit Qualifications to Ease Staff Shortage",
+    "summary": "A press report says the UK is seeking recognition of Indian audit qualifications to ease a staff shortage. The move could matter for Indian chartered accountants and audit professionals holding these qualifications, who may see UK work opportunities. The source provides only the headline, so specific terms, timelines and conditions of the proposed recognition are not confirmed here.",
+    "category": "Audit/ICAI",
+    "source": "ICAI",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOW80UmlRal9QWW1zNFRPTVM5SDF6T3FvTXhjQVpBU2tUSXBGb29lQWtiSDlUd0dVUDFsZFhDU19ZU3hmRW1hVXNtbkNHS19mUlotWWdJYUhTV0Vibms5QTR4VWdONm9pYXlscFFMVFVzQWwzLWFfVzhETGFYV0xWU0Vlaw?oc=5",
+    "published_at": "2026-12-02T12:15:19+00:00",
+    "fetched_at": "2026-12-02T19:15:39.371940+00:00"
+  },
+  {
+    "id": "f98063f91da43fe8f3e7",
+    "headline": "ITAT Hyderabad: Mechanical Section 153D Approval Invalidates Search Assessments",
+    "summary": "The Income Tax Appellate Tribunal at Hyderabad has held that search assessments are invalid where the approval under Section 153D was given mechanically, without proper application of mind. The ruling matters for assessees who have faced search proceedings and for their representatives, since it gives a basis to challenge assessments where the senior officer's approval appears routine. The source text is limited to the headline, so further details of the case are not available here.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/mechanical-section-153d-approval-invalidates-search-assessments-itat-hyderabad.html",
+    "published_at": "2026-12-02T11:47:48+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952533+00:00"
+  },
+  {
+    "id": "b932a713be0ce5893506",
+    "headline": "ITAT Hyderabad: Mechanical Section 153D Approval Invalidates Search Assessments",
+    "summary": "The Income Tax Appellate Tribunal at Hyderabad has held that a mechanical approval under Section 153D renders search assessments invalid. The ruling matters for assessees facing search-related assessments and for the practitioners representing them, since it treats approval given without application of mind as a defect. The source report gives no further detail on the case, parties, amounts or dates, so this card does not add any.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeTR4aHhTZS1XeFNpUThiZGVkSVRJTDBUQnJuWWtxMmlfV0NJV1pmcVVWbks1dDFGOFVpa3AyTFJtWHdxYVd2WWRMdUg5MUFBdHRaWFViNUZDZmdWNjQxMEFXeVZJR2FUdlJoM0M0RmZCemQzdVZnMGllRld1QjhqUHRsN2NocHI2b0VpNkMwUUNDV3E0UjhmUUZRT1llRWptS051UWpfS2lOem1lT25IUjFGQQ?oc=5",
+    "published_at": "2026-12-02T11:47:48+00:00",
+    "fetched_at": "2026-12-02T19:15:39.812741+00:00"
+  },
+  {
+    "id": "576dc7368495e507d1f3",
+    "headline": "Rule 7B(1) Covers Only Coffee Grown and Cured by Seller: ITAT Bangalore",
+    "summary": "The ITAT Bangalore has held that Rule 7B(1) of the Income Tax Rules applies only to coffee that the seller itself grows and cures. Taxpayers and practitioners dealing with agricultural income from coffee estates, and the computation of income under this rule, should note the restricted scope. The source text provided is only a brief headline and link, so further details of the reasoning and facts of the case are not available here.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/rule-7b-1-applies-coffee-grown-cured-seller-itat-bangalore.html",
+    "published_at": "2026-12-02T11:30:52+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952551+00:00"
+  },
+  {
+    "id": "261075aa0f48d807edb0",
+    "headline": "ITAT Bangalore: Rule 7B(1) Covers Only Coffee Grown and Cured by Seller",
+    "summary": "The ITAT Bangalore has held that Rule 7B(1) applies only to coffee that the seller itself grows and cures. The ruling clarifies the scope of the rule for coffee growers and planters claiming income computation benefits under it. Tax practitioners advising coffee estates should review whether their sales of purchased or third-party processed coffee fall outside this rule. The source text provided is brief, so further details of the facts and reasoning are not available in this card.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOTZCSmlGVWdmX2g0a0lNZmhyWFpxUXh3cFBiYWJMa01GNUJKRlppNGRuNGIzWUUyWjA4Z3BacWdQX3J0OEY5WUFjMnBnaEFXMGF3U2JVWTBpWlRvSlZtMXY4QUFjcUFoVHIyLU9RdWJrOUtINW1FQkdFNlhtZGF0TElza2F5NVEwbXpSX2xBeE1yNTdsM0R6Tw?oc=5",
+    "published_at": "2026-12-02T11:30:52+00:00",
+    "fetched_at": "2026-12-02T19:15:39.812638+00:00"
+  },
+  {
+    "id": "ec2500040bb729e03d9f",
+    "headline": "NCLT Bengaluru Restores Withlife Pvt. Ltd. Despite Unfiled Returns",
+    "summary": "The National Company Law Tribunal Bengaluru has restored Withlife Pvt. Ltd. despite the company not filing its returns, citing the interest of justice. The source is only a headline, so the order date, returns involved and detailed reasoning are unavailable. Practitioners should check the original NCLT order before relying on it.",
+    "category": "MCA/Company Law",
+    "source": "MCA",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNGVNelQxSXh2VENOR2VzcUpaSU44cGQ3RmtjbHBmR2JvLVlsczVQV0hCSVFEV0paeWt6WjBHMmpPeVRYZExBSVBQSFU1WmtvUW5FR0VmMHRsdnBiejczLTlPdFJ2cWk4REZlbTExMjNxLXZ2OGYyNE9pZlVJTm50ZzlwSWdoclN2MU44cVdRTTBsVHQtWFJVbXRxbG1qVVJYNXVHYkV0RzNzeDFxdFdlLVN6S1ZfOGQxN0RZYTgtdTRMVlhnbHNPa25tbFd5RnFCSkwxc25UUmxmbXFxWHN2T2dTajFhamQySFNRcU5QMW9tSDFnaVBZ0gH3AUFVX3lxTFA0ZU16VDFJeHZUQ05HZXNxSlpJTjhwZDdGa2NscGZHYm8tWWxzNVBXSEJJUURXSlp5a3paMEcyak95VFhkTEFJUFBIVTVaa29RbkVHRWYwdGx2cGJ6NzMtOU90UnZxaThERmVtMTEyM3EtdnY4ZjI0T2lmVUlObnRnOXBJZ2hyU3YxTjhxV1FNMGxUdC1YUlVtdHFsbWpVUlg1dUdiRXRHM3N4MXF0V2UtU3pLVl84ZDE3RFlhOC11NExWWGdsc09rbm1sV3lGcUJKTDFzblRSbGZtcXFYc3ZPZ1NqMWFqZDJIU1FxTlAxb21IMWdpUFk?oc=5",
+    "published_at": "2026-12-02T10:27:28+00:00",
+    "fetched_at": "2026-12-02T19:15:39.072799+00:00"
+  },
+  {
+    "id": "94b52b6f25cf8defab98",
+    "headline": "GSTN Enables Electronic Processing of GST Registration Cancellation Applications",
+    "summary": "GSTN has enabled electronic processing of GST registration cancellation applications. Taxpayers applying for cancellation must file within 30 days and clear all pending returns. The change affects registered GST taxpayers who plan to surrender or cancel their registration, and their authorised representatives. Practitioners should check pending returns and filing status early, so that cancellation applications are not delayed or rejected under the new process.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNmgzRWJ6TkZacmF5TENMUFkwaUZsck83T0xjMFFhNF94MDdRRVBMS25rQ2ZpbVJrdS1ocHlpQjlDVUxtNHhHdTdCZ1VDLVVCSTQ1VVpvYVBxSVIySlRjVUJnZGVBRmd4T0ZkRGxSZ3dDanlfX0FNbG55QzFtM3c4UGtNRUE?oc=5",
+    "published_at": "2026-12-02T09:53:24+00:00",
+    "fetched_at": "2026-12-02T19:15:38.444156+00:00"
+  },
+  {
+    "id": "714dedc771bbbb31e0c5",
+    "headline": "GSTN Enables OTP-Based Principal Place of Business Amendment for Rule 14A Taxpayers",
+    "summary": "GSTN has introduced an OTP-based verification process that lets taxpayers registered under Rule 14A of the CGST Rules amend their Principal Place of Business on the GST portal. The change affects GST-registered taxpayers who fall under Rule 14A and need to update their principal place of business details. Practitioners handling GST registration amendments for such clients should note the new online verification route. The source text does not give further procedural detail, timelines or conditions for the amendment.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gstn-enables-principal-place-business-amendment-rule-14a-taxpayers-otp-verification.html",
+    "published_at": "2026-12-02T09:42:24+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952573+00:00"
+  },
+  {
+    "id": "b3e06b86dff2973893fa",
+    "headline": "GSTN Enables Principal Place of Business Amendment for Rule 14A Taxpayers via OTP",
+    "summary": "GSTN has enabled taxpayers registered under Rule 14A to amend their principal place of business on the GST portal. The change is made through OTP verification, so eligible registered persons can update this address detail online without a separate manual process. The source text is brief and does not give further procedural steps, timelines or conditions, so those details are not covered here. Practitioners handling GST registration amendments for affected clients should note the new online route for this change.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSTNEZjlJSFF1YVNXWFpPcnhNcnRQNi03Z1FZWTFTWVpBOGpXdTdmOFNjaTZGb2VGWF9KdlVyWE1SXzZEY0kzQTVJa09PRGdhWmYxaWttVk85QVRiRjRxQlk2ekZYMUlhR3ZHZ2V0QWs1ZjdvQ2JQa2JMU0xndFdZNUVnaXJqdS1idGFtTm03bGFfUDdsazBHSTVOclhISWVqb3duZjRjSlRjOW9sZ0s5Y2lPc0tmVWlyYVhvYjZ0Y1loMGQ4OTRScw?oc=5",
+    "published_at": "2026-12-02T09:42:24+00:00",
+    "fetched_at": "2026-12-02T19:15:38.444113+00:00"
+  },
+  {
+    "id": "d61b73ee1f82bcf12923",
+    "headline": "CBDT Declares G.S.R. 1016(E) Dated 27 November 2026 Null and Void",
+    "summary": "The CBDT has issued Notification No. 160/2026 dated 1 December 2026, declaring its earlier Notification G.S.R. 1016(E) dated 27 November 2026 null and void. Practitioners and taxpayers who relied on the earlier notification should note that it no longer has legal effect. The source text does not describe the substance of the withdrawn notification or any replacement, so those details should be checked against the official CBDT notification before advising clients.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/cbdt-declares-notification-1016-dated-27-november-2026-null-void.html",
+    "published_at": "2026-12-02T09:41:58+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952593+00:00"
+  },
+  {
+    "id": "02df7dac601cc56bc229",
+    "headline": "CBDT Declares Notification G.S.R. 1016(E) Dated 27 November 2026 Null and Void",
+    "summary": "The CBDT has declared Notification G.S.R. 1016(E) dated 27 November 2026 null and void, so it no longer has effect. The headline is the only detail available in the source, so the notification's original content and the reasons for the withdrawal are not stated. Taxpayers, tax practitioners and corporate finance teams who relied on or tracked this notification should check the official CBDT website for the formal order and any replacement notification before acting on it.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTFRzYi1Mc1MwaXlpOS1QUVI3WEZoVU9rY2JFeUFxTHdSRW93TTFka3hGeWx0OUcwSm1EMjBCMFdHc1R5emc2WFIxTTVHVW5qV1R0RkpFVndiLWRsMFhlel9uVnRQV0RCRVFOYWJ0Sk5XbE56NktoVlJvU3htNjQ5VExaWXhiMFFDVkI3LWdaaXJsQ2NtUFNhX25seW5EcEFf?oc=5",
+    "published_at": "2026-12-02T09:41:58+00:00",
+    "fetched_at": "2026-12-02T19:15:38.077692+00:00"
+  },
+  {
+    "id": "d41182fe1addac6db65c",
+    "headline": "GSTN Enables Electronic Processing of GST Registration Cancellation Applications",
+    "summary": "The GSTN portal now allows GST registration cancellation applications to be processed electronically. Taxpayers filing cancellation applications must satisfy the conditions under Rule 20, along with return filing and payment requirements. The change affects GST-registered taxpayers who plan to surrender their registration and their tax practitioners handling such applications. The source text gives no further detail on timelines, forms or the exact procedural steps involved in the electronic workflow.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gstn-enables-electronic-processing-gst-registration-cancellation-applications.html",
+    "published_at": "2026-12-02T09:41:05+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952613+00:00"
+  },
+  {
+    "id": "7aff70195f57c97f0549",
+    "headline": "CBIC Notifies Duty-Free Import, Export Rules for Fish from Indian-Flagged Vessels",
+    "summary": "CBIC has issued Notification No. 38/2026-Customs prescribing duty-free import, export and compliance rules for fish harvested beyond Indian territorial waters. It concerns fish caught by Indian-flagged fishing vessels, so importers, exporters and vessel operators handling such catch should review the notification's conditions and compliance requirements before handling related consignments.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/cbic-notifies-duty-free-import-export-rules-fish-harvested-indian-flagged-fishing-vessels.html",
+    "published_at": "2026-12-02T09:39:51+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952633+00:00"
+  },
+  {
+    "id": "7fdf19b68dc7c3f75eda",
+    "headline": "CBIC Notifies Duty-Free Import and Export Rules for Fish Caught by Indian Vessels",
+    "summary": "The CBIC has notified rules allowing duty-free import and export treatment for fish harvested by Indian-flagged fishing vessels. The change matters for customs compliance teams, importers, exporters and fisheries businesses handling such consignments. The source text provided is limited to the headline and publication name, so specific notification numbers, conditions, effective dates and procedural requirements are not available here. Readers should consult the original CBIC notification for the exact scope and conditions before acting on the change.",
+    "category": "GST/Indirect",
+    "source": "Customs",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYjBOYzMyRzNtZ0FoVm80VEtCMGVhTkhQV0I0TnZLU1JfSHpQN2k0R1diSXhEQlJyWjVoWVg4bklHX3NadDZjR2cyamg2SUpVQTdORjRRU3BnRHZycDktR2E3SjhobnFlbllmSVEyMUVwclVVQloyS3RtbFFjMUtxZ1NwZWRSUy1vcTJCZzZ2OUl4dWZGRENDU3hIejBuZHhsV2FpaFFwNXkxLS1sT1hDRFJ2Yy1rMEZuUnVpeU1ldGNQRm8?oc=5",
+    "published_at": "2026-12-02T09:39:51+00:00",
+    "fetched_at": "2026-12-02T19:15:38.767094+00:00"
+  },
+  {
+    "id": "c58a2ae00c60d6b688f3",
+    "headline": "CBDT Grants Income Tax Exemption to Statue of Unity Authority From 2026-27",
+    "summary": "The Central Board of Direct Taxes has issued Notification No. 159/2026, granting income tax exemption to the Statue of Unity Authority from tax year 2026-27. The exemption applies subject to the Authority's statutory status and qualifying purposes. Tax professionals advising this body, or reviewing exempt entities, should note the effective tax year. The source text does not give further conditions, limits or detailed reasoning, so the scope beyond these points should be checked against the full notification before relying on it for specific compliance decisions.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/cbdt-notifies-income-tax-exemption-statue-unity-authority-tax-year-2026-27.html",
+    "published_at": "2026-12-02T09:39:15+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952658+00:00"
+  },
+  {
+    "id": "80f877bbd8eb5095b7c3",
+    "headline": "CBDT Notifies Income Tax Exemption for Statue of Unity Authority from 2026–27",
+    "summary": "CBDT has notified an income tax exemption for the Statue of Unity Authority, applicable from tax year 2026–27. The source is only a brief headline, so conditions, scope and section references are unavailable here. Practitioners advising the authority or handling its tax filings should check the official notification text before relying on the exemption.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaU0zOUx1OXN3MTJwaTZqUDZ2WXFxUTYxQVREaGk4SkhoRWZDWENSaEJzX2FydFNfZllaMU83ZUo3cXo5VUl4bU41TWlJVkw5clh3ZVVjeWk5X0UxVUxQTzhXZDlEa0lCSnY3YjFfQnVPeE04V0FQaXZrZlE2ZzBYdTBmb0R5NHVGOEJFZno2MUhKNUhNLWNtdy15cHQyWk5GdWVKVjJNTjlOVDNGOXc?oc=5",
+    "published_at": "2026-12-02T09:39:15+00:00",
+    "fetched_at": "2026-12-02T19:15:38.077816+00:00"
+  },
+  {
+    "id": "6251c6ce8ab998e71ee9",
+    "headline": "PCIT(E) Permits Scitech Centre, Mumbai, for Scientific Research Under Section 45(3)(b)",
+    "summary": "The Principal Commissioner of Income Tax (Exemptions) has permitted M/s Scitech Centre, Mumbai, for 'Scientific Research' under Section 45(3)(b). The approval matters to Mumbai-based entities and advisers handling research-related exemption compliance. The source gives no order date, conditions or scope, so readers should check the original order before advising clients.",
+    "category": "Direct Tax",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNjI2UWxaSUUzVGJWaWJ1ZmFqT1NXVzJKd3p4elZUakMtLWQ0WGVHNUxpMGVOWDhjVEUxUzRPLXl1NEExM09ydVJnbmtfbGduNEdra25hSjRGUmpLaVdfXy1oc3Z0cWg2MkR2eGtHS2xsb0pQSldJdk1jTFd0bWpSZEpvU3VkblhnbzBadzBTTWlJdG1iTV91QlFmS3lKZXRISUVOWnNjQmpMYkRWRmVqU2ExS2szZ2k3Q1E?oc=5",
+    "published_at": "2026-12-02T09:38:59+00:00",
+    "fetched_at": "2026-12-02T19:15:38.444229+00:00"
+  },
+  {
+    "id": "ed758ae27dc2bd0585d8",
+    "headline": "CBDT Notifies Statue of Unity Authority for Section 10(46A) Exemption",
+    "summary": "The CBDT has issued Notification No. 158/2026, notifying the Statue of Unity Authority for income tax exemption under Section 10(46A) for Assessment Year 2026-27. The notification affects the Authority itself and taxpayers and advisors dealing with its income. Practitioners should note the notification number and the AY 2026-27 applicability when reviewing the Authority's tax position and related filings for the year.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/cbdt-notifies-statue-unity-authority-tax-exemption-section-10-46a-ay-2026-27.html",
+    "published_at": "2026-12-02T09:38:49+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952681+00:00"
+  },
+  {
+    "id": "8aaeb08c5949b51b0b86",
+    "headline": "CBDT Notifies Statue of Unity Authority for Section 10(46A) Tax Exemption for AY 2026-27",
+    "summary": "The CBDT has notified the Statue of Unity Authority under Section 10(46A) of the Income Tax Act, making it eligible for tax exemption for Assessment Year 2026-27. The notification is relevant to tax practitioners advising the authority or handling exemption-related compliance. The source text is brief and does not give further details on conditions, notification number, or issue date, so those points should be checked against the official CBDT notification before relying on them for filings.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLVFyLURtcFNfdFdLQ1ItZW9US3d2all0MGZfREZIcTJnRDE1ODRqU1Q1Q3l2cmd4VVpmVUxQaTd5dHhheWhBZFk5eEd4OFFpV3dHWDU3UjlRdFNVYVFuRHJrazRjbENWeUF3dWFNQjEwV0JYaVJKakIzYW02UE8yT3VhTDB3dU5FZ3JIU04xQjB5d3F3UjB0eW9ELTRjLWFKcWFEYzk1b2c5X2o0WUZxRA?oc=5",
+    "published_at": "2026-12-02T09:38:49+00:00",
+    "fetched_at": "2026-12-02T19:15:38.077838+00:00"
+  },
+  {
+    "id": "58a72d44bc44ea8cae94",
+    "headline": "CBDT Notifies Rule 281B and Form 173B for Non-Resident Tax Exemption",
+    "summary": "The CBDT has issued Notification 156/2026, introducing Rule 281B and Form 173B for non-residents seeking exemption under Schedule IV, Serial No. 13B of the Income Tax Act. The change affects non-resident taxpayers claiming this exemption, who will now need to use the new prescribed form and procedure. Practitioners advising non-resident clients should review the notification and update their filing and compliance checklists accordingly to ensure claims are properly documented.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/cbdt-notifies-rule-281b-form-173b-non-resident-tax-exemption.html",
+    "published_at": "2026-12-02T09:38:15+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952700+00:00"
+  },
+  {
+    "id": "83d90fbaefc62176ea7e",
+    "headline": "CBDT Notifies Rule 281B and Form 173B for Non-Resident Tax Exemption",
+    "summary": "The CBDT has notified Rule 281B and Form 173B relating to tax exemption for non-residents. The notification sets out the procedure and form for claiming the exemption. The source text is brief and does not give further details on eligibility conditions, filing timelines or specific requirements. Non-resident taxpayers and their advisers should review the official notification on the Income Tax portal to understand the exact conditions before relying on the exemption for any filing or withholding decision.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcEJrQ09oU0xMbWZWbUI5MmtpYXl3RDNPU285N3hTWW5XbGZhTTVTSzZpWGx4ZnRxeEk0TFYzYTVsVndMeVFGc2dtZFpCWGZoVEI4TDRBc2xNSFUzaWlDZHlwcDU2NGQxYzJPazE2eDY1aGFjRklabXVKaHJmM2NzbUVCWDYzU0Q0SkM2Q1l2QVY4d2dlYWNDOE11cw?oc=5",
+    "published_at": "2026-12-02T09:38:15+00:00",
+    "fetched_at": "2026-12-02T19:15:38.077893+00:00"
+  },
+  {
+    "id": "afa3d90be0e868a91e20",
+    "headline": "CBDT Approves Scitech Centre Mumbai for Scientific Research Under Section 45(3)(b)",
+    "summary": "The CBDT has approved Scitech Centre in Mumbai for scientific research under Section 45(3)(b) of the Income Tax Act, through Notification No. 09/2026. The approval covers Tax Years 2026-27 to 2030-31. It is relevant to tax practitioners and finance teams advising research institutions and trusts, as it confirms the centre's approved status for the stated period. Practitioners handling its tax compliance should note the approval window.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/cbdt-approves-scitech-centre-scientific-research-section-45-3.html",
+    "published_at": "2026-12-02T09:35:29+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952718+00:00"
+  },
+  {
+    "id": "e6ae291a376034b0148a",
+    "headline": "CBDT Approves Scitech Centre for Scientific Research Under Section 45(3)(b)",
+    "summary": "The CBDT has approved Scitech Centre for Scientific Research under Section 45(3)(b), as reported by TaxGuru. Tax practitioners advising research bodies and their donors may want to review it. The brief report does not give the notification number, approval date, or conditions, so check the official CBDT release before acting on it.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSVJadklRTnczb0pUNHFfQ3pDYks4czkzMWZlYms2RC0yZTM4UXN4b2c0Y2JWeEN2WF9YcmR6WV9SVl9YeVF3N3hBaXUzQ2piVUY4amUyS0h6N2JsUlNqb2RFcENOTlg2Mi1vajZVbHBZZXlNRGtiX3lWYmtWbkFEd191N2hMVmVFWDZWU0xlWkUtTTNtODFMYTdWWHk?oc=5",
+    "published_at": "2026-12-02T09:35:29+00:00",
+    "fetched_at": "2026-12-02T19:15:38.077856+00:00"
+  },
+  {
+    "id": "ec558fbb16b33ede7ece",
+    "headline": "Karnataka HC: Amended Vivad se Vishwas pleadings relate back to original filing date",
+    "summary": "The Karnataka High Court has held that amended tax pleadings filed under the Vivad se Vishwas scheme relate back to the date of the original filing. This means an amendment is treated as made on the original date rather than on the date it was actually filed. Tax practitioners and litigants handling Vivad se Vishwas matters should note this position when preparing or amending pleadings. The source text provided is limited, so further details of the case, parties and reasoning are not available here.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSTZvdnRlY0V5T1BfZi1TTnpBWWdLRTB2TzAyMW5qZXpMbnpwbTVuTUROb0lCQUQ1X3VRQzlnZFZUbDR6LXl0Mzl6MGtGZ0JxWUt6VGF2d01CTGJqWWFFMlAxYVhLYWZFclJxX3Q2ME9nQ3Y5SG93bXRWWnVjNWJScmVKVC1GNUY5czR3ZlNCU21qcGdEcUdkUnRGMVlGSHk0UWo2V1ppWHNkZG1ZYlNVZTc0VUl2RkEyUk9VM1hnVldWWTRRanVuTGJ6VdIBywFBVV95cUxPSTZvdnRlY0V5T1BfZi1TTnpBWWdLRTB2TzAyMW5qZXpMbnpwbTVuTUROb0lCQUQ1X3VRQzlnZFZUbDR6LXl0Mzl6MGtGZ0JxWUt6VGF2d01CTGJqWWFFMlAxYVhLYWZFclJxX3Q2ME9nQ3Y5SG93bXRWWnVjNWJScmVKVC1GNUY5czR3ZlNCU21qcGdEcUdkUnRGMVlGSHk0UWo2V1ppWHNkZG1ZYlNVZTc0VUl2RkEyUk9VM1hnVldWWTRRanVuTGJ6VQ?oc=5",
+    "published_at": "2026-12-02T09:35:25+00:00",
+    "fetched_at": "2026-12-02T19:15:39.812659+00:00"
+  },
+  {
+    "id": "cc2a9e2778e11d67a16e",
+    "headline": "Delhi ITAT: No double addition of commission under Section 69A",
+    "summary": "The Delhi ITAT addressed whether commission was double-added as unexplained money under section 69A of the Income Tax Act. The ruling also mentions a residual rate of 0.0110%. The source provides only a headline and link, so other facts are unavailable. Practitioners handling similar section 69A additions on commission should review the full order.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/no-double-addition-commission-69a-residual-rate-0-0110-percent-delhi-itat.html",
+    "published_at": "2026-12-02T09:15:55+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952760+00:00"
+  },
+  {
+    "id": "606f0ce53639015cf885",
+    "headline": "TaxGuru Guide: Managing Accounting and GST Compliance Across Multiple Clients",
+    "summary": "TaxGuru has published a guide for CA firms on managing accounting records and GST compliance across multiple clients. The article explores practical steps to maintain accurate books for several clients and simplify GST compliance work. It is aimed at CA firms handling GST filings and bookkeeping for multiple clients. Specific steps are not in the teaser text.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/ca-firms-manage-accounting-gst-compliance-multiple-clients.html",
+    "published_at": "2026-12-02T09:13:48+00:00",
+    "fetched_at": "2026-12-02T19:15:32.952781+00:00"
+  },
+  {
+    "id": "ee318551c9cf3aa6536c",
+    "headline": "Telangana records Rs 4,794 crore GST collection, up 28 per cent year-on-year",
+    "summary": "Telangana has reported a record GST collection of Rs 4,794 crore, a rise of 28 per cent compared with the same period last year. The figure reflects strong indirect tax receipts from the state, which is relevant for taxpayers and practitioners handling GST filings and compliance in Telangana. The source is a brief news item with limited detail, so the report does not explain the specific months covered or the drivers behind the increase.",
+    "category": "GST/Indirect",
+    "source": "Customs",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdFhoWWNRb0E1QUtHSDFmd1BOY3IxZUNtQW90YmdPb2NNMVhTdlRqa2tYMzRUaGc4QmNiYzB2Y0xBUFlTa2pUWGlrazYxVjVZdUk2STFwRG0wVTYzS3l0eVlNQlc3OV8xNF8wQ3VaNl95U0ZBZGxWekJlS25LcF9CMGFYT0ItakZIbHNreXFQZ0laYUk?oc=5",
+    "published_at": "2026-12-02T09:08:17+00:00",
+    "fetched_at": "2026-12-02T19:15:38.767492+00:00"
+  },
+  {
+    "id": "6a70ab5925c048ad0f11",
+    "headline": "GST Portal now lets applicants furnish bank account details while filing registration",
+    "summary": "The GST Portal has been enabled so that applicants can furnish their bank account details at the time of filing a GST registration application. This change affects taxpayers and tax practitioners who file new GST registrations, as bank details can now be captured upfront during the application itself. The source is a brief news item from A2Z Taxcorp LLP and does not provide further detail on the procedure, timelines, or any supporting notification number.",
+    "category": "GST/Indirect",
+    "source": "Customs",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQUdLTHg5bmlMMDM4bmRfNUZ5bFFVNTJRc2NxTXR1QTNTNGphTHpqXzBsYzFaNVV6bzBsYTdwcTZERnhqV21haDQyeW1hbEtuNnVmTHlUOEx5RnVVQTkxeHpzQmlNc2hwSm1FWFZnaUJKMVAxRzhLbndVdS1vNGZKM01UWmF4Z3NlYXcyMG5mR2tLTEdvRmdqVlgxVFRZVTczUElJRGtGOTVvc2V2QUM1cGVQMERJbUpUUXV1ZGh3SGcxbDhoOC1r?oc=5",
+    "published_at": "2026-12-02T09:08:05+00:00",
+    "fetched_at": "2026-12-02T19:15:38.767463+00:00"
+  },
+  {
+    "id": "59d2a9d9022980d8bca4",
+    "headline": "J.K. Shah Commerce updates CIN and listing status after equity listing",
+    "summary": "J.K. Shah Commerce has updated its Corporate Identification Number (CIN) and listing status following its equity listing, per a scanx.trade report. Practitioners tracking listed entities should verify the revised CIN in MCA records and update client files and compliance calendars. The report does not give the new CIN or listing date, so confirm these from primary filings.",
+    "category": "MCA/Company Law",
+    "source": "MCA",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUkZmUTBUR3RueV9BWWVLaE5GdzNjQ2dfbWEwMl8zX2ZxUU1FeFlLMU13S3Q0clZUYlNQNV95VVBJbnQ1NUxjUjNNck1hRldqYU9sQXl4aVRPYUp3VzZTRFRUY08wS1JGQjRpMHNOY1pXdG1sbURfYW91a2o2dTE2REhpNTZDZEdNS0xQYkVSWWR1MDlQVGVoVnd3LU9KMzFueDk0Z01lNUZLU19KZ1k0NzZTV0h3M1ZsZDg5VFFn?oc=5",
+    "published_at": "2026-12-02T09:07:42+00:00",
+    "fetched_at": "2026-12-02T19:15:39.072833+00:00"
+  },
+  {
+    "id": "f4e45daa1e9d7648482f",
+    "headline": "CBDT Introduces Form 173B for NRIs Seeking Income Tax Exemption",
+    "summary": "The CBDT has introduced Form 173B, a new form for Non-Resident Indians seeking income tax exemption. The Taxscan report highlights the due date and other requirements under the notification, which affect NRIs claiming exemption and their advisers. The source text provided does not include the notification number, the specific due date, or the detailed conditions, so those details are not stated here. Readers should refer to the linked notification for the full requirements before filing.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVWZxb09FTG44am1wX1h6NFRPVW9QamtVc09Qa0FCQUxTWTUta3hVdUJaaDRRb0RKS3plbEtIYkpIVk4tb3Q0Y3g1V1hfdF9aazc3V2hlaFZpSWYySGFwdmtlRFhaT1praHhMTWFJYUY3NnR6TjRRMXB0UVdvOE9HYTFlV1lZQlFBUWp4V1ZFMDlWYUMzanVVbjVVWlZaa1p0OU9IVkNxN0FQN3JoVE5WMjFLNXhTdG91TC1NVkdHZFpRRV9lQW5ZaTJ3NHppcFNhanNOWnVJRVJUYXpnV1VhdnhR?oc=5",
+    "published_at": "2026-12-02T08:45:00+00:00",
+    "fetched_at": "2026-12-02T19:15:38.077937+00:00"
+  },
+  {
+    "id": "a908fd2ab6f9ec69cf1b",
+    "headline": "GSTN Advisory 693 Enables Electronic Processing of GST Registration Cancellation Applications",
+    "summary": "GSTN has issued Advisory 693, which enables electronic processing of GST registration cancellation applications. The change affects taxpayers who wish to surrender or cancel their GST registration, as well as the tax practitioners who file on their behalf. The source text provides no further details on the procedure, timelines, or specific forms involved, so readers should refer to the official GSTN advisory for step-by-step guidance and any applicable conditions before filing.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV0MtZnBZUTJpWUVGbzVmZWNhaFdLWFJJaFl6Tk40aHFYWk5GYXpvSmtlajRndGVHY1lsa0F3NXlOb0hjV1RuejlncC1KOWw2RHBOX09tR1g4VC1UaGtwRklIVVBORUZfSlRFUGhOM1NOVlFpT0tkU2VObnNfRm9qMVJsbXo2X2o3WDB5VnQ1MkY2WGw5VjhSWmN1RUZIdUVTWklpMXJYaHBVWlU4Y1FXbA?oc=5",
+    "published_at": "2026-12-02T07:58:36+00:00",
+    "fetched_at": "2026-12-02T19:15:38.443741+00:00"
+  },
+  {
+    "id": "fbbf3397c4f89fcf8620",
+    "headline": "CBDT Introduces New Form 173B Filing Rule for Non-Residents",
+    "summary": "The CBDT has introduced a new filing rule requiring non-residents who claim tax exemption in India to file Form 173B. Non-resident taxpayers seeking exemptions are affected. The source report provides only the headline, so details such as eligibility criteria, effective date and filing procedure are unavailable. Check the official CBDT notification before acting on this requirement.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWld0SEJULVJhbjVrM2l4V3NsM2U1OTkzaWl4ZkNfODd5MEw2Mk55Y2pqMjdOMWUzRDd6VFRuc3FHMHRUM3RqZUtqYUFGUkhtZnFtc3dUX0pXRm5kYUYzck11eGg2Q3BfbUNhMXI0NFhvYVlfRlBINzN1XzRKVXpCUDg4SlRhcDF1NE44dGRKbjR4cmI0aWdMSlpiQVpJcndoNktnY0U3SjVibzZXaEh4WlVuSmRUbEFudmxycC12d2doUUFobHJMUWxGdy1qWmRpN0VnSmp5ZlU1Y0ZpanBsbzhYZWtjR0ZyT3p0cnE0eVF2YlBBaFFmZVJnS193UWVPdUHSAYcCQVVfeXFMUHJQbU9sMmRVUnhkenVqN3VoSzJpcFJWX3VzeXppdmV5MTJ2Q3pqbUtBbEVBd1ZPbFpmX1o1bDZDek91REpTcFFZWkNNT1o2eXhxME00eTVET2hOZ1BMTlNWZ181R0VTQlk3QWQ5LTVwdkQ0a3lMb3UwOWZJbG00cGY4c1VuSWFyQ25CeHVFaE8zY3RZMS1TUTVqTUo5d255b2xBZzRIX05JVWVZLU1iRXZGcElZUzFVanhlUVBDV1pzWkwyWkhVa28zTEVPS3E1MEh1XzZJN09mZVNMOTdHQ3ZIWk50UWpVaDVkdlJDaFdfbXQwNU8tUXdtRjFrNnNPbWEwUjJ0MDg?oc=5",
+    "published_at": "2026-12-02T07:58:26+00:00",
+    "fetched_at": "2026-12-02T19:15:38.077959+00:00"
+  },
+  {
+    "id": "de194c8f2b731cb2ac6a",
+    "headline": "GSTN Introduces Principal Place of Business Amendment Process for Rule 14A Taxpayers",
+    "summary": "GSTN has introduced a new process allowing taxpayers registered under Rule 14A to amend the principal place of business in their GST registration. This affects Rule 14A taxpayers who need to update their principal place of business details. Procedural details were not available in the source text, so verify on the GSTN portal.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY29oMnlLMGEzRnpiY3pvTG1YSnN2VXFiZGNhY3IzZXg4OXZyX05GdjV2eGs3LUVqSjR3OUhpS1UwYWhJUnB6cG4zeXl3MVNJMzlPTmwwN3NLMkd3SjhGcVhwcjUxS05CNUxkSGJBckZ6UEFmWnYtTHptUFh1Tk95d3FWWmVxSE90ZHhFSXlRZHhhcGpQS0xrdmh3RWRRbERJb2Nsa0JnMF8yQQ?oc=5",
+    "published_at": "2026-12-02T07:18:57+00:00",
+    "fetched_at": "2026-12-02T19:15:38.444064+00:00"
+  },
+  {
+    "id": "da80baf82911b966d73c",
+    "headline": "NFRA–ICAI Turf War Raises Concerns Over Audit Quality Oversight",
+    "summary": "An ETCFO.com article examines a turf war between the National Financial Reporting Authority (NFRA) and the Institute of Chartered Accountants of India (ICAI), and argues it could threaten audit quality. The piece frames the two regulators as watchdogs with a shared blind spot. The source contains only the headline, so specific actions, orders, or dates are not reported here.",
+    "category": "Audit/ICAI",
+    "source": "ICAI",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaUN5cXIxc1Mxc1ZySzFtdG95TV9lb2tUTlRyeVN4VkYzWHN1eVdUSnctYkh4UFpHazJwczNRTXA4WUNVei1aOUxzX1ZkX0RxR2ZJbmtldDVPS0NKTzBFdXJwMFRaT1haVDF0Mlk2REl3dURScDktQWRpLXVRVEYtMU1qa0tiRkdUcDJEeXJOVm9VU1k4UUdKeENmM3gzc3JPZkx3UTgtSlVoWlFHLWliZ1VsUU5ORmNZcUVHY1FISV92UnpRY1N2Y2toR0QzOXN4NHF2WjIwZldVVm81NjI1Ny1PWjh6Q3FEN0o5bGhibWPSAfABQVVfeXFMT2lDeXFyMXNTMXNWcksxbXRveU1fZW9rVE5UcnlTeFZGM1hzdXlXVEp3LWJIeFBaR2sycHMzUU1wOFlDVXotWjlMc19WZF9EcUdmSW5rZXQ1T0tDSk8wRXVycDBUWk9YWlQxdDJZNkRJd3VEUnA5LUFkaS11UVRGLTFNamtLYkZHVHAyRHlyTlZvVVNZOFFHSnhDZjN4M3NyT2ZMd1E4LUpVaFpRRy1pYmdVbFFOTkZjWXFFR2NRSElfdlJ6UWNTdmNraEdEMzlzeDRxdloyMGZXVVZvNTYyNTctT1o4ekNxRDdKOWxoYm1j?oc=5",
+    "published_at": "2026-12-02T06:27:56+00:00",
+    "fetched_at": "2026-12-02T19:15:39.371726+00:00"
+  },
+  {
+    "id": "96289ce0dbb64db0428c",
+    "headline": "ITAT: Professional fees tag alone cannot trigger 50% presumptive tax for YouTubers",
+    "summary": "The Income Tax Appellate Tribunal has granted relief to YouTubers and influencers, ruling that merely labelling receipts as professional fees is not enough to attract presumptive taxation at 50 per cent. The decision means assessing officers must look beyond the description and examine the actual nature of the income before applying the presumptive scheme. Content creators and their tax advisers should review past assessments and receipts where such presumptive treatment was applied, and prepare arguments based on the substance of the income.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPWGx2OTUxb2Q0bUpQSk01eVA0NEEyUDFfTTlFT0lDdjVKSkxqdUowdFFacHJCUXplWTZqVkNfa0w2RE1CcVo1OUlMZTBvZnB1ZXJOMFdkbDVaZVhqWURua3BNSU1oX3RLRDlmTFV1SGR2WWNIZnAtbG5zMlBzb2hrQndaYnJQOTZkWHVaN0o1OWxZOXQ4XzlsMDhHQ0tjb2RZREtFbWJGX2o0bmtlYVNhVmk5SVFZWmptaFk0ZlpncnFzaGQtR1hBbVgwYUZtZU9FVG1FMUJTN0N2YjVLY3FmRVRUbnM3VS1tWDZIeklvV0MtLWtCVWE2NlJvZ2ZRMkVqc0RwYlJhb1plNTdNUF8yQ3RxTWlMN1dRbmxfSmF30gGjAkFVX3lxTE9POG1DNTBJQlJJR0hFMGV3SjJad2Y4M3lJY0xtMlBFcU5IQjNSa2QtME1YQU5xLWEzbFR1MWdkeDl6NzNFN2E2MGhNejRZcFdDekxHVGxWVy1zNjVCZ1lpbWs1SF8xTnFqNUY0cWpDOFdpem9HUm1WOTRrNWJibldOZWt4NlI0bzRtVTFWSXk2VXRLYlRjVGJSN0pVUTUzaE0zQU9ydzJZT0lQc3FNN0E2SlhDS0hOUGpfNFpmZkxBN0JFUFNoQVNKck5OQ1ZEeUd1SFRtSXREYXQ4dDR4V0VrSkJQY19YUFlpN3NyN0w5MUtFdE9nM3h1SVhVc3ZpTFpnVFFMR1pTUzA2VWRMZ0V6R3BmWk1qd2NMZ1QzTE4yckdLYw?oc=5",
+    "published_at": "2026-12-02T06:16:57+00:00",
+    "fetched_at": "2026-12-02T19:15:39.812596+00:00"
+  },
+  {
+    "id": "894539c802abb2ec2439",
+    "headline": "Supreme Court Issues Notice On HC Ruling Denying ITC On DEPB Licences",
+    "summary": "The Supreme Court has issued notice on a challenge to a High Court ruling that denied input tax credit on DEPB licences under the Tamil Nadu Value Added Tax Act. The matter affects dealers claiming ITC linked to DEPB licences under TNVAT, so practitioners should track further hearings. Source gives no details on the petitioner or High Court reasoning.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTTBkTXNZelFCeFpLcERjSzZzTjJtOC12OFk0dHM4RjZpa0lSclZPRU1aa2ZtaUxzX2t0bFNtWXQtc2lCelZhY2s0b1JyTm5IVVBBZUVVQVo4ZFZUTVp6V3hOaHh0Tm8zQ19JSkxobFc5akFNZ1dKUjM1Wi15SWpmbmI2dGk5MzV2RzVNQVVWVHlNaGxLVE5sOE1PMXB0NU9KWXVYMUJuZmFfQjg3clJHSnBEQ2FiU05fTjFibUQ3Y2ozTDg0ZGE2S01KQkxhUWxKdmloazdoUkVVYVdvWHBjQTl4T1picmtLRGfSAeoBQVVfeXFMUE0wZE1zWXpRQnhaS3BEY0s2c04ybTgtdjhZNHRzOEY2aWtJUnJWT0VNWmtmbWlMc19rdGxTbVl0LXNpQnpWYWNrNG9Sck5uSFVQQWVFVUFaOGRWVE1aeld4Tmh4dE5vM0NfSUpMaGxXOWpBTWdXSlIzNVoteUlqZm5iNnRpOTM1dkc1TUFVVlR5TWhsS1RObDhNTzFwdDVPSll1WDFCbmZhX0I4N3JSR0pwRENhYlNOX04xYm1EN2NqM0w4NGRhNktNSkJMYVFsSnZpaGs3aFJFVWFXb1hwY0E5eE9aYnJrS0Rn?oc=5",
+    "published_at": "2026-12-02T05:44:32+00:00",
+    "fetched_at": "2026-12-02T19:15:39.812573+00:00"
+  },
+  {
+    "id": "10e0f1b8906181ced0c3",
+    "headline": "Non-residents in govt-notified schemes must file Form 173B for foreign tax exemption",
+    "summary": "CBDT has issued a new rule requiring non-residents covered under government-notified schemes to file Form 173B to claim exemption from income tax on foreign income. The source is a brief Livemint report, so specific conditions, eligible schemes, and filing timelines are not stated in the available text. Tax practitioners advising non-resident clients should check the CBDT notification itself for the scheme list, due dates, and procedural requirements before advising clients on compliance.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdFZBZ19MbEIzT0dqMzZWYVhNdTN1a1BVRG80c25Oa2gxZWNWc1ZOZGV1S2pFdjJXOXhsSGVCQkNyN2JwX05GdWt1LWQtRmRkZU9yY1FUdExyQnFSZE55QnFLLVlMcHdialAzRmJzQWpEY09SU0Q3VjE4Q1g2ZXNyUS11RG5oV0JHcEgzOTBFVEgySzZ3SHA0Y0FPbW1rWVRlcXdaUEluZ2Q5bUxHUlpPdVJkLW9FU2Y5dkR2LUtEZGZRemJxcDJVTjFWM2RzQWd3dE9iQTN3U3hfWVJDTS1oSGNCbjlxSUVRVURCY2Zoai1hTXBDMHQ3V3RfX25pUFRqOHVudHZ30gGLAkFVX3lxTE5OQnBlUzQxMmhxSjkxVF9lRlBiQjQ0ZzNGY1pRaDk1clhYRU5sVHRRRXZvWVRaalNENGgycHpIMEN1TmJjUy1wcmZLUEtZZHZEWXM1dWRaQ29YMzI1RlpWYWZ1alhCaE9YTFo3VXRwcGw5cTBqSlRqMTZUZHI3cGZ3SG9YcnVGVk54UkZtRGNqVzc1M1RicGZZaDlIZ3NOLVRuUGxtWVdQbXhuM01pMVlOZl83ZUwzb3hMQU1iR3VpeXRyZVdsT3VER3hlR2dFd0RKbFRhcjliYlUxRnpCU01CcUhneXhHR1FJRlpaWlh6TW9BYzhLNFdqZkMwY0pVRGUyTWp6bWlnSW9iZw?oc=5",
+    "published_at": "2026-12-02T05:42:10+00:00",
+    "fetched_at": "2026-12-02T19:15:38.077741+00:00"
+  },
+  {
+    "id": "3ac83b7808a4d6cec360",
+    "headline": "GSTN Issues Advisory on Amending Principal Place of Business for Rule 14A Taxpayers",
+    "summary": "The GST Network has issued an advisory on amending the Principal Place of Business (PPoB) for taxpayers registered under Rule 14A. The source material is brief and does not give the operative steps, timelines or conditions. Affected taxpayers, including those registered under Rule 14A and their advisers, should review the full GSTN advisory on the GST portal before changing any PPoB details. The item is reported through a news aggregator link attributed to A2Z Taxcorp LLP, so the original advisory text should be checked directly for the exact requirements.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYi1PZlczQjA4aFRIRHl2clQyU0J3OEVDSEtTZU1Rd3BKemYxenNOTERyekZRWlZNRXdTMTdKUENIa2RUbDhsNmVSSjVDdEw3enQ2M3c0c3JVT2d2SmVpZ2FZVGxvQUpxZTktaEtVZEtsTm05RkYzMG4xOHJhaHZEZjZDeGFPSTh3ME1aZmxURllsVWhZcWtMYUxteHVRZzZnREhySHNXLVd2TGViVF9TbHVJSkJKemdVMGhfSTFxNmNUcWt3R3M2UHZxNENCUQ?oc=5",
+    "published_at": "2026-12-02T04:49:45+00:00",
+    "fetched_at": "2026-12-02T19:15:38.444016+00:00"
+  },
+  {
+    "id": "af5a6106d66f45f6e51a",
+    "headline": "GSTN issues advisory on applications for cancellation of GST registration",
+    "summary": "The GST Network (GSTN) has issued an advisory on applications for cancellation of GST registration in 2026. The advisory is relevant to registered taxpayers and their authorised representatives who file cancellation applications on the GST portal. The source text provided is brief and does not set out the specific procedural changes, filing requirements or deadlines, so readers should refer to the full GSTN advisory for the details before filing any cancellation application.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1kOERQMFpNeGpvTmkxLXp1Z1NOU002YnJVOTVmNHlUSl9jb1hxMHpPNEtNbDNndS1IUkxIMlp3bmFCeU02V3hzU3BPcjAtMFppMlQtM05NTmM1THBTdGM5elNMOGljUWhGT0hkQjFyTjFxWmlaWGxKTVdoRlNSOG1IUHhucDhybXQxdzFyak1ILVo0bUVUNGJmOHBWdw?oc=5",
+    "published_at": "2026-12-02T04:49:41+00:00",
+    "fetched_at": "2026-12-02T19:15:38.443907+00:00"
+  },
+  {
+    "id": "2757c012578f9295ee5f",
+    "headline": "GSTN Revises FORM GST RFD-01 and Adds Two Refund Categories from 1 December 2026",
+    "summary": "GSTN has revised FORM GST RFD-01, the form used to apply for GST refunds, and added two new refund categories. The changes take effect from 1 December 2026. Taxpayers and tax practitioners filing GST refund claims will need to use the revised form and check which of the new categories applies to their claims. The source text provides no further details on the specific changes to the form or the eligibility conditions for the new categories.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZnlid2VXWmplc1ZYbjhsYzdZemt6cGMzWVhlTlc5Wm5UclNsMExoZVVLNDhDelVIT1hfQVVTaEJOVzVqSkdPNVRyOVdRME1WRGY2N25GLVNPMWlSNHl6WkZMeHJfeWVMVnhaazJyVm5RekZkZXA1X3Bvb2ExdU1TS1dBN1h1TGdQTVN4MnpSTE9jVlFwZnNIXy1PbXVhU3dlR1FhWmpUdjQtVzg5ZTZKVDhhMA?oc=5",
+    "published_at": "2026-12-02T04:37:41+00:00",
+    "fetched_at": "2026-12-02T19:15:38.443972+00:00"
+  },
+  {
+    "id": "fd565076db86d1023933",
+    "headline": "GST Registration Reforms 2026: Simplification and the Changing Role of Proper Officer",
+    "summary": "A CAclubindia article covers GST registration reforms for 2026, focusing on simplification of the registration process and the changing role of the proper officer. The source text available supplies only the headline, so specific changes, notification numbers, effective dates and procedural details cannot be confirmed here. Practitioners handling GST registrations should consult the official CBIC notifications and the full article.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNzRHcG1IRkE1SmgxNUE2SUxCQXNMZnJJNTJIM2FzT1l3dXloSUxFZGVpbGdPOVVVRkxtWTFQekFfc21SWmRhU25QM1FBdzlzREkyeUUwVWRFekJQNVJveDJGN0JsME4zbkhRSV9ROC1GWDBlWVdna3hzYWdjMDdQQWViOWV2QVpPdVFmZFFtT2lUUnpjOVRCa2xrZFFZNWY4WEpLSERRdWhuRzM3aEd4c2tDWmRjR2h4T3Riem9wRlNBcTR4T0wxWkVuOUtwMjZFMVY2dldMNEJyVXRwcFhZZUVTSmw2Zw?oc=5",
+    "published_at": "2026-12-02T03:24:00+00:00",
+    "fetched_at": "2026-12-02T19:15:38.444085+00:00"
+  },
+  {
+    "id": "c3eb9f4c804e36426a48",
+    "headline": "ITAT Bangalore Clears Jeweller on Rs 1.89 Crore Unexplained Assets",
+    "summary": "The Income Tax Department had treated Rs 1.89 crore of gold and silver jewellery, found during a September 16, 2016 survey of a Bangalore jewellery shop, as unexplained assets. The shop owner, Raghavendra, argued his business income was already declared. The ITAT Bangalore examined the evidence and ruled in his favour, finding the assets were business-related. The decision matters for jewellers and tax practitioners facing survey-based addition disputes on stock and cash found at premises.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/rs-1-89-crore-gold-and-silver-jewellery-found-at-jewellery-shop-treated-as-unexplained-assets-by-income-tax-dept-shop-owner-wins-case-in-itat-bangalore/articleshow/136330787.cms",
+    "published_at": "2026-12-02T01:30:00+00:00",
+    "fetched_at": "2026-12-02T19:15:34.405912+00:00"
+  },
+  {
+    "id": "91a2208e54df566eda0d",
+    "headline": "The Corporate Guarantee Conundrum under GST",
+    "summary": "A TaxGuru article examines the GST treatment of corporate guarantees, a question of practical interest to practitioners. Titled The Price of a Promise, the piece explores how such guarantees fall under the GST framework. The source contained only the headline, so specific positions, rulings, rates or conditions are not summarised here. Readers should consult the full article before advising clients.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbFFJVndjM3A1Zm8xcEIxWkZyMUZYZlZzZ0Z6bFl3UzhicTVRb2t0ejY3aTk2NzZMV2ItRlU0eUQycTd2b1g4di11S2tDSkVTYml0TXU2VkpubzNoME5BcXRtVE1QWXMzQ3c1aW9KVVhyMmZPd2duekNtSG5NLUlCRkM1c3lIemViUElEYVRhSzByRF93ZzJ2eQ?oc=5",
+    "published_at": "2026-12-01T19:56:37+00:00",
+    "fetched_at": "2026-12-02T19:15:38.444132+00:00"
+  },
+  {
+    "id": "deed33350f156895e979",
+    "headline": "Delhi HC Upholds NFRA Powers but Quashes Auditor Disciplinary Proceedings",
+    "summary": "The Delhi High Court has upheld the National Financial Reporting Authority's (NFRA) powers to act against auditors, but quashed disciplinary proceedings against an auditor on the ground of institutional bias. The ruling matters for auditors and chartered accountants facing NFRA inquiries, as it confirms the regulator's authority while limiting proceedings that are found to be tainted by bias.",
+    "category": "Judgments",
+    "source": "ICAI",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcG9WSHdBMlVLTjZ5cWNUZFZtaEV2RE1hUmxTQ1lZTHlNV2tyN1BrZVlfTVBiMGVWVWo4SzlueGtaak5sSkpIaVBDSkd4aWZjZ3pUTDR2c2NXX3puWmFRN2xEQVJMaE5CaFAwNUMzV04tdGVLMTJDTGJHTEttalN6LTNneDFKd2gxem04Sk9od1k2Q183Wl9BbmhCdGlsa1FYajRyVTV5S3I2aGl5OW1SZWhkTzQzUnVBSjc1Q0pIWXE?oc=5",
+    "published_at": "2026-12-01T19:43:19+00:00",
+    "fetched_at": "2026-12-02T19:15:39.372050+00:00"
+  },
+  {
+    "id": "2292544e7700e7dba5f4",
+    "headline": "No Interest Payable on Differential Customs Duty Under Zero Duty EPCG Scheme: CESTAT Chennai",
+    "summary": "The CESTAT Chennai has held that no interest is payable on differential customs duty that was adjusted under the Zero Duty EPCG Scheme. The ruling offers relief to exporters and importers who availed the scheme and later settled duty differences through adjustment. Because the source text is limited to the headline and a brief summary, further details such as the case name, parties, and specific sections were not available. Practitioners handling EPCG compliance and customs disputes may wish to review the full judgment before relying on it.",
+    "category": "Judgments",
+    "source": "Customs",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVZwY3hJX3VoUzVtQ3JqdGxMc1RCVzhXRTBXclNWS0N2T1QyTzdhUDY3LWpWT0xEdkJsSUliYl9Iay10LVZxcFJkNVNGQTdVMkVTaTBSNnVhN0tjeGhHeWx4ZFpDSEdRM0FEX1pZMVpaSklRdWhKU2JUUUtjdXpUQUFCLUlrMmdYREhNaVdkRkRmR2p6Z1F3QUVKZlZacF9MamNjVVN6d1NaeEwzcFBrOWFsNmFkSDczZTZaU1Awaw?oc=5",
+    "published_at": "2026-12-01T19:40:46+00:00",
+    "fetched_at": "2026-12-02T19:15:38.767431+00:00"
+  },
+  {
+    "id": "4e281288aa1631e8ef81",
+    "headline": "Cash deposits below Rs 10 lakh can still trigger income tax notices",
+    "summary": "Individuals who cannot satisfactorily explain the source of cash may see the unexplained amount taxed, even when deposits are below Rs 10 lakh. Under Section 195 of the Income-tax Act, 2025, the rate may be 30% for FY 2026-27 onward, while earlier years remain under the 60% rate in Section 115BBE. Surcharge and cess apply in addition. Taxpayers and advisers should document cash sources to avoid unnecessary scrutiny.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/cash-deposits-below-rs-10-lakh-can-also-get-you-an-income-tax-notice-how-to-avoid-unnecessary-tax-scrutiny/articleshow/136326134.cms",
+    "published_at": "2026-12-01T12:16:34+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406074+00:00"
+  },
+  {
+    "id": "b9f83f678671e9d28a8a",
+    "headline": "ITAT Bangalore Cancels Tax Addition on Cash From Property Sale",
+    "summary": "The Income Tax Appellate Tribunal in Bangalore has deleted a penalty imposed on a taxpayer named Ahmed, who sold a property for Rs 1.31 crore and received Rs 41.91 lakh in cash to clear credit card debt after a business failure. The taxpayer appealed the penalty, and the tribunal agreed with him and dropped it. The ruling matters for practitioners handling cash receipts from property sales and related addition or penalty disputes.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/man-takes-rs-41-91-lakh-cash-from-property-sale-to-clear-credit-card-debt-why-itat-bangalore-cancels-tax-addition/articleshow/136315052.cms",
+    "published_at": "2026-12-01T05:45:46+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406146+00:00"
+  },
+  {
+    "id": "f2ed886a825727f4e52c",
+    "headline": "Rent under Rs 50,000 may still attract TDS if landlord is an NRI",
+    "summary": "Salaried employees paying rent to a non-resident landlord cannot rely on the Rs 50,000 monthly threshold or the 2% TDS rate that applies to resident landlords. Misreading the TDS rules and reporting requirements can lead to tax demands, interest and possible penalty, raising the total cost beyond the agreed rent. Tenants paying NRI landlords should review their TDS obligations carefully before assuming no deduction is needed.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/rent-below-rs-50000-tds-may-still-apply-if-your-landlord-is-an-nri/articleshow/136314808.cms",
+    "published_at": "2026-12-01T05:24:35+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406167+00:00"
+  },
+  {
+    "id": "b54634522158de8bed24",
+    "headline": "ITAT Bangalore Reduces Undisclosed Income Assessment in Rs 25 Lakh Cash Case",
+    "summary": "The Income Tax Appellate Tribunal at Bangalore ruled in favour of a businessman whose Rs 25.95 lakh cash was seized from his home. The Assessing Officer had rejected his explanation that part of the savings belonged to his wife and family, and made a tax assessment. At the tribunal, his wife confirmed the cash came from her declared income. The tribunal significantly reduced the undisclosed income assessment. This matters for practitioners handling cash seizure cases and family-held savings explanations.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/rs-25-lakh-cash-found-at-businessmans-home-triggers-tax-trouble-how-his-wifes-statement-helps-him-win-at-itat/articleshow/136262831.cms",
+    "published_at": "2026-11-30T01:30:00+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406195+00:00"
+  },
+  {
+    "id": "e50ddd6a98c72489d0a1",
+    "headline": "Missed ITR deadline? Here's whether a late fee applies if you file by December 31",
+    "summary": "This explainer covers what happens if you missed the income tax return filing deadline for financial year 2025-26. It walks through the deadlines, penalties and restrictions that apply to belated returns, and sets out the consequences of filing by the December 31 date. Tax practitioners and taxpayers who missed the original due date will find it useful for advising clients on late fees and related compliance steps.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/belated-itr-filing-2026-will-a-late-fee-apply-if-you-file-by-december-31-deadline-know-the-consequences/articleshow/136228047.cms",
+    "published_at": "2026-11-30T01:00:00+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406215+00:00"
+  },
+  {
+    "id": "343f3f706f1480a6e74f",
+    "headline": "FAST-DS window for undisclosed foreign assets closes 31 December 2026",
+    "summary": "Taxpayers who missed disclosing foreign assets should review their position now, as the FAST-DS window closes on 31 December 2026. The article explains that a revised return, an updated return and FAST-DS are not interchangeable. The correct route depends on the year of omission, the source of funds, and whether the default involves taxable income, foreign asset disclosure or both. Practitioners should assess each client's situation before the deadline.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/forgot-your-foreign-asset-fast-ds-is-your-last-chance-before-december-31/articleshow/136236732.cms",
+    "published_at": "2026-11-30T01:00:00+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406235+00:00"
+  },
+  {
+    "id": "ad323a4b07a0ffef9b83",
+    "headline": "ITAT Delhi Grants Relief to Brothers in Land Cash Transaction Tax Case",
+    "summary": "The Income Tax Appellate Tribunal in Delhi ruled in favour of two brothers who had received an income tax scrutiny notice for allegedly acquiring land worth Rs 3.88 crore in cash. The investigation uncovered signature forgery in the purchase agreement, known as the Ikrarnama, which led to the brothers winning the case. The ruling highlights the importance of reliable evidence and genuine documentation in land transactions, a point relevant to tax practitioners handling property-related assessments and disputes.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/rs-2-crore-cash-advance-mentioned-in-ikrarnama-triggers-tax-notice-for-two-brothers-buying-land-itat-delhi-gives-relief/articleshow/136222406.cms",
+    "published_at": "2026-11-28T01:30:00+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406262+00:00"
+  },
+  {
+    "id": "c14685b9da351bf1b6cd",
+    "headline": "ITAT Delhi Rules for Wife in Rs 40.5 Crore Cash Advance Tax Case",
+    "summary": "The Income Tax Appellate Tribunal in Delhi ruled in favour of Mrs. Sapra, who had received a tax notice over alleged unexplained cash linked to WhatsApp messages found on her husband's phone. The tribunal found the assessing officer had misread those conversations and had no adequate evidence supporting the claim that she owed large amounts. The tribunal set aside the earlier decisions for lack of substantiation. The ruling is relevant to taxpayers and practitioners facing unexplained cash additions based on digital communications.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/wife-accused-of-giving-rs-40-5-crore-cash-advance-at-1-25-monthly-interest-why-itat-delhi-ruled-in-her-favour/articleshow/136216570.cms",
+    "published_at": "2026-11-27T09:56:53+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406284+00:00"
+  },
+  {
+    "id": "1eb3795ddcc14aa8d714",
+    "headline": "ITAT Chennai Gives Relief on Rs 1.17 Crore Coconut Cash Income",
+    "summary": "The Income Tax Department treated Rs 1.17 crore in cash from an employee's coconut business as unexplained income. Anita, a corporate professional, ran the coconut trade after her regular office hours. The Income Tax Appellate Tribunal (ITAT) Chennai has granted her relief from the addition in the case.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/employee-sells-coconut-after-office-hours-and-earns-rs-1-17-crore-cash-income-tax-dept-treats-it-as-unexplained-cash-she-wins-relief-in-itat-chennai/articleshow/136191059.cms",
+    "published_at": "2026-11-27T01:30:00+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406307+00:00"
+  },
+  {
+    "id": "991d304fb19753d4c30d",
+    "headline": "ITAT Delhi Quashes Rs 20.68 Lakh Unexplained Income Addition in Bogus Sales Case",
+    "summary": "The Income Tax Appellate Tribunal in Delhi ruled in favour of a businessman named Rajesh who had received a notice from the Assessing Officer treating Rs 20.68 lakh as unexplained income. The case concerned alleged bogus sales entries totalling Rs 1.65 crore. His chartered accountant placed evidence before the tribunal, and the ITAT decided the matter in his favour, citing defects in the income tax reassessment notice. The ruling is useful for practitioners handling reassessment challenges and bogus purchase or sales allegations.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/legal/will/businessman-gets-tax-notice-for-rs-20-68-lakh-unexplained-income-over-rs-1-65-crore-bogus-sales-wins-case-in-itat-delhi/articleshow/136189301.cms",
+    "published_at": "2026-11-26T11:34:34+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406331+00:00"
+  },
+  {
+    "id": "ae1399d4e2be0392e8d0",
+    "headline": "ITAT Mumbai Upholds Gold Trader's Relief on Rs 24.9 Crore Demonetisation Deposits",
+    "summary": "The Income Tax Appellate Tribunal in Mumbai has upheld a relief for a gold and diamond trader whose Rs 24.9 crore cash deposits during demonetisation were initially treated as unexplained income by the Assessing Officer. The trader supplied extensive documentation showing the sales were genuine business transactions. The CIT(A) reversed the assessment, and the Tribunal confirmed that ruling, stressing the trader's compliance with necessary accounting standards. The case is useful for traders and practitioners defending cash deposits made during demonetisation.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/gold-trader-deposits-rs-24-9-crore-in-bank-receives-income-tax-notice-for-unexplained-income-he-fights-back-and-wins-the-case-in-itat-mumbai/articleshow/136184208.cms",
+    "published_at": "2026-11-26T08:44:17+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406355+00:00"
+  },
+  {
+    "id": "d39986a7b1f9fee71a70",
+    "headline": "Can retired pensioners living on rent claim HRA-like income tax relief?",
+    "summary": "A retired defence pensioner living in a rented house asks whether pensioners can claim an income tax deduction or exemption for rent paid, similar to the HRA exemption available to salaried employees. The reader also asks which provision would allow such a claim. The article is a reader query and does not state the answer.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/i-am-retired-and-live-on-rent-am-i-eligible-for-any-income-tax-deduction-or-exemption-like-hra/articleshow/136179997.cms",
+    "published_at": "2026-11-26T06:17:20+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406375+00:00"
+  },
+  {
+    "id": "1532b2947f71e58bfab7",
+    "headline": "ITAT Chennai Deletes Penalty on Seller Who Took Cash Advance",
+    "summary": "The Income Tax Appellate Tribunal in Chennai has reversed a penalty imposed on a property seller who accepted a cash advance from a buyer. The tribunal accepted the seller's explanation because the transaction was properly declared in his income tax return and capital gains tax was paid on time. The ruling is relevant to sellers and buyers of property, and to tax practitioners advising them on advance payments and related reporting in property deals.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/buying-a-house-above-rs-50-lakh-know-tds-rules-on-advance-payments-and-when-stamp-duty-value-is-higher-than-sale-price/articleshow/136029933.cms",
+    "published_at": "2026-11-26T01:30:00+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406397+00:00"
+  },
+  {
+    "id": "647152add020cae14ce3",
+    "headline": "ITAT Deletes ₹20.94 Lakh Penalty on Elderly Taxpayer Over Property Sale Cash",
+    "summary": "The Income Tax Appellate Tribunal ruled in favour of an elderly taxpayer who had been hit with a ₹20.94 lakh penalty by the Income Tax Department. The department treated cash allegedly received from a property sale to his son-in-law as unexplained money. The taxpayer argued the reported cash was merely a documentation error made to meet stamp duty requirements. Tax practitioners handling property transactions and unexplained-income penalty disputes should note the outcome, which turned on the explanation of the recorded cash.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/20-94-lakh-tax-penalty-over-property-sale-agricultural-income-held-as-unexplained-money-by-i-t-dept-heres-why-he-wins-case-at-itat/articleshow/136148332.cms",
+    "published_at": "2026-11-25T04:46:12+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406421+00:00"
+  },
+  {
+    "id": "aebba44b7e14d5dfcd47",
+    "headline": "ITAT Surat Rules Rs 2.73 Crore Rent Is House Property Income, Not Business",
+    "summary": "The Income Tax Appellate Tribunal at Surat ruled in favour of landlord Mr. Chauhan, holding that his rental income from commercial real estate of Rs 2.73 crore should be taxed as income from house property. The Assessing Officer had treated the rent as business income, which would have significantly increased his tax liability. Tax practitioners advising landlords with commercial rental portfolios may find this useful when classification of rental income is disputed.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/landlord-declares-rs-2-73-crore-rent-as-house-property-income-tax-dept-calls-it-business-income-he-fought-back-and-won-know-why-itat-surat-ruled-in-his-favour/articleshow/136103081.cms",
+    "published_at": "2026-11-24T02:30:00+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406446+00:00"
+  },
+  {
+    "id": "ae55a52c28becf1e009f",
+    "headline": "ITAT Agra Deletes Penalty on Trader Over Misreported Rs 19.5 Lakh F&O Loss",
+    "summary": "The ITAT Agra has ruled in favour of a trader, Mrs. Sethi, who faced penalty assessments after reporting a Rs 19.5 lakh F&O loss. She argued the figure was a clerical mistake. The tribunal held that the inflated loss figure did not amount to undisclosed income, so the penalty was considered unjust and was invalidated. The decision is relevant to F&O traders and tax practitioners handling penalty proceedings for misreported trading losses.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/trader-faces-income-tax-action-after-reporting-rs-19-5-lakh-fo-loss-itat-agra-accepts-her-explanation-and-rules-in-her-favour/articleshow/136102179.cms",
+    "published_at": "2026-11-24T01:30:00+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406474+00:00"
+  },
+  {
+    "id": "386d0464f839a105ca7c",
+    "headline": "ITAT Ahmedabad Rules REIT, InvIT Dividend Income Exempt, Overturning Tax Notice",
+    "summary": "The ITAT Ahmedabad ruled in favour of an investor, Smt. Patel, who earned Rs 49.64 lakh in dividends from REITs and InvITs and paid no income tax on them. The Income Tax Assessing Officer had objected to this exemption. The tribunal upheld her position, stating the underlying SPVs had not opted for the new tax regime. The decision is expected to guide future REIT and InvIT dividend tax matters, and is relevant to investors and practitioners handling such income.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/earned-rs-49-64-lakh-dividend-from-reits-and-invits-paid-no-income-tax-received-income-tax-notice-investor-fights-back-and-wins-in-itat-ahmedabad/articleshow/136089045.cms",
+    "published_at": "2026-11-23T04:27:58+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406518+00:00"
+  },
+  {
+    "id": "00ad3cb81d81af15cba2",
+    "headline": "ITAT Chennai cancels 100% penalty on property seller's Rs 6.75 lakh cash receipt",
+    "summary": "The Income Tax Appellate Tribunal in Chennai has cancelled a 100% penalty imposed on Vijayasarathy for accepting a Rs 6.75 lakh cash component in his Rs 32 lakh sale of a Chennai property. The Income Tax Department had levied the penalty, but after Vijayasarathy appealed and gave a valid explanation for accepting the cash, the tribunal ruled in his favour. The case highlights the importance of full disclosure in property transactions for taxpayers and advisers handling similar deals.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/property-seller-accepts-rs-6-75-lakh-cash-faces-100-income-tax-penalty-itat-chennai-cancels-penalty-after-hearing-his-explanation/articleshow/136030096.cms",
+    "published_at": "2026-11-21T08:10:52+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406541+00:00"
+  },
+  {
+    "id": "bbce9526daaeb88d741f",
+    "headline": "CBDT Issues FAQ on FAST-DS Voluntary Foreign Asset Disclosure Scheme",
+    "summary": "The Central Board of Direct Taxes has released an FAQ on a new voluntary disclosure scheme for taxpayers. It lets individuals declare foreign assets and income they have not previously reported, with the window open until December 31, 2026. The FAQ addresses whether small taxpayers must declare rental, interest and dividend income under the FAST-DS scheme. Taxpayers and practitioners with undisclosed foreign holdings should review the clarifications before the deadline.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/foreign-asset-disclosure-for-small-taxpayers-do-you-need-to-declare-rental-interest-and-dividend-incomes-under-fast-d-rules/articleshow/136027852.cms",
+    "published_at": "2026-11-21T04:42:00+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406584+00:00"
+  },
+  {
+    "id": "7baac6fb81d3aa6c2ae5",
+    "headline": "ITAT Bangalore Rules for Businessman Against I-T Seizure of Cash and Jewellery",
+    "summary": "The Income Tax Appellate Tribunal in Bangalore ruled in favour of businessman Amarlal, who challenged the Income Tax Department's seizure of Rs 4.10 crore in cash and Rs 8.11 crore worth of jewellery. He argued the assets were legitimate business income, and the tribunal accepted his income claims. It directed the department to apply standard tax rates to the income recognised. The case is relevant for taxpayers and practitioners facing search-and-seizure action on unexplained or business-linked assets.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/rs-4-10-crore-cash-rs-8-11-crore-jewellery-seized-by-i-t-dept-businessman-challenges-tax-action-and-wins-in-itat-bangalore/articleshow/136028394.cms",
+    "published_at": "2026-11-21T03:30:00+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406564+00:00"
+  },
+  {
+    "id": "b69f1bf6da82bf0b61a2",
+    "headline": "CBDT Explains FAST-DS 2026 Amnesty for Undisclosed Foreign Bank Accounts",
+    "summary": "The CBDT has introduced the FAST-DS 2026 amnesty scheme for undisclosed foreign assets, and has issued updated guidance for taxpayers who failed to report foreign bank accounts in their ITRs. Holders of joint foreign accounts must declare their individual interests, regardless of who funded the account. The guidance also clarifies how jointly owned accounts should be valued for tax purposes. Taxpayers with foreign holdings should review their reporting obligations under the scheme.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/failed-to-disclose-your-foreign-bank-account-in-itr-cbdt-tells-taxpayers-how-to-seek-income-tax-amnesty/articleshow/136024723.cms",
+    "published_at": "2026-11-20T11:42:31+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406605+00:00"
+  },
+  {
+    "id": "503be3524bfb2af9900b",
+    "headline": "EPF Systematic Withdrawal Plan approved; tax treatment of instalments under debate",
+    "summary": "The Central Board of Trustees has approved a Systematic Withdrawal Plan letting EPF members nearing retirement take savings in pre-defined instalments instead of a one-time payout. Analysts argue tax advantages should extend to these instalment withdrawals too. Upcoming regulations are expected to clarify taxation of interest earned on funds left after withdrawals.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/swp-in-epf-is-fine-but-will-you-need-to-pay-income-tax-on-these-withdrawals-from-retirement-corpus-experts-weigh-in/articleshow/136019811.cms",
+    "published_at": "2026-11-20T09:22:41+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406629+00:00"
+  },
+  {
+    "id": "436d002b34946b294975",
+    "headline": "ITAT Jaipur Overturns Rs 8.09 Lakh Tax Demand on Retired RBI Employee's Leave Encashment",
+    "summary": "The Income Tax Appellate Tribunal in Jaipur ruled in favour of Mr. Jain, a retired Reserve Bank of India employee, who had received Rs 22.47 lakh as leave encashment. The Income Tax Department had initially raised a tax demand of Rs 8.09 lakh. Following his appeal, the tribunal held that leave encashment exemptions should align with current government salary revisions. The ruling is relevant for retired government and public sector employees, and for practitioners handling leave encashment exemption claims.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/retired-employee-gets-rs-8-09-lakh-tax-demand-on-rs-22-47-lakh-leave-encashment-wins-case-in-itat-jaipur/articleshow/135984085.cms",
+    "published_at": "2026-11-19T09:31:23+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406651+00:00"
+  },
+  {
+    "id": "1c76ec609cbaee6fee0d",
+    "headline": "Who pays tax on gifted Rs 10 lakh invested in mutual funds?",
+    "summary": "A reader asks who pays tax if her husband gifts her Rs 10 lakh to invest in mutual funds and shares. She plans to sell at a profit and reinvest the proceeds, including gains, over several years, and asks whether gains will be taxed proportionately in the hands of the couple. The excerpt omits the published answer.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/my-husband-wants-to-gift-rs-10-lakh-to-invest-in-mutual-funds-and-shares-who-will-pay-tax-on-profits/articleshow/135913479.cms",
+    "published_at": "2026-11-17T10:37:32+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406691+00:00"
+  },
+  {
+    "id": "a905ca6cf7a8a74c21fe",
+    "headline": "Budget 2027 may see STT cut and bond tax review, experts suggest",
+    "summary": "Ahead of Budget 2027, discussions are underway on possible tax reforms affecting both equities and bonds. Experts are urging the government to lower Securities Transaction Tax to boost market liquidity and competitiveness. They also recommend reviewing bond taxation to improve post-tax returns for investors. The government must balance revenue needs against investor incentives and market growth goals, and no decision has been announced yet.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/budget-2027-will-the-government-cut-stt-and-offer-tax-relief-on-bonds-heres-what-experts-have-to-say/articleshow/135918104.cms",
+    "published_at": "2026-11-17T09:06:12+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406713+00:00"
+  },
+  {
+    "id": "432a46121172d8d9bfe7",
+    "headline": "Minor's income: when it is clubbed with parents and when taxed separately",
+    "summary": "Tax treatment of a minor child's income depends on whether the child earned it through personal skills or whether it is unearned income. A minor can file an independent return through a parent or legal guardian acting as a representative assessee. Income clubbed with a parent's income is generally disclosed in the parent's return. The source text does not give further detail on specific thresholds or sections, so this card does not add any.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/minor-childs-income-when-is-it-clubbed-with-parents-income-and-when-is-it-taxed-separately/articleshow/135809152.cms",
+    "published_at": "2026-11-16T01:00:00+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406735+00:00"
+  },
+  {
+    "id": "51823969f5574a5c2e07",
+    "headline": "ITAT Cuttack cancels Section 271D penalty for property seller who accepted cash",
+    "summary": "The ITAT Cuttack has cancelled a penalty under Section 271D imposed on a property seller, Mr. Choudhury, who accepted Rs 5.52 lakh in cash from a buyer. His Chartered Accountant argued that Section 269SS was misapplied. The Tribunal agreed, relying on the Arati Saraf precedent, and granted relief on this technical ground. The ruling is useful for taxpayers and practitioners facing cash-receipt penalties in property transactions, as it highlights the importance of checking how Section 269SS applies to the facts of each case.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/property-seller-accepts-rs-5-52-lakh-cash-from-buyer-faces-income-tax-penalty-itat-cuttack-grants-relief-due-to-this-technical-reason/articleshow/135793634.cms",
+    "published_at": "2026-11-13T07:23:43+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406757+00:00"
+  },
+  {
+    "id": "f9c92675a890a4964d7e",
+    "headline": "Repaying Home Loan Principal From EPF: Is There Tax?",
+    "summary": "A reader asks whether EPF funds can be withdrawn to repay home loan principal, and whether such withdrawal attracts tax. The query further asks how long money can stay in an EPF account earning interest: up to three years after last contribution, or until age 58. The source contains only the question, so no tax ruling is stated.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/plan/can-i-withdraw-my-epf-to-repay-home-loan-principal-will-i-have-to-pay-tax-on-it/articleshow/135758343.cms",
+    "published_at": "2026-11-12T06:47:43+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406778+00:00"
+  },
+  {
+    "id": "2b8e6f9bf712254134ac",
+    "headline": "Joint property ownership for tax savings: married couples should also plan inheritance",
+    "summary": "Married couples holding property jointly should establish clear shared ownership and a continuity plan for accessing assets in emergencies. Identifying the funding source for each joint property helps avoid tax conflicts. The article cites Supreme Court rulings holding that a nominee acts as a custodian rather than an owner. Drafting a Will that spells out asset ownership can help prevent disputes among nominees and legal heirs.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/jointly-owning-property-to-save-tax-why-married-couples-must-also-plan-for-ownership-and-inheritance/articleshow/135756525.cms",
+    "published_at": "2026-11-12T05:27:22+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406800+00:00"
+  },
+  {
+    "id": "5ba2adad7ffbd38b8828",
+    "headline": "Debt fund and bond capital gains tax treatment for Tax Year 2026",
+    "summary": "An ET Wealth article revisits the income tax treatment of debt investments, including debt mutual funds, debentures, listed and unlisted bonds and market linked debentures, for Tax Year 2026. It is aimed at investors, stressing they should understand how each debt asset is taxed before investing. The text does not detail specific rule changes for the year.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/capital-gains-on-debt-funds-and-bonds-updated-what-changes-for-fy-202627/articleshow/135726414.cms",
+    "published_at": "2026-11-11T05:28:39+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406818+00:00"
+  },
+  {
+    "id": "2cd589aa1a7087380436",
+    "headline": "ITAT Cuttack Clears Cement Trader's Rs 5.72 Lakh Unexplained Cash Addition",
+    "summary": "The Income Tax Appellate Tribunal in Cuttack ruled in favour of Mr. Patra, a cement trader from Balasore, whose Rs 5.72 lakh cash was treated as unexplained by tax authorities. He had deposited Rs 14.74 lakh during demonetisation. Relying on evidence from his cash books, he showed he had sufficient cash on hand. The Tribunal therefore held the disputed amount as explained, resolving the addition. The ruling is relevant to taxpayers facing unexplained cash additions after demonetisation deposits.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/cement-trader-deposits-rs-14-74-lakh-during-demonetisation-gets-tax-notice-over-rs-5-72-lakh-unexplained-cash-wins-case-in-itat-cuttack/articleshow/135700116.cms",
+    "published_at": "2026-11-10T05:33:15+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406840+00:00"
+  },
+  {
+    "id": "3b60f8d0a0f5f3c32d69",
+    "headline": "ITAT Cuttack Cancels Penalty on Taxpayer Who Declared Property Sale Cash Proceeds",
+    "summary": "The Income Tax Appellate Tribunal in Cuttack ruled in favour of a taxpayer, Mr. Purushottam of Kabisurya Nagar, who faced a penalty over cash received from selling two properties totalling Rs 47.54 lakh. He had declared the sale proceeds accurately and paid the required capital gains tax. Despite this, the Assessing Officer's investigation into the cash dealings led to a penalty, which the tribunal set aside. Tax professionals handling property transactions with cash components should note this outcome.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/rs-48-lakh-in-cash-received-from-the-sale-of-two-properties-paid-capital-gains-tax-but-received-an-income-tax-notice-taxpayer-wins-the-case-in-itat-cuttack-for-this-reason/articleshow/135635284.cms",
+    "published_at": "2026-11-07T11:52:25+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406872+00:00"
+  },
+  {
+    "id": "95b05fc5ae5f0da703e3",
+    "headline": "ITAT Surat Sides With Retiree on Rs 8.02 Lakh Leave Encashment Exemption",
+    "summary": "The Income Tax Appellate Tribunal in Surat ruled in favour of a retired employee from Bharuch, Gujarat, who had sought full tax exemption on Rs 8.02 lakh of leave encashment. His employer certified only Rs 3 lakh as exempt, and the Income Tax Department later taxed the remaining Rs 5.02 lakh. The Tribunal sided with the retiree, citing the Department's failure to provide justifiable reasons for its ruling. The case is relevant to retired salaried employees and tax practitioners handling leave encashment exemption claims.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/rs-8-02-lakh-leave-encashment-tax-exemption-denied-retired-employee-wins-case-in-itat-surat/articleshow/135625505.cms",
+    "published_at": "2026-11-07T04:34:21+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406893+00:00"
+  },
+  {
+    "id": "c2900553e3ea5e3993b5",
+    "headline": "DVO Report Helps Farmer Win Rs 18.24 Lakh Land Tax Dispute at ITAT Surat",
+    "summary": "The ITAT Surat ruled in favour of a farmer who bought land for less than its stamp duty value and faced an income tax notice over a Rs 18.24 lakh difference. His Chartered Accountant contested the addition, and the matter was referred to the Departmental Valuation Officer, who valued the land at Rs 14.08 lakh. That DVO report helped him win the dispute, showing how valuation evidence can counter stamp-duty-based additions for land buyers.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/farmer-bought-land-at-less-than-stamp-duty-value-got-income-tax-notice-how-dvo-report-helped-him-win-rs-18-24-lakh-tax-dispute-in-itat-surat/articleshow/135599256.cms",
+    "published_at": "2026-11-06T08:26:02+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406917+00:00"
+  },
+  {
+    "id": "361eb7640f8b35d6f5e8",
+    "headline": "Section 270AA may offer relief from 200% penalty on incorrect claims",
+    "summary": "Taxpayers who make incorrect claims such as HRA or other deductions may face a 200% penalty for misreporting and, in appropriate cases, prosecution. Section 270AA offers conditional relief if prescribed payments are made. For claims that cannot be defended, this route may be preferable to litigation, subject to meeting the eligibility conditions. Practitioners should assess each client's position carefully before recommending it.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/incorrect-hra-or-deduction-claims-how-section-270aa-may-offer-relief-from-200-penalty/articleshow/135591701.cms",
+    "published_at": "2026-11-06T03:34:22+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406935+00:00"
+  },
+  {
+    "id": "d539864a6420f31455bc",
+    "headline": "ITAT Cuttack Rules Speculative Stock Trader Not Liable for Tax Audit Penalty",
+    "summary": "The Income Tax Appellate Tribunal at Cuttack ruled in favour of a stock trader, Mr. Kumar, who had been penalised for not getting a tax audit done after incurring a Rs 21.6 lakh speculative trading loss. After his appeal to CIT (A) failed, the tribunal held that his trading did not amount to business income requiring an audit. The decision is useful for traders, tax practitioners and advisers dealing with audit obligations on speculative trading income and related penalty notices.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/rs-21-6-lakh-speculative-trading-loss-in-stock-market-triggers-income-tax-notice-for-no-tax-audit-trader-wins-case-at-itat-cuttack/articleshow/135568724.cms",
+    "published_at": "2026-11-05T10:34:46+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406958+00:00"
+  },
+  {
+    "id": "26943509c21582dfd036",
+    "headline": "CBDT clarifies BSNL-MTNL VRS-2019 ex-gratia is not retrenchment compensation",
+    "summary": "The CBDT has issued a notification clarifying that ex-gratia compensation paid under the BSNL and MTNL VRS-2019 scheme is not retrenchment compensation. The compensation is governed by Section 10(10C) of the Income-tax Act, which allows tax exemptions under certain conditions. Affected employees and retirees should review their tax claims to ensure compliance with this clarification. Compensation exceeding five lakh rupees will remain taxable as salary income.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/cbdt-issues-new-clarification-on-bsnl-mtnl-vrs-2019-compensation-will-it-affect-retirees-income-tax-benefits/articleshow/135556588.cms",
+    "published_at": "2026-11-05T03:09:40+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406979+00:00"
+  },
+  {
+    "id": "8681cb5d34fed7713f59",
+    "headline": "Gold at Home: Income Tax Non-Seizure Limits for Jewellery Holdings",
+    "summary": "The Income Tax Department's guidelines set non-seizure limits for gold jewellery found during searches. Married women may keep up to 500 grams, unmarried women 250 grams, and male members 100 grams. Individuals can legally hold gold without a prescribed maximum if they can explain its source. These limits do not automatically exempt holders from income tax liabilities, so taxpayers should keep purchase records and explain source of gold holdings.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/gold-jewellery-at-home-on-diwali-dhanteras-how-much-can-you-keep-without-fear-of-income-tax-seizure/articleshow/135530721.cms",
+    "published_at": "2026-11-04T09:35:25+00:00",
+    "fetched_at": "2026-12-02T19:15:34.406999+00:00"
+  },
+  {
+    "id": "573402a9268ecffa0f80",
+    "headline": "ITAT Jaipur Rules Agent's Rs 35 Lakh Cash Premium Deposits Not Taxable",
+    "summary": "The Income Tax Department issued a notice to an insurance agent after he deposited Rs 35 lakh in cash, collected from policyholders as premiums, into his bank account, treating it as unexplained cash. The agent contested the notice before the ITAT Jaipur and won. The ruling matters for insurance agents and tax practitioners handling unexplained cash deposit notices, since the cash was premium money collected on behalf of policyholders rather than the agent's own income. Full reasoning should be checked in the ITAT order before relying on it.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/insurance-agent-deposits-rs-35-lakh-cash-collected-from-policyholders-in-his-bank-account-gets-tax-notice-he-fights-and-wins-in-itat-jaipur/articleshow/135522909.cms",
+    "published_at": "2026-11-04T04:36:01+00:00",
+    "fetched_at": "2026-12-02T19:15:34.407019+00:00"
+  },
+  {
+    "id": "43c0149095499007aa2f",
+    "headline": "GSTAT Lets Airline Refund GST to Passengers on Cancelled Tickets, Claim It Back",
+    "summary": "The GST Appellate Tribunal (GSTAT) ruled in favour of a taxpayer who had deposited GST on an airline ticket with the government and later refunded that GST to passengers after the ticket was cancelled. The tribunal directed the GST department to issue the refund along with interest to the taxpayer. The ruling matters for airlines and travel operators who collect GST on tickets and face cancellations, as it confirms they can claim back GST already paid to the government.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/cancelled-flight-ticket-gstat-says-airlines-can-refund-gst-to-passengers-and-claim-it-back-from-the-government/articleshow/135488189.cms",
+    "published_at": "2026-11-04T04:18:11+00:00",
+    "fetched_at": "2026-12-02T19:15:34.407037+00:00"
+  },
+  {
+    "id": "de24db5ea117af5d3c4b",
+    "headline": "SEBI proposes LTCG tax exemption for mutual fund investors who switch funds",
+    "summary": "SEBI has proposed exempting long-term capital gains tax for investors who switch between mutual funds. If the government accepts the proposal, individuals could rebalance their portfolios without incurring tax penalties, which would make reinvestment more strategic. The proposal is still pending government approval, so it is not yet law. Advisers and investors with mutual fund holdings should watch for the government's decision before planning switches.",
+    "category": "SEBI/RBI",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/ltcg-tax-relief-for-these-mutual-fund-investors-proposed-by-sebi-know-how-switching-funds-for-portfolio-rebalancing-can-save-tax/articleshow/135491132.cms",
+    "published_at": "2026-11-03T10:04:31+00:00",
+    "fetched_at": "2026-12-02T19:15:34.407058+00:00"
+  },
+  {
+    "id": "950e4ba8d40defa04a61",
+    "headline": "Physical Gold Versus Gold ETFs: Which Is More Tax-Efficient?",
+    "summary": "Ahead of Diwali, investors weighing physical gold against gold ETFs should understand the tax differences. Buying physical gold attracts GST along with capital gains tax that depends on the holding period. Gold ETFs are described as offering more favourable capital gains treatment. The article notes that investors should weigh their own goals before choosing between the two options, rather than deciding on cultural or return considerations alone.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/physical-gold-vs-etf-investment-on-dhanteras-and-diwali-which-can-help-investors-save-more-stcg-ltcg-tax/articleshow/135488731.cms",
+    "published_at": "2026-11-03T08:31:50+00:00",
+    "fetched_at": "2026-12-02T19:15:34.407079+00:00"
+  },
+  {
+    "id": "b98c365624b3c45dda54",
+    "headline": "Finance Act 2026 changes income tax deductions and exemptions for FY 2026-27",
+    "summary": "The Finance Act, 2026 introduces key changes to income tax deductions and exemptions for Tax Year 2026-27. Non-resident individuals can claim exemptions on foreign-source income for five tax years. Disability pensions remain exempt only where individuals are invalided out due to service-related disabilities. Income from compulsory land acquisition will also be tax-exempt, which clears up earlier ambiguity in the law for affected taxpayers.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/income-tax-2026-3-key-changes-in-deductions-exemptions-every-taxpayer-must-know/articleshow/135443393.cms",
+    "published_at": "2026-11-02T03:11:37+00:00",
+    "fetched_at": "2026-12-02T19:15:34.407102+00:00"
+  },
+  {
+    "id": "44eebae99f2934c4fbac",
+    "headline": "Section 54 exemption on property sale now Section 82 under Income Tax Act 2025",
+    "summary": "For Tax Year 2026-2027, the Income Tax Act, 2025 applies, and several sections have been renumbered. Taxpayers claiming an income tax exemption on the sale of property should note that Section 54 is now Section 82 of the new Act. Tax professionals and individual taxpayers should update their references and financial plans accordingly so that exemption claims are made under the correct section for the new tax year.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/sold-property-you-may-pay-zero-tax-if-these-section-82-rules-under-income-tax-act-2025-are-met/articleshow/135442240.cms",
+    "published_at": "2026-11-02T02:26:56+00:00",
+    "fetched_at": "2026-12-02T19:15:34.407123+00:00"
+  },
+  {
+    "id": "3c1670d9c4a8116cdfb1",
+    "headline": "Gold Taxation Explained: Capital Gains Rules for Physical Gold, ETFs and SGBs",
+    "summary": "An explainer outlines how capital gains tax applies to different gold holdings, including physical gold, ETFs and fund of funds. Gold held for less than 24 months generates short-term capital gains, while longer holdings attract long-term gains. The article notes that Sovereign Gold Bonds carry specific tax exemptions if held until maturity. Investors and advisers dealing with gold portfolios should review the treatment of each instrument before selling or planning exits.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/gold-taxation-how-much-income-tax-you-pay-on-selling-gold-jewellery-etfs-funds-of-funds-and-sgbs/articleshow/135297885.cms",
+    "published_at": "2026-10-29T08:46:40+00:00",
+    "fetched_at": "2026-12-02T19:15:34.407146+00:00"
+  },
+  {
+    "id": "ac20266dcb80b5f9d5a6",
+    "headline": "ITAT Hyderabad cancels most tax notices against Telangana woman over cash deposits",
+    "summary": "The ITAT Hyderabad has given relief to a Telangana woman facing an income-tax dispute over ₹20.45 lakh in cash deposits and ₹12.64 lakh in capital gains from a property sale. The tribunal cancelled most of the tax notices but left one aspect open for verification by the tax department. The case highlights for tax practitioners and taxpayers the importance of keeping proper documentation for cash transactions and property ownership to avoid disputes with tax authorities.",
+    "category": "Judgments",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/20-45-lakh-cash-deposits-12-64-lakh-capital-gains-from-property-sale-questioned-by-income-tax-department-heres-why-woman-wins-relief-at-itat-hyderabad/articleshow/135290918.cms",
+    "published_at": "2026-10-29T05:14:50+00:00",
+    "fetched_at": "2026-12-02T19:15:34.407171+00:00"
+  }
+]
