@@ -1,5 +1,65 @@
 [
   {
+    "id": "50d2d10229d152e16b91",
+    "headline": "NCLT Mumbai Rules US Sanctions No Excuse for Unpaid Undisputed Operational Debt",
+    "summary": "NCLT Mumbai has held that US sanctions cannot justify a company's failure to pay an undisputed operational debt. Operational creditors with undisputed dues may rely on this position when pursuing payment. Debtors who cite foreign sanctions as a defence should note the tribunal's view, and advisers handling insolvency claims should take it into account when assessing exposure.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/company-law/sanctions-cannot-justify-non-payment-undisputed-operational-debt-nclt-mumbai.html",
+    "published_at": "2026-12-03T12:07:57+00:00",
+    "fetched_at": "2026-12-03T12:08:17.069385+00:00"
+  },
+  {
+    "id": "73de3a029d0268f70b31",
+    "headline": "GSTAT Lucknow: GST Department Must Pursue Revenue Appeals With Due Diligence",
+    "summary": "The Goods and Services Tax Appellate Tribunal, Lucknow bench, has observed that the GST department must pursue revenue appeals with due diligence. The observation places emphasis on the department's responsibility when filing and pursuing revenue appeals. Practitioners handling departmental appeals before GSTAT may find this relevant for pending matters.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-department-pursue-revenue-appeals-due-diligence-gstat-lucknow.html",
+    "published_at": "2026-12-03T12:06:44+00:00",
+    "fetched_at": "2026-12-03T12:08:17.069675+00:00"
+  },
+  {
+    "id": "eca796f2ec5fb3bed26a",
+    "headline": "GSTAT Lucknow: Inverted Duty Structure Refund Not Restricted to Manufacturers",
+    "summary": "The GST Appellate Tribunal at Lucknow has held that refund for an inverted duty structure is not limited to manufacturers. Persons other than manufacturers facing such a tax imbalance may therefore be eligible to claim refunds, subject to the conditions under GST law. Practitioners handling refund claims should review the order for their clients' cases.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/inverted-duty-structure-refund-not-restricted-manufacturers-gstat-lucknow.html",
+    "published_at": "2026-12-03T12:02:47+00:00",
+    "fetched_at": "2026-12-03T12:08:17.069783+00:00"
+  },
+  {
+    "id": "311b553ed5bf3e0f1ddf",
+    "headline": "GSTAT Lucknow: Inverted Duty Structure Refund Not Limited to Manufacturers",
+    "summary": "The Goods and Services Tax Appellate Tribunal at Lucknow has held that refund for inverted duty structure is not restricted to manufacturers alone. The ruling suggests other registered persons facing input tax credit accumulation due to a tax rate inversion may also be eligible to claim refund. Tax practitioners and businesses with such credit build-up should review their refund claims in light of this decision.",
+    "category": "Judgments",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR3lMdjJGaTVPMkVFeDRELUFCZFZyM0JSN2xlcm9odnJwRFVucDFxemJONGlMNkt1YnRvQUFKSHY2ZkdqWEpqOEpuQkpVVkRjbjhPbkYzOWw2SS1tUXE3NkdaVHRDMnAxWjZIV21aeVYtVEJVc3l5QWZRSE1YYUNPaHRRdk1sSmx2ckxTSHlGOGtJcFA4VV9lOVBhTjNVNXEzMTNwdWVKa2NqZFoycnVnMjRncUo4UnRPbm5j?oc=5",
+    "published_at": "2026-12-03T12:02:47+00:00",
+    "fetched_at": "2026-12-03T12:08:22.333824+00:00"
+  },
+  {
+    "id": "2bb66baa5535d93184bd",
+    "headline": "Calcutta HC: Business Loan Recovery Suit Is Commercial Dispute Without Mercantile Documents",
+    "summary": "The Calcutta High Court has held that a suit to recover a business loan constitutes a commercial dispute even when mercantile documents are not on record. The ruling clarifies how such recovery suits are classified for commercial litigation purposes. Advocates handling lender recoveries and commercial litigation, along with corporate finance teams managing borrower defaults, should note the classification position.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/business-loan-recovery-suit-constitutes-commercial-dispute-without-mercantile-documents-calcutta-hc.html",
+    "published_at": "2026-12-03T12:02:00+00:00",
+    "fetched_at": "2026-12-03T12:08:17.069835+00:00"
+  },
+  {
+    "id": "50ea518fdccff12ee1b7",
+    "headline": "BCAS Seeks GST Return Correction Relief and Safeguards Against GSTR-3B Hard Locking",
+    "summary": "The Bombay Chartered Accountants Society has asked GST authorities for relief on return corrections and safeguards against GSTR-3B hard locking. Its representation also seeks relief on input tax credit restrictions, interest on credit notes, and corrections to time-barred GST returns. The proposals matter for practitioners and taxpayers who file returns and may face locked returns or blocked credits.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/bcas-seeks-gst-return-correction-relief-safeguards-against-gstr-3b-hard-locking.html",
+    "published_at": "2026-12-03T12:01:24+00:00",
+    "fetched_at": "2026-12-03T12:08:17.069902+00:00"
+  },
+  {
     "id": "eadc3aff167b039f0cdc",
     "headline": "GSTAT Lucknow: Confiscation Not Valid Merely for Excess Stock or Missing Books",
     "summary": "The GST Appellate Tribunal (GSTAT) at Lucknow has held that confiscation cannot be invoked merely because stock is in excess of records, or because books of account were not produced. The ruling matters for taxpayers and practitioners defending GST confiscation proceedings, as these two grounds alone are insufficient to justify it.",
@@ -2938,65 +2998,5 @@
     "link": "https://taxguru.in/service-tax/cestat-cannot-disregard-binding-coordinate-bench-decisions-madras-high-court.html",
     "published_at": "2026-12-02T16:30:09+00:00",
     "fetched_at": "2026-12-02T19:15:32.952292+00:00"
-  },
-  {
-    "id": "3561a5e3d7d588d82a6d",
-    "headline": "Madras HC: CESTAT Cannot Disregard Binding Coordinate Bench Decisions",
-    "summary": "The Madras High Court has held that CESTAT cannot disregard decisions of a coordinate bench that are binding on it. This matters for tax practitioners and litigants appearing before the tribunal, as it reinforces the weight of binding precedent. Case name, facts and reasoning are not available in the source. Check the full judgment before relying on it.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGJYRjVJZFlUYWVGREsyV09ucUFSRmpIY0pudFRHeEc4bl9ZaHhrQWxPZHIxRE41TG14aml3aXYwYlNMenRqVWE3elRZVnZQcGcwYTMxVVhOSlQ0YlRBTV9rSDNwd2NXMi1KUlJVM0VDcDBoTHRLU01NV0d2bnUyS2lBX1ZUR3RUM01PTXg5SEpzS1E0T1pTblZISVpyNmhZY2Q3LWlPcnBhMDBPR1A0Z2NB?oc=5",
-    "published_at": "2026-12-02T16:30:09+00:00",
-    "fetched_at": "2026-12-02T19:15:39.812513+00:00"
-  },
-  {
-    "id": "4887b8c10dd14e6bb366",
-    "headline": "AI Agents in Audit: Seven Essential Skills for Chartered Accountants",
-    "summary": "TaxGuru has published an article on AI agents in audit, presenting seven skills chartered accountants may need to stay relevant. The source provided contains only the headline, so the individual skills are not described here. The piece is relevant to chartered accountants and audit professionals preparing for AI-driven audit work.",
-    "category": "Audit/ICAI",
-    "source": "ICAI",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd01SRGYtekxZS2ljdWdQRHU2dWw3ZFNIZ1UwN3ItaTFsY2pLcXdzWk1xeGNqVWpJTU8yUTdIYTZIdVh6Vks4NndwU0xYa2xxcHpOZ1Brc2JaQzdxLXJsZXY1UDAzaVNtazdTSFM1QzRDZkcxRm9OTjBvTnBFU0VhSkNNRWhkYjh5STJXQ2I3Zk9xSGRVVE9BTlI2Mnp4VkxhSV9wYkJpZFJsQnhxOE50VmVxbw?oc=5",
-    "published_at": "2026-12-02T16:28:44+00:00",
-    "fetched_at": "2026-12-02T19:15:39.371906+00:00"
-  },
-  {
-    "id": "4ac2a67101e8eaf9b45e",
-    "headline": "GST ITC Denial on Retrospective Cancellation of Supplier Registration: Precedents and Appeal Strategy",
-    "summary": "An article from TaxGuru examines whether input tax credit can be denied when a supplier's GST registration is cancelled with retrospective effect. It reviews relevant judicial precedents and discusses Section 155 of the CGST Act, which places the burden on the claimant to prove eligibility. It also outlines practical grounds that taxpayers can raise in appeal against such ITC denials, helping practitioners prepare stronger responses.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gst-itc-denial-retrospective-cancellation-suppliers-registration-judicial-precedents-appeal-strategy.html",
-    "published_at": "2026-12-02T16:27:46+00:00",
-    "fetched_at": "2026-12-02T19:15:32.952349+00:00"
-  },
-  {
-    "id": "4b80a5168423c528c9b0",
-    "headline": "GST ITC Denial on Retrospective Supplier Registration Cancellation: Precedents and Appeal Strategy",
-    "summary": "Input tax credit claims can be denied when a supplier's GST registration is cancelled with retrospective effect, according to a TaxGuru article on related judicial precedents. It covers how courts have dealt with such ITC denials and outlines an appeal strategy for taxpayers and practitioners facing them. Recipients of supplies from such suppliers are affected.",
-    "category": "GST/Indirect",
-    "source": "CBIC / GST",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWjF4Zk12eVlSdGNTSnRsN2J3VWI1UE1McW9oOVFPX0dTRWRwOGhEcHBSZGttbUpDdzVvNzFVQk1yU0hQajlEa1RXZlpJRnc2X0NTUU5MV19PTHpMRDdiS2lnRGpvLWFhY3czRkJWX1hIU2k3RjBEX3RpWmRuUUZqOXNEd1dnZjBmX1pjZUcwenNweW5wWTZKV3ZWUzhKeU1iWE5BRUd0V21jU0s5YmhMTl8yeHQ2dFR1ZTQ2eW1qSW5KVGJ0SVJQOVMyRzNRTlJzQVFRdzdPQ2dublZJZ093?oc=5",
-    "published_at": "2026-12-02T16:27:46+00:00",
-    "fetched_at": "2026-12-03T05:18:56.449826+00:00"
-  },
-  {
-    "id": "441902586e0bc7a28a94",
-    "headline": "FAST-DS 2026 Explained: 12 Questions on Foreign Assets and Penalties",
-    "summary": "A TaxGuru explainer compares the FAST-DS 2026 foreign asset disclosure scheme with revised ITR filing and Black Money Act relief. It works through 12 FAQs covering Schedule FA reporting, valuation of foreign assets, eligibility, payment of tax, and immunity from prosecution. The piece is useful for practitioners advising clients holding undisclosed or under-reported foreign assets who need to choose between the available routes.",
-    "category": "Direct Tax",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/fast-ds-2026-12-key-questions-foreign-assets-tax-penalties-alternatives.html",
-    "published_at": "2026-12-02T16:25:48+00:00",
-    "fetched_at": "2026-12-02T19:15:32.952375+00:00"
-  },
-  {
-    "id": "4a337622269a1470aeb5",
-    "headline": "Withdrawn Demand Notice Does Not Bar Section 154 Rectification: Delhi HC",
-    "summary": "The Delhi High Court has held that withdrawing a demand notice does not prevent the tax department from rectifying an assessment under Section 154 of the Income Tax Act. The ruling affects taxpayers and practitioners dealing with rectification proceedings after a demand has been withdrawn. Practitioners should factor this position into how they advise clients on pending demands and rectification orders arising from earlier assessments.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/withdrawal-demand-notice-not-bar-rectification-assessment-section-154-delhi-hc.html",
-    "published_at": "2026-12-02T16:24:30+00:00",
-    "fetched_at": "2026-12-02T19:15:32.952395+00:00"
   }
 ]
