@@ -1,5 +1,35 @@
 [
   {
+    "id": "fc4336155b00b316fc15",
+    "headline": "Karnataka HC: MEIS Incentives Cannot Be Denied For Bona Fide Shipping Bill Errors",
+    "summary": "The Karnataka High Court has held that MEIS export incentives cannot be denied merely because of a bona fide error in shipping bills. The ruling gives relief to exporters who made unintentional mistakes in their export documentation while claiming incentives. Exporters and their advisers handling DGFT incentive claims should note this position when facing rejections based on good-faith errors.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/dgft/meis-export-incentives-cannot-denied-bona-fide-error-shipping-bills-karnataka-hc.html",
+    "published_at": "2026-12-03T16:50:36+00:00",
+    "fetched_at": "2026-12-03T16:52:30.630543+00:00"
+  },
+  {
+    "id": "0d2661f86990f54e20da",
+    "headline": "Karnataka HC: No TDS under Section 194A on reversed contingent interest",
+    "summary": "The Karnataka High Court has held that no TDS under Section 194A is required on contingent interest that was reversed because no income actually accrued. The ruling benefits deductors who withheld tax on such interest later reversed, since the amount never became taxable income. Deductors facing similar contingent interest reversals should review their TDS positions.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/no-tds-section-194a-reversed-contingent-interest-no-income-accrues-karnataka-hc.html",
+    "published_at": "2026-12-03T16:49:11+00:00",
+    "fetched_at": "2026-12-03T16:52:30.630752+00:00"
+  },
+  {
+    "id": "da541a651b9269d9e977",
+    "headline": "Delhi HC Holds Failure to Follow Section 124 Jurisdiction Procedure Is Curable",
+    "summary": "The Delhi High Court has held that failing to follow the Section 124 jurisdiction procedure under the Income Tax Act is a curable defect, not one that automatically invalidates proceedings. Tax practitioners handling assessment and reassessment challenges should note that jurisdictional procedural lapses by the Assessing Officer may be cured and need not by themselves defeat the department's action.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/failure-follow-income-tax-section-124-jurisdiction-procedure-curable-delhi-hc.html",
+    "published_at": "2026-12-03T16:47:38+00:00",
+    "fetched_at": "2026-12-03T16:52:30.630800+00:00"
+  },
+  {
     "id": "7415444a00184c8bc392",
     "headline": "Bombay HC Holds Reassessment Notice Issued Outside Faceless Scheme Invalid",
     "summary": "The Bombay High Court has held that a reassessment notice issued outside the Faceless Assessment Scheme is invalid. The ruling matters for taxpayers receiving reassessment notices and for practitioners handling such proceedings. Practitioners should review the full judgment on the TaxGuru link to confirm the facts, the assessment year involved, and how the court applied the faceless scheme provisions.",
@@ -2968,35 +2998,5 @@
     "link": "https://taxguru.in/income-tax/ao-revisit-tpo-examined-transactions-section-92ca-4-cbdt-instruction-no-3-2016.html",
     "published_at": "2026-12-03T03:28:51+00:00",
     "fetched_at": "2026-12-03T03:29:52.442694+00:00"
-  },
-  {
-    "id": "2cf634aaf837063fb09a",
-    "headline": "SC Dismisses SLP Against Section 68 Addition for Failure to Prove Transaction Genuineness",
-    "summary": "The Supreme Court has dismissed a special leave petition against an addition under Section 68 of the Income Tax Act, where the assessee failed to prove the genuineness of a transaction. The ruling holds that merely disclosing the source of a credit is insufficient without establishing genuineness and creditworthiness. Income tax practitioners and assessees facing unexplained cash credit additions should take note of this position.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/mere-disclosure-source-without-proving-genuineness-creditworthiness-insufficient-section-68-sc-dismisses-slp.html",
-    "published_at": "2026-12-03T03:14:37+00:00",
-    "fetched_at": "2026-12-03T03:14:47.466086+00:00"
-  },
-  {
-    "id": "721abc9f58ac74322bd8",
-    "headline": "Delhi HC Holds Section 153C Assessment Beyond Ten-Year Block Invalid",
-    "summary": "The Delhi High Court has held that an assessment under Section 153C, made beyond the permissible ten-year block, is invalid. The ruling affects taxpayers facing search-linked 153C assessment notices and the advocates and tax practitioners representing them. Practitioners handling such matters can use the decision to test whether assessment timelines were exceeded before responding to proceedings.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-153c-search-assessment-permissible-ten-year-block-invalid-delhi-high-court.html",
-    "published_at": "2026-12-03T03:13:50+00:00",
-    "fetched_at": "2026-12-03T03:14:47.466249+00:00"
-  },
-  {
-    "id": "b51e12c0c551370adf6b",
-    "headline": "Supreme Court: Service Provider Must Prove Commercial Purpose to Exclude Consumer Protection",
-    "summary": "The Supreme Court has held that a service provider claiming its services were availed for a commercial purpose, to fall outside consumer protection, must prove that purpose itself. The burden rests on the service provider, not the consumer. Advocates and corporate teams handling service contracts and consumer disputes should note this allocation when defending such claims.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/service-provider-prove-commercial-purpose-exclude-consumer-protection-supreme-court.html",
-    "published_at": "2026-12-03T03:11:57+00:00",
-    "fetched_at": "2026-12-03T03:14:47.466284+00:00"
   }
 ]
