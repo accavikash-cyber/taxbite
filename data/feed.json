@@ -1,5 +1,45 @@
 [
   {
+    "id": "a55db05f0770d47a8fcd",
+    "headline": "ESOP Book Debit Alone Cannot Establish Section 192 TDS Liability: ITAT Mumbai",
+    "summary": "The ITAT Mumbai has held that a mere debit entry in the books for ESOP expenses does not, by itself, establish a liability to deduct TDS under Section 192 of the Income Tax Act. The ruling affects employers offering employee stock options and their payroll teams. Payroll teams should note that an accounting entry alone is insufficient.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/esop-book-debit-cannot-establish-section-192-tds-liability-itat-mumbai.html",
+    "published_at": "2026-12-03T19:08:07+00:00",
+    "fetched_at": "2026-12-03T19:09:20.569319+00:00"
+  },
+  {
+    "id": "bd001f2be0c9e9836585",
+    "headline": "ITAT Delhi: Dealer Discounts Are Not Commission Liable to TDS Under Section 194H",
+    "summary": "The Delhi bench of the Income Tax Appellate Tribunal has held that discounts given to dealers are not commission and so are not liable to tax deduction at source under Section 194H. The ruling affects companies paying dealer discounts and their tax advisers, who must decide whether TDS applies. Practitioners should check how clients record these discounts and whether any withholding was wrongly made.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/dealer-discounts-not-commission-liable-tds-section-194h-itat-delhi.html",
+    "published_at": "2026-12-03T19:06:58+00:00",
+    "fetched_at": "2026-12-03T19:09:20.569556+00:00"
+  },
+  {
+    "id": "df04099fc2a03b40eb1d",
+    "headline": "Late Return Cannot Defeat Government-Aided College's Section 10(23C)(iiiab) Exemption: ITAT Kolkata",
+    "summary": "The ITAT Kolkata has held that a government-aided college cannot lose its exemption under Section 10(23C)(iiiab) merely because its return of income was filed late. The ruling affects educational institutions claiming this exemption and their tax advisers, who should check how it applies to their own filing timelines.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/late-return-cannot-defeat-government-aided-colleges-section-10-23c-iiiab-exemption-itat-kolkata.html",
+    "published_at": "2026-12-03T19:06:06+00:00",
+    "fetched_at": "2026-12-03T19:09:20.569600+00:00"
+  },
+  {
+    "id": "d0f27f0c8dd6c1e5c73b",
+    "headline": "ITAT Mumbai: Mere Revenue Generation Cannot Justify Denial of NCPA's Charitable Exemption",
+    "summary": "The ITAT Mumbai has ruled that mere generation of revenue cannot justify denying charitable exemption to NCPA. The decision matters for trusts and charitable institutions whose exemption claims were rejected on the ground that they earn income. Tax practitioners can rely on this tribunal ruling when contesting similar denials.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/mere-revenue-generation-cannot-justify-denial-ncpas-charitable-exemption-itat-mumbai.html",
+    "published_at": "2026-12-03T19:05:39+00:00",
+    "fetched_at": "2026-12-03T19:09:20.569633+00:00"
+  },
+  {
     "id": "b6f0238bcd58cab4c650",
     "headline": "Bombay HC Says Tata Sons Chairman Reappointment Dispute Needs Detailed Examination",
     "summary": "The Bombay High Court has observed that the dispute over the reappointment of the Tata Sons chairman requires a detailed examination. The matter falls under company law, so practitioners advising Tata Group entities or shareholders should track the case. Readers handling corporate governance or board appointment matters may find the court's approach relevant to similar disputes.",
@@ -2958,45 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZ2ZqTWVkc1dFR2Y3Q1ZPVXJON1RJX0lrU21zV1FvVlA1RllpcVU4MHJKTTZIXzg2VEpuMEwzaFl5NWFHY01mVlE0eDFIR3MzeDk0WkZsRWQ1NDJNaUNjbEt1Z0RXNnJTQ21QXzZJOUR4cDFZYjc3b1haVktjdml3U284OUx3YktCUDIzUHRNRWNsa0xWeG9yZlU3enlQYndnUlZKQllxeU5XMkZzQmxwSjBsN0J5WmtzaU9QSGVVb3VnVUVrZjdqakJIemQ5VVFoVklZczBXZ2t4V3NGODJCZE9QMHZlQ2FLVGFZZHdFZ2Jtd0N6UUIwQTJn?oc=5",
     "published_at": "2026-12-03T05:15:00+00:00",
     "fetched_at": "2026-12-03T11:25:54.879873+00:00"
-  },
-  {
-    "id": "5471b9682b82ea5ff2f1",
-    "headline": "Customs Circular 51/2026: ICEGATE to auto-verify AD Code, incentive bank accounts",
-    "summary": "Customs Circular No. 51/2026 introduces API-based auto-verification of AD Code and incentive bank accounts on ICEGATE. Verification of these details will now run automatically through application programming interfaces. Importers, exporters and customs filers who use ICEGATE for declarations and incentive claims should review the circular and confirm their bank and AD Code records are accurate.",
-    "category": "GST/Indirect",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOM3BBUmxUWFpwUVI4WS1lVmFIRTVIZl9pRkRMYXJYLUFDbzlvSklMVkJtdDMyRkppZkYwaWRpUjhPREZNUFllQUN6aXY3V2R4djduWGs4Q3BweDZmU3RjTkEzNHVLc19BekpjaDN0ZmVHdjl3cVNEcERId3IxZlY1QnRWZnVNYXB5VGNuazVOdXllUzliUlRWN3NONjd0aG5GZldIckE1Ty1oNmlOV0d2RmFmREpmZE1udDY4UlBocXBXczhCZnNHMzRsSFY5RzB6WjJBcHVmTF94Rm13UTVjSU5kdDRkTFVYbV9BNkVvVFlpdw?oc=5",
-    "published_at": "2026-12-03T05:15:00+00:00",
-    "fetched_at": "2026-12-03T11:36:01.851557+00:00"
-  },
-  {
-    "id": "e6e89f44bcf7c1e84a48",
-    "headline": "Anti-Dumping Duty on Aluminium Extended for Five Years",
-    "summary": "Anti-dumping duty on aluminium has been extended for five years, so importers of the metal will keep paying this customs duty longer. Anti-dumping duty is levied on imports priced below their normal value to protect domestic producers. Importers, traders and manufacturers using aluminium should factor the extended levy into their landed cost and pricing.",
-    "category": "GST/Indirect",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOOFdOOUhrbWRMeEFaanFTaFMxdExkMVdaWlNqa25sek9RNVhJbkRSLWJQUEZ2YjNUVWxTMzZhbjMzaExmeGFFX04wekpuWUFYajRuVjRyeGdyWElObW14OVFjNDA4RExOc2tCTElJRHRSbUpPczJ4TE0wb0g3azFUM1dkb0liTUU2S2VhejFZQjQ3MDVfTVdiLXk2QVNDaVd1LV9PRHFXRnVON1pmR0NhOUJ3OU9mMkZIeGZoZVJ3c1BGOEFyN3RNdGNiRmUxTXY1SThMaEU4bVlLcDFULTY4WTA2YVZXUmtNelZNZkhwSU5PakRfQlNwWHF2LV84eHJTcUUwUw?oc=5",
-    "published_at": "2026-12-03T05:15:00+00:00",
-    "fetched_at": "2026-12-03T11:36:01.852224+00:00"
-  },
-  {
-    "id": "1a54f59bd2324ac09655",
-    "headline": "Customs Notification 38/2026 sets rules for duty-free entry of Indian-flagged fish catch",
-    "summary": "Customs Notification No. 38/2026-Customs sets out rules for duty-free entry of fish caught by Indian-flagged vessels. The notification is relevant to customs compliance teams, importers and fishing operators dealing with such consignments. Readers should review the notification text for the specific conditions, procedures and eligibility requirements it prescribes before handling duty-free clearances of fish caught by Indian-flagged vessels.",
-    "category": "GST/Indirect",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVUhBdXctelZKbEI4b1JKbnlmZncyQ3ByODhsU3BmNXZJRkFjeHNqUWVNT2JCN2FDOVAtRzRwMWVoeTFsNkhyQ0hCTDJ4a1I5WjhhaS1jbWZjMkFZQkdOWUNuckdITGRLTnkwMWVNMUktaHRZNXI4LVRnNVlyQmxva3U1VjhkWFZKX01iSkVWbzdOOE9yeVc0US0yVVBMRThORDN3OWFzeHpwWW1hTDZLbDFWUlNYcFh2NU85dWdZRENWb2hqOEtQdFFaeVpTaGY4MWFGNHZiT0ppLVVwUXZjWjFrcTQzbjNYYTN1M3FlOTItOFE?oc=5",
-    "published_at": "2026-12-03T05:15:00+00:00",
-    "fetched_at": "2026-12-03T13:10:17.187912+00:00"
-  },
-  {
-    "id": "09100bfd504744ac7a41",
-    "headline": "Supreme Court Dismisses Shell India SLP, Keeps Section 153(6) Question Open",
-    "summary": "The Supreme Court has dismissed the Special Leave Petition filed by Shell India in a case concerning Section 153(6) of the Income Tax Act. The dismissal leaves open the question of how the amended Section 153(6) applies. Assessing officers and assessees dealing with assessment time limits should track the matter for further clarity.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/supreme-court-dismisses-shell-india-slp-amended-section-153-6-question-open.html",
-    "published_at": "2026-12-03T05:11:43+00:00",
-    "fetched_at": "2026-12-03T05:13:50.573961+00:00"
   }
 ]
