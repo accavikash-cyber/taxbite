@@ -1,5 +1,45 @@
 [
   {
+    "id": "bf91e9ccc4d5cc8fc479",
+    "headline": "Former Director Needs Personal Aggrievement to Challenge Company's Assessment: ITAT Mumbai",
+    "summary": "The ITAT Mumbai has held that a former director cannot challenge an income tax assessment made on the company unless he first establishes that he is personally aggrieved by the order. The ruling clarifies the standing required to contest company assessments. Practitioners handling appeals for directors and former directors must show a direct personal grievance before pursuing such challenges.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/director-cannot-challenge-company-assessment-without-establishing-personal-aggrievement-itat-mumbai.html",
+    "published_at": "2026-12-03T19:20:03+00:00",
+    "fetched_at": "2026-12-03T19:20:10.760920+00:00"
+  },
+  {
+    "id": "905a5e8443d8369e2af3",
+    "headline": "ITAT Chennai: Religious, Charitable Activities Alone Cannot Justify Section 80G Rejection",
+    "summary": "The Income Tax Appellate Tribunal, Chennai, held that religious and charitable activities alone cannot justify rejecting a claim under Section 80G. Trusts and charitable institutions facing 80G denials should note that the nature of their activities alone is not a sufficient ground for refusal under Section 80G.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/religious-charitable-activities-cannot-justify-section-80g-rejection-itat-chennai.html",
+    "published_at": "2026-12-03T19:19:11+00:00",
+    "fetched_at": "2026-12-03T19:20:10.761167+00:00"
+  },
+  {
+    "id": "e2abce06efea25343f9b",
+    "headline": "NCLT Bengaluru Restores Struck-Off Company Despite Statutory Filing Defaults",
+    "summary": "The National Company Law Tribunal, Bengaluru, has restored a struck-off company to the register despite its statutory filing defaults, as reported by TaxGuru. Companies and directors dealing with MCA strike-off proceedings may find the decision relevant when assessing restoration applications. Practitioners should read the full ruling for the tribunal's reasoning on how filing defaults were treated.",
+    "category": "MCA/Company Law",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/company-law/struck-off-company-restored-statutory-filing-defaults-nclt-bengaluru.html",
+    "published_at": "2026-12-03T19:18:24+00:00",
+    "fetched_at": "2026-12-03T19:20:10.761224+00:00"
+  },
+  {
+    "id": "e3760d5b8e5ac7db7650",
+    "headline": "Later Surrender of ₹6 Crore Commission Does Not Avert Section 270A Penalty: ITAT",
+    "summary": "The Mumbai bench of the Income Tax Appellate Tribunal held that a taxpayer who surrendered a ₹6 crore commission later cannot escape the penalty under Section 270A. The ruling confirms that a belated surrender of income does not cancel underreporting liability, which matters for taxpayers and practitioners handling income disclosure and penalty proceedings.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/surrender-rs-6-crore-commission-not-avert-section-270a-penalty-itat-mumbai.html",
+    "published_at": "2026-12-03T19:15:19+00:00",
+    "fetched_at": "2026-12-03T19:20:10.761292+00:00"
+  },
+  {
     "id": "3f184ce3bbdd9bc4f15b",
     "headline": "GSTAT Lucknow Refuses to Condone Three-Day Delay in GST Refund Filing",
     "summary": "The GST Appellate Tribunal at Lucknow has held that a GST refund application filed three days late cannot be condoned. The ruling signals that refund claims submitted beyond the prescribed time limit may be rejected, so taxpayers and practitioners dealing with refund filings should track statutory deadlines closely and avoid relying on delay condonation for refund claims.",
@@ -8,6 +48,16 @@
     "link": "https://taxguru.in/goods-and-service-tax/gst-refund-filed-days-late-cannot-condoned-gstat-lucknow.html",
     "published_at": "2026-12-03T19:13:51+00:00",
     "fetched_at": "2026-12-03T19:14:42.299109+00:00"
+  },
+  {
+    "id": "12ff31c9614a9a4d0703",
+    "headline": "GSTAT Lucknow Refuses to Condone Three-Day Delay in GST Refund Filing",
+    "summary": "The GST Appellate Tribunal at Lucknow has held that a GST refund application filed three days late cannot be condoned. The ruling confirms that refund claims must be filed within the prescribed time limit, and delays of even a few days may result in rejection. Taxpayers and practitioners handling refund claims should ensure timely filing and track statutory deadlines carefully to avoid losing refund entitlements.",
+    "category": "Judgments",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnBBbzRaUFBUSGE4SHg3X3RPaWluNVV3cVZ1aWxBODFseXcwWWo2ZGI0Q3IyVnl5dU9NQ1piSkFyWGtrT094X0QxeDlwbF9vd0pBLVJWbE1XaXFhUDBkRHEtOXIwZXpGWWE3LUtQMGRHaGphQWtWdnZ5emQtMkZocTRJTTF1RFl3NEdjSHZwYS1vYnM0M0ZpbmowZTlYN2VMUkk4dg?oc=5",
+    "published_at": "2026-12-03T19:13:51+00:00",
+    "fetched_at": "2026-12-03T19:20:15.197657+00:00"
   },
   {
     "id": "914d6a9072f31429a43e",
@@ -2948,55 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWk1relIwOHVGZjVQeVRVOGZyWjBXeVdrSGFOczhaSUpLNy1VekxMTWdDY2N6TUY1aEp1dUNpZ0hXMERvd0lYVnliOXFqa2lvbnhZTVRVMGx5REpyb0k1cTJaeGpFZDBLOHJEUkpZYW56VUo4TXhVbzR2aXA1YTRaRlNBeDdxQl81MFJlWXBJbzJybWRVQURBRmNnRTZvZWc5T3VqaWFRTVdJX29jajdjUEZxQzdWUzAxdHNPZzdMV0tQdl9Sbm5IMGNvcEtjUEp0R2NTanpRbnhJY1VCZVdqZUR2aU9BR2dR?oc=5",
     "published_at": "2026-12-03T05:15:00+00:00",
     "fetched_at": "2026-12-03T09:25:56.217902+00:00"
-  },
-  {
-    "id": "a343613d64aa22e38f87",
-    "headline": "RBI Issues Guidelines on On-Tap Licensing for Urban Co-operative Banks",
-    "summary": "The Reserve Bank of India has issued guidelines on on-tap licensing for urban co-operative banks, under which applications for new licences can be considered at any time rather than only in fixed application windows. The framework is relevant to urban co-operative banks, prospective promoters seeking banking licences, and compliance teams advising them. Advisers should read the full circular.",
-    "category": "SEBI/RBI",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNelFrX05qcTN5LUhxVEpuVFZObG9YNDN2WlhKUnBZQ0Nta2VRY2ppN0x1MWZsbzNGb2pBZk5yRlNUTjRJSWFNdy14WVBHb0dXbnVFZkdVYmlCVGNHNTA2dW05TzZsR2I3cWstUDEyMjFlN3hmZ01KYThPNWxUUDZPSm9maUp3X0dMYzdoNV91TmEzUVRIVFVTSlBGNWx4MjhBMlFiY1JYbXloQXY3Vnloa2dTR1dGZXNTampiTVRGbExIR2Z0dmFpSTdiLTIyMVU0NzEwalZwWE1nbDh3cHB5ZHBqeTdJeGVpQXhTOXJiRVR0d0s1VTBKcTB0Q0FoZmc?oc=5",
-    "published_at": "2026-12-03T05:15:00+00:00",
-    "fetched_at": "2026-12-03T09:36:06.557638+00:00"
-  },
-  {
-    "id": "2a684775b4aac158ed37",
-    "headline": "Customs Notification 30/2026-Customs (ADD) amends anti-dumping duty",
-    "summary": "The Government has issued Notification 30/2026-Customs (ADD), amending anti-dumping duty provisions under customs law. Importers and customs brokers should review the notification to confirm whether their imported goods are affected and whether duty rates or applicability have changed. Compliance teams should check the official gazette text for product coverage, effective date and revised duty rates before clearing consignments.",
-    "category": "GST/Indirect",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQS0NNUFZyVVpuRnhsZDJoMmZPVkRQdHhCUlY1a1BJdlJUcS1uZXhHN2c1ZkZVYUNoYUc2bTJrOEp1TUkxOEljS25QQTBrUWx1OEpfMW1DNVZLNzQ0VW5TNXdJUUVYWVN3MFJHM2haYUVDaXF5Ry1qRE83SVFOaXhKaTA0bmZFV1lyUlEzM3ozM2dGTWgtT0ttSXNrM1o3akp4a0t0TnNTMnZCVzZQMS1vb2FFYmFSSzU4ZTRUbVl5cDJ0U1ZQZlJmSUpGcFRWUTlMYktyVUFYbzQ0Q0U2NU42RlpKVEt3dnZ1amxOdmk0Unk5S3JXaUdjU2V3?oc=5",
-    "published_at": "2026-12-03T05:15:00+00:00",
-    "fetched_at": "2026-12-03T09:46:28.951730+00:00"
-  },
-  {
-    "id": "2762ead8b9c86f7c08cf",
-    "headline": "Revised Customs Tariff Values Issued for Edible Oils and Metals",
-    "summary": "Revised tariff values are out for edible oils, metals and more. Tariff values are the base prices customs uses to assess duty on imports, so they affect importers, customs brokers and businesses dealing in these commodities. Practitioners should review revised values applicable to their clients' consignments and check updated figures against import documentation and duty computations before clearance.",
-    "category": "GST/Indirect",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPLUFsQ0Jab2pYWFRIeldxUVdweEs5Rm84MWVUdTRiMmVXVUVRWkRBRm80bUdNMGxHbGw2d2dlTmJBbXR5NHgySGJqUVJWU29TSF9NZXc2bnBhRU9NRXdRYnZ5U1pFTG1OTlJiSzE2NlBkYXpiRm9MN3haSmkwUlVVSGx4Q3lpTmZMbVNGSW5sTm1KRFB3X1hoZ0JNVG9veE5ncE4xb1gyWlM5Zmt3azZKS0djQllIT2ptOGZ4NWQtZzV3SHhVellLaXphd0Exa2dPeU9vcl9NcmI5SVpMdVliRkRVV1JRTlkyTDJoUVI0c2pGWGJFUHpINnJfU2lKWFdIcVE?oc=5",
-    "published_at": "2026-12-03T05:15:00+00:00",
-    "fetched_at": "2026-12-03T09:46:28.952191+00:00"
-  },
-  {
-    "id": "b1c5dd5eab771ed51554",
-    "headline": "Scitech Centre Mumbai Approved for Scientific Research Under Section 45(3)(b)",
-    "summary": "Income Tax Notification No. 9/2026 approves Scitech Centre, Mumbai, for scientific research under section 45(3)(b) of the Income Tax Act. Taxpayers and practitioners dealing with this entity or scientific research approvals should check the notification text for the approval's scope, conditions and effective period before advising clients on eligibility.",
-    "category": "Direct Tax",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRUhaTjZYNWR2emNKVU9oc2c5VVZBVWlOMmtkWnduVENMQVRRTjlSejNHQWtVcW82RDYtRGFrX0F2TS01TGxiNTJhZDloY0dCcWIyTHpWbXl5dFBIRm51SmVkZ0RvYmtfRzN3QjdGcHZrYmk4cHZoZ2FjZ2dheFVQRk9HOTBoSkVOVXVmT1NhalU1Z1dkd0ZaVGk0NEppb2pkM1J4RVdxNmc4SWNnTWttenV3T3dzTVNtcUpmUzYzTnNnV2xSRkNNelZfd1h2S0FfRGVqQi1STld6ZUtQWnEzVFFNVnppRGVtMlgw?oc=5",
-    "published_at": "2026-12-03T05:15:00+00:00",
-    "fetched_at": "2026-12-03T10:12:38.641950+00:00"
-  },
-  {
-    "id": "f47a871f6a4a9f085d0d",
-    "headline": "RBI Notification RBI/2026-27/317: Authorised Persons Must Comply With Supreme Court Order",
-    "summary": "The Reserve Bank of India has issued Notification No. RBI/2026-27/317 directing Authorised Persons to comply with the Supreme Court order dated 30-04-2025. The notification places compliance obligations on Authorised Persons, who must align their operations with the apex court's directions. Compliance teams serving such entities should review the notification's requirements and timelines.",
-    "category": "SEBI/RBI",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS0xHUjBINkNfOFF0a2dmcTZLMnprSVM2amMtVk5rVVVEc3dwNTVmc1M1U0k1YWlVZmhDZGxLaUNDS1ZXLVFaYnh5UW9qeTNxakdEQmVPREoxbXlWT29aOW9ocm9JVzRxem9jcmhlamw5cnVMNU0xQ3A3RnFGM08wT0MxQ2RuTVhFZ1JKMGpwUnI5eDFGZFJNSE5rQktDd29qcnFJLXBoSnJWejFwVk1MLWZtRlBhYWN0aHFfam0zUkFVX0JyazRIMWxDN0NTMFE2TmNGYUQyVE9QZUNBMV95TDh4WWdvWDA1aW5zYmZJZw?oc=5",
-    "published_at": "2026-12-03T05:15:00+00:00",
-    "fetched_at": "2026-12-03T10:24:42.394181+00:00"
   }
 ]
