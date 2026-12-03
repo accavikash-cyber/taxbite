@@ -1,5 +1,35 @@
 [
   {
+    "id": "82ff058378c3e98b94ff",
+    "headline": "SEBI Revises REIT Exit Offer Framework for Sponsor Change and Dissenting Unitholders",
+    "summary": "SEBI has revised the exit offer framework for Real Estate Investment Trusts, covering dissenting unitholder eligibility, transaction timelines and restoration of minimum public unitholding. The changes apply when a REIT undergoes a change in sponsor, affecting REIT managers, sponsors and unitholders. Compliance teams advising REIT sponsors and investors should review the revised conditions before the next transaction.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/sebi/sebi-revises-reit-exit-offer-framework-change-sponsor-dissenting-unitholders.html",
+    "published_at": "2026-12-03T13:46:35+00:00",
+    "fetched_at": "2026-12-03T13:46:59.576233+00:00"
+  },
+  {
+    "id": "6698ed058d2844288923",
+    "headline": "SEBI Revises InvIT Conversion Approval Threshold and Sponsor Exit Offer Framework",
+    "summary": "SEBI has revised the 75% voting threshold that private InvITs must meet to convert into public InvITs. It has also modified the timelines for exit offers and the safeguards available to dissenting unitholders. Sponsors and managers of private InvITs, along with unitholders considering conversion or exit, should review the revised framework to understand how the approval requirements and exit mechanics now operate.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/sebi/sebi-revises-invit-conversion-approval-threshold-sponsor-exit-offer-framework.html",
+    "published_at": "2026-12-03T13:46:02+00:00",
+    "fetched_at": "2026-12-03T13:46:59.576445+00:00"
+  },
+  {
+    "id": "a5c7f1b0e75df848e999",
+    "headline": "SEBI Tightens Business Continuity and Disaster Recovery Framework for MIIs",
+    "summary": "SEBI has revised the business continuity and disaster recovery framework for market infrastructure institutions. The changes require shorter disaster recovery drills, stronger IT resilience measures, and enhanced trade data recovery arrangements. Stock exchanges, clearing corporations and depositories, which are MIIs, will need to update their systems and processes to comply with the revised requirements set out by the regulator.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/sebi/sebi-strengthens-business-continuity-disaster-recovery-framework-miis.html",
+    "published_at": "2026-12-03T13:45:20+00:00",
+    "fetched_at": "2026-12-03T13:46:59.576501+00:00"
+  },
+  {
     "id": "a6ca6c5c5cc27b307c09",
     "headline": "Crypto Tax in India 2026-27: Schedule VDA, TDS and Common Mistakes",
     "summary": "A TaxGuru guide explains crypto taxation for tax year 2026-27, covering VDA taxation, Schedule VDA reporting, 1% TDS, AIS reconciliation and reporting requirements. It also flags common filing mistakes that taxpayers and practitioners should avoid when reporting virtual digital asset income and transactions in their returns.",
@@ -22,7 +52,7 @@
   {
     "id": "39db6075fda98108e880",
     "headline": "Maharashtra launches online appeal filing under MVAT and CST Acts on MahaGST portal",
-    "summary": "Maharashtra has launched an online facility for filing appeals under the MVAT and CST Acts through the MahaGST portal. The facility lets taxpayers file appeals electronically rather than relying only on physical submissions. It affects dealers and businesses registered under Maharashtra VAT and central sales tax who need to contest assessment orders. Practitioners handling state indirect tax matters should review the new online filing process on the portal.",
+    "summary": "Maharashtra has launched an online facility for filing appeals under the MVAT and CST Acts through the MahaGST portal. Dealers and tax practitioners can now file appeals electronically rather than submitting them physically. The move aims to simplify the appeal process for state VAT and central sales tax matters. Practitioners should familiarise themselves with the portal to manage appeal filings for their clients.",
     "category": "GST/Indirect",
     "source": "CBIC / GST",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUU9HV1NmYjdaNXQ4YVRON19qbzIzRkFaVnFOcHdVUU9EQmdNcTdsUjBKdUdKM21sUmRTY2J2Tkpkd2dmSzR6SHk3R1hnOVFJcFBnU1M1bUltRkNvdlBOMWstZ21oaTQzYU1rR2E0U0cyeHlvQVpkQ2VuUnl6eU5JZVV2NmszclpfZzRqZ3Z5cE9USER6SlRQTjRDcWdWTlkySHZsc1RXOFI2QVNLb1pTWXhPblE1eVp2OTl2QjZ2S3dhYUpEU2c?oc=5",
@@ -2968,35 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd2hRQXpzaVRibzlCVVJOUlVnUFdJRzVTQk1IWWFkUHZYOGQ5cnJPMmhOS0dGVGs4QWJNajJBbXVQWU1yWkhRRHNxWHhpY01oMS1OZUEyTHQ4Z3RUakxtZnFnS0lkMUdDWENiMkhYV2FPTWJsRUJNMFlMcC1sbVRJcEhXUU5jM2Z4a3BhWWtwSEMxaEsxcldZdUNhTWRSTS1XVEZjV0lSUlJabjRYRXF4WVZnSDZDYVRqWG51ek9vV0k3QQ?oc=5",
     "published_at": "2026-12-03T02:54:24+00:00",
     "fetched_at": "2026-12-03T03:25:01.059076+00:00"
-  },
-  {
-    "id": "e16c1a635cc55859a0a3",
-    "headline": "ITAT Hyderabad: 80IA Deduction Allowed Despite Revised Return With Form 10CCB",
-    "summary": "The Income Tax Appellate Tribunal, Hyderabad, has held that a deduction under Section 80IA cannot be denied merely because Form 10CCB was furnished along with a revised return. The ruling protects taxpayers and practitioners who furnished the prescribed form with a revised return, ensuring such claims are not rejected on that ground alone.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-80ia-deduction-cannot-denied-form-10ccb-furnished-revised-return-itat-hyderabad.html",
-    "published_at": "2026-12-03T02:53:46+00:00",
-    "fetched_at": "2026-12-03T02:54:05.719669+00:00"
-  },
-  {
-    "id": "468f95320243e72bb383",
-    "headline": "ITAT Hyderabad: Section 80IA Deduction Not Denied Merely Because Form 10CCB Filed With Revised Return",
-    "summary": "The Income Tax Appellate Tribunal, Hyderabad, has held that a deduction under Section 80IA cannot be denied merely because Form 10CCB was furnished along with a revised return. The ruling protects eligible infrastructure and power undertakings claiming the deduction, and tax practitioners handling revised return filings should note that the procedural defect alone does not justify disallowance of an otherwise valid claim under the section.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOek5rVU1maS0zeUlKdThlRGd3d3IxcEtkUjNXbkdRMkJMMjlSOWgzSWpyM2NYMFBkdXlISjhxUE9ZQjh6TkR4TjNTd0tURDUxTkY4TjVJMGdOWEtYaGVPeFZZamU1ZzVJRkl5WEN2NXBGakx5WjNvV0RBNFl4Q084RzFBLVNvUXNzbl9URWVNR3hPVGNMM3IxWXYtWjFPOENValBkSXo3MTJPdVNpd0dwakFsSS1LbUxaaWlkU0o0OA?oc=5",
-    "published_at": "2026-12-03T02:53:46+00:00",
-    "fetched_at": "2026-12-03T03:25:01.059248+00:00"
-  },
-  {
-    "id": "b544c2a0f7cd6fa968c1",
-    "headline": "ITAT Chennai: Section 80IA Claim Made by Letter Must Be Considered",
-    "summary": "The Income Tax Appellate Tribunal in Chennai has held that a Section 80IA deduction claimed through a letter during assessment proceedings must be considered. Taxpayers raising such claims after filing returns can rely on this ruling. Practitioners handling Section 80IA assessment disputes should check whether any such claim was left unconsidered.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-80ia-deduction-claimed-letter-assessment-proceedings-considered-itat-chennai.html",
-    "published_at": "2026-12-03T02:53:15+00:00",
-    "fetched_at": "2026-12-03T02:54:05.719876+00:00"
   }
 ]
