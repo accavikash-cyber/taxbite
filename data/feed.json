@@ -1,5 +1,45 @@
 [
   {
+    "id": "f99070116c0146ebcc4c",
+    "headline": "CBIC Appoints Common Adjudicating Authority for Nolato India Customs Notices",
+    "summary": "The CBIC has appointed the Commissioner of Bengaluru Airport and Air Cargo as Common Adjudicating Authority for two show cause notices issued to Nolato Solutions India. The notices concern provisional customs assessments. Importers and practitioners handling Nolato's matters should note that one designated authority will now adjudicate both notices together under customs law.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/common-adjudicating-authority-appointed-nolato-indias-provisional-customs-assessments.html",
+    "published_at": "2026-12-03T09:19:21+00:00",
+    "fetched_at": "2026-12-03T09:20:26.403619+00:00"
+  },
+  {
+    "id": "ea50886eda71fbcd5f9d",
+    "headline": "Foreign Tax Credit for AY 2026-27: Evidence and Timing Mismatches Explained",
+    "summary": "A practical guide covers foreign tax credit for AY 2026-27, including Form 67 filing, treaty limits on credit, evidence of foreign tax paid, and exchange rate effects. It explains how timing mismatches between foreign tax payments and Indian tax years can affect claims, helping taxpayers and practitioners prepare documentation in advance.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/foreign-tax-credit-ay-2026-27-evidence-timing-mismatches.html",
+    "published_at": "2026-12-03T09:17:36+00:00",
+    "fetched_at": "2026-12-03T09:20:26.403866+00:00"
+  },
+  {
+    "id": "335aec443a9667bb22b2",
+    "headline": "CBIC Mandates 15-Day Registration and 60-Day Finalisation for Project Import Contracts",
+    "summary": "CBIC has tightened compliance under the Project Import Scheme, requiring project import contracts to be registered within 15 days and finalised within 60 days. The changes also add monitoring of bank guarantees and quarterly reporting obligations. Importers and customs-facing businesses using the Project Import Scheme should review their contract timelines, bank guarantee arrangements and reporting processes to remain compliant with the revised requirements.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/project-import-contracts-registered-15-days-finalised-60-days-cbic.html",
+    "published_at": "2026-12-03T09:17:04+00:00",
+    "fetched_at": "2026-12-03T09:20:26.403917+00:00"
+  },
+  {
+    "id": "63934f911ca8c1c82daf",
+    "headline": "SEBI Advises Investors Against Unregulated Products and Foreign Securities",
+    "summary": "SEBI has issued an advisory cautioning investors against investing in unregulated foreign securities, which lack investor protection safeguards. It also urges investors to enhance the security of their trading accounts. The advisory is relevant to individual investors, intermediaries and advisers guiding clients on securities market investments, highlighting the risks of dealing outside India's regulatory framework.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/sebi/sebi-advisory-against-investments-unregulated-products-foreign-securities.html",
+    "published_at": "2026-12-03T09:16:08+00:00",
+    "fetched_at": "2026-12-03T09:20:26.403959+00:00"
+  },
+  {
     "id": "c2bf8efbb2e292f87434",
     "headline": "ITAT Grants Vodafone Relief on Depreciation, Roaming, Section 80-IA and ECB Pricing",
     "summary": "The Income Tax Appellate Tribunal has granted Vodafone relief on several issues, including depreciation on telecom assets, roaming charges, the deduction under Section 80-IA and transfer pricing on ECB transactions. The ruling matters to large telecom companies, multinational groups with foreign borrowings, and their tax advisers, who should review how these items were treated in their own assessments and litigation positions for comparable disputes.",
@@ -2958,45 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcEJrQ09oU0xMbWZWbUI5MmtpYXl3RDNPU285N3hTWW5XbGZhTTVTSzZpWGx4ZnRxeEk0TFYzYTVsVndMeVFGc2dtZFpCWGZoVEI4TDRBc2xNSFUzaWlDZHlwcDU2NGQxYzJPazE2eDY1aGFjRklabXVKaHJmM2NzbUVCWDYzU0Q0SkM2Q1l2QVY4d2dlYWNDOE11cw?oc=5",
     "published_at": "2026-12-02T09:38:15+00:00",
     "fetched_at": "2026-12-02T19:15:38.077893+00:00"
-  },
-  {
-    "id": "afa3d90be0e868a91e20",
-    "headline": "CBDT Approves Scitech Centre Mumbai for Scientific Research Under Section 45(3)(b)",
-    "summary": "The CBDT has approved Scitech Centre in Mumbai for scientific research under Section 45(3)(b) of the Income Tax Act through Notification No. 09/2026. The approval covers Tax Years 2026-27 to 2030-31. Tax professionals advising research institutions or donors should note the approved period when reviewing eligibility and compliance for these years. The notification applies to the named entity for the specified assessment years only.",
-    "category": "Direct Tax",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/cbdt-approves-scitech-centre-scientific-research-section-45-3.html",
-    "published_at": "2026-12-02T09:35:29+00:00",
-    "fetched_at": "2026-12-02T19:15:32.952718+00:00"
-  },
-  {
-    "id": "e6ae291a376034b0148a",
-    "headline": "CBDT Approves Scitech Centre for Scientific Research Under Section 45(3)(b)",
-    "summary": "The CBDT has approved Scitech Centre for Scientific Research under Section 45(3)(b), as reported by TaxGuru. Tax practitioners advising research bodies and their donors may want to review it. The brief report does not give the notification number, approval date, or conditions, so check the official CBDT release before acting on it.",
-    "category": "Direct Tax",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSVJadklRTnczb0pUNHFfQ3pDYks4czkzMWZlYms2RC0yZTM4UXN4b2c0Y2JWeEN2WF9YcmR6WV9SVl9YeVF3N3hBaXUzQ2piVUY4amUyS0h6N2JsUlNqb2RFcENOTlg2Mi1vajZVbHBZZXlNRGtiX3lWYmtWbkFEd191N2hMVmVFWDZWU0xlWkUtTTNtODFMYTdWWHk?oc=5",
-    "published_at": "2026-12-02T09:35:29+00:00",
-    "fetched_at": "2026-12-02T19:15:38.077856+00:00"
-  },
-  {
-    "id": "ec558fbb16b33ede7ece",
-    "headline": "Karnataka HC: Amended Vivad se Vishwas pleadings relate back to original date",
-    "summary": "The Karnataka High Court has held that amended tax pleadings filed under the Vivad se Vishwas scheme relate back to the date of the original filing. This means later amendments are treated as made on the original date, not the date of amendment. Taxpayers and advisers with pending disputes should consider how this affects limitation and timing questions.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSTZvdnRlY0V5T1BfZi1TTnpBWWdLRTB2TzAyMW5qZXpMbnpwbTVuTUROb0lCQUQ1X3VRQzlnZFZUbDR6LXl0Mzl6MGtGZ0JxWUt6VGF2d01CTGJqWWFFMlAxYVhLYWZFclJxX3Q2ME9nQ3Y5SG93bXRWWnVjNWJScmVKVC1GNUY5czR3ZlNCU21qcGdEcUdkUnRGMVlGSHk0UWo2V1ppWHNkZG1ZYlNVZTc0VUl2RkEyUk9VM1hnVldWWTRRanVuTGJ6VdIBywFBVV95cUxPSTZvdnRlY0V5T1BfZi1TTnpBWWdLRTB2TzAyMW5qZXpMbnpwbTVuTUROb0lCQUQ1X3VRQzlnZFZUbDR6LXl0Mzl6MGtGZ0JxWUt6VGF2d01CTGJqWWFFMlAxYVhLYWZFclJxX3Q2ME9nQ3Y5SG93bXRWWnVjNWJScmVKVC1GNUY5czR3ZlNCU21qcGdEcUdkUnRGMVlGSHk0UWo2V1ppWHNkZG1ZYlNVZTc0VUl2RkEyUk9VM1hnVldWWTRRanVuTGJ6VQ?oc=5",
-    "published_at": "2026-12-02T09:35:25+00:00",
-    "fetched_at": "2026-12-02T19:15:39.812659+00:00"
-  },
-  {
-    "id": "6189393af0c6bb4c3410",
-    "headline": "Supreme Court Sets Aside Tribunal Order in Sales Tax Assessment Appeals",
-    "summary": "The Supreme Court allowed appeals in a sales tax assessment case and set aside the Tribunal's order. It held that the President's order under Article 286(2) does not lift the ban under Article 286(1)(a), so the assessments were invalidated. The ruling affects taxpayers and practitioners dealing with state sales tax assessments that rely on a Presidential order.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yS09peFdSNGs4OU51NUVPdUdnVVJwTHRPYzhQY1pDMUxFWEhIQnR2bF9MZmdWd3RIREJaeWdiSGhiZDlOa0pkWEdrUHRKcjlWdHFmNWpoeV9JSjBpcGhXd2Z5d0EtZw?oc=5",
-    "published_at": "2026-12-02T09:20:18+00:00",
-    "fetched_at": "2026-12-02T21:18:14.084728+00:00"
   }
 ]
