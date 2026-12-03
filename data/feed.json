@@ -1,5 +1,45 @@
 [
   {
+    "id": "09100bfd504744ac7a41",
+    "headline": "Supreme Court Dismisses Shell India SLP, Keeps Section 153(6) Question Open",
+    "summary": "The Supreme Court has dismissed the Special Leave Petition filed by Shell India in a case concerning Section 153(6) of the Income Tax Act. The dismissal leaves open the question of how the amended Section 153(6) applies. Assessing officers and assessees dealing with assessment time limits should track the matter for further clarity.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/supreme-court-dismisses-shell-india-slp-amended-section-153-6-question-open.html",
+    "published_at": "2026-12-03T05:11:43+00:00",
+    "fetched_at": "2026-12-03T05:13:50.573961+00:00"
+  },
+  {
+    "id": "e6ca8d91c6bdc1d8fd6a",
+    "headline": "Delhi HC: Higher Addition Than Escapement Does Not Automatically Invalidate Reopening",
+    "summary": "The Delhi High Court held that an addition exceeding the income escapement recorded in reopening reasons does not automatically invalidate the reopening. The ruling affects income tax litigators, assessees facing reopened assessments under the Income Tax Act, and tax officers framing reopening notices. It clarifies that a larger addition made on assessment does not automatically render reopening invalid.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/higher-addition-recorded-escapement-not-automatically-invalidate-reopening-delhi-hc.html",
+    "published_at": "2026-12-03T05:11:12+00:00",
+    "fetched_at": "2026-12-03T05:13:50.574182+00:00"
+  },
+  {
+    "id": "0a4c164175cd8c92e927",
+    "headline": "Madras HC: Actual Payment Before Year-End Does Not Exclude Section 40(a)(ia)",
+    "summary": "The Madras High Court has held that actual payment before year-end does not exclude an expense from disallowance under Section 40(a)(ia) of the Income Tax Act. This affects assessees who claimed deductions on payments where TDS was not deducted on time. Practitioners should review TDS compliance on such expense claims, as timely payment alone may not prevent disallowance.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/actual-payment-year-not-exclude-section-40-ia-madras-hc.html",
+    "published_at": "2026-12-03T05:10:21+00:00",
+    "fetched_at": "2026-12-03T05:13:50.574231+00:00"
+  },
+  {
+    "id": "e1b7165da633a8bbbdd9",
+    "headline": "GSTAT Clarifies Goods Stay In Transit Until Unloading And Delivery Complete",
+    "summary": "The Goods and Services Tax Appellate Tribunal has clarified the scope of Section 129 of the CGST Act, holding that goods remain in transit until unloading and delivery are completed. This affects taxpayers, transporters and consignees facing detention or confiscation proceedings. Authorities cannot treat goods as stationary merely because the journey has ended before delivery. Practitioners should review pending detention cases in light of this interpretation.",
+    "category": "Judgments",
+    "source": "Taxscan",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZnBIT1F1MmZEYnpKYmRzcWV0dnlQWEpOZ1FHM1FMempyOThwZnB1ekRCNGE5VVBmN0VfaU5YNjRkemoxN2pmMlZaX3VqLWdGOWJJNEkyUmlrY2d3RDhMa3B6NHV3cG0tbHVKeS15TGFMX0RudDJkZWFHSnNiNGZkNGplSmNiU2o5YWFtWUJ5Y2puRlFqYk9fbTRNMzkyY3dONF9TbVVjUWlscklVbGlpamhYSFdFWnAzTWRYdjdxbUJBaDZ1V0ZYUC13?oc=5",
+    "published_at": "2026-12-03T05:02:00+00:00",
+    "fetched_at": "2026-12-03T05:13:50.777471+00:00"
+  },
+  {
     "id": "5ba5eba705ae7a4acfcf",
     "headline": "Karnataka HC: Writ amendment relates back for Vivad se Vishwas",
     "summary": "The Karnataka High Court has held that an amendment to a writ petition relates back to the original filing date when determining eligibility under the Vivad se Vishwas scheme. Taxpayers amending writ pleadings may rely on the original filing date for eligibility. Advisers handling Vivad se Vishwas disputes should review the ruling for writ petitions.",
