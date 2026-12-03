@@ -1,5 +1,25 @@
 [
   {
+    "id": "cceb4cc72851e582cb08",
+    "headline": "Patna HC: Charitable Society's Property Cost Not Disallowed Under Section 13 on Mere Suspicion",
+    "summary": "The Patna High Court has held that the cost of a charitable society's property cannot be disallowed under Section 13 of the Income Tax Act merely on suspicion of personal use. The ruling protects societies claiming charitable exemptions from disallowance based on conjecture. Tax practitioners advising charitable institutions should note that revenue authorities must bring concrete evidence of personal use before denying the benefit.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/charitable-societys-property-cost-cannot-disallowed-13-mere-suspicion-personal-patna-hc.html",
+    "published_at": "2026-12-03T06:21:50+00:00",
+    "fetched_at": "2026-12-03T06:25:22.458213+00:00"
+  },
+  {
+    "id": "66c292a514cfbe451c16",
+    "headline": "GSTAT Lucknow: ITC Reversal Alone Does Not Discharge GST Liability",
+    "summary": "The GST Appellate Tribunal at Lucknow has held that reversing input tax credit alone does not discharge a taxpayer's GST liability without a statutory adjustment. The ruling affects taxpayers who reverse ITC to settle demands, and practitioners handling such disputes should note that the reversal must be accompanied by the proper statutory process.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/itc-reversal-not-discharge-gst-liability-without-statutory-adjustment-gstat-lucknow.html",
+    "published_at": "2026-12-03T06:20:53+00:00",
+    "fetched_at": "2026-12-03T06:25:22.458490+00:00"
+  },
+  {
     "id": "6ee798e4934e1296227f",
     "headline": "GSTAT Ghaziabad: Commissioner's Approval Cannot Override Departmental GST Appeal Monetary Limit",
     "summary": "The GST Appellate Tribunal Ghaziabad has held that a Commissioner's mere approval cannot override the monetary limit applicable to departmental appeals under GST law. The ruling affects tax officers filing departmental appeals and taxpayers facing them. Practitioners handling GST disputes should review the ruling and check whether pending departmental appeals fall below the applicable limit.",
@@ -130,6 +150,16 @@
     "fetched_at": "2026-12-03T06:09:58.573582+00:00"
   },
   {
+    "id": "5045ff65ad51c7006e9c",
+    "headline": "Delhi HC: GST Portal Limitations Cannot Justify Refund Rejection Without Reasoned Order",
+    "summary": "The Delhi High Court has held that technical limitations of the GST portal cannot justify rejecting a refund claim without a reasoned order. Taxpayers whose refund applications are turned down must receive a speaking order explaining the grounds. The ruling affects GST registered persons seeking refunds and the tax officers who process them, confirming that portal issues do not replace the statutory duty to give reasons.",
+    "category": "Judgments",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbmRfUDZnYjRBbXMtY2Y5aGlXaVJrT094a0tIY21LN08tdFJpb3poU1AtNTlGdWV5TWpJOGpnQWdjakg4YWo0Q3dxbGs4YXpDZWlrQXpIVlhnejJUb2U0NUVZY21GRmZMUFJPV0NGbVBnVXdya3JjSUdUVEdFVEZmV05xMFROOU5JLWRZLVlOblB2Z0R4VXVfVExhZnd1ZTNnT2pTTEp3bHg5c0kwZ2tRQTEwa1NzVEhfMTFpZ0QwUF9rVTZ3eU1kbmhISFU?oc=5",
+    "published_at": "2026-12-03T06:06:34+00:00",
+    "fetched_at": "2026-12-03T06:25:26.904706+00:00"
+  },
+  {
     "id": "6edbc8cf50facaae686d",
     "headline": "Allahabad HC Condones GST Appeal Delay Subject to Rs. 10,000 Costs",
     "summary": "The Allahabad High Court has condoned the delay in filing a GST appeal, subject to the appellant paying costs of Rs. 10,000. Condonation means the court accepts a late appeal and allows it to be heard on merits despite the missed limitation period. Taxpayers facing late GST appeals should note this conditional relief.",
@@ -138,6 +168,16 @@
     "link": "https://taxguru.in/goods-and-service-tax/gst-appeal-delay-condoned-subject-payment-rs-10-000-costs-allahabad-hc.html",
     "published_at": "2026-12-03T06:06:13+00:00",
     "fetched_at": "2026-12-03T06:09:58.573604+00:00"
+  },
+  {
+    "id": "5f194c2c15f3d9069dbc",
+    "headline": "ITAT Jaipur Allows Depreciation on Solar Plant at Customer's Premises",
+    "summary": "The Income Tax Appellate Tribunal at Jaipur has held that depreciation is allowable on a solar plant installed at a customer's premises. The ruling matters for taxpayers who own solar equipment on client sites and claim depreciation on it. Practitioners advising businesses with similar arrangements can rely on this decision when computing depreciation and defending claims before tax authorities.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/depreciation-allowable-solar-plant-installed-customers-premises-itat-jaipur.html",
+    "published_at": "2026-12-03T06:06:12+00:00",
+    "fetched_at": "2026-12-03T06:25:22.459080+00:00"
   },
   {
     "id": "9d28438479e473f66dd0",
@@ -1298,6 +1338,16 @@
     "link": "https://taxguru.in/income-tax/section-50c-amendment-introducing-assessable-stamp-duty-applies-prospectively-madras-hc.html",
     "published_at": "2026-12-02T18:25:12+00:00",
     "fetched_at": "2026-12-02T19:15:32.951821+00:00"
+  },
+  {
+    "id": "c5c459240d80ca5824fc",
+    "headline": "Madras HC: Section 50C Assessable Stamp Duty Value Amendment Applies Prospectively",
+    "summary": "The Madras High Court has held that the amendment to Section 50C, which introduces assessable stamp duty value for capital gains computation, applies prospectively. Taxpayers and practitioners handling property transfers should note that the amended provision will not govern transactions completed before its effective date. The ruling affects capital gains assessments on immovable property sales where stamp duty value was earlier adopted as consideration.",
+    "category": "Judgments",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeXZzZ01iWmtiNGVJNktPYmJIdVRjUWtVM095S0xGY2dlNkhHUFlDcnRnR0NUSFN5UUFuZHNhalNyT3BmREQ1SUgxMVpoaGl6QlItRVlTV2FUZFItUXBTODRYaUxGMWVST2ZnVDc4dzZKVnZpdTRXdkVXcHFpTTdqNlBEblR6ZlJnNmlqRTNqSzkxNDNCbVNiRzF4dXBHRzNtNUhBUGNHWmRqNTFnd3J2SzRFalUta0g3U3RwNTZFMA?oc=5",
+    "published_at": "2026-12-02T18:25:12+00:00",
+    "fetched_at": "2026-12-03T06:25:26.633690+00:00"
   },
   {
     "id": "30ddab050aee0d48f638",
@@ -2948,55 +2998,5 @@
     "link": "https://economictimes.indiatimes.com/wealth/tax/man-takes-rs-41-91-lakh-cash-from-property-sale-to-clear-credit-card-debt-why-itat-bangalore-cancels-tax-addition/articleshow/136315052.cms",
     "published_at": "2026-12-01T05:45:46+00:00",
     "fetched_at": "2026-12-02T19:15:34.406146+00:00"
-  },
-  {
-    "id": "f2ed886a825727f4e52c",
-    "headline": "Rent below Rs 50,000 may still attract TDS if landlord is NRI",
-    "summary": "Salaried employees paying rent to a non-resident landlord cannot rely on the Rs 50,000 monthly threshold or the 2% TDS rate that applies to resident landlords. Misunderstanding the TDS rules and reporting requirements can lead to tax demands, interest and possible penalty, increasing the outgo beyond the agreed rent. Tenants paying NRI landlords should review their withholding obligations carefully before making payments.",
-    "category": "Direct Tax",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/rent-below-rs-50000-tds-may-still-apply-if-your-landlord-is-an-nri/articleshow/136314808.cms",
-    "published_at": "2026-12-01T05:24:35+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406167+00:00"
-  },
-  {
-    "id": "b54634522158de8bed24",
-    "headline": "ITAT Bangalore Cuts Undisclosed Income Addition in Rs 25.95 Lakh Cash Seizure Case",
-    "summary": "The Income Tax Appellate Tribunal at Bangalore ruled in favour of businessman Krishna, significantly reducing the undisclosed income assessment linked to Rs 25.95 lakh seized from his home. The Assessing Officer had rejected his explanation that part of the savings belonged to his wife and family. At the tribunal, his wife confirmed the cash came from her declared income, which led to the reduction.",
-    "category": "Judgments",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/rs-25-lakh-cash-found-at-businessmans-home-triggers-tax-trouble-how-his-wifes-statement-helps-him-win-at-itat/articleshow/136262831.cms",
-    "published_at": "2026-11-30T01:30:00+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406195+00:00"
-  },
-  {
-    "id": "e50ddd6a98c72489d0a1",
-    "headline": "Belated ITR filing: Late fee rules if filed by December 31",
-    "summary": "Preeti Kulkarni's ET Wealth explainer covers the deadlines, penalties and restrictions that apply to belated income tax returns for financial year 2025-26. It addresses whether a late fee applies if the return is filed by the December 31 deadline, and what consequences follow for taxpayers who missed the original filing date. Relevant for practitioners advising clients on late filing.",
-    "category": "Due Dates",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/belated-itr-filing-2026-will-a-late-fee-apply-if-you-file-by-december-31-deadline-know-the-consequences/articleshow/136228047.cms",
-    "published_at": "2026-11-30T01:00:00+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406215+00:00"
-  },
-  {
-    "id": "343f3f706f1480a6e74f",
-    "headline": "FAST-DS window for undisclosed foreign assets closes 31 December 2026",
-    "summary": "Taxpayers who omitted foreign assets from their returns should act before the FAST-DS window closes on 31 December 2026. A revised return, an updated return and FAST-DS are not interchangeable. The right route depends on the year of omission, the source of funds, and whether the default involves taxable income, foreign asset disclosure, or both. Affected individuals and advisers should assess their position now.",
-    "category": "Direct Tax",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/forgot-your-foreign-asset-fast-ds-is-your-last-chance-before-december-31/articleshow/136236732.cms",
-    "published_at": "2026-11-30T01:00:00+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406235+00:00"
-  },
-  {
-    "id": "ad323a4b07a0ffef9b83",
-    "headline": "ITAT Delhi Grants Relief to Brothers Over Rs 3.88 Crore Land Cash Allegation",
-    "summary": "The Income Tax Department scrutinised two brothers for allegedly acquiring land worth Rs 3.88 crore in cash, including a Rs 2 crore cash advance mentioned in the Ikrarnama. A detailed investigation uncovered signature forgery in the purchase agreement, and the ITAT Delhi ruled in the brothers' favour. The case underlines the need for reliable evidence and genuine documentation in land transactions.",
-    "category": "Judgments",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/rs-2-crore-cash-advance-mentioned-in-ikrarnama-triggers-tax-notice-for-two-brothers-buying-land-itat-delhi-gives-relief/articleshow/136222406.cms",
-    "published_at": "2026-11-28T01:30:00+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406262+00:00"
   }
 ]
