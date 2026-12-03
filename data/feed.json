@@ -1,5 +1,145 @@
 [
   {
+    "id": "c4f9003ce5804e07c01b",
+    "headline": "SEBI issues attachment notices on Natasha Sinha's accounts in MISL matter",
+    "summary": "SEBI has issued notices covering bank, post office and demat accounts and mutual fund folios of Natasha Sinha (AAUPS3146B) in the Mideast Integrated Steel Limited matter. The notices, AP Nos. 15913 and 15914 of 2026, dated November 30, 2026, arise under RC No. 9321 of 2026. Banks, post offices, depositories and mutual fund houses holding these accounts are affected.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-and-post-office-accounts-and-demat-accounts-and-mutual-fund-folios-with-ap-nos-15913-and-15914-of-2026-dated-november-30-2026-against-natasha-sinha-aaups3146b-in-the-_106042.html",
+    "published_at": null,
+    "fetched_at": "2026-12-03T12:33:44.230727+00:00"
+  },
+  {
+    "id": "689da1321ce603e20c9d",
+    "headline": "SEBI Attaches Bank and Post Office Accounts of Money Secure Investor",
+    "summary": "SEBI has issued a notice of attachment against the bank and post office accounts of Money Secure Investor, proprietorship of Ms. Alka Shrivastava, under Recovery Certificate No. 8615 of 2025. The attachment is an enforcement step to recover amounts due under that certificate. Affected parties and their advisers should review the full order on SEBI's website.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-bank-post-office-account-for-recovery-certificate-no-8615-of-2025-against-money-secure-investor-proprietor-ms-alka-shrivastava-in-the-matter-_106038.html",
+    "published_at": null,
+    "fetched_at": "2026-12-03T12:33:44.230367+00:00"
+  },
+  {
+    "id": "76724a0aa3909be1f877",
+    "headline": "SEBI Recovery Notice on Demat and MF Folios, Certificate 8615 of 2025",
+    "summary": "SEBI has issued an order for compliance seeking notice of the demat account and mutual fund folios linked to Recovery Certificate No. 8615 of 2025. The recovery is against Money Secure Investor, proprietorship of Ms. Alka Shrivastava. Practitioners handling similar SEBI recovery matters should review the full order on the SEBI website.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-demat-account-and-mutual-fund-folio-s-for-recovery-certificate-no-8615-of-2025-against-money-secure-investor-proprietor-ms-alka-shrivastava-in-the-matter-o-_106040.html",
+    "published_at": null,
+    "fetched_at": "2026-12-03T12:33:44.230307+00:00"
+  },
+  {
+    "id": "363f8e01bc73444f4b4b",
+    "headline": "SEBI Issues Additional Measures to Strengthen BCP and DR of MIIs",
+    "summary": "SEBI has issued a circular prescribing additional measures to strengthen the Business Continuity Plan and Disaster Recovery framework of Market Infrastructure Institutions. The measures apply to MIIs regulated by SEBI, aimed at continuity during disruptions. Compliance teams should review the circular on SEBI's website for the specific requirements it sets out.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html",
+    "published_at": null,
+    "fetched_at": "2026-12-03T12:33:44.230094+00:00"
+  },
+  {
+    "id": "401c8b31e74bcc92a5d8",
+    "headline": "SEBI revises InvIT unitholder threshold for public conversion and sponsor-change exit offers",
+    "summary": "SEBI has reviewed two InvIT framework provisions: the unitholder approval threshold for converting a private listed InvIT into a public InvIT, and the exit offer framework applicable on change in sponsor. Sponsors, investment managers and unitholders of InvITs should note these revised requirements for conversions and sponsor changes. Advisers should review the circular for details.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html",
+    "published_at": null,
+    "fetched_at": "2026-12-03T12:33:44.230036+00:00"
+  },
+  {
+    "id": "3c2fd90a58e026b09d73",
+    "headline": "SEBI reviews framework for exit offers on REIT sponsor change",
+    "summary": "SEBI has issued a circular reviewing the framework for exit offers when a REIT's sponsor changes. The review revises how exit offers are handled in such sponsor changes, which matters to REIT sponsors, managers and unitholders. Advisers to REITs should study the revised framework. Practitioners should read the circular itself for the specific conditions it sets out.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
+    "published_at": null,
+    "fetched_at": "2026-12-03T12:33:44.229985+00:00"
+  },
+  {
+    "id": "9a0a2a8ad5db3548b151",
+    "headline": "SEBI settles IPO irregularities case involving V-Marc India Limited",
+    "summary": "SEBI has issued a settlement order addressing irregularities in the initial public offering of V-Marc India Limited. The order is published in SEBI's enforcement orders section and is relevant to market intermediaries, listed companies and advisors dealing with IPO disclosures and compliance. Practitioners advising on public issues should review the order for the regulator's approach.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-irregularities-in-the-ipo-of-v-marc-india-limited_106043.html",
+    "published_at": null,
+    "fetched_at": "2026-12-03T12:33:44.229923+00:00"
+  },
+  {
+    "id": "d74ff6918d9aaadb643d",
+    "headline": "SEBI issues remittance order against two individuals in Sadhna Broadcast matter",
+    "summary": "SEBI issued a General Remittance Order dated December 03, 2026, against Manish Mishra and Aahuti Rasik Mistry, jointly and severally, in the matter of Sadhna Broadcast Limited under RC No. 9300 of 2026. It is a recovery proceeding under SEBI's enforcement framework, affecting the two named individuals. Compliance teams should review the full order on SEBI's website.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-manish-mishra-pan-amppm6823l-and-aahuti-rasik-mistry-pan-amppm6823l-jointly-and-severally-in-the-matter-of-sadhna-broadcast-limited-under-_106044.html",
+    "published_at": null,
+    "fetched_at": "2026-12-03T12:33:44.229887+00:00"
+  },
+  {
+    "id": "e8154b4eab4197a5eaaa",
+    "headline": "SEBI issues General Remittance Order against Jalaj Agrawal in Moksh Ornaments case",
+    "summary": "SEBI has issued a General Remittance Order dated December 03, 2026 against Jalaj Agrawal, PAN AUDPA0226H, in the matter of market manipulation using social media in the scrip of Moksh Ornaments Limited. The order is under RC No. 9304 of 2026. Brokers and advisers dealing in Moksh Ornaments shares should note this. Compliance teams should track the recovery proceedings.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-03-2026-against-jalaj-agrawal-pan-audpa0226h-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-rc-no-93-_106046.html",
+    "published_at": null,
+    "fetched_at": "2026-12-03T12:33:44.229832+00:00"
+  },
+  {
+    "id": "18cc45b7d2ca2dcb2750",
+    "headline": "SEBI Issues Exemption Order in Kirloskar Oil Engines Matter",
+    "summary": "SEBI has issued an exemption order in the matter of Kirloskar Oil Engines Limited, published on its website. Compliance teams, company secretaries and advisers dealing with Kirloskar Oil Engines or listed-company exemptions should review the full PDF order to confirm its scope, conditions and applicability to their filings and disclosures.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_koel.pdf",
+    "published_at": null,
+    "fetched_at": "2026-12-03T12:33:44.229757+00:00"
+  },
+  {
+    "id": "e66eb989c17d9bbcc4e0",
+    "headline": "SEBI enforcement order in Brightcom Group matter involving Manju Damani",
+    "summary": "SEBI has issued an enforcement order concerning Ms. Manju Shivkrishna Damani in the matter of Brightcom Group Limited. The order, posted under SEBI's enforcement orders for December 2026, matters to listed companies, promoters, directors and intermediaries tracking enforcement actions. Practitioners advising on securities compliance may review the order on SEBI's website.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-ms-manju-shivkrishna-damani-in-the-matter-of-brightcom-group-limited_106050.html",
+    "published_at": null,
+    "fetched_at": "2026-12-03T12:33:44.229702+00:00"
+  },
+  {
+    "id": "bfcf9f1fd8083267aab3",
+    "headline": "SEBI issues exemption order in the matter of Kirloskar Ferrous Industries Limited",
+    "summary": "SEBI has issued an exemption order in the matter of Kirloskar Ferrous Industries Limited, a listed company. The order matters to listed entities, promoters and investors affected by the exemption granted. Compliance teams and advisers should review the full order for its scope, attached conditions, and any timelines or obligations it sets out. The order is available on SEBI's website for direct reference.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kfil.pdf",
+    "published_at": null,
+    "fetched_at": "2026-12-03T12:33:44.229647+00:00"
+  },
+  {
+    "id": "35fcea875fc549dc1caf",
+    "headline": "SEBI Issues Exemption Order in Kirloskar Pneumatic Company Limited Matter",
+    "summary": "SEBI has issued an exemption order in the matter of Kirloskar Pneumatic Company Limited, relevant to listed-company compliance teams and advisers. The order itself, available through the linked PDF, sets out the specific relief granted, any conditions attached and the regulations invoked. Practitioners should consult the original document to confirm the exact scope and applicability of the exemption.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kpcl.pdf",
+    "published_at": null,
+    "fetched_at": "2026-12-03T12:33:44.229557+00:00"
+  },
+  {
+    "id": "55542b366c3f61c5e93a",
+    "headline": "SEBI issues exemption order in Kirloskar Industries Limited matter",
+    "summary": "SEBI has issued an Exemption Order in the matter of Kirloskar Industries Limited, available as a PDF on its website. Advisors to Kirloskar Industries should review the order to understand its scope, specific provisions covered, and any conditions or timelines attached. Corporate finance and compliance teams should check whether it affects pending filings or disclosures for the company.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kil.pdf",
+    "published_at": null,
+    "fetched_at": "2026-12-03T12:33:44.229259+00:00"
+  },
+  {
     "id": "4c1cb75352c046ccf9ed",
     "headline": "HP High Court: Cheque Bounce Complaint Needs Proof of Payee's Proprietorship",
     "summary": "The Himachal Pradesh High Court has held that a cheque bounce complaint cannot be maintained unless the complainant proves the proprietorship of the payee. The ruling matters for advocates and finance teams handling dishonoured cheque recoveries. Practitioners should verify the payee's proprietorship documents before filing or defending such complaints.",
@@ -2858,145 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkpqdkpGTHpvNVFJRDRiLThycnM2V2hTZXpiVk9fc0Z4VVdjU1VYQWtoWkR6NHRGZlVtazJUbVVQWWdneUtaeHk2Smc3WjFnRzE1ajF5M3M3N0Zsd2pxalZXYm5IcVhpS2Z6X1JMb09KR21VczZvUDF0andrLTRCMThESnQzdkVRU0Vyc3dEODhmbkdqeFRTN1VNV2xNakxoOV9WbXBJRWMwbmF6?oc=5",
     "published_at": "2026-12-02T19:12:48+00:00",
     "fetched_at": "2026-12-03T02:19:51.479304+00:00"
-  },
-  {
-    "id": "120c0e31b629b6ed4f10",
-    "headline": "Maharashtra Scooters seeks MCA approval to rename itself Bajaj Nivesh",
-    "summary": "Maharashtra Scooters Limited has sought approval from the Ministry of Corporate Affairs to change its name to Bajaj Nivesh. The proposed rename would be a company law matter requiring regulatory sign-off before it takes effect. Companies Act compliance teams and corporate secretaries handling name changes should track the outcome, since the approval will update the company's registered name, filings and related records once granted.",
-    "category": "MCA/Company Law",
-    "source": "MCA",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUmNic2tPd2RsUmJwbUlyRkJWeUlyMzNTODRvdXBUM05PVi1mZlhsVXB0RExJTjMxSGVHbkVFX3BaNUdjb0o3dVJ1THFkNl9EM0NZdlI4QjFsRC1XekZkeUZkQ054MGZaeUJSMm4taUhKckttb2tKRTZPMWRZekphemdxMEVMdGNiY2ZKSDQySkhIbWN4aVRYeUlaYmFTWGFNMk5NYms1MTlCN0tPMThBeEVn?oc=5",
-    "published_at": "2026-12-02T19:00:32+00:00",
-    "fetched_at": "2026-12-03T09:26:00.741671+00:00"
-  },
-  {
-    "id": "d10737ba5f397cbb3ae2",
-    "headline": "Long Term Capital Gain Tax Free Limit For FY 2026-27",
-    "summary": "A news item reports on the long-term capital gains tax-free limit for FY 2026-27, affecting taxpayers who realise long-term gains on capital assets such as equity shares and property. Practitioners should review the threshold and its applicable conditions when computing capital gains tax liability for the year. Advisers should also check how the limit interacts with holding periods before advising clients on sale timing.",
-    "category": "Due Dates",
-    "source": "Due dates",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb25EZ09DU2tMQWxHQ1ItX0FscVhvakExbFk4NTRNY3NPWVBhY2VYZXJhWmltOXhYb0ZJdFNYaW1MVTRlaVQ3RkZJa21LSEdObklzc18zVVZmZnNKS0N2Qk9hQlBYN2R2THJvY2JLcVNEWkdSTkh0YVdkQkstZDZWWURERlgxNUlIcHZHYUwtd0FOV1AtVW1TeEhVNWIwbHc?oc=5",
-    "published_at": "2026-12-02T18:44:19+00:00",
-    "fetched_at": "2026-12-02T19:15:40.116688+00:00"
-  },
-  {
-    "id": "d964a48e036abf9b00d9",
-    "headline": "SC Dismisses SLP Against Calcutta HC Ruling on Freehold-to-Leasehold Land Conversion",
-    "summary": "The Supreme Court has dismissed a special leave petition against a Calcutta High Court ruling that invalidated the unilateral conversion of freehold land into leasehold. With the SLP dismissed, the High Court's decision stands. The ruling is relevant for practitioners advising landowners and property holders on land tenure matters.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/sc-dismisses-slp-against-calcutta-hc-ruling-invalidating-unilateral-conversion-freehold-land-leasehold.html",
-    "published_at": "2026-12-02T18:32:42+00:00",
-    "fetched_at": "2026-12-03T02:59:44.698226+00:00"
-  },
-  {
-    "id": "5483b7a530f1eb040ba1",
-    "headline": "Allahabad HC Quashes GST Order Passed Without Fresh Hearing Notice",
-    "summary": "The Allahabad High Court has quashed a GST order that was passed without issuing a fresh hearing notice. The decision highlights that authorities must give taxpayers a fresh opportunity of hearing before passing an adverse GST order. Taxpayers and practitioners handling GST matters may rely on this ruling.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gst-order-passed-without-fresh-hearing-notice-quashed-allahabad-hc.html",
-    "published_at": "2026-12-02T18:31:26+00:00",
-    "fetched_at": "2026-12-02T19:15:32.951620+00:00"
-  },
-  {
-    "id": "6f3bd68a83e09ce574bb",
-    "headline": "Extended Excise Limitation Requires Wilful Suppression of Facts: Supreme Court",
-    "summary": "The Supreme Court has held that the extended limitation period cannot apply in excise duty matters without wilful suppression of facts by the assessee. Tax authorities seeking to recover duty beyond the normal limitation period must establish suppression. Excise assessees and practitioners defending late duty demands should note this principle.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/excise-duty/extended-limitation-cannot-apply-without-wilful-suppression-facts-supreme-court.html",
-    "published_at": "2026-12-02T18:27:05+00:00",
-    "fetched_at": "2026-12-02T19:15:32.951794+00:00"
-  },
-  {
-    "id": "fd83e36be2652cee0277",
-    "headline": "Madras HC Holds Section 50C Assessable Stamp Duty Amendment Applies Prospectively",
-    "summary": "The Madras High Court has held that the amendment to Section 50C, which introduced assessable stamp duty value, applies prospectively only. Taxpayers and assessing officers handling property transfers should note it will not govern transactions completed before its effective date. The ruling matters for capital gains computations and pending assessments involving stamp duty valuation.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-50c-amendment-introducing-assessable-stamp-duty-applies-prospectively-madras-hc.html",
-    "published_at": "2026-12-02T18:25:12+00:00",
-    "fetched_at": "2026-12-02T19:15:32.951821+00:00"
-  },
-  {
-    "id": "c5c459240d80ca5824fc",
-    "headline": "Madras HC: Section 50C Assessable Stamp Duty Value Amendment Applies Prospectively",
-    "summary": "The Madras High Court has held that the amendment to Section 50C, which introduces assessable stamp duty value for capital gains computation, applies prospectively. Taxpayers and practitioners handling property transfers should note that the amended provision will not govern transactions completed before its effective date. The ruling affects capital gains assessments on immovable property sales where stamp duty value was earlier adopted as consideration.",
-    "category": "Judgments",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeXZzZ01iWmtiNGVJNktPYmJIdVRjUWtVM095S0xGY2dlNkhHUFlDcnRnR0NUSFN5UUFuZHNhalNyT3BmREQ1SUgxMVpoaGl6QlItRVlTV2FUZFItUXBTODRYaUxGMWVST2ZnVDc4dzZKVnZpdTRXdkVXcHFpTTdqNlBEblR6ZlJnNmlqRTNqSzkxNDNCbVNiRzF4dXBHRzNtNUhBUGNHWmRqNTFnd3J2SzRFalUta0g3U3RwNTZFMA?oc=5",
-    "published_at": "2026-12-02T18:25:12+00:00",
-    "fetched_at": "2026-12-03T06:25:26.633690+00:00"
-  },
-  {
-    "id": "30ddab050aee0d48f638",
-    "headline": "ITAT Chennai Quashes Rs 67.01 Lakh Section 271D Penalty Over Invalid Reassessment",
-    "summary": "The Income Tax Appellate Tribunal at Chennai has quashed a Rs. 67.01 lakh penalty under Section 271D of the Income Tax Act. The penalty fell because the underlying reassessment was held invalid. Taxpayers facing Section 271D penalties tied to reassessment proceedings may rely on this ruling to challenge similar demands. Practitioners should check whether the foundational reassessment meets statutory requirements before defending dependent penalty orders.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/itat-chennai-quashes-rs-67-01-lakh-penalty-section-271d-due-invalid-reassessment.html",
-    "published_at": "2026-12-02T18:24:16+00:00",
-    "fetched_at": "2026-12-02T19:15:32.951842+00:00"
-  },
-  {
-    "id": "60ed971154d86e6b7f47",
-    "headline": "Senior Citizen Tax Rates for Tax Year 2026-27 With Income-Level Examples",
-    "summary": "A CAclubindia article outlines income tax rates applicable to senior citizens for the tax year 2026-27, illustrated with worked examples across different income levels. The comparisons are useful for practitioners advising senior taxpayers on their liability under the applicable slabs. Readers can use the examples to see how rising income changes the tax payable for this group.",
-    "category": "Due Dates",
-    "source": "Due dates",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOejhib2NmRm1JR1oyMWxjXzZ6VnJYNTRwWUkyTHFZYWRXRjNOLXNEbmRQdXp3Z0V4ZFZhREkyaUlNUlU2VEpFSlRTMkUxcG1rRm1OU0hvV29ybXcxTl9CdmtTTlVLaUE1R01PX210NzRMZHctTnNLWnFEclhLZ2YydzNrbWc0cmtOWTdUWmp0WG94Q3J0N2YwNGs2eXZ6ZzdpZ3h0MWhFWklmTEt1ZGdiZmZLUExqS2hic2NCVWFfLXU3cjJEdjg4U2Z0dw?oc=5",
-    "published_at": "2026-12-02T18:12:09+00:00",
-    "fetched_at": "2026-12-02T19:15:40.116909+00:00"
-  },
-  {
-    "id": "9cd989d98eecbf3e3cb8",
-    "headline": "Kerala HC: Government Corporation Cannot Deny GST Payment Against Express Tender Terms",
-    "summary": "The Kerala High Court held that a government corporation cannot refuse to pay GST where express tender conditions required such payment. The ruling confirms that tender terms bind the procuring entity, protecting contractors who bid on stated GST treatment. Tax practitioners advising vendors on government contracts should review the tender conditions and the judgment for its reasoning in similar GST reimbursement disputes.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/government-corporation-cannot-deny-gst-payment-contrary-express-tender-conditions-kerala-hc.html",
-    "published_at": "2026-12-02T18:11:27+00:00",
-    "fetched_at": "2026-12-02T19:15:32.951875+00:00"
-  },
-  {
-    "id": "cbb987062f97b3b280e4",
-    "headline": "Kerala HC: Contractor Gets Separate GST Payment Where Tender Excludes GST",
-    "summary": "The Kerala High Court held that a contractor is entitled to receive GST separately over the contract price where the tender specifically excludes GST. The ruling affects contractors bidding on government and other tenders, clarifying that tax on supplies is not absorbed within the agreed contract value. Tax professionals advising contractors and employers on tender payment terms should review the decision.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/contractor-entitled-separate-gst-payment-tender-specifically-excludes-gst-kerala-hc.html",
-    "published_at": "2026-12-02T18:10:47+00:00",
-    "fetched_at": "2026-12-02T19:15:32.951894+00:00"
-  },
-  {
-    "id": "883bb754b185a225d8b3",
-    "headline": "Supreme Court: Limitation Can Be Decided as Preliminary Issue Where Facts Admitted",
-    "summary": "The Supreme Court has held that limitation can be decided as a preliminary issue where the foundational facts on which it turns are admitted by the parties. Courts and tribunals can therefore rule on whether a claim is time-barred without waiting for a full trial when those facts are undisputed. Practitioners handling corporate matters should note this.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/limitation-decided-preliminary-issue-foundational-facts-admitted-supreme-court.html",
-    "published_at": "2026-12-02T18:08:50+00:00",
-    "fetched_at": "2026-12-03T03:09:42.138493+00:00"
-  },
-  {
-    "id": "db4c7d0715537af77e63",
-    "headline": "SC: Mere Sole Distributorship Does Not Make Parties Related Under Customs Valuation",
-    "summary": "The Supreme Court has held that a mere sole distributorship does not by itself establish related-party status under the Customs Valuation Rules. Importers and their advisers assessing whether transaction value can be accepted for goods bought from a foreign supplier should note this clarification. A distribution relationship alone is insufficient to treat the parties as related, so importers should not presume related-party pricing scrutiny.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/custom-duty/mere-sole-distributorship-not-establish-related-party-status-customs-valuation-rules-sc.html",
-    "published_at": "2026-12-02T18:05:54+00:00",
-    "fetched_at": "2026-12-02T19:15:32.951931+00:00"
-  },
-  {
-    "id": "4e75090a60dbabbc884f",
-    "headline": "CESTAT Bangalore Quashes Rs. 37.40 Crore Customs Duty Demand on Royalty",
-    "summary": "The Customs, Excise and Service Tax Appellate Tribunal (CESTAT) Bangalore has quashed a customs duty demand of Rs. 37.40 crore raised on royalty and advertisement expenses. The ruling may assist importers facing similar demands. Customs teams and advocates handling valuation disputes on royalty payments and advertising costs should review the order's reasoning for pending matters.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/custom-duty/cestat-quashes-rs-37-40-crore-customs-duty-demand-royalty-advertisement-expenses.html",
-    "published_at": "2026-12-02T18:05:22+00:00",
-    "fetched_at": "2026-12-02T19:15:32.951960+00:00"
   }
 ]
