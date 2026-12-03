@@ -1,5 +1,15 @@
 [
   {
+    "id": "270ecdebe0d261c50228",
+    "headline": "CBDT Exempts Statue of Unity Area Development Authority Income From TY 2026-27",
+    "summary": "The Central Board of Direct Taxes has notified an income tax exemption for the Statue of Unity Area Development and Tourism Governance Authority, effective from tax year 2026-27. The authority manages development and tourism in the Statue of Unity area in Gujarat. Tax practitioners advising government bodies should review the notification to confirm eligibility and conditions before claiming the exemption in upcoming return filings.",
+    "category": "Direct Tax",
+    "source": "Taxscan",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPejYzajUyYTJMeGk5UUQzVWFKQWhZMTdWVHM1QnYtdWZ6SElUbzdNbWRmSmQzZTQtWjZabnBxa2k3Rnd5eXhIUEI2T2NtVC1FcExiWUp4S09XUVVmM1pfTk5XQ1laSXlGbk5QT0F1eFRtNmdabkJBSGRMbmZLbWdPYktmLUdWclRLR0hSR3pWV3UzWl9uSFJ2TmFPMkI3d2RGLWJKcDZWV0wzQUxraWc1THE3aWRSZ2lwdTF6S0tOYlYtdjFLTlJqdWU0RVZRbkFpcVVMWTlXdVFqWkZUUUJ0X3FHYncyNEJrUnc?oc=5",
+    "published_at": "2026-12-03T09:50:00+00:00",
+    "fetched_at": "2026-12-03T09:56:55.781341+00:00"
+  },
+  {
     "id": "8d6610dd4f340280cc8c",
     "headline": "GSTR-3B Changes from April 2027 Introduce New ITC Reclaim Table",
     "summary": "From April 2027, GSTR-3B returns will carry a new ITC reclaim table, according to CAclubindia. The change affects taxpayers who reclaim input tax credit previously reversed in their returns. GST practitioners will need to understand the revised reporting format before filing. Check the official GST portal and notifications for the exact table structure and implementation details before preparing returns.",
@@ -98,6 +108,16 @@
     "link": "https://taxguru.in/sebi/sebi-advisory-against-investments-unregulated-products-foreign-securities.html",
     "published_at": "2026-12-03T09:16:08+00:00",
     "fetched_at": "2026-12-03T09:20:26.403959+00:00"
+  },
+  {
+    "id": "c2f830daf4133b987b3a",
+    "headline": "ITAT Jaipur Holds TP Reference Invalid After Omission of Section 92BA(i)",
+    "summary": "The ITAT Jaipur has held that a transfer pricing reference is invalid following the omission of Section 92BA(i), even for earlier assessment years. Taxpayers with pending transfer pricing references for those earlier years may be able to challenge the proceedings on this ground. Tax practitioners handling international transactions should review pending matters and assess available grounds of appeal.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/tp-reference-invalid-omission-section-92ba-earlier-ay-itat-jaipur.html",
+    "published_at": "2026-12-03T09:10:00+00:00",
+    "fetched_at": "2026-12-03T09:56:55.543770+00:00"
   },
   {
     "id": "c2bf8efbb2e292f87434",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeTR4aHhTZS1XeFNpUThiZGVkSVRJTDBUQnJuWWtxMmlfV0NJV1pmcVVWbks1dDFGOFVpa3AyTFJtWHdxYVd2WWRMdUg5MUFBdHRaWFViNUZDZmdWNjQxMEFXeVZJR2FUdlJoM0M0RmZCemQzdVZnMGllRld1QjhqUHRsN2NocHI2b0VpNkMwUUNDV3E0UjhmUUZRT1llRWptS051UWpfS2lOem1lT25IUjFGQQ?oc=5",
     "published_at": "2026-12-02T11:47:48+00:00",
     "fetched_at": "2026-12-02T19:15:39.812741+00:00"
-  },
-  {
-    "id": "576dc7368495e507d1f3",
-    "headline": "ITAT Bangalore: Rule 7B(1) Covers Only Coffee Grown and Cured by Seller",
-    "summary": "The ITAT Bangalore has held that Rule 7B(1) applies only to coffee that the seller both grows and cures itself. Coffee planters and tax practitioners handling such income should check whether their facts fit this condition before claiming the rule's computation benefit in returns or assessments.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/rule-7b-1-applies-coffee-grown-cured-seller-itat-bangalore.html",
-    "published_at": "2026-12-02T11:30:52+00:00",
-    "fetched_at": "2026-12-02T19:15:32.952551+00:00"
-  },
-  {
-    "id": "261075aa0f48d807edb0",
-    "headline": "ITAT Bangalore: Rule 7B(1) Covers Only Coffee Grown and Cured by Seller",
-    "summary": "The ITAT Bangalore has held that Rule 7B(1) applies only where the seller both grows and cures the coffee. The ruling clarifies the rule's scope for coffee planters claiming its benefit. Assessees who buy coffee from third parties and resell it cannot rely on this provision, so they should review their income computation before filing returns.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOTZCSmlGVWdmX2g0a0lNZmhyWFpxUXh3cFBiYWJMa01GNUJKRlppNGRuNGIzWUUyWjA4Z3BacWdQX3J0OEY5WUFjMnBnaEFXMGF3U2JVWTBpWlRvSlZtMXY4QUFjcUFoVHIyLU9RdWJrOUtINW1FQkdFNlhtZGF0TElza2F5NVEwbXpSX2xBeE1yNTdsM0R6Tw?oc=5",
-    "published_at": "2026-12-02T11:30:52+00:00",
-    "fetched_at": "2026-12-02T19:15:39.812638+00:00"
   }
 ]
