@@ -1,5 +1,25 @@
 [
   {
+    "id": "167044fd8363863b851c",
+    "headline": "GSTR-9 FY 2025-26: Export and SEZ Reconciliation Before Filing",
+    "summary": "TaxGuru has published an invoice-level control guide for practitioners preparing GSTR-9 for FY 2025-26. It covers reconciling export and SEZ turnover, LUT supplies, IGST payments and refunds before filing. Tax professionals handling GST annual returns for exporters and SEZ units can use the guide to cross-check figures ahead of filing.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gstr-9-fy-2025-26-export-sez-reconciliation-filing.html",
+    "published_at": "2026-12-03T08:19:01+00:00",
+    "fetched_at": "2026-12-03T08:22:56.354807+00:00"
+  },
+  {
+    "id": "6def533ec2886685612c",
+    "headline": "Immutable (IMX) Token Risks and Indian VDA Tax Record-Keeping",
+    "summary": "TaxGuru explains Immutable's gaming blockchain and IMX token uses, along with custody and bridge risks. It also outlines Indian tax treatment of virtual digital assets (VDAs) and record-keeping for tax year 2026-27, useful for practitioners advising clients holding crypto tokens. The piece pairs token risk analysis with Indian compliance points for this asset class.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/finance/crypto/immutable-imx-gaming-blockchain-token-risks-indian-tax.html",
+    "published_at": "2026-12-03T08:17:59+00:00",
+    "fetched_at": "2026-12-03T08:22:56.355106+00:00"
+  },
+  {
     "id": "378b1624e68a0163eb50",
     "headline": "REIT, InvIT dividends without TDS: who qualifies and what changes",
     "summary": "Dividends paid by real estate investment trusts (REITs) and infrastructure investment trusts (InvITs) can now be received without tax deducted at source for certain investors. The change alters how these distributions are treated for qualifying unitholders. Tax practitioners and corporate finance teams should check whether their clients fall within the eligible group and how their withholding positions shift.",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPWGx2OTUxb2Q0bUpQSk01eVA0NEEyUDFfTTlFT0lDdjVKSkxqdUowdFFacHJCUXplWTZqVkNfa0w2RE1CcVo1OUlMZTBvZnB1ZXJOMFdkbDVaZVhqWURua3BNSU1oX3RLRDlmTFV1SGR2WWNIZnAtbG5zMlBzb2hrQndaYnJQOTZkWHVaN0o1OWxZOXQ4XzlsMDhHQ0tjb2RZREtFbWJGX2o0bmtlYVNhVmk5SVFZWmptaFk0ZlpncnFzaGQtR1hBbVgwYUZtZU9FVG1FMUJTN0N2YjVLY3FmRVRUbnM3VS1tWDZIeklvV0MtLWtCVWE2NlJvZ2ZRMkVqc0RwYlJhb1plNTdNUF8yQ3RxTWlMN1dRbmxfSmF30gGjAkFVX3lxTE9POG1DNTBJQlJJR0hFMGV3SjJad2Y4M3lJY0xtMlBFcU5IQjNSa2QtME1YQU5xLWEzbFR1MWdkeDl6NzNFN2E2MGhNejRZcFdDekxHVGxWVy1zNjVCZ1lpbWs1SF8xTnFqNUY0cWpDOFdpem9HUm1WOTRrNWJibldOZWt4NlI0bzRtVTFWSXk2VXRLYlRjVGJSN0pVUTUzaE0zQU9ydzJZT0lQc3FNN0E2SlhDS0hOUGpfNFpmZkxBN0JFUFNoQVNKck5OQ1ZEeUd1SFRtSXREYXQ4dDR4V0VrSkJQY19YUFlpN3NyN0w5MUtFdE9nM3h1SVhVc3ZpTFpnVFFMR1pTUzA2VWRMZ0V6R3BmWk1qd2NMZ1QzTE4yckdLYw?oc=5",
     "published_at": "2026-12-02T06:16:57+00:00",
     "fetched_at": "2026-12-02T19:15:39.812596+00:00"
-  },
-  {
-    "id": "894539c802abb2ec2439",
-    "headline": "Supreme Court Issues Notice On HC Ruling Denying ITC On DEPB Licences",
-    "summary": "The Supreme Court has issued notice on a challenge to a High Court ruling that denied input tax credit on DEPB licences under the Tamil Nadu Value Added Tax Act. The matter affects dealers claiming ITC linked to DEPB licences under TNVAT, so practitioners should track further hearings. Source gives no details on the petitioner or High Court reasoning.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTTBkTXNZelFCeFpLcERjSzZzTjJtOC12OFk0dHM4RjZpa0lSclZPRU1aa2ZtaUxzX2t0bFNtWXQtc2lCelZhY2s0b1JyTm5IVVBBZUVVQVo4ZFZUTVp6V3hOaHh0Tm8zQ19JSkxobFc5akFNZ1dKUjM1Wi15SWpmbmI2dGk5MzV2RzVNQVVWVHlNaGxLVE5sOE1PMXB0NU9KWXVYMUJuZmFfQjg3clJHSnBEQ2FiU05fTjFibUQ3Y2ozTDg0ZGE2S01KQkxhUWxKdmloazdoUkVVYVdvWHBjQTl4T1picmtLRGfSAeoBQVVfeXFMUE0wZE1zWXpRQnhaS3BEY0s2c04ybTgtdjhZNHRzOEY2aWtJUnJWT0VNWmtmbWlMc19rdGxTbVl0LXNpQnpWYWNrNG9Sck5uSFVQQWVFVUFaOGRWVE1aeld4Tmh4dE5vM0NfSUpMaGxXOWpBTWdXSlIzNVoteUlqZm5iNnRpOTM1dkc1TUFVVlR5TWhsS1RObDhNTzFwdDVPSll1WDFCbmZhX0I4N3JSR0pwRENhYlNOX04xYm1EN2NqM0w4NGRhNktNSkJMYVFsSnZpaGs3aFJFVWFXb1hwY0E5eE9aYnJrS0Rn?oc=5",
-    "published_at": "2026-12-02T05:44:32+00:00",
-    "fetched_at": "2026-12-02T19:15:39.812573+00:00"
-  },
-  {
-    "id": "f6c2e812cc86f624c7ed",
-    "headline": "GST Annual Return FY 2025-26: Eligibility and Last Date",
-    "summary": "The article covers who must file the GST annual return for FY 2025-26 and the last date for filing. GST-registered taxpayers and their advisers should confirm eligibility and calendar the deadline now. The annual return summarises a year's supplies, tax paid and input tax credit claimed, so reconciling books beforehand helps avoid errors.",
-    "category": "Due Dates",
-    "source": "Due dates",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMjhGZEp3Z0RGRUNfUnQwWmhGMERkZEdGdmoteHNFd3dEVXVYb3E1eWpwVHRGMU1GOG5tVFBHOWpfS0VLdWlTMFVieEtnT3hRaWNBck9KS1BwSF9idFBSbkExbmxyYS1jZUZrTGFlSWMyaDIxbkpuaC1DSmt6a1dIcGpEVjVIMmhsZ1BNdkFKcjdrbXBXMGozV3F1Z0VSVUozS0lsR1Jqc3dKZw?oc=5",
-    "published_at": "2026-12-02T05:43:00+00:00",
-    "fetched_at": "2026-12-02T19:15:40.116831+00:00"
   }
 ]
