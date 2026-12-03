@@ -1,5 +1,15 @@
 [
   {
+    "id": "4cca2954cc787fa4b7a2",
+    "headline": "Form 173B introduced for foreign non-residents seeking exemption on overseas income",
+    "summary": "The Ministry of Finance has introduced Form 173B for eligible foreign individuals working in India who want income tax exemption. The form applies to non-residents and is subject to specified conditions that must be met. The exemption covers only foreign-source income earned abroad and does not extend to any Indian earnings. Eligibility must be checked before filing.",
+    "category": "Direct Tax",
+    "source": "ET Wealth Tax",
+    "link": "https://economictimes.indiatimes.com/wealth/tax/these-foreigners-working-in-india-need-to-file-new-form-173b-to-claim-full-income-tax-exemption-for-their-abroad-income-know-who-is-eligible-for-this/articleshow/136414681.cms",
+    "published_at": "2026-12-03T11:09:56+00:00",
+    "fetched_at": "2026-12-03T11:20:40.418023+00:00"
+  },
+  {
     "id": "c434e3457959819eba67",
     "headline": "ITAT Dehradun Limits Section 69C Bogus Purchase Addition to Gross Profit",
     "summary": "The Dehradun bench of the Income Tax Appellate Tribunal held that an addition under Section 69C for bogus purchases is restricted to the gross profit element where the corresponding sales are undisputed. Assessees facing such additions on alleged bogus purchases can use this ruling to argue against the full purchase value being added back to income.",
@@ -2988,15 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVzVqV1owT1VpQlZTaGN6ZElxaFFBQkJYbUxoamxIQ0ttRURiY2NOLUs3YnNCeEtmeWJnZjl2THBrSFJiUzV2RTN6eHFTZWFnT1I3czJpRlhnUmNSZnVTcW9BVDBqd19pN2pkT256MUdYNHI2OXRHY0ZRdUlmcE9IZkY4YkhKdUJxbHk3X0VCSEFqWkxpb0tsSEtoMlJiRUdaZm41enNLLUdldms?oc=5",
     "published_at": "2026-12-02T13:17:24+00:00",
     "fetched_at": "2026-12-02T19:15:39.812761+00:00"
-  },
-  {
-    "id": "6126d02a5a5db4fc0fd3",
-    "headline": "ITAT Ranchi: Stamp Duty Value Gap Must Be Examined in Purchaser's Hands",
-    "summary": "The Income Tax Appellate Tribunal, Ranchi, has held that any difference between the stamp duty value and the actual consideration on a property purchase must be examined in the hands of the actual purchaser. The ruling matters for practitioners where the registered valuation differs from the price paid, and for assessees facing additions on this ground.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/stamp-duty-difference-examined-actual-purchasers-hands-itat-ranchi.html",
-    "published_at": "2026-12-02T13:11:45+00:00",
-    "fetched_at": "2026-12-02T19:15:32.952464+00:00"
   }
 ]
