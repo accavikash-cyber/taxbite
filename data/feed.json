@@ -1,5 +1,35 @@
 [
   {
+    "id": "3763ac40967ab9e64af4",
+    "headline": "Gauhati HC Quashes GST Registration Cancellation Based on Vague Show Cause Notice",
+    "summary": "The Gauhati High Court has quashed an order cancelling a taxpayer's GST registration, holding that the show cause notice on which the cancellation was based was vague. The ruling matters to taxpayers facing registration cancellation and to tax officers issuing show cause notices, as it shows that a notice lacking clear grounds cannot support cancellation of registration.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-registration-cancellation-based-vague-show-notice-quashed-gauhati-hc.html",
+    "published_at": "2026-12-03T19:30:10+00:00",
+    "fetched_at": "2026-12-03T19:32:01.238561+00:00"
+  },
+  {
+    "id": "f4b73d8ba9c419774db9",
+    "headline": "Gauhati HC Sets Aside GST Registration Cancellation, Allows 30 Days to File Returns",
+    "summary": "The Gauhati High Court has set aside an order cancelling a taxpayer's GST registration and gave the taxpayer 30 days to file pending returns. Practitioners handling GST registration cancellations, especially in the Northeast, may now seek restoration of registrations. The ruling gives affected businesses a chance to comply before cancellation takes effect, offering practical relief in similar disputes.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gauhati-hc-sets-gst-registration-cancellation-taxpayer-30-days-file-returns.html",
+    "published_at": "2026-12-03T19:29:05+00:00",
+    "fetched_at": "2026-12-03T19:32:01.238770+00:00"
+  },
+  {
+    "id": "8d789cfb27e9c758b0b9",
+    "headline": "Madras HC: Income Tax Prosecution Withdrawn On Full Settlement Payment",
+    "summary": "The Madras High Court has held that income tax prosecution can be withdrawn once the assessee pays the full settlement amount. The ruling matters for taxpayers facing prosecution proceedings and for their advocates and tax practitioners handling settlement negotiations. Beyond the headline holding, the available source text offers no further details on the facts, the bench, or the reasoning applied in the decision.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/income-tax-prosecution-withdrawn-full-settlement-payment-madras-hc.html",
+    "published_at": "2026-12-03T19:28:27+00:00",
+    "fetched_at": "2026-12-03T19:32:01.238821+00:00"
+  },
+  {
     "id": "be77de4ee3bfa021c4da",
     "headline": "Delayed GST Return Filing Alone Cannot Justify Section 74: GSTAT Kolkata",
     "summary": "The Goods and Services Tax Appellate Tribunal (GSTAT) Kolkata has held that delay in filing GST returns by itself cannot justify proceedings under Section 74 of the CGST Act. Section 74 deals with demands involving fraud, wilful misstatement or suppression of facts, carrying a longer limitation period and higher penalty. Taxpayers facing such notices may cite this ruling.",
@@ -32,7 +62,7 @@
   {
     "id": "a26cc0860a9250c1ca70",
     "headline": "ITAT Delhi: Higher Demonetisation-Era Cash Sales Alone Cannot Justify Section 69A Addition",
-    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal held that higher cash sales recorded during demonetisation alone do not justify an addition under Section 69A of the Income Tax Act. Taxpayers facing additions based only on increased cash receipts in that period can rely on this ruling in appeals. The department must show more than a rise in cash turnover before treating amounts as unexplained income.",
+    "summary": "The Income Tax Appellate Tribunal, Delhi, has ruled that higher cash sales during demonetisation alone cannot justify an addition under Section 69A of the Income Tax Act. The decision concerns cash receipts in the demonetisation period and affects taxpayers facing Section 69A additions based only on such sales. Practitioners handling similar assessments should note it.",
     "category": "Judgments",
     "source": "TaxGuru",
     "link": "https://taxguru.in/income-tax/higher-cash-sales-demonetisation-cannot-justify-section-69a-addition-itat-delhi.html",
@@ -68,6 +98,16 @@
     "link": "https://taxguru.in/company-law/struck-off-company-restored-statutory-filing-defaults-nclt-bengaluru.html",
     "published_at": "2026-12-03T19:18:24+00:00",
     "fetched_at": "2026-12-03T19:20:10.761224+00:00"
+  },
+  {
+    "id": "f302cd691b53a240c37d",
+    "headline": "NCLT Bengaluru Restores Struck-Off Company Despite Statutory Filing Defaults",
+    "summary": "The National Company Law Tribunal Bengaluru has restored a company that had been struck off from the register, even though it had statutory filing defaults. The order is relevant for companies, directors and professionals handling strike-off and restoration matters under company law. Practitioners dealing with MCA struck-off companies should review the tribunal's reasoning on how pending filing defaults were treated while deciding the restoration application.",
+    "category": "MCA/Company Law",
+    "source": "MCA",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdTZnQmE2RFdabkhWa3V1N1ZqWG9MYjVzaURaTzZ3bGg4SmFmZlBGY0drSm9XbTVvcWs4cUJfOGZxNWF2Y1puNTdYV0RwVWs4cTFXdXRoeThJb2RmbjZsLTctWGN1SXpwZEx3LUYxdTFlb0dQeFVWNThCOWJocUVNQm45UFI1RGtQS1FMVmJIRVhaUE1HRVBzZUFrSjlnUjhFT2JpVkpXWQ?oc=5",
+    "published_at": "2026-12-03T19:18:24+00:00",
+    "fetched_at": "2026-12-03T19:32:06.004316+00:00"
   },
   {
     "id": "e3760d5b8e5ac7db7650",
@@ -2958,45 +2998,5 @@
     "link": "https://taxguru.in/income-tax/section-54f-disallowance-limited-scrutiny-requires-prior-approval-itat-delhi.html",
     "published_at": "2026-12-03T05:24:24+00:00",
     "fetched_at": "2026-12-03T05:59:43.444711+00:00"
-  },
-  {
-    "id": "a7a52e48935ab36d1e40",
-    "headline": "AI Cannot Replace Lawyers or Judges, Say SC, Bombay HC, CESTAT",
-    "summary": "Recent rulings from the Supreme Court, Bombay High Court and CESTAT reportedly stress that artificial intelligence cannot replace lawyers or judges. The observations concern the professional role of advocates and tax practitioners. Key lessons from these forums highlight that human judgment and advocacy remain central to legal proceedings before tax and court authorities.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYV93c3d0MGVaR1BPVjNYS2ZKUEtsUFFOYlhyaTdBU3daMDVfbmFEY0VTMXJtWm9SU2F1dzVlSWh5SXphS2YwMWxWU0RpSVprR2tPZWx2VXBlcUp2ZmphNk5rRDhER3p3SXVTZWxLbjZIanZ6V3B1bi1LaXhldkUxbWhnZmZlWGotMHp1ZlpLRXFadmgyV19IRF9LbXJxYXNKS1R6R0JFbENkQ0VEU2NsdzB0YWtDRGQ4eURkRjNBMjE3TmNSdHdtTzFqY2hUbEpPcVF4Mkk2bkwtWjY1TE1B?oc=5",
-    "published_at": "2026-12-03T05:18:00+00:00",
-    "fetched_at": "2026-12-03T05:33:50.745927+00:00"
-  },
-  {
-    "id": "11f53b36279486172664",
-    "headline": "Supreme Court: Empty LPG Cylinders Are Not Packing Materials Under Karnataka Entry Tax",
-    "summary": "The Supreme Court has held that empty LPG cylinders are not packing materials under the Karnataka Entry Tax Act. The ruling affects gas distributors, cylinder suppliers and businesses bringing goods into Karnataka, since it determines whether cylinders qualify for the packing material exemption. Practitioners advising clients on Karnataka entry tax should review how this judgment changes their treatment of empty cylinders.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd2wtTFJ3V0VBYjJ4eHdFdG1reWNIbjdZLWFOOE9ya1NHWWxHRTlNMlc3MW4wOWFTSXZxeTJhd3ZuZUhHYzUxN0tIeHdYdWdrNFNjd0hLSUt6S0hENXhwc0ZLNzFDT2YyYk10Qk13ckpzNmU1b1BEdDdSUHNKdElTZ2dCLW04WXh4cWZOM21xYkVzS2xKT3k5YQ?oc=5",
-    "published_at": "2026-12-03T05:16:09+00:00",
-    "fetched_at": "2026-12-03T05:23:53.665155+00:00"
-  },
-  {
-    "id": "c027ab71fb7f02b88d41",
-    "headline": "Customs Notification 100/2026 sets filing rules for fish caught by Indian-flagged vessels",
-    "summary": "Customs Notification No. 100/2026-Customs (NT) sets out filing regulations for fish caught by Indian-flagged vessels. Fishing operators and customs practitioners handling marine catch should review the filing requirements it prescribes. As a customs notification, it falls within indirect trade compliance, so advisers serving marine exporters and importers should check how the filing rules apply to their consignments.",
-    "category": "GST/Indirect",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPakZKOFE0UDRwc3dfcmU2ZmZNSGQwUEhJWUZMYlRQMDdUYjZoODNiNHllUkRzRi1RVmJEWjdTdHF0bkgyRXVTZVh6Q01uWS1LWDloZkFvUnhHWWFQZ1VmcmFtUzdqT0RZeGQzOTkwLVB3LWRVTmM3amhvWnFMNExnWTNwTmN0NjFId29qWFpmWFkyZ28xYmZBbF90RER4c1BiSGhMSFRXYmxJcDRmM0JTUk4zc3NpT1VoMHRmTHc0WktvMEU5NXZXVm02UW1Jcmlad0U1eTVyVE5sWHcyUDNULV9oX2ZFbHJIR0lDNkhUZWg?oc=5",
-    "published_at": "2026-12-03T05:15:00+00:00",
-    "fetched_at": "2026-12-03T05:23:50.872418+00:00"
-  },
-  {
-    "id": "4e46ebee513b9fbe75d2",
-    "headline": "Central Excise Notification 59/2026 revises SAED on diesel exports to Rs. 8/litre",
-    "summary": "Central Excise Notification No. 59/2026-Central Excise revises the special additional excise duty (SAED) on diesel exports to Rs. 8 per litre. Exporters of diesel liable to this duty must apply the revised rate to their export clearances. Tax practitioners advising diesel exporters should update duty computations and compliance records accordingly.",
-    "category": "GST/Indirect",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPczVJOGNOT041Z0ljX1JfeWJBVGk0ZlJKNzI1QlAyRm9LdXhpNTZTV0dxNUhnaFFxZDU1c3gwdjBjSlBYVzd6OFJKc2dyQWxOZUNFMEFkclFIYzk0NmNiT3VEQkwwcDdyUEhZZlN4NUNvVG9xUXdzck5TbThpak1xeWluWndlMWVOZ2VvbVNiT05Cd1ZQdTR5ZnBkVm00QWlCbXo0Mzdsb05yQUhpUkstMjFDYU1rbzA1Y1dLbVpxWkxSZVIzaEp0NFNKQ1F4dURVT2laNVJ1R3pEb1BnOUZPTWdhMEREcTgxdk04d0R3?oc=5",
-    "published_at": "2026-12-03T05:15:00+00:00",
-    "fetched_at": "2026-12-03T09:09:25.937685+00:00"
   }
 ]
