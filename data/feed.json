@@ -1,5 +1,25 @@
 [
   {
+    "id": "ad628e8834d42e817bef",
+    "headline": "Allahabad HC Stays GST Recovery Over Composite Section 74 Notice",
+    "summary": "The Allahabad High Court has stayed GST recovery arising from a single composite Section 74 notice covering five financial years. The stay benefits taxpayers who received such combined demand notices under the CGST Act. Tax practitioners handling multi-year Section 74 demands should review their notice structure and consider seeking similar interim relief where recovery is being pursued.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/allahabad-hc-stays-gst-recovery-composite-section-74-notice-financial-years.html",
+    "published_at": "2026-12-03T03:08:46+00:00",
+    "fetched_at": "2026-12-03T03:09:42.137784+00:00"
+  },
+  {
+    "id": "af90f8af4944ff3318e6",
+    "headline": "ITAT Bangalore: Foreign Tax Credit Cannot Be Denied Merely for Delay in Form 67",
+    "summary": "The Income Tax Appellate Tribunal Bangalore has held that a taxpayer cannot be denied foreign tax credit solely because Form 67 was filed late. The ruling gives relief to resident taxpayers who paid tax abroad and claim credit under the Income Tax Act. Practitioners should note that a procedural delay alone does not justify rejecting a genuine claim.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/foreign-tax-credit-cannot-denied-delay-filing-form-67-itat-bangalore.html",
+    "published_at": "2026-12-03T03:06:14+00:00",
+    "fetched_at": "2026-12-03T03:09:42.137976+00:00"
+  },
+  {
     "id": "3d4e84cf14b935ff2a38",
     "headline": "Bombay HC: Customs Provisional Release Orders of Seized Goods Appealable Before CESTAT",
     "summary": "The Bombay High Court has held that a customs communication on the provisional release of seized goods can be appealed before the Customs, Excise and Service Tax Appellate Tribunal (CESTAT). The ruling affects importers and traders whose goods have been seized by customs authorities. Practitioners should note CESTAT is the forum for such challenges.",
@@ -11,8 +31,8 @@
   },
   {
     "id": "09290847198753a53405",
-    "headline": "ITAT Surat Holds Interest on Delayed TDS Payment Deductible, Partly Sets Aside Section 263 Revision",
-    "summary": "The Income Tax Appellate Tribunal, Surat, has held that interest paid on delayed TDS payment is allowable as a deduction. It also partly set aside a revision order passed under Section 263 of the Income Tax Act. The ruling affects taxpayers who deduct tax at source and face Section 263 proceedings, clarifying how such interest is treated in assessments. Practitioners handling similar TDS default and revision matters should review the decision.",
+    "headline": "ITAT Surat: Delayed TDS Interest Deductible; Section 263 Revision Partly Set Aside",
+    "summary": "The Income Tax Appellate Tribunal, Surat, has held that interest paid on delayed deposit of TDS is deductible. It also partly set aside a revision order passed under Section 263 of the Income Tax Act. The ruling affects taxpayers who deposited tax deducted at source late, and practitioners handling assessments and revision proceedings involving such interest claims.",
     "category": "Judgments",
     "source": "TaxGuru",
     "link": "https://taxguru.in/income-tax/delayed-tds-payment-interest-deductible-itat-surat-partly-sets-section-263-revision.html",
@@ -28,6 +48,16 @@
     "link": "https://taxguru.in/income-tax/section-263-revision-invalid-ao-enquired-jurisdictional-hc-ruling-itat-pune.html",
     "published_at": "2026-12-03T03:02:34+00:00",
     "fetched_at": "2026-12-03T03:04:41.389966+00:00"
+  },
+  {
+    "id": "2f8eb93121aeeee36c51",
+    "headline": "ITAT Pune Quashes Section 263 Revision Where AO Enquired and Followed Jurisdictional HC Ruling",
+    "summary": "The Income Tax Appellate Tribunal, Pune, held that a Section 263 revision was invalid because the Assessing Officer had conducted an enquiry and followed a jurisdictional High Court ruling. The decision clarifies that a Commissioner cannot treat an assessment as erroneous and prejudicial to the revenue merely because he disagrees with an outcome reached after proper enquiry. Taxpayers and practitioners defending revisionary proceedings can rely on it where the original assessment reflected a considered view of settled law.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcExsZ3NVczZjTmxRa1M1Tk9ncHJZdVQ4dVRIMnNfWDA4QjkwaVAwVmJ3ckpDVE9QYThLckRMNzA2SF85VjRFdDVnbEtIOUx6Y21aWGJEZTBUMmUyNEhwSkJPNFV2dk9hcWZYZzFWZ09RVVRKSHU2NXJHLVpCaEUySmtfOFo5anF0UDFrTkNVdXNvbjZNWXA5RTVPUW1heUMxNkJ0TnVoQ0stTmYwaU8w?oc=5",
+    "published_at": "2026-12-03T03:02:34+00:00",
+    "fetched_at": "2026-12-03T03:09:49.221078+00:00"
   },
   {
     "id": "4b0f4b9fe2d7ab4f91ee",
@@ -548,6 +578,16 @@
     "link": "https://taxguru.in/goods-and-service-tax/contractor-entitled-separate-gst-payment-tender-specifically-excludes-gst-kerala-hc.html",
     "published_at": "2026-12-02T18:10:47+00:00",
     "fetched_at": "2026-12-02T19:15:32.951894+00:00"
+  },
+  {
+    "id": "883bb754b185a225d8b3",
+    "headline": "Supreme Court: Limitation Can Be Decided as Preliminary Issue Where Facts Admitted",
+    "summary": "The Supreme Court has held that limitation can be decided as a preliminary issue where the foundational facts on which it turns are admitted by the parties. Courts and tribunals can therefore rule on whether a claim is time-barred without waiting for a full trial when those facts are undisputed. Practitioners handling corporate matters should note this.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/limitation-decided-preliminary-issue-foundational-facts-admitted-supreme-court.html",
+    "published_at": "2026-12-02T18:08:50+00:00",
+    "fetched_at": "2026-12-03T03:09:42.138493+00:00"
   },
   {
     "id": "db4c7d0715537af77e63",
