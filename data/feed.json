@@ -1,5 +1,45 @@
 [
   {
+    "id": "eadc3aff167b039f0cdc",
+    "headline": "GSTAT Lucknow: Confiscation Not Valid Merely for Excess Stock or Missing Books",
+    "summary": "The GST Appellate Tribunal (GSTAT) at Lucknow has held that confiscation cannot be invoked merely because stock is in excess of records, or because books of account were not produced. The ruling matters for taxpayers and practitioners defending GST confiscation proceedings, as these two grounds alone are insufficient to justify it.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-confiscation-cannot-invoked-excess-stock-non-production-books-gstat-lucknow.html",
+    "published_at": "2026-12-03T12:00:46+00:00",
+    "fetched_at": "2026-12-03T12:01:47.529137+00:00"
+  },
+  {
+    "id": "0e7babb4b0dbc01ea10b",
+    "headline": "GSTAT Lucknow: Separate UP E-Way Bill Not Mandatory Feb-March 2018",
+    "summary": "The Goods and Services Tax Appellate Tribunal (GSTAT) Lucknow has held that a separate Uttar Pradesh state e-way bill was not mandatory for goods movement between 1 February and 31 March 2018. The ruling is relevant to taxpayers and transporters who moved goods in Uttar Pradesh during that period. Practitioners reviewing e-way bill records may find this useful.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/separate-state-bill-not-mandatory-1-february-31-march-2018-gstat-lucknow.html",
+    "published_at": "2026-12-03T11:59:42+00:00",
+    "fetched_at": "2026-12-03T12:01:47.529357+00:00"
+  },
+  {
+    "id": "9525e656a8ffc025a98d",
+    "headline": "ITAT Chandigarh: Section 194J TDS alone cannot justify 44ADA taxation of YouTubers",
+    "summary": "The Income Tax Appellate Tribunal, Chandigarh, has held that TDS deducted under Section 194J alone cannot justify taxing YouTubers and social media influencers under presumptive taxation Section 44ADA. Section 194J covers TDS on professional and technical fees, while Section 44ADA lets eligible professionals declare income at a presumptive rate.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-194j-tds-cannot-justify-section-44ada-taxation-youtubers-influencers-itat-chandigarh.html",
+    "published_at": "2026-12-03T11:58:22+00:00",
+    "fetched_at": "2026-12-03T12:01:47.529455+00:00"
+  },
+  {
+    "id": "83874e1f4dbce2fc9dbc",
+    "headline": "Three-Year Cash Gap Alone Cannot Justify Section 69A Addition: ITAT Jaipur",
+    "summary": "ITAT Jaipur has held that a three-year gap between cash withdrawal and redeposit cannot alone justify a Section 69A addition under the Income Tax Act. The ruling matters for assessees and practitioners facing unexplained cash-based additions, where withdrawals and redeposits are separated by time. It shows timing gaps alone are insufficient for such additions.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/year-gap-cash-withdrawal-redeposit-cannot-justify-section-69a-addition-itat-jaipur.html",
+    "published_at": "2026-12-03T11:57:01+00:00",
+    "fetched_at": "2026-12-03T12:01:47.529525+00:00"
+  },
+  {
     "id": "a2446a262ca697102afa",
     "headline": "GSTAT Lucknow Bars Multiple Penalties for Same Act Under Section 75(13)",
     "summary": "The GST Appellate Tribunal at Lucknow has held that Section 75(13) of the GST Act bars imposing multiple penalties for the same act or omission. The ruling affects taxpayers and their advisors facing penalty orders under GST. Practitioners can cite this interpretation when challenging duplicate penalties in appeals before the authorities.",
@@ -132,7 +172,7 @@
   {
     "id": "8f73a731395fb3b2c3ed",
     "headline": "ITAT Mumbai Allows Brought Forward Business Loss Set-Off Against Depreciable Asset Capital Gains",
-    "summary": "The Income Tax Appellate Tribunal Mumbai has held that brought forward business loss can be set off against capital gains arising on depreciable assets. The ruling affects taxpayers holding depreciable assets with unabsorbed business losses from earlier years, since such losses can reduce gains on transfer of those assets. Tax practitioners advising businesses on loss utilisation should review the decision before relying on it in filings.",
+    "summary": "The Mumbai Bench of the Income Tax Appellate Tribunal has held that brought forward business losses can be set off against capital gains from transferring depreciable assets. The ruling affects taxpayers and practitioners computing income under capital gains where an earlier business loss remains unabsorbed. Practitioners should read the full order before applying it to specific facts or assessment years.",
     "category": "Judgments",
     "source": "Judgments",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa2FTZUJQOEs1YTFjZXd4cHE2WXJUZ1Vqb0p2aXVJZkVJZXBRMk02eXVQZnlaY252VUl0aFV4cXpURjRiRDRORnhwS0lpdm1yQ2lqQzlFMzZvWVRkWEZXS0F5UDZGZmhBSW5KaWJPUnFDSDF4WnZNNTlTUUJjX0JlN0RUVVoxVkE0T3V3b1VtLUFfNGphUEZDVjhyNk5mSFJWQUp6UnpyTERLT1JSZ1BFZy1fLW5IY1l2?oc=5",
@@ -248,6 +288,16 @@
     "link": "https://taxguru.in/income-tax/unsigned-section-148-notice-wrong-email-address-invalidates-reassessment-itat-amritsar.html",
     "published_at": "2026-12-03T11:28:02+00:00",
     "fetched_at": "2026-12-03T11:30:58.471221+00:00"
+  },
+  {
+    "id": "4f159af3877841a100ce",
+    "headline": "Section 148 Notice Beyond 3 Years Requires Section 151(ii) Sanction: ITAT Delhi",
+    "summary": "The ITAT Delhi has held that a Section 148 notice issued beyond three years requires sanction under Section 151(ii). The ruling affects assessees facing reassessment proceedings after the three-year period and the tax officers who issue such notices. Tax practitioners handling old-year reassessment matters should examine whether the mandated sanction was obtained before the notice was issued.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-148-notice-3-years-requires-section-151-ii-sanction-itat-delhi.html",
+    "published_at": "2026-12-03T11:26:48+00:00",
+    "fetched_at": "2026-12-03T12:01:47.530253+00:00"
   },
   {
     "id": "652cef74a180ef6fd1f1",
@@ -2948,55 +2998,5 @@
     "link": "https://taxguru.in/income-tax/withdrawal-demand-notice-not-bar-rectification-assessment-section-154-delhi-hc.html",
     "published_at": "2026-12-02T16:24:30+00:00",
     "fetched_at": "2026-12-02T19:15:32.952395+00:00"
-  },
-  {
-    "id": "daceaf308cfbadc90f8e",
-    "headline": "UK Seeks Deal on Indian Accounting Qualifications Amid Auditor Shortage",
-    "summary": "The UK is seeking a deal with India on recognising Indian accounting qualifications, as British accountants struggle with a shortage of auditors. Reported by Luxembourg Times, the source text is only a headline, so no terms, timelines or parties' positions are available. Indian chartered accountants with UK audit interests may find this relevant.",
-    "category": "Audit/ICAI",
-    "source": "ICAI",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcGNIQk55Tzc5Q1Y0YXN6QVZteFBRcFpxSWx5T3h4SkU3aHFmeU12d0d5S0xMQ01MSmtBaFVUT3JTcVJMRGtqbTNEd0dIMXlQUGtyWFEybXdNMjQxSmMzd3pNaHU1ZVhSalFNRGl5bWZlTGNtLVd3YVJJbDR2NGY4dk05a3dtWmxsX1A3bGFKX19DRFFuNHVXMkxoaGR1VlFQdFBtSWJPRlM1SGluLXRiVVA1YTctNHZUY0w1bFdkYXJpMEg3TVZpTE85U0F5OV9U?oc=5",
-    "published_at": "2026-12-02T16:20:59+00:00",
-    "fetched_at": "2026-12-02T19:15:39.372074+00:00"
-  },
-  {
-    "id": "4cf078182a40145547d6",
-    "headline": "CAclubindia Forum Resolves Query on ITC for Leased Land Under GST",
-    "summary": "A CAclubindia forum thread asks whether input tax credit under GST is available on expenses relating to the lease of land, and has been marked resolved. GST practitioners and businesses leasing land for their operations may find the query relevant to credit eligibility. Readers should open the linked thread to see the answer the discussion reached.",
-    "category": "GST/Indirect",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ2s2TzlsSm14bFRXZDVqYXdVZWt3dTlyWXFvbC1mbTdQQm9BMFo1SnVRNHh5NXJGaC1aUDB2MXNTc3hieTgtcFVzVHhTdlB1eXQwQUF1Z3BtdERXb0U4MWRSelQwQzRHTVZhX2tvZEthRTZKOFNHQVdDTUZocUtTWkdB?oc=5",
-    "published_at": "2026-12-02T15:49:00+00:00",
-    "fetched_at": "2026-12-02T19:27:21.031048+00:00"
-  },
-  {
-    "id": "a64402c3afe2bf820887",
-    "headline": "REIT and InvIT investors to get TDS relief on dividends under new CBDT rule",
-    "summary": "The Central Board of Direct Taxes has introduced a new rule giving investors in Real Estate Investment Trusts and Infrastructure Investment Trusts relief from tax deducted at source on dividends. The change affects unitholders receiving distributions from these trusts. Tax professionals advising clients who hold REIT or InvIT units should review the revised provisions and reflect the relief in their TDS computations.",
-    "category": "Direct Tax",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYmlrY1hpa2JpNDE3X252SnlyWWh0c1FqZHp2WjdidWpIaGtoUmVneWdQLVM1REpsTFk4YUlhZjJhSy1pZG1ZeDdma3pVclV3RHlxMmZPRmJ4cXIwenFGUEtDTFJDdkZJblFGZklFS05FMnc1blJlSXNmZnZVUFlvaFFNeXFzTUJkWmh5V0NDblIwZkRyT0MxeDlYTWQyN3p6dWdtY0JUeS1VdDBZdi13WmQ0X3pBanM5cTg2TWNOWldpMHhHLTNWamFrRzNtYnRwT2FLcnVzbHNuV09oNVVlbTJod9IB6AFBVV95cUxQM3NsVHhuZWpqbDQtQjE1bmZPcUhiYzdqZFhFRGhFUlZBX1JWR3lpQTBHR2Vqb3dNOGZQTFFGX0Y5RUFZdlhlTW9WUmZZYmxVd01UcnR4RkdFYTdjVUJMb29YUTc5N1h4bk5IX0gzYnVqeU5tQ3Y5N01fVGlpN255dXdiV0UxQVd0N3N2VjdlaEdrZTVQSm4yNGhGU2pLRk11OGgtczZsYnVXUzdtMXhyVVA0ZFZKbnZZVGk2TzEzWFBUSHV5TDh2Q3dlS0JHeUx5U3dxUHF0bi1fdHJpNmpVcFhtWHRBckNK?oc=5",
-    "published_at": "2026-12-02T15:23:54+00:00",
-    "fetched_at": "2026-12-02T19:15:38.077915+00:00"
-  },
-  {
-    "id": "a7f599f1bdec4894d3cb",
-    "headline": "UK seeks government deal letting Indian CAs register for audit work",
-    "summary": "The UK government is reportedly seeking a government-level agreement that would allow Indian chartered accountants to register for audit work in the United Kingdom. The move is aimed at addressing a shortage of auditors there. The available report is brief, so specific conditions, eligibility criteria and timelines are not yet clear from the source.",
-    "category": "Audit/ICAI",
-    "source": "ICAI",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQQm5OaEkwMk5udGNhdV9GMG5Jd2FvaTB6T2Z1WHlGQlJvc3VjMGcyMGcxNG93WkRJcXIxYW8tQnRmbkx5RFhYOS1ON1BTbkluXzZNZ05DUXVncUwtVFgxQlRNVU5yMXJ3akdqOUJvLWtDWWkxQlZydHFXWkNJbnJtWXpBTnVGS0FqT0hNU3lLVEFYTEFTYVhfQUt3R1F4cDFQN3RZenl0aGtaM24weDFNdFVyTUZHRXlhczZwWUg0a1ptcWtMV1lxMzJfZ1hBQkN5c25IeUwxMGUtT29MZy1VV2p5RmMwelVYWnAtcDBNTng2U03SAfgBQVVfeXFMTkJFTS0wM3ZGOGpNcmhXQWdLWGtoLUNtXzl2anFPaGhfaWZlWEs5QWVFQjJjVks4Z3YwdV9xRG42QVVOcE9GbmJMWjlka1NVSmQwbVhvOHJ4V1pGWjlFRHdvSWxwWUhWc09TeUZuRFRhVDR3MDZZdWJhNEJ0X3RPOEhwVGpPWTJCVUk4aTRIM3Axelpjc21VTWc3d3dwQ2x2TDJkSnZsOUJqcnNKYjlwOXlCUWI3dWtfOE5lZ2J4VDFFU2NkRm5FXzRZOXJQMEhNVjhXUTdpWm9xMGoyRElmYnp1YjhVaGp3YlhZM0YzRGlnUzBIUHZNSUk?oc=5",
-    "published_at": "2026-12-02T15:23:46+00:00",
-    "fetched_at": "2026-12-02T19:15:39.371964+00:00"
-  },
-  {
-    "id": "61bdefb92e7b9c3dc416",
-    "headline": "ITAT Upholds Taxability of ₹7.96 Lakh BSNL Ex-Gratia Payment",
-    "summary": "The Income Tax Appellate Tribunal has dismissed an employee's appeal, upholding the tax department's treatment of his ₹7.96 lakh ex-gratia receipt from BSNL as taxable income. The ruling affects taxpayers receiving ex-gratia or similar payouts from public sector employers, who should review how the tribunal reasoned its decision before advising clients on comparable receipts and assessments.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZ1dSRDcwTXVHTmgzT3kyLVBRRlNUX2RoWU9TREtSVHhaNmVTUXRTR3MybWhQRGl4Q3JZRkxQMVZaYjFkR0FKbkxWcWtKU3VkVkwzenRlaGQzLXg4ZUdiTHljTE9zYzdmUVZFdjNESWFpdUxkQXV4VTlDOEMwOEMtUkxEUTZ5eUhwZGpCRE81UDlXaTc4eHUyakFrX05nNkRlTlRmUW9qYnQtTmFWUkRhZ0dUSTZBc0ZadWhjS3lteWs1TlpYSXhQWm9CVnFpVWt1RkF0UDJwX3B2dkt5UTNzcGIwU2FCeG9wMVhkaTlweWFhWU9ySHZfX3JCcXJzMlpJNlhzRHZMUHc?oc=5",
-    "published_at": "2026-12-02T15:11:32+00:00",
-    "fetched_at": "2026-12-02T19:15:39.812471+00:00"
   }
 ]
