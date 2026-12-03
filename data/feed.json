@@ -1,5 +1,35 @@
 [
   {
+    "id": "3d4e84cf14b935ff2a38",
+    "headline": "Bombay HC: Customs Provisional Release Orders of Seized Goods Appealable Before CESTAT",
+    "summary": "The Bombay High Court has held that a customs communication on the provisional release of seized goods can be appealed before the Customs, Excise and Service Tax Appellate Tribunal (CESTAT). The ruling affects importers and traders whose goods have been seized by customs authorities. Practitioners should note CESTAT is the forum for such challenges.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/customs-communication-provisional-release-seized-goods-appealable-cestat-bombay-hc.html",
+    "published_at": "2026-12-03T03:03:56+00:00",
+    "fetched_at": "2026-12-03T03:04:41.389712+00:00"
+  },
+  {
+    "id": "09290847198753a53405",
+    "headline": "ITAT Surat Holds Interest on Delayed TDS Payment Deductible, Partly Sets Aside Section 263 Revision",
+    "summary": "The Income Tax Appellate Tribunal, Surat, has held that interest paid on delayed TDS payment is allowable as a deduction. It also partly set aside a revision order passed under Section 263 of the Income Tax Act. The ruling affects taxpayers who deduct tax at source and face Section 263 proceedings, clarifying how such interest is treated in assessments. Practitioners handling similar TDS default and revision matters should review the decision.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/delayed-tds-payment-interest-deductible-itat-surat-partly-sets-section-263-revision.html",
+    "published_at": "2026-12-03T03:03:19+00:00",
+    "fetched_at": "2026-12-03T03:04:41.389918+00:00"
+  },
+  {
+    "id": "708743573ceb6db92e8d",
+    "headline": "ITAT Pune Holds Section 263 Revision Invalid Where AO Followed Jurisdictional HC Ruling",
+    "summary": "The Pune bench of the ITAT held that a Section 263 revision was invalid where the Assessing Officer had made enquiries and followed the jurisdictional High Court ruling. Assessees and tax practitioners facing revisionary orders can cite this ruling where the AO's assessment rests on enquiry and binding jurisdictional precedent. It guides Section 263 proceedings on similar facts.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-263-revision-invalid-ao-enquired-jurisdictional-hc-ruling-itat-pune.html",
+    "published_at": "2026-12-03T03:02:34+00:00",
+    "fetched_at": "2026-12-03T03:04:41.389966+00:00"
+  },
+  {
     "id": "4b0f4b9fe2d7ab4f91ee",
     "headline": "ITAT Delhi Deletes Rs. 28.13 Lakh Section 271D Penalty",
     "summary": "The Income Tax Appellate Tribunal, Delhi, has deleted a Rs. 28.13 lakh penalty under Section 271D, which had been levied in connection with cash receipt of property sale consideration. The decision matters for taxpayers, advocates and tax practitioners dealing with property sale receipts and Section 271D penalty exposure in similar cases.",
@@ -51,8 +81,8 @@
   },
   {
     "id": "2886ba1e1895f610c935",
-    "headline": "ITAT Chennai: Section 80IA Deduction Claimed By Letter Must Be Considered",
-    "summary": "The Income Tax Appellate Tribunal in Chennai held that a Section 80IA deduction claimed through a letter filed during assessment proceedings must be considered by the Assessing Officer. The ruling affects taxpayers who raise infrastructure or eligible undertaking deductions after filing their return, meaning late claims cannot be ignored simply because they arrived late. Tax practitioners handling assessment appeals should review the decision for pending matters.",
+    "headline": "ITAT Chennai: Section 80IA Claim Raised by Letter During Assessment Must Be Considered",
+    "summary": "The Income Tax Appellate Tribunal in Chennai has held that a Section 80IA deduction claimed through a letter during assessment proceedings must be considered by the Assessing Officer. The ruling helps taxpayers whose deduction claims reached the department only through correspondence after the return was filed. Tax practitioners handling eligible undertaking cases should check pending assessments where such claims were raised by letter.",
     "category": "Judgments",
     "source": "Judgments",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN0VUaWhYU0Q3RnM4cW96REYxQklCY3F6WHlUNXlockZsOVJnRUhmTGp1UXF4VTBDdFJqRWJZY0dtOEgtT0hfWk93OHZDdjgzUzlFNlZneXMyVFdHM0hDVHZQQXc5YjhVWVNnVVFXbUtGWnE5b2RweklWNno0M3lOVGhrOXZac1RqNmlENld0anBxS0ZJWVpFUV9rSWJGZFU3WlRUZkNnQ1ptNGhoZFJmZHVOWFJJa0hETVk4?oc=5",
@@ -1908,6 +1938,16 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZnlid2VXWmplc1ZYbjhsYzdZemt6cGMzWVhlTlc5Wm5UclNsMExoZVVLNDhDelVIT1hfQVVTaEJOVzVqSkdPNVRyOVdRME1WRGY2N25GLVNPMWlSNHl6WkZMeHJfeWVMVnhaazJyVm5RekZkZXA1X3Bvb2ExdU1TS1dBN1h1TGdQTVN4MnpSTE9jVlFwZnNIXy1PbXVhU3dlR1FhWmpUdjQtVzg5ZTZKVDhhMA?oc=5",
     "published_at": "2026-12-02T04:37:41+00:00",
     "fetched_at": "2026-12-02T19:15:38.443972+00:00"
+  },
+  {
+    "id": "6007b8efda50edbf1f8f",
+    "headline": "TDS RPU and FVU 1.2 Available for Forms 138, 140, 143, 144",
+    "summary": "The latest TDS Return Preparation Utility (RPU) and File Verification Utility (FVU) version 1.2 are available for Forms 138, 140, 143 and 144. Both utilities help prepare returns and validate files before upload to the e-filing system. Tax practitioners and corporate finance teams handling these filings should use the latest version before submitting returns.",
+    "category": "Direct Tax",
+    "source": "Due dates",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Yd0ZzN0FoSmlfc0tVS3NEREJzLTBIZ3ZRYlRQckNQSFB5SVdTX3FLeEVycHNReUpKRUhEZjkwQzBaZzM1MnJ6UTJsSTdOaDFoZEU0dzNSYVBfVlhWV19TWTBrSU5UYlFXaGw2dGlNOE11OGJZLUFEZWp3OWk?oc=5",
+    "published_at": "2026-12-02T04:15:23+00:00",
+    "fetched_at": "2026-12-03T03:04:47.373450+00:00"
   },
   {
     "id": "741e18632a01da4f9dc2",
