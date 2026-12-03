@@ -1,5 +1,75 @@
 [
   {
+    "id": "49b835c0e3aaeb9b1330",
+    "headline": "NCLT Kolkata: Section 66 Not for Buying Out Minority Shareholders",
+    "summary": "The National Company Law Tribunal, Kolkata Bench, has held that Section 66 of the Companies Act, 2013 cannot be invoked merely to buy out minority shareholders. Companies, promoters and advisers dealing with minority exits should note that the capital reduction provision cannot serve that purpose alone.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/company-law/section-66-cannot-invoked-buy-minority-shareholders-nclt-kolkata.html",
+    "published_at": "2026-12-03T06:09:04+00:00",
+    "fetched_at": "2026-12-03T06:09:58.573218+00:00"
+  },
+  {
+    "id": "55cdfcfe1262ffdebe31",
+    "headline": "Brand Promotion for Overseas Entity Taxable as Intermediary: CESTAT Ahmedabad",
+    "summary": "CESTAT Ahmedabad has held that brand promotion services facilitated for an overseas entity are liable to service tax as intermediary services. The decision clarifies service tax treatment of intermediary arrangements involving foreign clients. Tax practitioners advising companies on promotion services for overseas entities should note this ruling when assessing service tax liability and examining similar transactions carefully.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/service-tax/brand-promotion-services-facilitated-overseas-entity-liable-service-tax-intermediary-cestat-ahmedabad.html",
+    "published_at": "2026-12-03T06:08:31+00:00",
+    "fetched_at": "2026-12-03T06:09:58.573456+00:00"
+  },
+  {
+    "id": "5f2c3d3a7c4ec13bed67",
+    "headline": "CESTAT Chennai: Oil-Treated Insoluble Sulphur Falls Under CTH 2503, Not 3812",
+    "summary": "The Chennai bench of CESTAT has held that oil-treated insoluble sulphur is classifiable under customs tariff heading 2503, not heading 3812. The ruling affects importers and customs practitioners handling this product, since the heading determines the applicable duty treatment. Similar classification disputes may draw on this order for the reasoning applied.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/oil-treated-insoluble-sulphur-classifiable-cth-2503-not-cth-3812-cestat-chennai.html",
+    "published_at": "2026-12-03T06:07:40+00:00",
+    "fetched_at": "2026-12-03T06:09:58.573495+00:00"
+  },
+  {
+    "id": "ef523aa8ae12170b71b5",
+    "headline": "GSTAT Prayagraj: No ITC for Bona Fide Buyer If Supplier Doesn't Pay",
+    "summary": "The Goods and Services Tax Appellate Tribunal at Prayagraj has held that a bona fide purchaser cannot claim input tax credit where the supplier has failed to pay the tax. Good faith alone does not protect recipient's credit claim. Registered taxpayers and practitioners advising buyers should verify that suppliers have paid tax before availing ITC on such invoices.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-itc-not-bona-fide-purchaser-supplier-fails-pay-tax-gstat-prayagraj.html",
+    "published_at": "2026-12-03T06:07:07+00:00",
+    "fetched_at": "2026-12-03T06:09:58.573534+00:00"
+  },
+  {
+    "id": "18ca34a46f3e6dfdd011",
+    "headline": "Delhi HC: GST Portal Limitations Cannot Justify Refund Rejection Without Reasoned Order",
+    "summary": "The Delhi High Court has held that limitations of the GST portal cannot by themselves justify rejecting a refund claim. Tax authorities must pass a reasoned order explaining the grounds for rejection. This affects GST registered taxpayers who file refund applications and the practitioners who handle them. Taxpayers facing portal-based refund rejections may rely on this ruling when challenging such orders.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-portal-limitations-cannot-justify-rejection-refund-without-reasoned-order-delhi-hc.html",
+    "published_at": "2026-12-03T06:06:34+00:00",
+    "fetched_at": "2026-12-03T06:09:58.573582+00:00"
+  },
+  {
+    "id": "6edbc8cf50facaae686d",
+    "headline": "Allahabad HC Condones GST Appeal Delay Subject to Rs. 10,000 Costs",
+    "summary": "The Allahabad High Court has condoned the delay in filing a GST appeal, subject to the appellant paying costs of Rs. 10,000. Condonation means the court accepts a late appeal and allows it to be heard on merits despite the missed limitation period. Taxpayers facing late GST appeals should note this conditional relief.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-appeal-delay-condoned-subject-payment-rs-10-000-costs-allahabad-hc.html",
+    "published_at": "2026-12-03T06:06:13+00:00",
+    "fetched_at": "2026-12-03T06:09:58.573604+00:00"
+  },
+  {
+    "id": "9d28438479e473f66dd0",
+    "headline": "GSTAT: Excess ITC alone cannot justify Section 74 invocation without evidence of tax evasion",
+    "summary": "The GST Appellate Tribunal has held that excess input tax credit claimed alongside a delayed GSTR-3B filing does not by itself justify invoking Section 74 of the CGST Act. Authorities must produce evidence of tax evasion, such as suppression or fraud, before extended limitation and higher penalties can apply. The ruling benefits taxpayers facing demands over delayed returns and excess credit.",
+    "category": "Judgments",
+    "source": "Taxscan",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZXk3RkdyR2hEYTItVThDVkZEb2NGc3g2bU4xRWdjeVVDcXNrbHQwNmRSQTZocFNaXzlrMW05cXlJRWxQdEhVQlF2cjVnVEN2Y3RfbmNRNUZsZmlCWHNBTDVWaTFKVk5nMmlFeFJWQy1tRjNSS3RhaWJmbWtvZDhKM0JyQWtaWFJiOUY3Z181M2ZVNEhOdzVrUkJ3UllWY1hZYVFYdi1jaE85SEZwcUFNc0dKdm1ueDBvamRJbExla1NpV0s0NWVlbjI5OEtpSXdLYlNWajBQcFY?oc=5",
+    "published_at": "2026-12-03T06:00:00+00:00",
+    "fetched_at": "2026-12-03T06:09:58.817447+00:00"
+  },
+  {
     "id": "0f616677e8459fd72796",
     "headline": "ITAT Mumbai: ESOP Enquiry Direction Cannot Sustain Revision Without Identified Error",
     "summary": "The Income Tax Appellate Tribunal Mumbai held that a general direction for an ESOP enquiry cannot sustain a revision order unless an error is specifically identified. The ruling means revision proceedings built on blanket directions, without a pinpointed error, lack support for employee stock option matters.",
@@ -2928,75 +2998,5 @@
     "link": "https://economictimes.indiatimes.com/wealth/tax/property-seller-accepts-rs-6-75-lakh-cash-faces-100-income-tax-penalty-itat-chennai-cancels-penalty-after-hearing-his-explanation/articleshow/136030096.cms",
     "published_at": "2026-11-21T08:10:52+00:00",
     "fetched_at": "2026-12-02T19:15:34.406541+00:00"
-  },
-  {
-    "id": "bbce9526daaeb88d741f",
-    "headline": "CBDT Releases FAQ on FAST-DS Foreign Asset Disclosure Scheme for Small Taxpayers",
-    "summary": "The Central Board of Direct Taxes has released an FAQ on the FAST-DS scheme, a voluntary disclosure programme for individuals. Taxpayers can declare foreign assets and income not previously reported until December 31, 2026. The FAQ clarifies whether rental, interest and dividend incomes from foreign sources must be declared, helping small taxpayers and their advisers decide what to disclose before the deadline.",
-    "category": "Direct Tax",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/foreign-asset-disclosure-for-small-taxpayers-do-you-need-to-declare-rental-interest-and-dividend-incomes-under-fast-d-rules/articleshow/136027852.cms",
-    "published_at": "2026-11-21T04:42:00+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406584+00:00"
-  },
-  {
-    "id": "7baac6fb81d3aa6c2ae5",
-    "headline": "ITAT Bangalore Rules for Businessman on Rs 4.10 Crore Cash Seizure",
-    "summary": "The Income Tax Appellate Tribunal in Bangalore ruled in favour of businessman Amarlal, who challenged the Income Tax Department's seizure of Rs 4.1 crore in cash and Rs 8.11 crore worth of jewellery. He showed before the tribunal that the seized assets were legitimate business income. The tribunal accepted his income claims and directed the department to apply standard tax rates to the recognised income.",
-    "category": "Judgments",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/rs-4-10-crore-cash-rs-8-11-crore-jewellery-seized-by-i-t-dept-businessman-challenges-tax-action-and-wins-in-itat-bangalore/articleshow/136028394.cms",
-    "published_at": "2026-11-21T03:30:00+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406564+00:00"
-  },
-  {
-    "id": "b69f1bf6da82bf0b61a2",
-    "headline": "CBDT Guides Taxpayers on Seeking Amnesty for Undisclosed Foreign Bank Accounts",
-    "summary": "The CBDT has introduced the FAST-DS 2026 amnesty scheme for taxpayers who failed to disclose foreign assets in their income tax returns. Holders of joint foreign accounts must declare their individual interests, regardless of who funded the account. Updated guidance also explains how jointly owned accounts should be valued for tax purposes. Affected taxpayers should review their foreign holdings and reporting obligations carefully.",
-    "category": "Direct Tax",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/failed-to-disclose-your-foreign-bank-account-in-itr-cbdt-tells-taxpayers-how-to-seek-income-tax-amnesty/articleshow/136024723.cms",
-    "published_at": "2026-11-20T11:42:31+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406605+00:00"
-  },
-  {
-    "id": "503be3524bfb2af9900b",
-    "headline": "EPF Systematic Withdrawal Plan approved; tax treatment of instalments under debate",
-    "summary": "The Central Board of Trustees has approved a Systematic Withdrawal Plan letting EPF members nearing retirement take savings in pre-defined instalments instead of a one-time payout. Analysts argue tax advantages should extend to these instalment withdrawals too. Upcoming regulations are expected to clarify taxation of interest earned on funds left after withdrawals.",
-    "category": "Direct Tax",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/swp-in-epf-is-fine-but-will-you-need-to-pay-income-tax-on-these-withdrawals-from-retirement-corpus-experts-weigh-in/articleshow/136019811.cms",
-    "published_at": "2026-11-20T09:22:41+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406629+00:00"
-  },
-  {
-    "id": "436d002b34946b294975",
-    "headline": "ITAT Jaipur Rules for Retired RBI Employee on Leave Encashment Tax",
-    "summary": "The Income Tax Appellate Tribunal in Jaipur ruled in favour of Mr. Jain, a retired Reserve Bank of India employee, who received Rs 22.47 lakh as leave encashment. The Income Tax Department had raised a tax demand of Rs 8.09 lakh. Following Jain's appeal, the tribunal held that leave encashment exemptions should align with current government salary revisions.",
-    "category": "Judgments",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/retired-employee-gets-rs-8-09-lakh-tax-demand-on-rs-22-47-lakh-leave-encashment-wins-case-in-itat-jaipur/articleshow/135984085.cms",
-    "published_at": "2026-11-19T09:31:23+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406651+00:00"
-  },
-  {
-    "id": "1c76ec609cbaee6fee0d",
-    "headline": "Who pays tax on gifted Rs 10 lakh invested in mutual funds?",
-    "summary": "A reader asks who pays tax if her husband gifts her Rs 10 lakh to invest in mutual funds and shares. She plans to sell at a profit and reinvest the proceeds, including gains, over several years, and asks whether gains will be taxed proportionately in the hands of the couple. The excerpt omits the published answer.",
-    "category": "Direct Tax",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/my-husband-wants-to-gift-rs-10-lakh-to-invest-in-mutual-funds-and-shares-who-will-pay-tax-on-profits/articleshow/135913479.cms",
-    "published_at": "2026-11-17T10:37:32+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406691+00:00"
-  },
-  {
-    "id": "a905ca6cf7a8a74c21fe",
-    "headline": "Budget 2027 may see STT cut and bond tax review, experts suggest",
-    "summary": "Ahead of Budget 2027, discussions are underway on possible tax reforms affecting both equities and bonds. Experts are urging the government to lower Securities Transaction Tax to boost market liquidity and competitiveness. They also recommend reviewing bond taxation to improve post-tax returns for investors. The government must balance revenue needs against investor incentives and market growth goals, and no decision has been announced yet.",
-    "category": "Direct Tax",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/budget-2027-will-the-government-cut-stt-and-offer-tax-relief-on-bonds-heres-what-experts-have-to-say/articleshow/135918104.cms",
-    "published_at": "2026-11-17T09:06:12+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406713+00:00"
   }
 ]
