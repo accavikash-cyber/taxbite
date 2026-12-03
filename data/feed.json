@@ -1,5 +1,45 @@
 [
   {
+    "id": "bd42d1e1ac1e02e4573f",
+    "headline": "Service tax demand based solely on ITR mismatch quashed by CESTAT Kolkata",
+    "summary": "The CESTAT Kolkata bench has quashed a service tax demand that was based solely on a mismatch between income tax return data and service tax returns. The tribunal's decision means that a data variance alone is not enough to sustain a demand. Practitioners handling similar notices based only on return mismatches may cite this ruling.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/service-tax/service-tax-demand-based-solely-itr-mismatch-quashed-cestat-kolkata.html",
+    "published_at": "2026-12-03T19:36:52+00:00",
+    "fetched_at": "2026-12-03T19:37:15.285320+00:00"
+  },
+  {
+    "id": "c9f166059ab3bb47dce3",
+    "headline": "CESTAT Kolkata: Mattresses, Mattress Scrap Eligible for SSI Exemption",
+    "summary": "CESTAT Kolkata has held that mattresses and mattress manufacturing scrap are eligible for the SSI exemption under excise law. The ruling affects mattress manufacturers claiming small-scale industry benefits and the advisers handling their excise matters. Practitioners may wish to review pending or past SSI exemption claims covering these goods in light of this decision.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/excise-duty/mattresses-mattress-manufacturing-scrap-eligible-ssi-exemption-cestat-kolkata.html",
+    "published_at": "2026-12-03T19:34:59+00:00",
+    "fetched_at": "2026-12-03T19:37:15.285487+00:00"
+  },
+  {
+    "id": "7259ff7036bade93e0bb",
+    "headline": "Delhi HC: Loans and Advances Qualify as Assets for Extended Reassessment Limit under Section 149",
+    "summary": "The Delhi High Court has held that loans and advances can qualify as assets for the extended reassessment limitation period under Section 149 of the Income Tax Act. Where income escaping assessment is linked to such assets, the Revenue may reopen assessments beyond the normal time limit. Tax officers and assessees handling reassessment notices involving loans or advances should review this ruling carefully.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/loans-advances-qualify-assets-extended-reassessment-limitation-section-149-delhi-hc.html",
+    "published_at": "2026-12-03T19:33:10+00:00",
+    "fetched_at": "2026-12-03T19:37:15.285533+00:00"
+  },
+  {
+    "id": "4157c3461cd8ae93df46",
+    "headline": "Delhi HC: TDS Credit Cannot Be Denied for Bona Fide Delay Beyond Assessee's Control",
+    "summary": "The Delhi High Court has held that TDS credit cannot be denied where the delay was bona fide and beyond the assessee's control. The ruling protects taxpayers from losing credit for TDS deducted on their behalf when lapses arise from circumstances outside their reasonable control. Tax practitioners advising clients on TDS credit claims should review the judgment for its application to similar delay situations.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/tds-credit-cannot-denied-bona-fide-delay-assessees-control-delhi-hc.html",
+    "published_at": "2026-12-03T19:32:35+00:00",
+    "fetched_at": "2026-12-03T19:37:15.285579+00:00"
+  },
+  {
     "id": "3763ac40967ab9e64af4",
     "headline": "Gauhati HC Quashes GST Registration Cancellation Based on Vague Show Cause Notice",
     "summary": "The Gauhati High Court has quashed an order cancelling a taxpayer's GST registration, holding that the show cause notice on which the cancellation was based was vague. The ruling matters to taxpayers facing registration cancellation and to tax officers issuing show cause notices, as it shows that a notice lacking clear grounds cannot support cancellation of registration.",
@@ -1408,6 +1448,16 @@
     "link": "https://taxguru.in/goods-and-service-tax/bcas-seeks-gst-return-correction-relief-safeguards-against-gstr-3b-hard-locking.html",
     "published_at": "2026-12-03T12:01:24+00:00",
     "fetched_at": "2026-12-03T12:08:17.069902+00:00"
+  },
+  {
+    "id": "21612da0e08303ac0593",
+    "headline": "BCAS Seeks GST Return Correction Relief and Safeguards Against GSTR-3B Hard Locking",
+    "summary": "The Bombay Chartered Accountants Society has sought relief allowing taxpayers to correct GST returns and safeguards against hard locking of GSTR-3B filings. The representation concerns practitioners and businesses who face difficulties amending returns once filed. BCAS is asking authorities to ensure the proposed locking mechanism does not block compliant taxpayers from rectifying errors.",
+    "category": "Due Dates",
+    "source": "Due dates",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYXV2SHNsUWdyZS04eVhfS1A3MzJpYmxZdjJUWFlUQmFWcEVYdENjazFIc2wwU2RmcHV0NmZFbGFXVlpIc3pLS2otcVZNd3F2b0tqbzhhQXA2U2NRREV0VUtvUU5FNGtvVGM3TUU3SVBPNnBYZkZmZjNpME1DNW15aFpOWjc5VlA5cldaTW5Wc0tIRDBqVDREY214TldGckloalRjaTNOS0tUWWhYNWhWNWJfSXhiVjFTeU1sRmRKQkwwZTA?oc=5",
+    "published_at": "2026-12-03T12:01:24+00:00",
+    "fetched_at": "2026-12-03T19:37:21.864023+00:00"
   },
   {
     "id": "eadc3aff167b039f0cdc",
@@ -2948,55 +2998,5 @@
     "link": "https://taxguru.in/income-tax/section-36-1-viia-deduction-lic-housing-computed-special-reserve-deduction-itat-mumbai.html",
     "published_at": "2026-12-03T05:28:23+00:00",
     "fetched_at": "2026-12-03T05:28:46.783648+00:00"
-  },
-  {
-    "id": "678ff0bcf0312a20b202",
-    "headline": "Quashed CBIC Instruction Cannot Bar Fresh Solar Permissions: Andhra Pradesh HC",
-    "summary": "The Andhra Pradesh High Court has held that a CBIC instruction, once quashed, cannot be used to bar fresh solar permissions. Authorities therefore cannot rely on the set-aside instruction to refuse new solar-related applications. The ruling matters for importers, solar businesses and their advisers, because a struck-down departmental instruction does not govern fresh applications. Practitioners handling customs matters should note this.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/custom-duty/quashed-cbic-instruction-cannot-bar-fresh-solar-permissions-andhra-pradesh-hc.html",
-    "published_at": "2026-12-03T05:27:15+00:00",
-    "fetched_at": "2026-12-03T05:28:46.783701+00:00"
-  },
-  {
-    "id": "8eaf4997fdccf9466a27",
-    "headline": "Quashed CBIC Instruction Cannot Bar Fresh Solar Permissions: Andhra Pradesh HC",
-    "summary": "The Andhra Pradesh High Court has held that a CBIC instruction, once quashed, cannot be used to bar fresh permissions for solar projects. The decision addresses whether the quashed instruction can continue to restrict such applications. Practitioners advising solar businesses on customs and indirect tax matters may find the ruling relevant to pending and future permission requests.",
-    "category": "Judgments",
-    "source": "Customs",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWE5lcTRtM0gwWGg3Nk1FR2c2WnVEblB5SGQ1YkcwdE9UeWEwc2l1U0czaGozclN6S0xaRC1FRHYySGM2UUVCNkYtc29SZjN2bFpRZDVQaGhUZnM0LW1WWEdTTnNaYXRBVktjc3lZN1NSbVJNOERaRTNpU3FoX0hIZmVycmVUQ0kwU1JXbzhXR0JpdU5OZGhsOElqZFk0dTdzVTlKajdzdVQ3eXBhS2N2RXphMA?oc=5",
-    "published_at": "2026-12-03T05:27:15+00:00",
-    "fetched_at": "2026-12-03T05:33:56.201532+00:00"
-  },
-  {
-    "id": "43c56bb38d7300dfa528",
-    "headline": "RBI Ombudsman Annual Report 2025-26 Available for Download",
-    "summary": "The Reserve Bank of India's Ombudsman Annual Report for 2025-26 is available as a downloadable PDF. The report relates to the RBI's banking ombudsman scheme, which handles customer complaints against regulated entities such as banks. Banks, NBFCs and compliance teams tracking RBI grievance redressal may want to review it. Full figures are contained in the PDF itself.",
-    "category": "SEBI/RBI",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeUo2MVVCWlV3b0IwblR5TTRELTZfSi02OERsMm14Ylg2OEVyOUh1NFcwUkVuZEhZUHlSTnp5cFJ1VHpOWVRVakZDTlJLMGhCTXR1ZVYydU5Ra0dDX2JvVHFRNl9Yb09vZnhCVDk1U3lGdkVmMWs2d1NBSUZIamFRTjBVblJnZlZXanZFb3JfV1VNeWVnLVhnV2plUGtGYmdNSklHOTY5NA?oc=5",
-    "published_at": "2026-12-03T05:26:00+00:00",
-    "fetched_at": "2026-12-03T05:33:50.745275+00:00"
-  },
-  {
-    "id": "cd1070ed4680933850a7",
-    "headline": "Supreme Court Dismisses SLP Against Restoration of Section 153C Notices",
-    "summary": "The Supreme Court has dismissed a special leave petition challenging the restoration of notices issued under Section 153C of the Income-tax Act, 1961. Section 153C allows the assessing officer to take up assessment of income of persons other than the searched person, where seized material belongs to them. Practitioners handling search-related assessments should take note.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/supreme-court-dismisses-slp-against-restoration-section-153c-notices.html",
-    "published_at": "2026-12-03T05:25:04+00:00",
-    "fetched_at": "2026-12-03T05:28:46.783744+00:00"
-  },
-  {
-    "id": "e5f2edd69eca5c416f9d",
-    "headline": "ITAT Delhi: Section 54F disallowance beyond limited scrutiny needs prior approval",
-    "summary": "The Income Tax Appellate Tribunal, Delhi, has held that disallowing a Section 54F deduction beyond the scope of limited scrutiny requires prior approval. The ruling affects taxpayers claiming Section 54F exemptions on capital gains and assessing officers who must obtain approval before extending such disallowances. Practitioners handling scrutiny matters with Section 54F claims should check whether approval was obtained.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-54f-disallowance-limited-scrutiny-requires-prior-approval-itat-delhi.html",
-    "published_at": "2026-12-03T05:24:24+00:00",
-    "fetched_at": "2026-12-03T05:59:43.444711+00:00"
   }
 ]
