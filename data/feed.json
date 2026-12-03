@@ -1,5 +1,15 @@
 [
   {
+    "id": "b83f52cf0571ff436ecb",
+    "headline": "GSTR-9 and GSTR-9C FY 2025-26 table-wise filing and reconciliation guide",
+    "summary": "TaxGuru has published a ready reckoner for GSTR-9 and GSTR-9C for FY 2025-26, covering annual return requirements. The guide walks through table-wise reporting of turnover, input tax credit and tax payments, plus reconciliation, disclosures and annual return filing requirements. Practitioners and finance teams preparing these annual GST returns can use it as a table-by-table reference.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gstr-9-gstr-9c-fy-2025-26-table-wise-filing-reconciliation-guide.html",
+    "published_at": "2026-12-03T14:31:28+00:00",
+    "fetched_at": "2026-12-03T14:35:46.202775+00:00"
+  },
+  {
     "id": "4d776801952c6f3375b8",
     "headline": "GSTAT Pune Sets Aside Interest on Erroneous GST Refund",
     "summary": "The GST Appellate Tribunal (GSTAT) Pune has set aside interest demanded on an erroneous GST refund where the taxpayer's input tax credit (ITC) utilisation was not proven. The ruling is relevant to GST practitioners and taxpayers facing interest demands on refunds that were later held erroneous.",
@@ -2988,15 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaVNNS2NmMkM2eV9hSlFwdVVDRUJlaDNMR3NnU1BmamxGUHJhZVJhWFJHd0s0VWFGY2FGOUw2QXFXN3hsZTNZQW1FaF8xWTdtV1pLTS1iTTN6VUpGdkwtU21KT2ttNFFWQmt4bjE3Q0F5YzhPUHROOFVDTHJ6clRGdVROZHZJekRfMlNHbTh5Vl9zdkFzUDExbDlQTFRmazNzekNlTEZPMzNoRHROWVhjS3dIYk5mYk0tLUJMOC1RRQ?oc=5",
     "published_at": "2026-12-03T03:10:47+00:00",
     "fetched_at": "2026-12-03T03:20:00.171568+00:00"
-  },
-  {
-    "id": "ad628e8834d42e817bef",
-    "headline": "Allahabad HC Stays GST Recovery Over Composite Section 74 Notice",
-    "summary": "The Allahabad High Court has stayed GST recovery arising from a single composite Section 74 notice covering five financial years. The stay benefits taxpayers who received such combined demand notices under the CGST Act. Tax practitioners handling multi-year Section 74 demands should review their notice structure and consider seeking similar interim relief where recovery is being pursued.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/allahabad-hc-stays-gst-recovery-composite-section-74-notice-financial-years.html",
-    "published_at": "2026-12-03T03:08:46+00:00",
-    "fetched_at": "2026-12-03T03:09:42.137784+00:00"
   }
 ]
