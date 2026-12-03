@@ -1,5 +1,15 @@
 [
   {
+    "id": "ea576fb6c920cd29be38",
+    "headline": "Interest on Supplementary Invoices and Debit Notes Under GST Examined",
+    "summary": "This TaxGuru analysis examines when GST interest applies to debit notes, supplementary invoices and subsequent price revisions under Sections 34 and 50. It reviews relevant judicial rulings on these issues. Businesses that issue or receive supplementary invoices and debit notes, and their tax advisers, should note how price revisions can affect interest liability under these provisions.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/interest-supplementary-invoices-debit-notes-gst.html",
+    "published_at": "2026-12-03T13:02:19+00:00",
+    "fetched_at": "2026-12-03T13:05:17.760775+00:00"
+  },
+  {
     "id": "0e439bff34b0300c77cf",
     "headline": "Delhi HC Framework for Deleting Tax Demands Pending Supreme Court Precedents",
     "summary": "The Delhi High Court has set out a framework for deleting tax demands even while related issues are pending before the Supreme Court. The analysis, published by TaxCorp AI, examines how such deletions are approached when relevant Supreme Court precedents are still awaited. It matters to assessees and practitioners contesting demands tied to undecided apex court questions.",
@@ -11,8 +21,8 @@
   },
   {
     "id": "0e01e699a84b907242c1",
-    "headline": "Madras HC Rules Section 50C Stamp Duty Amendment Applies Prospectively",
-    "summary": "The Madras High Court, in CIT vs Essor Hotels Pvt. Ltd., held that the amendment to Section 50C, which concerns the assessable stamp duty value of property for capital gains, applies prospectively. Taxpayers and assessing officers should note the amended provision cannot be applied to earlier transfers. The ruling affects real estate sellers, their tax advisers and assessing officers handling capital gains disputes on property transactions.",
+    "headline": "Madras HC Rules Section 50C Amendment on Assessable Stamp Duty Value Applies Prospectively",
+    "summary": "The Madras High Court, in CIT vs Essor Hotels Pvt. Ltd., held that the amendment to Section 50C on the 'assessable' stamp duty value applies prospectively. The ruling affects taxpayers and practitioners handling property transfers where capital gains were computed using stamp duty value. Taxpayers facing reassessments tied to pre-amendment transactions should review whether the revised provision can apply to them.",
     "category": "Judgments",
     "source": "Judgments",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSWN2cTdhTTVIQ1VYbS1hX01nMUg2Y3BRUVVscHlidTdqZ3l6T3VyRjVvQnZWT2l5LW1rTl9MNVNkRy1mUi1lTUNRWlRKVTlGODBiaFJYV05MeUdrUF9SNFE3YkZpdnAtWU9vRDRybzVtNUVWdGd1Z1UxX3haQTYxZWROckFMVmtldmVvMng4Zkc2cmduQ1VWSzlxVVB1aDR6TGZUNXl2YTlFT3lEZXc?oc=5",
@@ -32,7 +42,7 @@
   {
     "id": "9a803cfb2547d4749113",
     "headline": "Madras HC Invalidates Disproportionate GST Penalties on Minor Tax Deficits Under Section 126",
-    "summary": "The Madras High Court has held that penalties under Section 126 of the GST law imposed on minor tax deficits can be disproportionate and liable to be invalidated. The ruling affects taxpayers facing penalty orders where the tax short paid is small relative to the penalty. Practitioners handling GST disputes in Tamil Nadu may review pending penalty orders and challenge excessive penalties relying on this judgment.",
+    "summary": "The Madras High Court has held that penalties under Section 126 of the GST law imposed for minor tax deficits were disproportionate and invalid. The ruling benefits taxpayers facing penalties that far exceed the small amount of tax short-paid. Practitioners handling GST assessments and appeals in Tamil Nadu should review pending penalty orders and check whether the proportionality reasoning applies to their cases.",
     "category": "Judgments",
     "source": "Judgments",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU003TzdyMW8yZlJUVlgyRkY0T09TOEhyb1RqN1pzWjZQbUZhRV9pdF9jeS13MG85M2xJVmUzZUxYTnlpelpla19IbGtOTU1XdjR6MnJPdnFkN1JXN29RQjB0SGswZjA0UXEwN2NJcTYxYlZUeE1WczV5bjhNSjhabU9Ya3VYWVVJaEI3RE10WWNfN0tjMElOQWhpREVsbDk2ZWhtMjNn?oc=5",
@@ -41,8 +51,8 @@
   },
   {
     "id": "31d1089502241ffe1951",
-    "headline": "Rajasthan HC Quashes Reassessment on Demonetisation Cash Deposits, Reaffirms Change of Opinion Doctrine",
-    "summary": "The Rajasthan High Court has quashed a reassessment based on cash deposits made during demonetisation, reaffirming the change of opinion doctrine. The ruling holds that an Assessing Officer cannot reopen an assessment merely because of a different view on material already examined. Taxpayers facing reassessment notices on demonetisation-era deposits may rely on this decision to challenge reopening where the facts were already considered in the original assessment.",
+    "headline": "Rajasthan HC Quashes Reassessment on Demonetisation Cash Deposits, Reaffirms Change of Opinion",
+    "summary": "The Rajasthan High Court has quashed a reassessment initiated on cash deposits made during demonetisation. The court reaffirmed the 'change of opinion' doctrine, which holds that an Assessing Officer cannot reopen an assessment merely because he holds a different view on facts examined. The ruling matters for taxpayers and practitioners facing reassessment notices based on demonetisation-era cash deposits.",
     "category": "Judgments",
     "source": "Judgments",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT0Q0VG1EWENyZl9LT015VFdIN3AyRS1GSTQ2eXExaWxVdDdPWlpkelh4enl5aDByR3diOGh3eE9aRDhLOHlQbTJhZlhnWjFjODd0RV8xT29UTzczMURlZzhOTEluRVloXzZPN2VhckJoNDE4cm1YdVRwNlgtMlc5LUc1OGttaG5SRnBJbnBlYkYyWUhyeGNVSG5QcEhGZ2Q1TFVkekdn?oc=5",
@@ -91,13 +101,23 @@
   },
   {
     "id": "70f92807b94f71e89c15",
-    "headline": "Telangana HC: Pre-demand DRC-03 payments must be adjusted against GST appellate pre-deposit",
-    "summary": "The Telangana High Court has held that amounts paid through DRC-03 before any demand was issued must be adjusted against the pre-deposit required for filing a GST appeal. The ruling affects taxpayers who made voluntary payments before assessment and now face pre-deposit requirements. Practitioners handling GST appeals in Telangana should check whether earlier DRC-03 payments can reduce the mandatory pre-deposit amount under the GST appellate framework.",
+    "headline": "Telangana HC Orders Pre-Demand DRC-03 Payments Adjusted Against GST Appellate Pre-Deposit",
+    "summary": "The Telangana High Court has held that tax paid through DRC-03 before any demand was raised must be adjusted against the pre-deposit required for filing a GST appeal. The ruling benefits taxpayers who voluntarily paid tax before assessment concluded, sparing them from paying the same amount twice. Practitioners handling Telangana GST appeals should review cases where such pre-demand payments were made and seek adjustment.",
     "category": "Judgments",
     "source": "Judgments",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTnFOaHNSdUJVZHJVUjJsOXdOa1YxZURqLUJtNGx6XzdPYjJBbXFXQXF4SzNOZ3J5Q0M4Tjd2N1VVLXRxaVR2XzE4RUN1U2xseDNJQUgzM1RMWGNpSjF4ZE5rMjYtSTFRbFZXZmNiSWZMSGlvSzM2UnRFVzhybzdBUEdRQ1RxZUl5VXRUMVN1LTJLQjFpUUNtVXB0MF9nN2FfYVM0OEd0T0JxMDIw?oc=5",
     "published_at": "2026-12-03T12:56:13+00:00",
     "fetched_at": "2026-12-03T13:00:16.639872+00:00"
+  },
+  {
+    "id": "d05b4a1a27102a3edb04",
+    "headline": "Delhi HC Requires Proper Officer's Independent Application of Mind for GST Refunds",
+    "summary": "The Delhi High Court has held that a proper officer must independently apply their mind while deciding GST refund claims, rather than acting mechanically. The court also rejected technical portal glitches as a valid excuse for failing to pass a proper refund order. Taxpayers and practitioners handling refund claims should track deadlines closely and keep documentation ready for officers' review.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0w3LXBEN0JqNG52SVNrMUV3dW84SW9wRXZ6a3hNY1hXUXVCZHlsbGx3d0ZuTGh1VDhocVhKSngzWFEtNXJZaGJ2alBtNlctZ3pUb201YXNFVHB4bWhYOVFVaXR6aE9GanNUV0RHNDFqN29ZRG1mZE5LZmdUVXFnM1dvck45U29wQk80ZDVzMWFKMXFQVE1XdzljSEpNaklEXzZDcWtTbDM1Mnhidmc?oc=5",
+    "published_at": "2026-12-03T12:56:09+00:00",
+    "fetched_at": "2026-12-03T13:05:22.270364+00:00"
   },
   {
     "id": "2b85a59d2b2e79e99d38",
@@ -130,9 +150,19 @@
     "fetched_at": "2026-12-03T13:00:16.640284+00:00"
   },
   {
+    "id": "3bb0a26d03ea7ba7f13f",
+    "headline": "Karnataka HC Requires Adequate Hearing Before ITC Blocking Under Rule 86A",
+    "summary": "The Karnataka High Court has held that taxpayers must be given an adequate hearing before the tax department blocks input tax credit under Rule 86A of the CGST Rules. The ruling affects GST registered taxpayers whose electronic credit ledgers face blocking, and it means officers cannot restrict credit without first giving affected dealers a fair opportunity to respond.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZXE4ZHJMOW9NeEpQYklQVGxqWFAxaE02NlpZNDdxWDN2RDlHeTJMWkVLaFgzNVlLRy05Mkd3aHFpcUdHbUNRQlEyMDNlMThvbW1VQnVzRV8ySU41VXBPNTduaHBjS1J3TnJ0S091UzdzckpFaXZHaVAxZjRjZGM1elhRSU9XdU9FeDV2SWRPSTNwNE0wWU9MUk9nSk5kcG5EeE52VlFpUVIyalk?oc=5",
+    "published_at": "2026-12-03T12:56:04+00:00",
+    "fetched_at": "2026-12-03T13:05:22.270114+00:00"
+  },
+  {
     "id": "0cc592238839ec5ce006",
-    "headline": "Jharkhand HC Nullifies Reassessment Proceedings Lacking Section 143(2) Notice",
-    "summary": "The Jharkhand High Court has held that reassessment proceedings are invalid without a notice under Section 143(2) of the Income-tax Act, and quashed them. The ruling confirms that this jurisdictional requirement must be met before an assessing officer can proceed. Assessees facing reassessment orders where the notice was not issued may now have a strong ground to challenge the proceedings. Tax professionals should verify whether the statutory notice was duly served.",
+    "headline": "Jharkhand HC Nullifies Reassessment Proceedings for Want of Section 143(2) Notice",
+    "summary": "The Jharkhand High Court has held that reassessment proceedings are jurisdictionally invalid and has nullified them because the notice under Section 143(2) was not issued. The ruling affects taxpayers facing reassessment in Jharkhand and tax officers who initiate such proceedings without following the required notice procedure. It highlights that the Section 143(2) notice is a necessary step before reassessment can proceed.",
     "category": "Judgments",
     "source": "Judgments",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEp5WWlrbGludUpabkJVUHR2ZEloeDA3X0V2YWZZLWFGRS13MUgtNnkwdVItb1NqLXNqbjExdHJhOWltMnBFV2lENHhGT1hZc3dheldHWjItTzZVelJqOWhVWVAzTUtmcnJzTGhlT29YS3JpcWdTN05YdXFpRFZWX0FMZUNJX3RuN1loLTN0aUo5ajF1ZjloRUpsY0NKUjAtcml3bA?oc=5",
@@ -181,8 +211,8 @@
   },
   {
     "id": "43744ee6200ea76054aa",
-    "headline": "Kerala HC: Best judgment GST assessment invalid if return filed before service",
-    "summary": "The Kerala High Court has held that a GST best judgment assessment is invalid where the taxpayer had already filed its return before the assessment order was served. The ruling gives relief to registered taxpayers facing such assessments when their returns were already on record. Practitioners handling GST disputes should check the filing date of returns against the date of service of any best judgment order.",
+    "headline": "Kerala HC: Best judgment GST assessment invalid when return already filed",
+    "summary": "The Kerala High Court held that a GST best judgment assessment is invalid where the taxpayer had already filed its return before the assessment order was served. The ruling affects GST taxpayers facing best judgment assessments under the CGST framework. Practitioners challenging such orders should check return filing dates against the date of service of the notice.",
     "category": "Judgments",
     "source": "Judgments",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZHJ1dG1vbkhFYWJrd2JQbks3S0JfWE4tWkJfZmNvMDVkd1p4V0g1R2hRcVNqOXA2cm9UVGhDb2c2NmNpdkNydFE4b21zNlh0cjJ1d1BIX0gxVTB5azUzVUx1dWRGZ1g0OHMtVzBmQmZ6SE11NnF6SHc0QVFtM2tTWnlTVnVTb0g1cFRKdmhfRkxnbW1rS0ZDd2dBaEFGaF8yUk1zLU5Vdw?oc=5",
@@ -242,7 +272,7 @@
   {
     "id": "9b0e28c6aef1204f78d9",
     "headline": "ITAT Ranchi: Uncorroborated Survey Disclosure Cannot Justify 8% Profit Estimate",
-    "summary": "The Income Tax Appellate Tribunal at Ranchi has held that an uncorroborated disclosure made during a survey cannot by itself justify estimating profit at 8 percent. The ruling affects assessees facing profit estimation after survey action and the practitioners defending them. Practitioners should ensure survey statements are backed by independent corroborating evidence, since a bare disclosure may not sustain an estimated addition at assessment or appeal.",
+    "summary": "The Income Tax Appellate Tribunal at Ranchi has held that an uncorroborated disclosure made during a survey cannot justify estimating profit at 8 percent. The ruling affects assessees whose income is estimated on the basis of survey disclosures, and the tax professionals representing them in assessment and appellate proceedings.",
     "category": "Judgments",
     "source": "TaxGuru",
     "link": "https://taxguru.in/income-tax/uncorroborated-survey-disclosure-cannot-justify-8-percent-profit-estimate-itat-ranchi.html",
@@ -2968,35 +2998,5 @@
     "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
     "published_at": null,
     "fetched_at": "2026-12-02T19:15:37.714688+00:00"
-  },
-  {
-    "id": "bf68aa069047a9c6a5c0",
-    "headline": "RBI issues new licensing framework for Urban Co-operative Banks, 2026 guidelines",
-    "summary": "The RBI has finalised new guidelines for licensing Urban Co-operative Banks, replacing the 2004 freeze on fresh licences. Applications from eligible credit co-operative societies will be accepted on an on-tap basis. Societies must have existed for at least 10 years, maintain CRAR of at least 12 per cent and Net NPA not above 3 per cent, and hold deposits of at least ₹10,000 crore.",
-    "category": "SEBI/RBI",
-    "source": "RBI Notifications",
-    "link": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
-    "published_at": null,
-    "fetched_at": "2026-12-02T19:15:36.878145+00:00"
-  },
-  {
-    "id": "5f34e320804d4f863c82",
-    "headline": "SEBI clarifies media reports on MII governance consultation paper",
-    "summary": "SEBI has issued a clarification on certain media reports concerning its consultation paper on strengthening governance of Market Infrastructure Institutions (MIIs). The press release, dated November 2026, responds to press coverage of that paper. The source gives only the title, so specific points clarified cannot be confirmed. Exchanges, depositories and clearing corporations should check SEBI's full release.",
-    "category": "SEBI/RBI",
-    "source": "SEBI",
-    "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/nov-2026/clarification-on-certain-media-reports-regarding-consultation-paper-on-strengthening-the-governance-of-market-infrastructure-institutions-miis-_105978.html",
-    "published_at": null,
-    "fetched_at": "2026-12-02T19:15:35.822418+00:00"
-  },
-  {
-    "id": "fad9d9dfabccb8288496",
-    "headline": "SEBI enforcement appeal No. 7168 of 2026 filed by Ravi",
-    "summary": "A new appeal, numbered 7168 of 2026, has been filed by Ravi and listed on SEBI's enforcement orders page under November 2026. The source gives no further details about the underlying order, grounds of appeal, or any outcome. Compliance teams following SEBI enforcement matters should check the full order on the SEBI website for specifics.",
-    "category": "SEBI/RBI",
-    "source": "SEBI",
-    "link": "https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7168-of-2026-filed-by-ravi_105979.html",
-    "published_at": null,
-    "fetched_at": "2026-12-02T19:15:35.822398+00:00"
   }
 ]
