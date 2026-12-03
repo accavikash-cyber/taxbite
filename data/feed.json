@@ -1,5 +1,25 @@
 [
   {
+    "id": "d10096115c732948a368",
+    "headline": "ITAT Delhi: Reassessment Approval Under Wrong Statutory Provision Is Not Curable",
+    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal has held that a reassessment approval granted under the wrong statutory provision is not a curable defect. The ruling matters for assessing officers and taxpayers facing reopened assessments, since such an approval defect can invalidate the reassessment. Practitioners handling reassessment notices should check whether the sanction cites the correct section before responding.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/reassessment-approval-wrong-statutory-provision-not-curable-defect-itat-delhi.html",
+    "published_at": "2026-12-03T17:26:51+00:00",
+    "fetched_at": "2026-12-03T17:30:13.452034+00:00"
+  },
+  {
+    "id": "775726d616b1a0291fa9",
+    "headline": "Mere Search Cannot Automatically Trigger Reassessment Under Section 148: ITAT Hyderabad",
+    "summary": "The Hyderabad Bench of the Income Tax Appellate Tribunal has held that a search alone does not automatically justify reassessment under Section 148 of the Income Tax Act. Revenue must still establish a valid reason to believe that income has escaped assessment. The ruling matters for assessees facing reopened assessments following search operations, and for tax officers who must document their reasons before issuing notices.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/mere-search-cannot-automatically-trigger-reassessment-section-148-itat-hyderabad.html",
+    "published_at": "2026-12-03T17:25:56+00:00",
+    "fetched_at": "2026-12-03T17:30:13.452236+00:00"
+  },
+  {
     "id": "f70fffc35a2a5381b93c",
     "headline": "ITAT Delhi: Uncorroborated Third-Party Statements Cannot Sustain Section 68 Addition",
     "summary": "The Delhi Income Tax Appellate Tribunal has held that an addition under Section 68 cannot be sustained solely on uncorroborated statements of third parties. The ruling matters to assessees facing unexplained credit additions and to tax practitioners defending such cases. Reasoning and case facts are not covered in the available text, so readers should consult the full order via the linked TaxGuru article.",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXlOamsyeHFHNnVhaFpoWGVEWGxUeGxZYUtfTWlwQU9qYkR6aVN3VFhPOF9KY2NQc2p6SUdEdGdPQzFlOFVMM21ZcHJieGFsRVJYLTJVZ2YweGJIRHk4bDNKQnJ6UXd6X3EzU3FZZHlJWTVDV0dhNG5oU0tIOWJwV0liNDQ2dFdkbldxVWZOQmpGYXJjbWlQOEJB?oc=5",
     "published_at": "2026-12-03T03:50:05+00:00",
     "fetched_at": "2026-12-03T03:56:08.007922+00:00"
-  },
-  {
-    "id": "9cc29d94a536e9e24805",
-    "headline": "FAST-DS 2026 Scheme: Eligibility, Disclosure Limits and ITR-U Comparison",
-    "summary": "TaxGuru has explained the FAST-DS 2026 scheme, covering eligibility, the Rs. 1 crore and Rs. 5 crore thresholds, settlement costs and foreign asset disclosure. It also compares the scheme with updated return filing under ITR-U and outlines that route's limitations. Practitioners advising clients with undisclosed foreign assets can use these thresholds and costs when choosing between the two options.",
-    "category": "Direct Tax",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/fast-ds-2026-eligibility-foreign-asset-disclosure-limits-settlement-cost-itr-comparison.html",
-    "published_at": "2026-12-03T03:43:28+00:00",
-    "fetched_at": "2026-12-03T03:45:02.845734+00:00"
-  },
-  {
-    "id": "a9a50b54244834716180",
-    "headline": "POEM Rules Determine Indian Tax Residency for Offshore Subsidiaries",
-    "summary": "A CAclubindia article explains the Place of Effective Management (POEM) rules governing Indian tax residency for offshore subsidiaries of Indian groups. POEM determines where a foreign company's key management and commercial decisions are effectively made, which can make it a resident of India for tax purposes. Groups with overseas subsidiaries should review their board-level decision making.",
-    "category": "Direct Tax",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ2x2M2xYR0U3SDl2dzRVZ3F0OE9SbnI4Z19kU3hYLVpXVjJLVGFIRnh4SV83a21nblVXRUp3cTZRYlZTNkVGLWVhR1Fna1cyXzJ2M21ITHJwQTRaYmVFT1RjUFBZTXdBWDlnUFNoX2hvalZacDFJdk44WGZNSUczVi1pX3JNNEdnalctNmVYQlE0NnJsc0hNR2JKa1hrT2VZN0dMWG55RThhOEYtdkZXbmVwSEJ2ZmZiaF94MQ?oc=5",
-    "published_at": "2026-12-03T03:42:00+00:00",
-    "fetched_at": "2026-12-03T03:56:04.927618+00:00"
   }
 ]
