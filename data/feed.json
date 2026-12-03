@@ -1,5 +1,25 @@
 [
   {
+    "id": "2a241f9d045faf765e52",
+    "headline": "Notification 157/2026: No TDS on REIT and InvIT Dividends for 2026-27",
+    "summary": "CBDT Notification 157/2026 sets out no-TDS treatment for dividends paid by qualifying business trusts, REITs and InvIT, for tax year 2026-27. It covers the scope of qualifying dividends, documentation requirements, payout coding, and investor reconciliation. Payers and trusts handling distributions to unitholders should review these controls for tax year 2026-27.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/notification-157-2026-reit-invit-dividend-tds-controls-tax-year-2026-27.html",
+    "published_at": "2026-12-03T08:51:30+00:00",
+    "fetched_at": "2026-12-03T08:53:29.000315+00:00"
+  },
+  {
+    "id": "01ea19c014af09cbf002",
+    "headline": "TMB tax-saving FD: 5-year lock-in, 6.70% rate, ₹1.5 lakh deduction limit",
+    "summary": "Tamilnad Mercantile Bank's tax-saving fixed deposit comes with a 5-year lock-in and a current rate of 6.70%. Eligible deposits can claim a deduction up to ₹1.5 lakh under the Income-tax Act, 2025. Coverage also addresses TDS treatment on these deposits and DICGC deposit insurance cover, helping investors and advisers compare this locked-in option with other tax-saving instruments.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/finance/tmb-tax-savings-fixed-deposit-5-year-lock-6-70-percent-rate-deduction-tds-dicgc.html",
+    "published_at": "2026-12-03T08:50:56+00:00",
+    "fetched_at": "2026-12-03T08:53:29.000662+00:00"
+  },
+  {
     "id": "c4a0c0539bcbb34b846a",
     "headline": "GSTAT Restores Section 74 Proceedings Over Repeated Non-Disclosure of Turnover",
     "summary": "The Goods and Services Tax Appellate Tribunal (GSTAT) has restored proceedings under Section 74 of the CGST Act against a taxpayer, holding that repeated non-disclosure of taxable turnover indicates wilful suppression. Section 74 covers demands involving fraud, wilful misstatement or suppression of facts, with an extended limitation period. Taxpayers facing similar allegations should review turnover reconciliations closely.",
@@ -288,6 +308,16 @@
     "link": "https://taxguru.in/income-tax/charitable-societys-property-cost-cannot-disallowed-13-mere-suspicion-personal-patna-hc.html",
     "published_at": "2026-12-03T06:21:50+00:00",
     "fetched_at": "2026-12-03T06:25:22.458213+00:00"
+  },
+  {
+    "id": "991f0c5ab3329c326207",
+    "headline": "Patna HC: Charitable Society's Property Cost Not Disallowable Under Section 13 on Suspicion Alone",
+    "summary": "The Patna High Court held that the cost of a charitable society's property cannot be disallowed under Section 13 of the Income Tax Act merely on suspicion of personal use. The department must bring concrete evidence of prohibited use before denying exemption benefits. Tax practitioners advising charitable institutions can rely on this ruling when responding to notices questioning property-related expenditure.",
+    "category": "Judgments",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdUhPeWl1bHJHanFFNXFJdDQ5RHlRRU01WkpKUWJUd0l1X1B2SUtwVVRaTEczUVB1RzBGLVp3VzBIaGR3dm5LWmJKc1hPSlFrNnZheXJ2S1VUUlNTVURKNFBXZmhrYWhKNFFaNTVCOUNiTzMzVnVvaURhV0RYSlpoWXJEVURZNW5KeEdzMjFfY3p0cjZHeERDNzJ2SkJ4amhidHpoQWVxVW1PdUxhQTVIQjJTSWxDbFhsMzFlU1ZISQ?oc=5",
+    "published_at": "2026-12-03T06:21:50+00:00",
+    "fetched_at": "2026-12-03T08:53:33.338124+00:00"
   },
   {
     "id": "66c292a514cfbe451c16",
@@ -2968,35 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTExQUTZhYjFrZkdzVkxZaGVBcmFVWFRmR0paQjFoT1E2MEpid05OVFUxdUNpdnJMRV9ucHpONWtJWXpsQnM3bjFKVWZITzJYWG5mZDRUWFp5cXRENVVCVGJCdTF6R1BEU0tjMnA5WGxSWkRuRndOWkRXempPeHZEeUxGQnlqV0FoTDc5OVRibWRXcE82WGxzWjVZZGJZSkZYekdhazRrT1Ftemp0a0cwRnBxRVluT0xlczBGZnhrTVBQYXVBU3VfNjJ3OEJPNzhENUphVFNEZEVGSnQwQm5ZQjZnWQ?oc=5",
     "published_at": "2026-12-02T08:06:17+00:00",
     "fetched_at": "2026-12-02T19:27:21.031721+00:00"
-  },
-  {
-    "id": "a908fd2ab6f9ec69cf1b",
-    "headline": "GSTN Advisory 693 Enables Electronic Processing of GST Registration Cancellation Applications",
-    "summary": "GSTN has issued Advisory 693, which enables electronic processing of GST registration cancellation applications. Taxpayers seeking to cancel their GST registration are affected, as are the tax practitioners who assist them with filings. Under the advisory, cancellation applications can now be processed electronically through the GST portal. Practitioners should review the advisory to understand the electronic process and adjust client filing workflows accordingly.",
-    "category": "GST/Indirect",
-    "source": "CBIC / GST",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV0MtZnBZUTJpWUVGbzVmZWNhaFdLWFJJaFl6Tk40aHFYWk5GYXpvSmtlajRndGVHY1lsa0F3NXlOb0hjV1RuejlncC1KOWw2RHBOX09tR1g4VC1UaGtwRklIVVBORUZfSlRFUGhOM1NOVlFpT0tkU2VObnNfRm9qMVJsbXo2X2o3WDB5VnQ1MkY2WGw5VjhSWmN1RUZIdUVTWklpMXJYaHBVWlU4Y1FXbA?oc=5",
-    "published_at": "2026-12-02T07:58:36+00:00",
-    "fetched_at": "2026-12-02T19:15:38.443741+00:00"
-  },
-  {
-    "id": "fbbf3397c4f89fcf8620",
-    "headline": "CBDT Introduces New Form 173B Filing Rule for Non-Residents",
-    "summary": "The CBDT has introduced a new filing rule requiring non-residents who claim tax exemption in India to file Form 173B. Non-resident taxpayers seeking exemptions are affected. The source report provides only the headline, so details such as eligibility criteria, effective date and filing procedure are unavailable. Check the official CBDT notification before acting on this requirement.",
-    "category": "Direct Tax",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWld0SEJULVJhbjVrM2l4V3NsM2U1OTkzaWl4ZkNfODd5MEw2Mk55Y2pqMjdOMWUzRDd6VFRuc3FHMHRUM3RqZUtqYUFGUkhtZnFtc3dUX0pXRm5kYUYzck11eGg2Q3BfbUNhMXI0NFhvYVlfRlBINzN1XzRKVXpCUDg4SlRhcDF1NE44dGRKbjR4cmI0aWdMSlpiQVpJcndoNktnY0U3SjVibzZXaEh4WlVuSmRUbEFudmxycC12d2doUUFobHJMUWxGdy1qWmRpN0VnSmp5ZlU1Y0ZpanBsbzhYZWtjR0ZyT3p0cnE0eVF2YlBBaFFmZVJnS193UWVPdUHSAYcCQVVfeXFMUHJQbU9sMmRVUnhkenVqN3VoSzJpcFJWX3VzeXppdmV5MTJ2Q3pqbUtBbEVBd1ZPbFpmX1o1bDZDek91REpTcFFZWkNNT1o2eXhxME00eTVET2hOZ1BMTlNWZ181R0VTQlk3QWQ5LTVwdkQ0a3lMb3UwOWZJbG00cGY4c1VuSWFyQ25CeHVFaE8zY3RZMS1TUTVqTUo5d255b2xBZzRIX05JVWVZLU1iRXZGcElZUzFVanhlUVBDV1pzWkwyWkhVa28zTEVPS3E1MEh1XzZJN09mZVNMOTdHQ3ZIWk50UWpVaDVkdlJDaFdfbXQwNU8tUXdtRjFrNnNPbWEwUjJ0MDg?oc=5",
-    "published_at": "2026-12-02T07:58:26+00:00",
-    "fetched_at": "2026-12-02T19:15:38.077959+00:00"
-  },
-  {
-    "id": "65ffd489d58b4095b9c6",
-    "headline": "Genuine Cash Payments Beyond Rule 6DD May Escape Section 40A(3) Disallowance",
-    "summary": "A TaxGuru article reports that genuine cash payments exceeding the limits in Rule 6DD may still avoid disallowance under Section 40A(3) of the Income-tax Act. This matters for assessees and tax practitioners claiming expenses paid in cash. The point turns on whether the payment is genuine and whether statutory exceptions apply, so cash expense claims deserve careful review before filing.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcExsN2MwQlFnR01pUjFxSkd5WGhjOXh1Y2l1U2JCaDVmNkxkTjJfNlMyaGM4YUhWV0xrMEZTRnlXcjdhbmRHeDRxSjRXTVVPSUVjN1BFUUZNMXY1QkFCamNUT2p4MkJIZTFmZTlSRDN5elBUc3czaHU0S3c4eU5ycHphaFZndmZtN1ZhaFJ0TUlaQWtDZU5tMTZFMXhjZmZt?oc=5",
-    "published_at": "2026-12-02T07:30:38+00:00",
-    "fetched_at": "2026-12-02T19:15:39.813032+00:00"
   }
 ]
