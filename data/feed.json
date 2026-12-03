@@ -1,5 +1,55 @@
 [
   {
+    "id": "2cf634aaf837063fb09a",
+    "headline": "SC Dismisses SLP Against Section 68 Addition for Failure to Prove Transaction Genuineness",
+    "summary": "The Supreme Court has dismissed a special leave petition against an addition under Section 68 of the Income Tax Act, where the assessee failed to prove the genuineness of a transaction. The ruling holds that merely disclosing the source of a credit is insufficient without establishing genuineness and creditworthiness. Income tax practitioners and assessees facing unexplained cash credit additions should take note of this position.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/mere-disclosure-source-without-proving-genuineness-creditworthiness-insufficient-section-68-sc-dismisses-slp.html",
+    "published_at": "2026-12-03T03:14:37+00:00",
+    "fetched_at": "2026-12-03T03:14:47.466086+00:00"
+  },
+  {
+    "id": "721abc9f58ac74322bd8",
+    "headline": "Delhi HC Holds Section 153C Assessment Beyond Ten-Year Block Invalid",
+    "summary": "The Delhi High Court has held that an assessment under Section 153C, made beyond the permissible ten-year block, is invalid. The ruling affects taxpayers facing search-linked 153C assessment notices and the advocates and tax practitioners representing them. Practitioners handling such matters can use the decision to test whether assessment timelines were exceeded before responding to proceedings.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-153c-search-assessment-permissible-ten-year-block-invalid-delhi-high-court.html",
+    "published_at": "2026-12-03T03:13:50+00:00",
+    "fetched_at": "2026-12-03T03:14:47.466249+00:00"
+  },
+  {
+    "id": "b51e12c0c551370adf6b",
+    "headline": "Supreme Court: Service Provider Must Prove Commercial Purpose to Exclude Consumer Protection",
+    "summary": "The Supreme Court has held that a service provider claiming its services were availed for a commercial purpose, to fall outside consumer protection, must prove that purpose itself. The burden rests on the service provider, not the consumer. Advocates and corporate teams handling service contracts and consumer disputes should note this allocation when defending such claims.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/service-provider-prove-commercial-purpose-exclude-consumer-protection-supreme-court.html",
+    "published_at": "2026-12-03T03:11:57+00:00",
+    "fetched_at": "2026-12-03T03:14:47.466284+00:00"
+  },
+  {
+    "id": "76a5ffcfd4832d6b2b33",
+    "headline": "CESTAT Hyderabad Rejects Service Tax Demand Beyond SCN but Upholds Extended Limitation",
+    "summary": "The Hyderabad bench of CESTAT held that a service tax demand cannot go beyond the scope of the show cause notice. However, it upheld the extended limitation period. The ruling matters for assessees facing service tax demands and practitioners handling their appeals before the tribunal.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/service-tax/cestat-hyderabad-rejects-service-tax-demand-scn-upholds-extended-limitation.html",
+    "published_at": "2026-12-03T03:11:20+00:00",
+    "fetched_at": "2026-12-03T03:14:47.466313+00:00"
+  },
+  {
+    "id": "8bacc1ed51a6a6310fad",
+    "headline": "CESTAT Allahabad Upholds Extended Service Tax Limitation for Wilful Non-Filing",
+    "summary": "The CESTAT Allahabad has upheld the use of the extended limitation period for service tax demands where the assessee wilfully failed to file returns and suppressed taxable value. The ruling confirms that the longer recovery window applies once non-filing or suppression is established. Taxpayers and practitioners handling pending service tax disputes should review their exposure and limitation defences in light of this decision.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/service-tax/cestat-allahabad-upholds-extended-service-tax-limitation-wilful-non-filing-suppression.html",
+    "published_at": "2026-12-03T03:10:47+00:00",
+    "fetched_at": "2026-12-03T03:14:47.466339+00:00"
+  },
+  {
     "id": "ad628e8834d42e817bef",
     "headline": "Allahabad HC Stays GST Recovery Over Composite Section 74 Notice",
     "summary": "The Allahabad High Court has stayed GST recovery arising from a single composite Section 74 notice covering five financial years. The stay benefits taxpayers who received such combined demand notices under the CGST Act. Tax practitioners handling multi-year Section 74 demands should review their notice structure and consider seeking similar interim relief where recovery is being pursued.",
@@ -51,8 +101,8 @@
   },
   {
     "id": "2f8eb93121aeeee36c51",
-    "headline": "ITAT Pune Quashes Section 263 Revision Where AO Enquired and Followed Jurisdictional HC Ruling",
-    "summary": "The Income Tax Appellate Tribunal, Pune, held that a Section 263 revision was invalid because the Assessing Officer had conducted an enquiry and followed a jurisdictional High Court ruling. The decision clarifies that a Commissioner cannot treat an assessment as erroneous and prejudicial to the revenue merely because he disagrees with an outcome reached after proper enquiry. Taxpayers and practitioners defending revisionary proceedings can rely on it where the original assessment reflected a considered view of settled law.",
+    "headline": "ITAT Pune Quashes Section 263 Revision Where AO Had Enquired and Followed Jurisdictional HC Ruling",
+    "summary": "The Income Tax Appellate Tribunal, Pune, held that a Section 263 revision was invalid where the Assessing Officer had conducted an enquiry and followed a jurisdictional High Court ruling. The decision protects assessees from Commissioner revisions that second-guess an AO's reasoned view. Tax practitioners handling revision proceedings can rely on this ruling where the AO's enquiry and reliance on jurisdictional case law are on record.",
     "category": "Judgments",
     "source": "Judgments",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcExsZ3NVczZjTmxRa1M1Tk9ncHJZdVQ4dVRIMnNfWDA4QjkwaVAwVmJ3ckpDVE9QYThLckRMNzA2SF85VjRFdDVnbEtIOUx6Y21aWGJEZTBUMmUyNEhwSkJPNFV2dk9hcWZYZzFWZ09RVVRKSHU2NXJHLVpCaEUySmtfOFo5anF0UDFrTkNVdXNvbjZNWXA5RTVPUW1heUMxNkJ0TnVoQ0stTmYwaU8w?oc=5",
