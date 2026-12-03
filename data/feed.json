@@ -1,5 +1,55 @@
 [
   {
+    "id": "0f616677e8459fd72796",
+    "headline": "ITAT Mumbai: ESOP Enquiry Direction Cannot Sustain Revision Without Identified Error",
+    "summary": "The Income Tax Appellate Tribunal Mumbai held that a general direction for an ESOP enquiry cannot sustain a revision order unless an error is specifically identified. The ruling means revision proceedings built on blanket directions, without a pinpointed error, lack support for employee stock option matters.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/general-direction-esop-enquiry-cannot-sustain-revision-without-identified-error-itat-mumbai.html",
+    "published_at": "2026-12-03T05:57:04+00:00",
+    "fetched_at": "2026-12-03T05:59:43.444096+00:00"
+  },
+  {
+    "id": "fcd0b6d15f3561565cf2",
+    "headline": "ITAT Mumbai Holds Mechanical Rule 8D Invocation Without Account-Based Satisfaction Invalid",
+    "summary": "The Income Tax Appellate Tribunal, Mumbai, has held that applying Rule 8D to disallow expenditure linked to exempt income is invalid unless the Assessing Officer first records satisfaction based on the taxpayer's accounts. The ruling affects assessees claiming exempt income and their representatives defending Section 14A disallowances. Practitioners should check whether the assessing officer examined the books before applying Rule 8D in similar appeals.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/mechanical-invocation-rule-8d-without-account-based-satisfaction-invalid-itat-mumbai.html",
+    "published_at": "2026-12-03T05:56:06+00:00",
+    "fetched_at": "2026-12-03T05:59:43.444337+00:00"
+  },
+  {
+    "id": "a30696c1902c3823d97a",
+    "headline": "ITAT Mumbai Holds Mechanical Rule 8D Invocation Invalid Without Account-Based Satisfaction",
+    "summary": "The Income Tax Appellate Tribunal, Mumbai, has held that disallowance under Rule 8D cannot be made mechanically. The assessing officer must first record a valid, account-based dissatisfaction with the assessee's claim before invoking Rule 8D for expenditure attributable to exempt income. Assessments applying the rule without this satisfaction are invalid, which matters for companies and practitioners facing Rule 8D disallowances on exempt income.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVGZWMjFtTHFTS084R2xDR3YzdkdVOE5ac3BrMGtwai1VNjRrdjRWY0RJR0pmVmJQRG0wZVkwNU5LMDRibWV2RXZ4U3BSWThxRnphc0E3Z3FNc0lKdXppbXczOTE4SEdubUpLSU5waS1POFVoTU4yNXZ3R1lsc1BIVVZVdUtGeWZfZzRBai15cFJmeG9ydi0wNTl2aW9KRi1oV0gyMktteFR2dER4cTk0anBIanhwa3RmYWxF?oc=5",
+    "published_at": "2026-12-03T05:56:06+00:00",
+    "fetched_at": "2026-12-03T05:59:50.067132+00:00"
+  },
+  {
+    "id": "d62916ffd1b848d6b0d1",
+    "headline": "ITAT Hyderabad Excludes Six Comparables in Software Development Transfer Pricing Dispute",
+    "summary": "The Income Tax Appellate Tribunal (ITAT) Hyderabad has excluded six comparable companies from the transfer pricing benchmarking in a software development dispute. The ruling matters for taxpayers and advisors defending arm's length pricing of software development services with associated enterprises, since comparable selection directly shapes the adjustment.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-hyderabad-excludes-comparables-software-development-transfer-pricing-dispute.html",
+    "published_at": "2026-12-03T05:55:34+00:00",
+    "fetched_at": "2026-12-03T05:59:43.444374+00:00"
+  },
+  {
+    "id": "d0e6bae6d01afd78ba3b",
+    "headline": "GSTAT Ghaziabad: Delayed Certified Copies Don't Displace Timely GST Appeal",
+    "summary": "The GST Appellate Tribunal at Ghaziabad has held that delayed certified copies cannot displace a timely GST appeal without a factual basis. The ruling matters for taxpayers and practitioners who must file GST appeals within prescribed time limits. Delay in obtaining certified copies alone does not justify late filing absent such a basis.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/delayed-certified-copies-cannot-displace-timely-gst-appeal-without-factual-basis-gstat-ghaziabad.html",
+    "published_at": "2026-12-03T05:54:40+00:00",
+    "fetched_at": "2026-12-03T05:59:43.444406+00:00"
+  },
+  {
     "id": "52b3ee9acdb34244d7de",
     "headline": "GSTAT Rajkot Deletes Penalty on Reversed ITC, Audit Detection Not Suppression",
     "summary": "The GST Appellate Tribunal at Rajkot deleted a penalty where the taxpayer had already reversed the input tax credit in question. The tribunal also held that detection during an audit alone does not prove suppression of facts. The ruling helps GST taxpayers facing penalties based only on audit findings, and advisers contesting similar penalty orders may rely on it.",
@@ -158,6 +208,16 @@
     "link": "https://taxguru.in/income-tax/supreme-court-dismisses-slp-against-restoration-section-153c-notices.html",
     "published_at": "2026-12-03T05:25:04+00:00",
     "fetched_at": "2026-12-03T05:28:46.783744+00:00"
+  },
+  {
+    "id": "e5f2edd69eca5c416f9d",
+    "headline": "ITAT Delhi: Section 54F disallowance beyond limited scrutiny needs prior approval",
+    "summary": "The Income Tax Appellate Tribunal, Delhi, has held that disallowing a Section 54F deduction beyond the scope of limited scrutiny requires prior approval. The ruling affects taxpayers claiming Section 54F exemptions on capital gains and assessing officers who must obtain approval before extending such disallowances. Practitioners handling scrutiny matters with Section 54F claims should check whether approval was obtained.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-54f-disallowance-limited-scrutiny-requires-prior-approval-itat-delhi.html",
+    "published_at": "2026-12-03T05:24:24+00:00",
+    "fetched_at": "2026-12-03T05:59:43.444711+00:00"
   },
   {
     "id": "a7a52e48935ab36d1e40",
@@ -2938,65 +2998,5 @@
     "link": "https://economictimes.indiatimes.com/wealth/tax/minor-childs-income-when-is-it-clubbed-with-parents-income-and-when-is-it-taxed-separately/articleshow/135809152.cms",
     "published_at": "2026-11-16T01:00:00+00:00",
     "fetched_at": "2026-12-02T19:15:34.406735+00:00"
-  },
-  {
-    "id": "51823969f5574a5c2e07",
-    "headline": "ITAT Cuttack cancels Section 271D penalty on property seller who accepted Rs 5.52 lakh cash",
-    "summary": "The ITAT Cuttack has cancelled a Section 271D penalty imposed on Mr. Choudhury, a property seller who accepted Rs 5.52 lakh in cash from a buyer. His Chartered Accountant argued that Section 269SS was misapplied. Relying on the Arati Saraf precedent, the Tribunal accepted this technical contention and ruled in the seller's favour, deleting the penalty.",
-    "category": "Judgments",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/property-seller-accepts-rs-5-52-lakh-cash-from-buyer-faces-income-tax-penalty-itat-cuttack-grants-relief-due-to-this-technical-reason/articleshow/135793634.cms",
-    "published_at": "2026-11-13T07:23:43+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406757+00:00"
-  },
-  {
-    "id": "f9c92675a890a4964d7e",
-    "headline": "Repaying Home Loan Principal From EPF: Is There Tax?",
-    "summary": "A reader asks whether EPF funds can be withdrawn to repay home loan principal, and whether such withdrawal attracts tax. The query further asks how long money can stay in an EPF account earning interest: up to three years after last contribution, or until age 58. The source contains only the question, so no tax ruling is stated.",
-    "category": "Direct Tax",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/plan/can-i-withdraw-my-epf-to-repay-home-loan-principal-will-i-have-to-pay-tax-on-it/articleshow/135758343.cms",
-    "published_at": "2026-11-12T06:47:43+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406778+00:00"
-  },
-  {
-    "id": "2b8e6f9bf712254134ac",
-    "headline": "Joint property ownership and nominee rules: what married couples should plan for",
-    "summary": "Married couples holding property jointly should establish clear shared ownership and a continuity plan for accessing assets during emergencies. Identifying the funding source for each joint property helps avoid tax conflicts. Supreme Court rulings hold that a nominee acts as a custodian rather than an owner. Drafting a Will that spells out asset ownership can help prevent disputes between nominees and legal heirs.",
-    "category": "Judgments",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/jointly-owning-property-to-save-tax-why-married-couples-must-also-plan-for-ownership-and-inheritance/articleshow/135756525.cms",
-    "published_at": "2026-11-12T05:27:22+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406800+00:00"
-  },
-  {
-    "id": "5ba2adad7ffbd38b8828",
-    "headline": "Debt fund and bond capital gains tax treatment for Tax Year 2026",
-    "summary": "An ET Wealth article revisits the income tax treatment of debt investments, including debt mutual funds, debentures, listed and unlisted bonds and market linked debentures, for Tax Year 2026. It is aimed at investors, stressing they should understand how each debt asset is taxed before investing. The text does not detail specific rule changes for the year.",
-    "category": "Direct Tax",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/capital-gains-on-debt-funds-and-bonds-updated-what-changes-for-fy-202627/articleshow/135726414.cms",
-    "published_at": "2026-11-11T05:28:39+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406818+00:00"
-  },
-  {
-    "id": "2cd589aa1a7087380436",
-    "headline": "ITAT Cuttack Deletes Rs 5.72 Lakh Unexplained Cash Addition for Balasore Cement Trader",
-    "summary": "The Income Tax Appellate Tribunal in Cuttack ruled for a Balasore cement trader who received a notice over Rs 5.72 lakh of cash treated as unexplained. He had deposited Rs 14.74 lakh during demonetisation. Using his cash books, he showed sufficient cash on hand. The Tribunal accepted the disputed amount as explained, so the addition was dropped.",
-    "category": "Judgments",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/cement-trader-deposits-rs-14-74-lakh-during-demonetisation-gets-tax-notice-over-rs-5-72-lakh-unexplained-cash-wins-case-in-itat-cuttack/articleshow/135700116.cms",
-    "published_at": "2026-11-10T05:33:15+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406840+00:00"
-  },
-  {
-    "id": "3b60f8d0a0f5f3c32d69",
-    "headline": "ITAT Cuttack Deletes Penalty on Cash Received From Two Property Sales",
-    "summary": "The Income Tax Appellate Tribunal at Cuttack ruled for a taxpayer who received cash from selling two properties totalling Rs 47.54 lakh. He declared the sale proceeds accurately and paid capital gains tax, yet the Assessing Officer imposed a penalty after probing the cash dealings. The tribunal allowed the appeal, a decision relevant to property sellers and tax practitioners handling cash receipts from property sales.",
-    "category": "Judgments",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/rs-48-lakh-in-cash-received-from-the-sale-of-two-properties-paid-capital-gains-tax-but-received-an-income-tax-notice-taxpayer-wins-the-case-in-itat-cuttack-for-this-reason/articleshow/135635284.cms",
-    "published_at": "2026-11-07T11:52:25+00:00",
-    "fetched_at": "2026-12-02T19:15:34.406872+00:00"
   }
 ]
