@@ -1,5 +1,35 @@
 [
   {
+    "id": "b3cd487610c997dc455d",
+    "headline": "Reassessment Beyond Three Years With PCIT Approval Invalid: Hyderabad ITAT",
+    "summary": "The Hyderabad ITAT has held that a reassessment made beyond three years is invalid, even where the Principal Commissioner of Income Tax granted approval. The ruling matters for taxpayers and practitioners challenging reopened assessments, since PCIT sanction does not save a reassessment outside the three-year limit. Practitioners handling pending reassessment notices should examine limitation timelines alongside PCIT approval before responding.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/reassessment-years-pcit-approval-invalid-hyderabad-itat.html",
+    "published_at": "2026-12-03T17:58:17+00:00",
+    "fetched_at": "2026-12-03T18:01:28.028732+00:00"
+  },
+  {
+    "id": "0f94bd0bbe64073b38db",
+    "headline": "ITAT Hyderabad: Invalid Section 151 Sanction Vitiates Reassessment Beyond Three Years",
+    "summary": "The Income Tax Appellate Tribunal, Hyderabad bench, has held that a reassessment made beyond three years is vitiated where the sanction under Section 151 is invalid. The ruling matters for taxpayers and practitioners facing reassessment proceedings, since an invalid sanction can render the reassessment unsustainable. Tax professionals should examine the sanction's validity and timing when defending such notices.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/invalid-section-151-sanction-vitiates-reassessment-years-itat-hyderabad.html",
+    "published_at": "2026-12-03T17:57:52+00:00",
+    "fetched_at": "2026-12-03T18:01:28.028962+00:00"
+  },
+  {
+    "id": "ff29ed0be68e4fd70ce6",
+    "headline": "ITAT Hyderabad Holds Section 148 Notice Invalid Without Competent Authority Approval",
+    "summary": "The Income Tax Appellate Tribunal at Hyderabad has held that a notice issued under Section 148 of the Income Tax Act is invalid where it was not approved by the competent authority. The ruling matters for assessing officers reopening assessments and for taxpayers challenging reassessment notices lacking mandatory sanction. Practitioners should verify whether required approval was obtained before the notice was issued.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-148-notice-without-approval-competent-authority-invalid-itat-hyderabad.html",
+    "published_at": "2026-12-03T17:56:56+00:00",
+    "fetched_at": "2026-12-03T18:01:28.028998+00:00"
+  },
+  {
     "id": "a68f6e550cc4c712e41e",
     "headline": "Supreme Court Dismisses ED Plea After Predicate Offence Quashed",
     "summary": "The Supreme Court has dismissed an Enforcement Directorate appeal after the predicate offence underlying a money laundering case was quashed. A PMLA case depends on proceeds of a scheduled offence, so quashing the predicate offence removes the basis for ED's proceedings. The ruling matters for practitioners handling PMLA matters where the underlying FIR has been set aside.",
@@ -2968,35 +2998,5 @@
     "link": "https://taxguru.in/income-tax/writ-amendment-relates-original-filing-vivad-se-vishwas-eligibility-karnataka-hc.html",
     "published_at": "2026-12-03T04:44:28+00:00",
     "fetched_at": "2026-12-03T05:07:29.387888+00:00"
-  },
-  {
-    "id": "6f56f87d9cc4a3807e36",
-    "headline": "CESTAT mandates independent verification of AI-assisted legal submissions",
-    "summary": "CESTAT has mandated independent verification of submissions drafted with AI assistance. Citing unverified judgments is treated as professional misconduct. The ruling affects advocates, chartered accountants and tax practitioners who appear before the tribunal or rely on AI tools in preparing legal arguments. Practitioners should confirm every cited judgment against authentic sources before relying on it in proceedings.",
-    "category": "Judgments",
-    "source": "Customs",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc2FoMFp2c1hFbUVDNkNCSmx6ZV9LV285Vk0td2hCYmhKc010Tmxnc25TaUR0R1BOVG1Tbk5LY21CQUh0a1M2WlJ1N2ZJZjRISUVDZE44QlVrZG5EU1hwTXg1WjRSYzlSc1dZQVJXS3cwZnVxQXlhYlJzN29XVC03M1FiWkVnaXNsZThaM21kUUxzeFp0eEduT0EtdWpjUmwwaEJ2RmVyRzNHQ19UX2ZQNXpqaTFuc2Y5NEpTMEZxZlNqZ25heHBGcHVONjNZd0Judm91bXl0b2Y4QXFxNXgxX1djVU4wdlphdVJwWlAwZzcxdw?oc=5",
-    "published_at": "2026-12-03T04:43:37+00:00",
-    "fetched_at": "2026-12-03T04:47:30.423503+00:00"
-  },
-  {
-    "id": "3d2cf7aa46da27e1c141",
-    "headline": "Coordinate Benches Cannot Ignore Binding Decisions on Identical Facts: SC",
-    "summary": "The Supreme Court has held that coordinate benches cannot ignore binding decisions rendered on identical facts. The ruling reinforces judicial discipline, so benches hearing similar matters must follow the earlier binding view rather than departing from it. Advocates and tax practitioners handling comparable corporate law disputes may cite this principle when seeking consistent treatment before tribunals and courts.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/coordinate-benches-cannot-ignore-binding-decisions-identical-facts-sc.html",
-    "published_at": "2026-12-03T04:29:55+00:00",
-    "fetched_at": "2026-12-03T06:30:27.550034+00:00"
-  },
-  {
-    "id": "9c08737e8785c5dceeb4",
-    "headline": "SC Restricts Precedential Effect of Madras HC Ruling Quashing PMLA Attachment",
-    "summary": "The Supreme Court has restricted the precedential effect of a Madras High Court ruling that quashed an attachment order under the Prevention of Money Laundering Act (PMLA). Advocates and tax practitioners handling PMLA attachment matters should note that the Madras decision's reach as a precedent is now narrower. Check how the Madras ruling is cited before relying on it.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/supreme-court-restricts-precedential-effect-madras-hc-ruling-quashing-pmla-attachment.html",
-    "published_at": "2026-12-03T04:24:30+00:00",
-    "fetched_at": "2026-12-03T06:30:27.550226+00:00"
   }
 ]
