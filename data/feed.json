@@ -50,6 +50,16 @@
     "fetched_at": "2026-12-03T10:40:44.345603+00:00"
   },
   {
+    "id": "00af1dd8a871868ba999",
+    "headline": "ITAT Dehradun: Reassessment Validity Challengeable in Penalty Appeal Despite Finality",
+    "summary": "The Income Tax Appellate Tribunal, Dehradun, has ruled that the validity of a reassessment can be challenged in an appeal against penalty, even where the reassessment itself has attained finality. The ruling matters for taxpayers and practitioners handling penalty proceedings that arise from reassessment orders, as it allows the reassessment's legality to be contested at the penalty stage.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/reassessment-validity-challenged-penalty-appeal-finality-itat-dehradun.html",
+    "published_at": "2026-12-03T10:34:00+00:00",
+    "fetched_at": "2026-12-03T10:55:46.501018+00:00"
+  },
+  {
     "id": "f45235e9a8e42091ec51",
     "headline": "ITAT Delhi: Tax-neutral book depreciation change acceptable subject to reconciliation",
     "summary": "The Income Tax Appellate Tribunal, Delhi, has held that a change in book depreciation which is tax-neutral is acceptable, subject to reconciliation between the books of account and the income tax computation. The ruling matters for companies and professionals who revise depreciation in financial statements while preparing tax returns, as the reconciliation requirement must still be met.",
@@ -2988,15 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSFJuUXh1eG54X3JxUV9tZjN3OHBnTFVJQURENlUxYnJ3UHRjalMwMndtVlBmc3JGT0d4cG5wY0NHVk5EdUdSN2h0b3lGQnVpbEtBSldkQmJfVnFrRXhXMlRxRFRCdXhWSWlsSktoVW1kX0RNaVJianBXdUIzeXBHdUhHTEpnRG9CdTZZcHh1NlowZjZXU2MxOGpNclpuTTNXTUlWTUVtem5kV3RDMmlDUWREUQ?oc=5",
     "published_at": "2026-12-02T12:44:34+00:00",
     "fetched_at": "2026-12-02T19:15:38.444198+00:00"
-  },
-  {
-    "id": "e1eb36efb7520c50d416",
-    "headline": "ITAT Delhi Holds Faceless Scrutiny Invalid Where CBDT Guidelines Require Jurisdictional AO",
-    "summary": "The ITAT Delhi Bench has held that a faceless scrutiny assessment is invalid where CBDT guidelines mandate that the jurisdictional Assessing Officer handle the case. The ruling affects taxpayers whose scrutiny assessments were framed under the faceless scheme without following those jurisdictional requirements. Tax practitioners defending such assessments in appeal may find this decision relevant to challenging validity.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/faceless-scrutiny-invalid-cbdt-guidelines-mandate-jurisdictional-ao-itat-delhi.html",
-    "published_at": "2026-12-02T12:44:20+00:00",
-    "fetched_at": "2026-12-02T19:15:32.952499+00:00"
   }
 ]
