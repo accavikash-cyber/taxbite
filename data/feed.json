@@ -1,5 +1,35 @@
 [
   {
+    "id": "1fb7c467d85c47084971",
+    "headline": "Supreme Court Dismisses Curative Petition Against Benami Property Takeover Direction",
+    "summary": "The Supreme Court has dismissed a curative petition challenging its direction for the takeover of benami property. A curative petition is the final remedy available within the Supreme Court after a review petition has been rejected, so this order closes that avenue for the affected parties. The ruling leaves the takeover direction in place.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/supreme-court-dismisses-curative-petition-against-benami-property-takeover-direction.html",
+    "published_at": "2026-12-03T05:29:57+00:00",
+    "fetched_at": "2026-12-03T05:33:50.240920+00:00"
+  },
+  {
+    "id": "e0b94aa66e887cc6246f",
+    "headline": "ITAT Hyderabad: Rupee CCD Interest Benchmarked to Domestic Lending Rates",
+    "summary": "The Income Tax Appellate Tribunal, Hyderabad, has held that interest on rupee-denominated compulsorily convertible debentures should be benchmarked to domestic lending rates. The ruling affects taxpayers and practitioners handling arm's length pricing of CCD interest between related parties. Companies that issued or hold such instruments may need to revisit their benchmarking and documentation accordingly.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/rupee-denominated-ccd-interest-benchmark-domestic-lending-rates-itat-hyderabad.html",
+    "published_at": "2026-12-03T05:29:20+00:00",
+    "fetched_at": "2026-12-03T05:33:50.241112+00:00"
+  },
+  {
+    "id": "d15868a223d140843934",
+    "headline": "ITAT Hyderabad: Rupee CCD Interest Benchmark Follows Domestic Lending Rates",
+    "summary": "The ITAT Hyderabad has held that the interest benchmark for rupee-denominated compulsorily convertible debentures follows domestic lending rates. The ruling is relevant to companies, advisers and tax practitioners dealing with CCD interest rates and their benchmarking. Stakeholders with rupee CCD arrangements may wish to review how interest rates were benchmarked in their existing structures and supporting documentation.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUlFNEctUnVybnlvV2pVcEpINjFTZmhkNDRsLTUyS3JOMExqMHptVmxsQXFUeEZSejhSTUxlcnpTVU9wUjNBZXQ1OGtZVDJDTXgwUk8zMVR1LU9yMWd5OUJ3djd2Mm1ZWFRjQS15cExPbzhLdHZ6U24zdklBbVFWMEtGaDczeG9XLUgxdTB6YW91SzJBQjVwdWpMamI0WmxOOGszenBLMXZUcG1ZLVo4MFZXZw?oc=5",
+    "published_at": "2026-12-03T05:29:20+00:00",
+    "fetched_at": "2026-12-03T05:33:57.277994+00:00"
+  },
+  {
     "id": "c491fd3815fb6fba6105",
     "headline": "ITAT Kolkata: Missing Guest Names on Bills Alone Don't Justify Hospitality Disallowance",
     "summary": "The Kolkata Bench of the Income Tax Appellate Tribunal has held that missing guest names on hospitality bills alone cannot justify disallowance of client hospitality expenses. The ruling matters for taxpayers claiming business entertainment deductions and for their representatives defending such claims before assessing officers. The full judgment details are available only through the linked TaxGuru article, which covers the headline holding.",
@@ -30,6 +60,26 @@
     "fetched_at": "2026-12-03T05:28:46.783701+00:00"
   },
   {
+    "id": "8eaf4997fdccf9466a27",
+    "headline": "Quashed CBIC Instruction Cannot Bar Fresh Solar Permissions: Andhra Pradesh HC",
+    "summary": "The Andhra Pradesh High Court has held that a CBIC instruction, once quashed, cannot be used to bar fresh permissions for solar projects. The decision addresses whether the quashed instruction can continue to restrict such applications. Practitioners advising solar businesses on customs and indirect tax matters may find the ruling relevant to pending and future permission requests.",
+    "category": "Judgments",
+    "source": "Customs",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWE5lcTRtM0gwWGg3Nk1FR2c2WnVEblB5SGQ1YkcwdE9UeWEwc2l1U0czaGozclN6S0xaRC1FRHYySGM2UUVCNkYtc29SZjN2bFpRZDVQaGhUZnM0LW1WWEdTTnNaYXRBVktjc3lZN1NSbVJNOERaRTNpU3FoX0hIZmVycmVUQ0kwU1JXbzhXR0JpdU5OZGhsOElqZFk0dTdzVTlKajdzdVQ3eXBhS2N2RXphMA?oc=5",
+    "published_at": "2026-12-03T05:27:15+00:00",
+    "fetched_at": "2026-12-03T05:33:56.201532+00:00"
+  },
+  {
+    "id": "43c56bb38d7300dfa528",
+    "headline": "RBI Ombudsman Annual Report 2025-26 Available for Download",
+    "summary": "The Reserve Bank of India's Ombudsman Annual Report for 2025-26 is available as a downloadable PDF. The report relates to the RBI's banking ombudsman scheme, which handles customer complaints against regulated entities such as banks. Banks, NBFCs and compliance teams tracking RBI grievance redressal may want to review it. Full figures are contained in the PDF itself.",
+    "category": "SEBI/RBI",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeUo2MVVCWlV3b0IwblR5TTRELTZfSi02OERsMm14Ylg2OEVyOUh1NFcwUkVuZEhZUHlSTnp5cFJ1VHpOWVRVakZDTlJLMGhCTXR1ZVYydU5Ra0dDX2JvVHFRNl9Yb09vZnhCVDk1U3lGdkVmMWs2d1NBSUZIamFRTjBVblJnZlZXanZFb3JfV1VNeWVnLVhnV2plUGtGYmdNSklHOTY5NA?oc=5",
+    "published_at": "2026-12-03T05:26:00+00:00",
+    "fetched_at": "2026-12-03T05:33:50.745275+00:00"
+  },
+  {
     "id": "cd1070ed4680933850a7",
     "headline": "Supreme Court Dismisses SLP Against Restoration of Section 153C Notices",
     "summary": "The Supreme Court has dismissed a special leave petition challenging the restoration of notices issued under Section 153C of the Income-tax Act, 1961. Section 153C allows the assessing officer to take up assessment of income of persons other than the searched person, where seized material belongs to them. Practitioners handling search-related assessments should take note.",
@@ -38,6 +88,16 @@
     "link": "https://taxguru.in/income-tax/supreme-court-dismisses-slp-against-restoration-section-153c-notices.html",
     "published_at": "2026-12-03T05:25:04+00:00",
     "fetched_at": "2026-12-03T05:28:46.783744+00:00"
+  },
+  {
+    "id": "a7a52e48935ab36d1e40",
+    "headline": "AI Cannot Replace Lawyers or Judges, Say SC, Bombay HC, CESTAT",
+    "summary": "Recent rulings from the Supreme Court, Bombay High Court and CESTAT reportedly stress that artificial intelligence cannot replace lawyers or judges. The observations concern the professional role of advocates and tax practitioners. Key lessons from these forums highlight that human judgment and advocacy remain central to legal proceedings before tax and court authorities.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYV93c3d0MGVaR1BPVjNYS2ZKUEtsUFFOYlhyaTdBU3daMDVfbmFEY0VTMXJtWm9SU2F1dzVlSWh5SXphS2YwMWxWU0RpSVprR2tPZWx2VXBlcUp2ZmphNk5rRDhER3p3SXVTZWxLbjZIanZ6V3B1bi1LaXhldkUxbWhnZmZlWGotMHp1ZlpLRXFadmgyV19IRF9LbXJxYXNKS1R6R0JFbENkQ0VEU2NsdzB0YWtDRGQ4eURkRjNBMjE3TmNSdHdtTzFqY2hUbEpPcVF4Mkk2bkwtWjY1TE1B?oc=5",
+    "published_at": "2026-12-03T05:18:00+00:00",
+    "fetched_at": "2026-12-03T05:33:50.745927+00:00"
   },
   {
     "id": "11f53b36279486172664",
@@ -2938,65 +2998,5 @@
     "link": "https://economictimes.indiatimes.com/wealth/tax/cancelled-flight-ticket-gstat-says-airlines-can-refund-gst-to-passengers-and-claim-it-back-from-the-government/articleshow/135488189.cms",
     "published_at": "2026-11-04T04:18:11+00:00",
     "fetched_at": "2026-12-02T19:15:34.407037+00:00"
-  },
-  {
-    "id": "de24db5ea117af5d3c4b",
-    "headline": "SEBI proposes LTCG tax exemption for mutual fund investors who switch funds",
-    "summary": "SEBI has proposed exempting long-term capital gains tax for investors who switch between mutual funds. If the government accepts the proposal, individuals could rebalance their portfolios without incurring tax penalties, which would make reinvestment more strategic. The proposal is still pending government approval, so it is not yet law. Advisers and investors with mutual fund holdings should watch for the government's decision before planning switches.",
-    "category": "SEBI/RBI",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/ltcg-tax-relief-for-these-mutual-fund-investors-proposed-by-sebi-know-how-switching-funds-for-portfolio-rebalancing-can-save-tax/articleshow/135491132.cms",
-    "published_at": "2026-11-03T10:04:31+00:00",
-    "fetched_at": "2026-12-02T19:15:34.407058+00:00"
-  },
-  {
-    "id": "950e4ba8d40defa04a61",
-    "headline": "Physical gold vs gold ETFs: Tax treatment differs for investors this Diwali",
-    "summary": "Ahead of Diwali, investors comparing physical gold with gold ETFs need to understand the tax differences. Buying physical gold attracts GST, along with capital gains tax that varies with the holding period. Gold ETFs are described as offering more favourable capital gains treatment. Investors should weigh their own financial goals before choosing, since the most tax-efficient option depends on individual circumstances.",
-    "category": "Direct Tax",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/physical-gold-vs-etf-investment-on-dhanteras-and-diwali-which-can-help-investors-save-more-stcg-ltcg-tax/articleshow/135488731.cms",
-    "published_at": "2026-11-03T08:31:50+00:00",
-    "fetched_at": "2026-12-02T19:15:34.407079+00:00"
-  },
-  {
-    "id": "b98c365624b3c45dda54",
-    "headline": "Finance Act 2026 changes income tax deductions and exemptions for FY 2026-27",
-    "summary": "The Finance Act, 2026 introduces key changes to income tax deductions and exemptions for Tax Year 2026-27. Non-resident individuals can claim exemptions on foreign-source income for five tax years. Disability pensions remain exempt only where individuals are invalided out due to service-related disabilities. Income from compulsory land acquisition will also be tax-exempt, which clears up earlier ambiguity in the law for affected taxpayers.",
-    "category": "Direct Tax",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/income-tax-2026-3-key-changes-in-deductions-exemptions-every-taxpayer-must-know/articleshow/135443393.cms",
-    "published_at": "2026-11-02T03:11:37+00:00",
-    "fetched_at": "2026-12-02T19:15:34.407102+00:00"
-  },
-  {
-    "id": "44eebae99f2934c4fbac",
-    "headline": "Property sale exemption moves from Section 54 to Section 82 under Income Tax Act 2025",
-    "summary": "For Tax Year 2026-2027, the Income Tax Act, 2025 applies, so taxpayers must note renumbered sections. The capital gains exemption on property sales, earlier under Section 54, is now Section 82 of the new Act. Individuals reinvesting property sale proceeds should check the Section 82 conditions to claim the exemption correctly under the new law.",
-    "category": "Direct Tax",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/sold-property-you-may-pay-zero-tax-if-these-section-82-rules-under-income-tax-act-2025-are-met/articleshow/135442240.cms",
-    "published_at": "2026-11-02T02:26:56+00:00",
-    "fetched_at": "2026-12-02T19:15:34.407123+00:00"
-  },
-  {
-    "id": "3c1670d9c4a8116cdfb1",
-    "headline": "Gold Taxation Explained: Capital Gains Rules for Physical Gold, ETFs, FoFs and SGBs",
-    "summary": "Investors selling gold need to understand how capital gains tax applies, as treatment differs across physical gold, ETFs, fund of funds and Sovereign Gold Bonds. Gold held for less than 24 months generates short-term capital gains, while longer holdings attract long-term gains. SGBs enjoy specific tax exemptions if held until maturity. Investors holding gold in these forms should review their liabilities before selling.",
-    "category": "Direct Tax",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/gold-taxation-how-much-income-tax-you-pay-on-selling-gold-jewellery-etfs-funds-of-funds-and-sgbs/articleshow/135297885.cms",
-    "published_at": "2026-10-29T08:46:40+00:00",
-    "fetched_at": "2026-12-02T19:15:34.407146+00:00"
-  },
-  {
-    "id": "ac20266dcb80b5f9d5a6",
-    "headline": "ITAT Hyderabad Grants Telangana Woman Relief on Cash Deposits and Property Gains",
-    "summary": "A Telangana woman has won partial relief before the ITAT Hyderabad in an income-tax dispute over ₹20.45 lakh of cash deposits and ₹12.64 lakh of capital gains from a property sale. The tribunal cancelled most of the tax notices but left one aspect open for verification. The case shows taxpayers and practitioners why proper documentation of cash transactions and property ownership matters.",
-    "category": "Judgments",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/20-45-lakh-cash-deposits-12-64-lakh-capital-gains-from-property-sale-questioned-by-income-tax-department-heres-why-woman-wins-relief-at-itat-hyderabad/articleshow/135290918.cms",
-    "published_at": "2026-10-29T05:14:50+00:00",
-    "fetched_at": "2026-12-02T19:15:34.407171+00:00"
   }
 ]
