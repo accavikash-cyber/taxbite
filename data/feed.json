@@ -1,5 +1,25 @@
 [
   {
+    "id": "4f786b05bf6a063c5ffb",
+    "headline": "GSTAT Thiruvananthapuram Holds Penalty Order Beyond Seven-Day Limit Under Section 129(3) Invalid",
+    "summary": "The GST Appellate Tribunal at Thiruvananthapuram has held that a penalty order passed after the mandatory seven-day timeline under Section 129(3) of the CGST Act is invalid. The ruling affects taxpayers facing penalties on detained or seized goods. Practitioners handling detention cases should check penalty order dates against the statutory window, as late orders may be open to challenge on this ground.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-penalty-order-mandatory-day-timeline-section-129-3-invalid-gstat-thiruvananthapuram.html",
+    "published_at": "2026-12-03T14:07:06+00:00",
+    "fetched_at": "2026-12-03T14:08:40.355845+00:00"
+  },
+  {
+    "id": "11b55c3135f8ac5bf37c",
+    "headline": "ITAT Mumbai: Fallow Portions Do Not Alter Agricultural Character of Land Sold",
+    "summary": "The ITAT Mumbai has held that fallow portions of land did not change its agricultural character when sold. The ruling concerns agricultural land where part of the holding was left uncultivated. Practitioners advising on sales of agricultural land should note this position. Refer to the full order on TaxGuru for the facts, reasoning and scope of the decision.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/fallow-portions-not-change-agricultural-character-land-sold-itat-mumbai.html",
+    "published_at": "2026-12-03T14:05:34+00:00",
+    "fetched_at": "2026-12-03T14:08:40.356071+00:00"
+  },
+  {
     "id": "b7efe3176b145101faf8",
     "headline": "Supreme Court Dismisses Revenue SLPs in Mechanical Section 153D Approval Cases",
     "summary": "The Supreme Court has dismissed Revenue's special leave petitions in cases where approvals under Section 153D of the Income-tax Act were granted mechanically. The dismissal leaves in place rulings that such mechanical approvals are not valid. Tax officers and assessees handling assessment proceedings with Section 153D sanctions should review their files for similar defects and assess the impact on pending matters.",
@@ -12,7 +32,7 @@
   {
     "id": "e5422d818fce22886e74",
     "headline": "Supreme Court Dismisses Revenue SLPs on Mechanical Section 153D Approvals",
-    "summary": "The Supreme Court has dismissed Revenue's special leave petitions in cases where approvals under Section 153D of the Income Tax Act were granted mechanically. The ruling affects tax authorities handling search and survey assessments and taxpayers challenging such approvals. Section 153D requires the approving authority to apply independent mind before approving assessment orders. Practitioners handling pending block assessment matters should review the outcome and its application to their cases.",
+    "summary": "The Supreme Court has dismissed the Revenue's special leave petitions in cases concerning approvals under Section 153D granted mechanically. The dismissal means the Revenue's challenges to these approvals have failed. Income tax officers, assessees and practitioners handling search-related assessments should take note of the outcome in these matters.",
     "category": "Judgments",
     "source": "TaxGuru",
     "link": "https://taxguru.in/income-tax/supreme-court-dismisses-revenue-slps-mechanical-section-153d-approval-cases.html",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/corporate-law/customs-communication-provisional-release-seized-goods-appealable-cestat-bombay-hc.html",
     "published_at": "2026-12-03T03:03:56+00:00",
     "fetched_at": "2026-12-03T03:04:41.389712+00:00"
-  },
-  {
-    "id": "09290847198753a53405",
-    "headline": "ITAT Surat: Delayed TDS Interest Deductible; Section 263 Revision Partly Set Aside",
-    "summary": "The Income Tax Appellate Tribunal, Surat, has held that interest paid on delayed deposit of TDS is deductible. It also partly set aside a revision order passed under Section 263 of the Income Tax Act. The ruling affects taxpayers who deposited tax deducted at source late, and practitioners handling assessments and revision proceedings involving such interest claims.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/delayed-tds-payment-interest-deductible-itat-surat-partly-sets-section-263-revision.html",
-    "published_at": "2026-12-03T03:03:19+00:00",
-    "fetched_at": "2026-12-03T03:04:41.389918+00:00"
-  },
-  {
-    "id": "708743573ceb6db92e8d",
-    "headline": "ITAT Pune Holds Section 263 Revision Invalid Where AO Followed Jurisdictional HC Ruling",
-    "summary": "The Pune bench of the ITAT held that a Section 263 revision was invalid where the Assessing Officer had made enquiries and followed the jurisdictional High Court ruling. Assessees and tax practitioners facing revisionary orders can cite this ruling where the AO's assessment rests on enquiry and binding jurisdictional precedent. It guides Section 263 proceedings on similar facts.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-263-revision-invalid-ao-enquired-jurisdictional-hc-ruling-itat-pune.html",
-    "published_at": "2026-12-03T03:02:34+00:00",
-    "fetched_at": "2026-12-03T03:04:41.389966+00:00"
   }
 ]
