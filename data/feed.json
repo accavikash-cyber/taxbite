@@ -1,5 +1,25 @@
 [
   {
+    "id": "4c1cb75352c046ccf9ed",
+    "headline": "HP High Court: Cheque Bounce Complaint Needs Proof of Payee's Proprietorship",
+    "summary": "The Himachal Pradesh High Court has held that a cheque bounce complaint cannot be maintained unless the complainant proves the proprietorship of the payee. The ruling matters for advocates and finance teams handling dishonoured cheque recoveries. Practitioners should verify the payee's proprietorship documents before filing or defending such complaints.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/cheque-bounce-complaint-not-maintainable-without-proof-payees-proprietorship-hp-hc.html",
+    "published_at": "2026-12-03T12:27:00+00:00",
+    "fetched_at": "2026-12-03T12:28:36.095924+00:00"
+  },
+  {
+    "id": "30156f17b3fab07eaefa",
+    "headline": "Multiple Cheque Bounce Complaints Alone Do Not Prove Moneylending Business: HP HC",
+    "summary": "The Himachal Pradesh High Court has held that filing multiple cheque bounce complaints, by itself, does not establish that a person is running a moneylending business. The ruling clarifies that such complaints alone cannot serve as proof of moneylending activity. Additional evidence of moneylending activity would therefore be needed before such a conclusion can be drawn.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/mere-filing-multiple-cheque-bounce-complaints-cannot-establish-moneylending-business-himachal-pradesh-hc.html",
+    "published_at": "2026-12-03T12:26:19+00:00",
+    "fetched_at": "2026-12-03T12:28:36.096176+00:00"
+  },
+  {
     "id": "5792f9b333ca1efd5111",
     "headline": "SC: CENVAT credit reversal under protest is not automatically an appellate pre-deposit",
     "summary": "The Supreme Court has held that reversing CENVAT credit under protest cannot automatically be treated as a pre-deposit required for filing an appeal. Excise and indirect tax litigants who reverse credit while contesting a demand should not assume that the reversal satisfies the pre-deposit condition for appeal.",
@@ -8,6 +28,16 @@
     "link": "https://taxguru.in/excise-duty/cenvat-credit-reversal-protest-cannot-automatically-constitute-appellate-pre-deposit-sc.html",
     "published_at": "2026-12-03T12:23:25+00:00",
     "fetched_at": "2026-12-03T12:23:39.574675+00:00"
+  },
+  {
+    "id": "91218be781994099a7be",
+    "headline": "CBDT Grants Income Tax Exemption to Statue of Unity Authority From TY 2026-27",
+    "summary": "The Central Board of Direct Taxes has granted income tax exemption to the Statue of Unity Authority, effective from Tax Year 2026-27. The exemption affects the Authority, the body managing the Statue of Unity project in Gujarat. Tax professionals advising the Authority or similar public bodies should review the exemption's scope and conditions, and the steps needed to claim it.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMVNsRmZQRlhudnlrekR2b0NyVkxkQjhpZ0dBZ3JGSzRPXzIxeWo0Q01WVWR1WThsMUJsaFQyTHpLQUhjNVJieV9STTlKNV95ajBXbWlpcXpKOHdWUF9vaGNJZ0RHcXR3TEtfZG5nblUxbmJDVzRGZzFiS3BlRndudHdWLWthVXVfbHVlazZQaDByUFBPU3hUeHVYVnhFNHc?oc=5",
+    "published_at": "2026-12-03T12:22:46+00:00",
+    "fetched_at": "2026-12-03T12:28:39.750754+00:00"
   },
   {
     "id": "42c660a1a6375225ed0c",
@@ -38,6 +68,16 @@
     "link": "https://taxguru.in/service-tax/cenvat-credit-reversal-not-required-flats-sold-completion-certificate-cestat-mumbai.html",
     "published_at": "2026-12-03T12:21:27+00:00",
     "fetched_at": "2026-12-03T12:23:39.574912+00:00"
+  },
+  {
+    "id": "c07b50691fc95d841bf9",
+    "headline": "CESTAT Mumbai: No CENVAT Credit Reversal on Flats Sold After Completion Certificate",
+    "summary": "The CESTAT Mumbai has held that builders need not reverse CENVAT credit on flats sold after the completion certificate has been obtained. The ruling relieves developers and their tax advisers from reversal demands on post-completion sales of residential units. Practitioners handling CENVAT matters for builders can rely on it when responding to department notices on completed projects.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN2lVaE4wYk5UazdxeVZSN1lWZlZOaW8wOWt0OXVIWUhfT1hCaE9YcDVsQ0M3VkVJNGxCWmdVYWFEbkdkcDc2RHo0UG9fblc4WmFLQlp4UVVtR0NTQ3RCVXl0VlpESTdEZDdJNDJ2X2FFNmY0WXJ2dVpKby1jMXgwU0JxUklXNUF5MGRnODB0ZWNNeTVmaWFDRTh1MHFLdEZtN25WZnNHMlNmQnQwcmdmVF9mck9wVjNmZVhJ?oc=5",
+    "published_at": "2026-12-03T12:21:27+00:00",
+    "fetched_at": "2026-12-03T12:28:41.224812+00:00"
   },
   {
     "id": "942224c1574f42cf05a2",
@@ -2958,45 +2998,5 @@
     "link": "https://taxguru.in/custom-duty/cestat-quashes-rs-37-40-crore-customs-duty-demand-royalty-advertisement-expenses.html",
     "published_at": "2026-12-02T18:05:22+00:00",
     "fetched_at": "2026-12-02T19:15:32.951960+00:00"
-  },
-  {
-    "id": "1cbab0f46e6ce4b5f89e",
-    "headline": "SC: Domestic Royalty Excluded From Customs Value Unless Payment Is a Sale Condition",
-    "summary": "The Supreme Court has held that royalty paid for domestic manufacturing is not includible in the customs value of imported goods, unless the royalty payment is a condition of sale. Importers and customs compliance teams should review their royalty arrangements and valuation records. The ruling clarifies how such payments affect customs duty assessment on imports.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/custom-duty/royalty-domestic-manufacturing-not-includible-customs-unless-payment-condition-sale-sc.html",
-    "published_at": "2026-12-02T18:02:39+00:00",
-    "fetched_at": "2026-12-02T19:15:32.951980+00:00"
-  },
-  {
-    "id": "bafc6953cfde3572adf7",
-    "headline": "Belated Objection to AO's Pecuniary Jurisdiction Cannot Prevent Fresh Assessment: Karnataka HC",
-    "summary": "The Karnataka High Court has held that a belated objection to the Assessing Officer's pecuniary jurisdiction cannot prevent a fresh assessment. The ruling matters for income tax practitioners and taxpayers facing reassessment disputes over which officer has jurisdiction. The source provides only the headline, so facts, sections and reasoning are not stated here.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/belated-objection-aos-pecuniary-jurisdiction-cannot-prevent-fresh-assessment-karnataka-hc.html",
-    "published_at": "2026-12-02T18:01:55+00:00",
-    "fetched_at": "2026-12-02T19:15:32.952013+00:00"
-  },
-  {
-    "id": "11e20133ebba1448ba66",
-    "headline": "Allahabad HC: Section 148 Notice Not Invalid Merely Because ITO Exceeded Pecuniary Limit",
-    "summary": "The Allahabad High Court has held that a Section 148 notice is not invalid merely because the Income Tax Officer exceeded his pecuniary limit. The ruling means that exceeding the monetary jurisdiction limit alone does not invalidate reopening notices. Taxpayers and practitioners challenging Section 148 reassessment proceedings should note that this ground, by itself, is not sufficient.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-148-notice-not-invalid-ito-exceeded-pecuniary-limit-allahabad-hc.html",
-    "published_at": "2026-12-02T18:01:07+00:00",
-    "fetched_at": "2026-12-02T19:15:32.952033+00:00"
-  },
-  {
-    "id": "0e0694840b80df040e21",
-    "headline": "Karnataka HC Allows MEIS Benefits Despite Inadvertent EDI Shipping Bill Error",
-    "summary": "The Karnataka High Court has allowed MEIS benefits to an exporter despite an inadvertent error in EDI shipping bills. The ruling matters to exporters, customs practitioners and advisers handling Merchandise Exports from India Scheme claims where shipping bill data has mistakes. The source gives only the headline so case details are unavailable; check the full judgment.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/dgft/karnataka-hc-meis-benefits-inadvertent-error-edi-shipping-bills.html",
-    "published_at": "2026-12-02T17:58:17+00:00",
-    "fetched_at": "2026-12-02T19:15:32.952069+00:00"
   }
 ]
