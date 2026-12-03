@@ -1,5 +1,45 @@
 [
   {
+    "id": "a6ca6c5c5cc27b307c09",
+    "headline": "Crypto Tax in India 2026-27: Schedule VDA, TDS and Common Mistakes",
+    "summary": "A TaxGuru guide explains crypto taxation for tax year 2026-27, covering VDA taxation, Schedule VDA reporting, 1% TDS, AIS reconciliation and reporting requirements. It also flags common filing mistakes that taxpayers and practitioners should avoid when reporting virtual digital asset income and transactions in their returns.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/crypto-tax-india-2026-27-schedule-vda-tds-common-mistakes.html",
+    "published_at": "2026-12-03T13:40:27+00:00",
+    "fetched_at": "2026-12-03T13:41:56.679808+00:00"
+  },
+  {
+    "id": "55c08cc591c55fea112f",
+    "headline": "CBIC Tightens Project Import Scheme With 15-Day Deemed Registration and 60-Day Contract Finalisation",
+    "summary": "CBIC has strengthened the project import scheme to ease doing business, introducing deemed registration within 15 days and finalisation of contracts within 60 days. Importers and project developers bringing in goods under the scheme can now expect faster processing of registration and contract formalities. Practitioners should review the revised timelines and plan filings and contract documentation to avoid customs clearance delays.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZ1h2SUlBQ1Qyd1lHWUtHVE8zS3FXdU4ybjZxNnNMeDlpTkhiWDh1Y3c0U0MwWm9fdTZJTHVXYndMUEJTWlZIMW1lTm9Rd0hpN1pvSjRZSDlaeE5HWlEtT3RuNE1EcG9fUUVEMnIyTVlFb3J6aEk5dUhNaUR0bV9tci1JMl92eFl6N3lEOW9adnFXV0RvMVhURDZyaG1vMGhuS3FZY3dSb2dLcXd2TXFBdHBNN0Q0b3RUMFZSZzNXd3NGQUNDdzUxbEpSYUJfM3FpejJ5TUhvUWVDWXk0eThQNG1SaVJSTEFTSmszWFNfVXIzUEtMaFh6UmwtcmhCMzZ1TXFaWXhwOUdrU00?oc=5",
+    "published_at": "2026-12-03T13:37:00+00:00",
+    "fetched_at": "2026-12-03T13:42:00.407575+00:00"
+  },
+  {
+    "id": "39db6075fda98108e880",
+    "headline": "Maharashtra launches online appeal filing under MVAT and CST Acts on MahaGST portal",
+    "summary": "Maharashtra has launched an online facility for filing appeals under the MVAT and CST Acts through the MahaGST portal. The facility lets taxpayers file appeals electronically rather than relying only on physical submissions. It affects dealers and businesses registered under Maharashtra VAT and central sales tax who need to contest assessment orders. Practitioners handling state indirect tax matters should review the new online filing process on the portal.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUU9HV1NmYjdaNXQ4YVRON19qbzIzRkFaVnFOcHdVUU9EQmdNcTdsUjBKdUdKM21sUmRTY2J2Tkpkd2dmSzR6SHk3R1hnOVFJcFBnU1M1bUltRkNvdlBOMWstZ21oaTQzYU1rR2E0U0cyeHlvQVpkQ2VuUnl6eU5JZVV2NmszclpfZzRqZ3Z5cE9USER6SlRQTjRDcWdWTlkySHZsc1RXOFI2QVNLb1pTWXhPblE1eVp2OTl2QjZ2S3dhYUpEU2c?oc=5",
+    "published_at": "2026-12-03T13:36:11+00:00",
+    "fetched_at": "2026-12-03T13:42:00.408116+00:00"
+  },
+  {
+    "id": "d0b5107e21217cfdb0cc",
+    "headline": "CBDT Declares Rule 288A, Form 180A Notification Null and Void",
+    "summary": "The Central Board of Direct Taxes has declared as null and void its notification introducing Rule 288A and Form No. 180A relating to the New Development Bank. Practitioners advising the bank or its tax compliance should note that the notification now has no legal effect, and the rule and form it introduced are treated as never having taken effect.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOUNNaHFWa1lnSzVRcnlrcV9NVDhEVjZ2c1V1T09UR0VlamlRZ041X2xGMkxYX04yZVphNnk4WGstdmlneGNEVHZDbzd3MENpV0JRWlRMOEpoeVdyQ1VYZUJtZXRFZ1ZOeEh2b0ZfcW9UdDZQdk5fVDVoMG9LU2l6T0dmRi1mTGxqLVBOZjFoYk4wVnBGQ3lWQ2JKTXd0c2VfalF4MndfN2hiby1NYTBjT1JLUGl4RXRZY3htZ09wX1pRbXEwVW0ySHhJUQ?oc=5",
+    "published_at": "2026-12-03T13:36:08+00:00",
+    "fetched_at": "2026-12-03T13:42:00.147450+00:00"
+  },
+  {
     "id": "e56e3140a5c6bc3e02bf",
     "headline": "Unsigned GST Order Challenge Disposed Following Telangana Full Bench Ruling",
     "summary": "A High Court has disposed of a petition challenging an unsigned GST order, applying the Telangana High Court Full Bench ruling on the issue. Taxpayers and practitioners who have received unsigned GST orders can rely on this outcome when deciding whether to file writ petitions or appeals. Practitioners should review pending matters involving unsigned GST orders in light of this disposal.",
@@ -151,8 +191,8 @@
   },
   {
     "id": "579be5e3d6acf74b792d",
-    "headline": "Process and enforcement changes after 57th GST Council meeting: what advisors must track",
-    "summary": "Following the 57th GST Council meeting, changes to GST processes and enforcement are being rolled out, and advisors need to track them closely. Practitioners handling GST registrations, returns and client compliance should review the updates as they take effect. The overview from TaxCorp AI highlights the procedural and enforcement shifts relevant to GST advisors. Specific section numbers, notification details and effective dates are not provided in this brief summary.",
+    "headline": "Process and enforcement changes after 57th GST Council meeting for advisors to track",
+    "summary": "Following the 57th GST Council meeting, GST advisors need to track changes to compliance processes and enforcement practices. The update flags procedural shifts that may affect how registered taxpayers and their representatives handle filings and proceedings. Practitioners are advised to monitor these developments closely to keep client compliance current and avoid unexpected exposure under the revised approach.",
     "category": "GST/Indirect",
     "source": "CBIC / GST",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWDlvVlRON2Fuc1JFR1R4VHpXU1lYcllLU081MGNDVmM1S0lFanRuWTlveVExZGgwZm50NWF5bzJKdGtkdTZuNFJ5SC1DM0UyUWNIeDd3d1FsNDc4X1hnYzI1ZndwMW1BSWZ0WUZFaWRwa2VNYWJIVzFfUTN1MHFsNVBfclRtU2NsejhBejdyckhicU1nekxBNXhza2wzak1ybllsNm1hcGs?oc=5",
@@ -2958,45 +2998,5 @@
     "link": "https://taxguru.in/income-tax/section-80ia-deduction-claimed-letter-assessment-proceedings-considered-itat-chennai.html",
     "published_at": "2026-12-03T02:53:15+00:00",
     "fetched_at": "2026-12-03T02:54:05.719876+00:00"
-  },
-  {
-    "id": "2886ba1e1895f610c935",
-    "headline": "ITAT Chennai: Section 80IA Claim Raised by Letter During Assessment Must Be Considered",
-    "summary": "The Income Tax Appellate Tribunal in Chennai has held that a Section 80IA deduction claimed through a letter during assessment proceedings must be considered by the Assessing Officer. The ruling helps taxpayers whose deduction claims reached the department only through correspondence after the return was filed. Tax practitioners handling eligible undertaking cases should check pending assessments where such claims were raised by letter.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN0VUaWhYU0Q3RnM4cW96REYxQklCY3F6WHlUNXlockZsOVJnRUhmTGp1UXF4VTBDdFJqRWJZY0dtOEgtT0hfWk93OHZDdjgzUzlFNlZneXMyVFdHM0hDVHZQQXc5YjhVWVNnVVFXbUtGWnE5b2RweklWNno0M3lOVGhrOXZac1RqNmlENld0anBxS0ZJWVpFUV9rSWJGZFU3WlRUZkNnQ1ptNGhoZFJmZHVOWFJJa0hETVk4?oc=5",
-    "published_at": "2026-12-03T02:53:15+00:00",
-    "fetched_at": "2026-12-03T02:59:48.242719+00:00"
-  },
-  {
-    "id": "51c1ab0225c306cdb3c4",
-    "headline": "SC to Decide Whether GST Appellate Authority Can Reserve Orders Without Statute",
-    "summary": "The Supreme Court has agreed to decide whether a GST appellate authority can reserve its orders without statutory backing. The question matters for taxpayers appealing GST demands, since delays in appellate orders affect certainty and timelines. Its ruling will clarify the procedural powers of GST appellate authorities. Practitioners handling GST appeals should track the matter, as the outcome may shape how appellate proceedings are conducted.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gst-appellate-authority-cannot-reserve-orders-without-statutory-authority-sc-decide.html",
-    "published_at": "2026-12-03T02:25:54+00:00",
-    "fetched_at": "2026-12-03T02:29:42.375109+00:00"
-  },
-  {
-    "id": "52d6ac3fa129fdb7e771",
-    "headline": "Bombay HC Quashes Section 148 Reassessment Notice Lacking Fresh Material",
-    "summary": "The Bombay High Court quashed a Section 148 reassessment notice under the Income Tax Act, 1961, for lack of fresh material. The court held reopening invalid because the income had already been examined in a block assessment and regular assessment. The ruling affects assessing officers seeking to reopen completed assessments and taxpayers facing similar notices.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vbXlJSlRmZlZSRjFPbWlIN0NjYjdESzR5eGlpSW9TSDRzZ25OdjdRZkZGNGd4NVppLXowcVZFaktpdlc4S0pRZXdkWUNiczFxMWdLRWJPd1dhemo1MlF4dUVzMWhpdw?oc=5",
-    "published_at": "2026-12-03T01:41:50+00:00",
-    "fetched_at": "2026-12-03T10:07:47.322901+00:00"
-  },
-  {
-    "id": "8b9e6eae1456a6f3153d",
-    "headline": "ITAT Jaipur restores Section 87A rebate of Rs 23,162 for stock investor",
-    "summary": "The Income Tax Appellate Tribunal in Jaipur ruled for Mr. Agarwal of Palsana, whose short-term capital gains of Rs 1.48 lakh carried no income tax. The Income Tax Department had challenged his Section 87A rebate. With help from CA Ravi Kumar Gupta, Agarwal appealed, and the tribunal reinstated the Rs 23,162 rebate based on analogous cases.",
-    "category": "Judgments",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/rs-1-48-lakh-short-term-capital-gains-zero-income-tax-why-itat-jaipur-ruled-in-stock-investors-favour/articleshow/136366793.cms",
-    "published_at": "2026-12-03T01:30:00+00:00",
-    "fetched_at": "2026-12-03T01:34:22.026456+00:00"
   }
 ]
