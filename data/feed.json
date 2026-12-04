@@ -1,5 +1,35 @@
 [
   {
+    "id": "2901069d7084eb4c618e",
+    "headline": "Telangana HC Condones 202-Day ITAT Appeal Delay Subject to Rs.15,000 Costs",
+    "summary": "The Telangana High Court has condoned a 202-day delay in filing an appeal before the Income Tax Appellate Tribunal, making the appeal eligible to be heard on merits. The condonation is subject to payment of Rs.15,000 as costs. The ruling matters for taxpayers and practitioners who face delayed ITAT filings and need to understand the conditions courts attach to condoning such delays.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/telangana-hc-condones-202-day-itat-appeal-delay-subject-rs-15-000-costs.html",
+    "published_at": "2026-12-04T14:44:03+00:00",
+    "fetched_at": "2026-12-04T14:45:14.506394+00:00"
+  },
+  {
+    "id": "32b03caf04a8b8080b8a",
+    "headline": "ITAT Hyderabad: Section 148 Notice Beyond Three Years Invalid Despite PCIT Approval",
+    "summary": "The ITAT Hyderabad has held that a Section 148 notice issued beyond three years is invalid, even where the Principal Commissioner of Income Tax (PCIT) approved it. Taxpayers and practitioners handling reassessment matters should check notice timelines and the approval records in pending cases against this ruling.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-148-notice-years-invalid-pcit-approval-itat-hyderabad.html",
+    "published_at": "2026-12-04T14:42:07+00:00",
+    "fetched_at": "2026-12-04T14:45:14.506588+00:00"
+  },
+  {
+    "id": "c4694ecc4e92ee1382ab",
+    "headline": "ITAT Hyderabad: Non-member deposits alone cannot defeat Section 80P deduction",
+    "summary": "The Income Tax Appellate Tribunal at Hyderabad has held that deposits received from non-members do not, by themselves, disqualify a co-operative society from claiming the deduction under Section 80P. The ruling offers relief to co-operative societies whose tax claims were rejected only because they accepted non-member deposits, and it is useful for practitioners handling Section 80P assessments and appeals before the tribunal.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/non-member-deposits-cannot-defeat-section-80p-deduction-itat-hyderabad.html",
+    "published_at": "2026-12-04T14:41:27+00:00",
+    "fetched_at": "2026-12-04T14:45:14.506632+00:00"
+  },
+  {
     "id": "546b00942b2f38a8aed9",
     "headline": "IFSCA Proposes Revised Re-invoicing Definition for Corporate Treasury Centres",
     "summary": "IFSCA has proposed revising the re-invoicing definition to let corporate treasury centres buy and sell commodities on their own account under re-invoicing arrangements. The proposal affects corporate treasury centres operating in the International Financial Services Centre and their advisers. Comments on the proposal are invited by 26 December 2026, giving stakeholders time to respond before any final framework is issued.",
@@ -2968,35 +2998,5 @@
     "link": "https://taxguru.in/goods-and-service-tax/gst-confiscation-cannot-invoked-excess-stock-non-production-books-gstat-lucknow.html",
     "published_at": "2026-12-03T12:00:46+00:00",
     "fetched_at": "2026-12-03T12:01:47.529137+00:00"
-  },
-  {
-    "id": "0e7babb4b0dbc01ea10b",
-    "headline": "GSTAT Lucknow: Separate UP E-Way Bill Not Mandatory Feb-March 2018",
-    "summary": "The Goods and Services Tax Appellate Tribunal (GSTAT) Lucknow has held that a separate Uttar Pradesh state e-way bill was not mandatory for goods movement between 1 February and 31 March 2018. The ruling is relevant to taxpayers and transporters who moved goods in Uttar Pradesh during that period. Practitioners reviewing e-way bill records may find this useful.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/separate-state-bill-not-mandatory-1-february-31-march-2018-gstat-lucknow.html",
-    "published_at": "2026-12-03T11:59:42+00:00",
-    "fetched_at": "2026-12-03T12:01:47.529357+00:00"
-  },
-  {
-    "id": "9525e656a8ffc025a98d",
-    "headline": "ITAT Chandigarh: Section 194J TDS alone cannot justify 44ADA taxation of YouTubers",
-    "summary": "The Income Tax Appellate Tribunal, Chandigarh, has held that TDS deducted under Section 194J alone cannot justify taxing YouTubers and social media influencers under presumptive taxation Section 44ADA. Section 194J covers TDS on professional and technical fees, while Section 44ADA lets eligible professionals declare income at a presumptive rate.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-194j-tds-cannot-justify-section-44ada-taxation-youtubers-influencers-itat-chandigarh.html",
-    "published_at": "2026-12-03T11:58:22+00:00",
-    "fetched_at": "2026-12-03T12:01:47.529455+00:00"
-  },
-  {
-    "id": "83874e1f4dbce2fc9dbc",
-    "headline": "Three-Year Cash Gap Alone Cannot Justify Section 69A Addition: ITAT Jaipur",
-    "summary": "ITAT Jaipur has held that a three-year gap between cash withdrawal and redeposit cannot alone justify a Section 69A addition under the Income Tax Act. The ruling matters for assessees and practitioners facing unexplained cash-based additions, where withdrawals and redeposits are separated by time. It shows timing gaps alone are insufficient for such additions.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/year-gap-cash-withdrawal-redeposit-cannot-justify-section-69a-addition-itat-jaipur.html",
-    "published_at": "2026-12-03T11:57:01+00:00",
-    "fetched_at": "2026-12-03T12:01:47.529525+00:00"
   }
 ]
