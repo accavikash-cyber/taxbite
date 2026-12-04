@@ -1,5 +1,15 @@
 [
   {
+    "id": "b6635467a4b87a3c6e5d",
+    "headline": "RBI Revises Small Finance Bank Transition Norms for Universal Banking",
+    "summary": "The Reserve Bank of India has amended its universal bank licensing guidelines for 2026, revising transition norms for Small Finance Banks seeking universal banking status. Under the revised framework, such banks must maintain a net worth of ₹1,000 crore and average total assets of ₹50,000 crore. The change affects Small Finance Banks planning conversion, along with the advisers and finance teams handling their licensing applications.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/rbi/reserve-bank-india-universal-banks-licensing-amendment-guidelines-2026.html",
+    "published_at": "2026-12-04T07:18:55+00:00",
+    "fetched_at": "2026-12-04T07:21:56.683534+00:00"
+  },
+  {
     "id": "b550617b8421f2b4d313",
     "headline": "RBI Exempts Micro and Small Enterprises from Foreign Exchange Risk Reserve Requirements",
     "summary": "The Reserve Bank of India, through Circular No. 30 dated December 3, 2026, has exempted micro and small enterprises from Foreign Exchange Risk Reserve (FERR) requirements. The circular also revises the directions governing forex derivatives. Businesses in this category no longer need to maintain FERR, and affected entities such as importers, exporters and borrowers using forex derivatives should review their compliance under the revised directions.",
@@ -28,6 +38,16 @@
     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPcGlaRUhvN1RsMGpiZDlzbHQ5YWxBcU5NRk96bGpnZGxaWDhva1ZSY2M2Tk1scEVSUHJ0ZmNzSjdaNmo1SFE0QUpPa0E0R0t5VlBXOWxaaGR3dm9MQTl3cGs1Y1ljRndZVVZ1c1J6N3RMb3hXN0J4eDVVY25vR0RPUW10MW02VUJkUnFTdy1jQnlNQmxBb0EyMlJwWUl1UDJFczRwcEJRdDhpZHZmcTVFdVlhOVM0a1BuQl9hQlBhMmVuYzlhcVhnR3FaRXFNZG0tbDFFOTNEUDJJLWVMSFhXalJUOEZZY290aHRPZXRtWFZTdmRqVDl6cTMwdGNkRFZtUGpwbXU2RmZwMnRHU1J0S2FLdTg?oc=5",
     "published_at": "2026-12-04T07:01:00+00:00",
     "fetched_at": "2026-12-04T07:11:40.782234+00:00"
+  },
+  {
+    "id": "a2db4e52c2e28803d727",
+    "headline": "ITAT Delhi: Reopening Beyond Three Years Invalid Without Section 149(1)(b) Compliance",
+    "summary": "The Delhi Income Tax Appellate Tribunal has held that reopening an assessment beyond three years is invalid unless the requirements of Section 149(1)(b) are complied with. The ruling matters for assessing officers and taxpayers facing notices issued after the three-year limit, as it reinforces that the statutory conditions for late reopening must be satisfied before proceedings can validly continue.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/reopening-years-invalid-without-section-149-1-compliance-itat-delhi.html",
+    "published_at": "2026-12-04T06:47:41+00:00",
+    "fetched_at": "2026-12-04T07:21:56.683858+00:00"
   },
   {
     "id": "5625b97d8297f87dee64",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM1BEQllEZmROOF9wWXNERlVtdEJZNFE1c0lxeEJEbmpiTlZVOU40NmVxR0hIb3BIbW1OeXg1NDlST0FLMzJHU2JhazVRRVBxZHNVaTYzalBHNklPOUdWOHVKRlBlOU5YNXJLa2dSZ0JzTE1fczNTc19pMGZ1NFdLWFl0U1JjNVFEcDQySEI0ZGxUMzJRVmU0Wl9UVHlsYVFJU3pPanNiX2o2d00xQTYzZWJXRWk5OXFaQlhHdlBnR19yMk5GWTE4TG1LejZDaE5lMUlvNzhZbVBtQjlLTXJWZlpZVnI?oc=5",
     "published_at": "2026-12-03T06:18:00+00:00",
     "fetched_at": "2026-12-03T07:22:10.586641+00:00"
-  },
-  {
-    "id": "63441ddf7476319de394",
-    "headline": "Telangana HC: Pre-demand DRC-03 GST payment adjustable against appeal pre-deposit",
-    "summary": "The Telangana High Court has held in a ruling that GST paid through DRC-03 before a demand order is issued can be adjusted against the pre-deposit required for filing an appeal. Taxpayers facing GST demands can therefore use earlier DRC-03 payments to meet the appeal pre-deposit requirement.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gst-payment-drc-03-demand-order-eligible-adjustment-against-appeal-pre-deposit-telangana-hc.html",
-    "published_at": "2026-12-03T06:17:36+00:00",
-    "fetched_at": "2026-12-03T06:20:08.827603+00:00"
-  },
-  {
-    "id": "dae1cab8b9002a614959",
-    "headline": "Telangana HC Allows DRC-03 Payments Before Demand Order to Count Toward Appeal Pre-Deposit",
-    "summary": "The Telangana High Court has held that GST paid through form DRC-03 before a demand order is issued can be adjusted against the pre-deposit required for an appeal. Taxpayers facing GST demands can use voluntary payments already made, so practitioners handling GST appeals should review their pre-deposit calculations and DRC-03 payment records carefully.",
-    "category": "Judgments",
-    "source": "CBIC / GST",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYnRyZXB1YkpTYU91OTRrenRnU2p5TUM5UThrOVA3TmY4Um1OSjl3cU5aUmctM3o2NmdOekpTSzRaWmhZbFE5VjBfX0x5UU53dXI0aFBvS0tIbGNEdWxPcGpFaGRiSmU0SVBmNVpSbUducno3eEZWeG9aMHpLZXk3QWZxNlFaRFJiV3pXcjN5bkFlZ0ljN09oeDlyLVNPVXdrSFpTcEgyQmtxZzl6UFBMMGZ2U3ZwMDV5aTJFejJaUVpVR2FuNElzUkZnenA3dmRkUFNR?oc=5",
-    "published_at": "2026-12-03T06:17:36+00:00",
-    "fetched_at": "2026-12-03T08:12:29.917671+00:00"
   }
 ]
