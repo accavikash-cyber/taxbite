@@ -1,5 +1,45 @@
 [
   {
+    "id": "546b00942b2f38a8aed9",
+    "headline": "IFSCA Proposes Revised Re-invoicing Definition for Corporate Treasury Centres",
+    "summary": "IFSCA has proposed revising the re-invoicing definition to let corporate treasury centres buy and sell commodities on their own account under re-invoicing arrangements. The proposal affects corporate treasury centres operating in the International Financial Services Centre and their advisers. Comments on the proposal are invited by 26 December 2026, giving stakeholders time to respond before any final framework is issued.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/finance/ifsca-proposes-revised-invoicing-definition-corporate-treasury-centres.html",
+    "published_at": "2026-12-04T14:28:42+00:00",
+    "fetched_at": "2026-12-04T14:29:29.130878+00:00"
+  },
+  {
+    "id": "75b08a50630acc89e97a",
+    "headline": "IBBI issues new guidelines for panels of insolvency professionals",
+    "summary": "The Insolvency and Bankruptcy Board of India has issued new guidelines for panels of insolvency professionals, covering eligibility, assignment limits, consent, ranking and appointment conditions. Insolvency professionals and firms seeking panel membership or assignments should review the revised rules carefully. The guidelines set out how panel members are ranked and appointed, and the conditions that apply before an insolvency professional accepts an assignment.",
+    "category": "MCA/Company Law",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/ibbi-panel-insolvency-professionals-guidelines-2026-eligibility-ranking-appointment-rules.html",
+    "published_at": "2026-12-04T14:28:04+00:00",
+    "fetched_at": "2026-12-04T14:29:29.131147+00:00"
+  },
+  {
+    "id": "74d953b511ab885cb925",
+    "headline": "Special Court convicts Four Season Farms and directors over unregistered CIS",
+    "summary": "A SEBI Special Court has convicted Four Season Farms Ltd. and four of its directors for running an unregistered collective investment scheme and failing to refund investors. The ruling signals that operating a CIS without SEBI registration can carry criminal liability for promoters and directors. Advisors dealing with similar schemes or investor refund obligations should review their clients' exposure carefully.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/sebi/sebi-pr-no-81-2026-special-court-convicts-season-farms-directors-unregistered-cis.html",
+    "published_at": "2026-12-04T14:25:20+00:00",
+    "fetched_at": "2026-12-04T14:29:29.131274+00:00"
+  },
+  {
+    "id": "84deaf7215a08cb61f02",
+    "headline": "Mumbai Special Court Summons Avadhut Sathe and Trading Academy Over SEBI Non-Compliance",
+    "summary": "A Mumbai Special Court has taken cognizance under Section 24(2) of the SEBI Act against Avadhut Sathe Trading Academy and its director for alleged non-compliance. The court has summoned both to appear. The case concerns alleged failures to comply with SEBI Act requirements, and it affects trading education providers and their directors facing prosecution under the Act.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/sebi/sebi-special-court-summons-avadhut-sathe-trading-academy-alleged-non-compliance.html",
+    "published_at": "2026-12-04T14:25:07+00:00",
+    "fetched_at": "2026-12-04T14:29:29.131317+00:00"
+  },
+  {
     "id": "62471513b73230f01fc4",
     "headline": "RBI Raises Repo Rate to 6%, SDF to 5.75%, MSF to 6.25%",
     "summary": "The Reserve Bank of India has raised its repo rate from 5.50% to 6%, effective immediately. The standing deposit facility rate moves up to 5.75% and the marginal standing facility rate rises to 6.25%. Banks, lenders and borrowers across the financial system will see revised borrowing and deposit costs, and corporate finance teams should factor the higher rates into treasury planning and loan obligations.",
@@ -98,6 +138,16 @@
     "link": "https://taxguru.in/income-tax/esop-revision-without-identified-defect-revenue-prejudice-quashed-itat-mumbai.html",
     "published_at": "2026-12-04T14:03:47+00:00",
     "fetched_at": "2026-12-04T14:03:55.716107+00:00"
+  },
+  {
+    "id": "2d7659c0b8930a7ddb54",
+    "headline": "ITAT Mumbai Quashes ESOP Revision Lacking Identified Defect or Revenue Prejudice",
+    "summary": "The Income Tax Appellate Tribunal in Mumbai has quashed a revision order concerning employee stock option plan (ESOP) taxation. The tribunal held that the Commissioner could not revise the assessment where no specific defect was identified and the Revenue suffered no prejudice. The ruling affects employers granting ESOPs and tax practitioners handling revision proceedings. It reinforces that revisionary power requires both an erroneous order and resulting prejudice.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTGNldUtQMmpUR1IwTzk0Y2ZSZk1wVThmc1JTdTlRdmVKOHV5TTRiMi1UUEZyb2lveEhkQjJxWVZDVU1tdm41NFhCMnRhSzZ0N01Pa0NDVjV0cksteENSWGdORGEtV1RadS1Qc0MyYW1uZWJRYmlkUF84dm41alE0eEI4a3BsX1B5WkttYkhaQy1UOW1wRzdzSkZ1S25Ic1Q0b1IzaExWa25QMHJzRHF2aFhn?oc=5",
+    "published_at": "2026-12-04T14:03:47+00:00",
+    "fetched_at": "2026-12-04T14:29:34.935388+00:00"
   },
   {
     "id": "4bcdc3c06924dc38cb86",
@@ -2948,55 +2998,5 @@
     "link": "https://taxguru.in/income-tax/year-gap-cash-withdrawal-redeposit-cannot-justify-section-69a-addition-itat-jaipur.html",
     "published_at": "2026-12-03T11:57:01+00:00",
     "fetched_at": "2026-12-03T12:01:47.529525+00:00"
-  },
-  {
-    "id": "a2446a262ca697102afa",
-    "headline": "GSTAT Lucknow Bars Multiple Penalties for Same Act Under Section 75(13)",
-    "summary": "The GST Appellate Tribunal at Lucknow has held that Section 75(13) of the GST Act bars imposing multiple penalties for the same act or omission. The ruling affects taxpayers and their advisors facing penalty orders under GST. Practitioners can cite this interpretation when challenging duplicate penalties in appeals before the authorities.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/section-75-13-gst-act-bars-multiple-penalties-act-omission-gstat-lucknow.html",
-    "published_at": "2026-12-03T11:56:03+00:00",
-    "fetched_at": "2026-12-03T11:56:46.264733+00:00"
-  },
-  {
-    "id": "5f83d741630d35982da2",
-    "headline": "ITAT Deletes Rs.11.88 Crore Addition on Flipkart ESOP Compensation",
-    "summary": "The Income Tax Appellate Tribunal has deleted an addition of Rs.11.88 crore made on Flipkart ESOP compensation, following the divestment of PhonePe. The ruling benefits Flipkart-linked employees and the company's tax position, as the disputed addition no longer stands. Practitioners handling ESOP compensation taxation, employer withholding obligations and similar tribunal disputes may find this order useful for reference when assessing comparable additions.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/itat-deletes-rs-11-88-crore-addition-flipkart-esop-compensation-phonepe-divestment.html",
-    "published_at": "2026-12-03T11:52:27+00:00",
-    "fetched_at": "2026-12-03T11:56:46.264948+00:00"
-  },
-  {
-    "id": "60077055c6c39e756221",
-    "headline": "ITAT Mumbai Bars Section 263 Revision on Section 14A Issue Already Decided in Appeal",
-    "summary": "The ITAT Mumbai has held that the Principal Commissioner cannot revise an assessment under Section 263 on a Section 14A disallowance issue already decided in an earlier appeal. The ruling protects assessees from repeated revision proceedings on the same question. Tax practitioners handling expense disallowance linked to exempt income should review the order and check whether their earlier appellate outcome covers the issue.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-263-revision-barred-section-14a-issue-decided-appeal-itat-mumbai.html",
-    "published_at": "2026-12-03T11:52:12+00:00",
-    "fetched_at": "2026-12-03T11:56:46.265002+00:00"
-  },
-  {
-    "id": "9790b0cc2736be21861a",
-    "headline": "ITAT Mumbai Bars Section 263 Revision on Section 14A Issue Already Decided in Appeal",
-    "summary": "The Income Tax Appellate Tribunal Mumbai has held that the Commissioner cannot revise an assessment under Section 263 on a Section 14A disallowance issue already decided in appeal. The ruling protects taxpayers from repeat revisionary proceedings on the same question. It matters for assessing officers, the Commissioner's office and practitioners handling disallowance of expenditure attributable to exempt income.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMU5mZk4zRjBzeEdOc0hIbnZWeWFJUURnUS1KRkNGWDNHNndRMkFKRWdnUGRLaEQ2SWJybVRWWUxuSVpfeVg3RVFrbl9kRjFaUTZRM1FsMDZ6QXpSLS1DMFpIS0hDQXFwLVFzaVJZNDdEUFdKcEZxRGtWdmRyY2RLMDIwUEMtaVBUQ0NFdWRucHliZHRJRTI1MHJVakFLLS1VSTdVV3UxcnNsbEU?oc=5",
-    "published_at": "2026-12-03T11:52:12+00:00",
-    "fetched_at": "2026-12-03T12:13:28.107444+00:00"
-  },
-  {
-    "id": "f1191e3d8267f7e47d3f",
-    "headline": "Patna HC Quashes Disproportionate Assets Proceedings Applying CBDT Gold Jewellery Guidelines",
-    "summary": "The Patna High Court has quashed disproportionate assets proceedings, applying the CBDT's guidelines on gold jewellery. The ruling shows how the CBDT gold jewellery guidelines can be applied in disproportionate assets cases, which matters for advocates and tax practitioners defending clients facing such proceedings. Practitioners handling similar matters may find this reasoning useful.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/patna-hc-quashes-disproportionate-assets-proceedings-applying-cbdt-gold-jewellery-guidelines.html",
-    "published_at": "2026-12-03T11:51:59+00:00",
-    "fetched_at": "2026-12-03T11:56:46.265043+00:00"
   }
 ]
