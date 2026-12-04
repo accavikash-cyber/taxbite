@@ -1,5 +1,35 @@
 [
   {
+    "id": "f685299db0860b2693a2",
+    "headline": "ITAT Mumbai quashes ESOP revision lacking identified defect or revenue prejudice",
+    "summary": "The Income Tax Appellate Tribunal in Mumbai has quashed a revision order on employee stock option plan (ESOP) income. The tribunal held the revision was passed without any identified defect in the original assessment and without revenue prejudice. The ruling matters for taxpayers and practitioners handling ESOP taxation, since revisionary powers under the Income Tax Act require both an erroneous order and resulting prejudice to the revenue.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/esop-revision-without-identified-defect-revenue-prejudice-quashed-itat-mumbai.html",
+    "published_at": "2026-12-04T14:03:47+00:00",
+    "fetched_at": "2026-12-04T14:03:55.716107+00:00"
+  },
+  {
+    "id": "4bcdc3c06924dc38cb86",
+    "headline": "ITAT Mumbai Rejects Retrospective Application of Enhanced Section 115BBE Tax Rate",
+    "summary": "The Income Tax Appellate Tribunal in Mumbai held that the enhanced tax rate under Section 115BBE cannot be applied retrospectively. Section 115BBE prescribes a special tax rate on certain unexplained income found during assessment. Taxpayers and representatives handling earlier-year assessments may rely on this ruling when contesting the higher rate applied to past income.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-mumbai-rejects-retrospective-application-enhanced-section-115bbe-tax-rate.html",
+    "published_at": "2026-12-04T14:03:18+00:00",
+    "fetched_at": "2026-12-04T14:03:55.716336+00:00"
+  },
+  {
+    "id": "c8eeb35786c6d9b61dea",
+    "headline": "ITAT Mumbai Condones 83-Day Appeal Delay Over Spam Email Explanation",
+    "summary": "The Income Tax Appellate Tribunal (ITAT) Mumbai condoned an 83-day delay in filing an appeal, holding that a spam email justified the delay. The ruling is relevant to taxpayers and practitioners who face limitation issues and seek condonation of delay before the tribunal. Practitioners handling late appeals may want to review the reasoning in the full order.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/spam-email-justifies-condonation-83-day-appeal-delay-itat-mumbai.html",
+    "published_at": "2026-12-04T14:00:39+00:00",
+    "fetched_at": "2026-12-04T14:03:55.716414+00:00"
+  },
+  {
     "id": "2e53a846161f06b1f6d0",
     "headline": "Bombay HC: ECIR Cannot Survive Final Closure of Predicate Offence",
     "summary": "The Bombay High Court has held that an ECIR cannot survive once the predicate offence underlying it is finally closed. The ECIR is the starting document in PMLA money laundering proceedings, so the ruling affects Enforcement Directorate cases tied to such offences. Advocates and tax practitioners handling PMLA matters should note this position.",
@@ -2968,35 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa2FTZUJQOEs1YTFjZXd4cHE2WXJUZ1Vqb0p2aXVJZkVJZXBRMk02eXVQZnlaY252VUl0aFV4cXpURjRiRDRORnhwS0lpdm1yQ2lqQzlFMzZvWVRkWEZXS0F5UDZGZmhBSW5KaWJPUnFDSDF4WnZNNTlTUUJjX0JlN0RUVVoxVkE0T3V3b1VtLUFfNGphUEZDVjhyNk5mSFJWQUp6UnpyTERLT1JSZ1BFZy1fLW5IY1l2?oc=5",
     "published_at": "2026-12-03T11:39:53+00:00",
     "fetched_at": "2026-12-03T11:56:52.336117+00:00"
-  },
-  {
-    "id": "5c5cd9711d3ba3fdd0f1",
-    "headline": "Customs Rules Notified for Duty-Free Entry of Fish Caught Beyond Territorial Waters",
-    "summary": "The government has notified new customs rules granting duty-free entry and export treatment for fish harvested by Indian-flagged fishing vessels beyond territorial waters. The change matters to fishing vessel operators, seafood exporters and importers handling such catches, and to customs practitioners advising them on compliance. Practitioners should review the notification for conditions and effective date.",
-    "category": "GST/Indirect",
-    "source": "CBIC / GST",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQSzVpUkUyTGdXcHhQOVVSb2ZvX1FYTUlrTzlkdC1nNUsxUzd4NkNCQ216SjRKTXJxMmh1cGtfdXEwWFR0amVXNTc1R1V5S05XVDFtdWZfNmxhckhmV0dwYVBXTnhyejBybXVPWHVTbXdCWE5kYjlKaU5ldUs1dWV3cTJ4cDZuVGpFbXdRaWNCb2hKZ1laTV9xek1rdDFSaVFHWkFTT2lSRTdjd0FyTVFVdTc0WEpNVWpnaXNrWVhiT1EyTE1xZkpZWHJMMERDRjVMQWl0TXd1YnNFMXB6SnRYbFBFckw3NlJLQmVsRmM0Wlk5Vzc3SUZ5T0hEY0NPazQ?oc=5",
-    "published_at": "2026-12-03T11:39:44+00:00",
-    "fetched_at": "2026-12-04T01:31:26.143694+00:00"
-  },
-  {
-    "id": "9cf1f01992656b9da08e",
-    "headline": "CBIC Notifies Customs Rules for Duty-Free Entry of Fish from Indian Vessels Beyond Territorial Waters",
-    "summary": "CBIC has notified new customs regulations allowing duty-free entry and export of fish harvested by Indian-flagged fishing vessels operating beyond territorial waters. The regulations affect fishing vessel operators, exporters and importers handling such catch. They come into effect from January 1, 2027, so operators and trade users should review their customs procedures and documentation ahead of that date to ensure smooth clearance of consignments.",
-    "category": "GST/Indirect",
-    "source": "Customs",
-    "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNbU4tVnA5WFhPTGhBVkRPNTY3YlFfUUdSU3h1dGZ2M3I5ZHNFN2hvRllaVXpPSFdPUUktRm52bV9HZEZYdWpGTDJPa1lqMmRYbEU4TnJyWndkd1Nxb3RBUWh2NTN3Si1uRnpKTWZ6eE54ZjJJRDZZYnZLZ0d4SHFiUFMxbDRlY2JUM0JmR2liTF9Cdk1veWM3Zkl0SXh4b2RLNDhrNmt6WUNuX1lkZEZIc0FWcW1wcTJjb0pJUl9UU09IZHEtdXFiSDdZV3hab2pRVFA3ZXl1UDdnVnl6cDVzdHhaTTB1dGRFWV9wdnFQMXdpak5vdy10c3hndjRsVWlEbkVhVC1QZ0x6d0ZHNDdnbi11ajlxaktTSlhHM1BHdUREcHBpZnlRZDBBS1c0WjJRQWJVc0dXWE9RR2QtY0lNTTZ4b2VKUQ?oc=5",
-    "published_at": "2026-12-03T11:39:41+00:00",
-    "fetched_at": "2026-12-04T01:24:31.527426+00:00"
-  },
-  {
-    "id": "60b96e59202065b29262",
-    "headline": "ITAT Delhi: Revenue's Disagreement With Its Order Cannot Deny Charitable Exemption",
-    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal held that the Revenue's disagreement with an earlier ITAT order cannot be used to deny charitable exemption to an assessee. The ruling matters for trusts and charitable institutions claiming exemption under the Income Tax Act, and for practitioners handling their assessments and appeals.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/revenues-disagreement-itat-order-cannot-deny-charitable-exemption-itat-delhi.html",
-    "published_at": "2026-12-03T11:39:38+00:00",
-    "fetched_at": "2026-12-03T12:23:39.575604+00:00"
   }
 ]
