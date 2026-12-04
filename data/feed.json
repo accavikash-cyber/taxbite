@@ -1,5 +1,15 @@
 [
   {
+    "id": "b550617b8421f2b4d313",
+    "headline": "RBI Exempts Micro and Small Enterprises from Foreign Exchange Risk Reserve Requirements",
+    "summary": "The Reserve Bank of India, through Circular No. 30 dated December 3, 2026, has exempted micro and small enterprises from Foreign Exchange Risk Reserve (FERR) requirements. The circular also revises the directions governing forex derivatives. Businesses in this category no longer need to maintain FERR, and affected entities such as importers, exporters and borrowers using forex derivatives should review their compliance under the revised directions.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/rbi/rbi-exempts-micro-small-enterprises-foreign-exchange-risk-reserve-requirements.html",
+    "published_at": "2026-12-04T07:16:28+00:00",
+    "fetched_at": "2026-12-04T07:16:58.099269+00:00"
+  },
+  {
     "id": "90c20b6425014813a0f4",
     "headline": "Section 147A retrospective amendment and its constitutional validity for reassessment notices",
     "summary": "TaxGuru examines whether the retrospective amendment to Section 147A of the Income-tax Act, 1961 can validate reassessment notices issued by jurisdictional officers. The piece reviews High Court rulings and Supreme Court orders on the provision's constitutional validity. It also sets out grounds on which such notices may be challenged by affected taxpayers.",
@@ -22,7 +32,7 @@
   {
     "id": "5625b97d8297f87dee64",
     "headline": "ITAT Delhi: PCIT Approval Invalid for Reassessment Beyond Three Years",
-    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal held that a reassessment approval granted by the Principal Commissioner of Income Tax is invalid if the reassessment is made beyond three years from the end of the relevant assessment year. The ruling affects taxpayers facing reopened assessments and tax officers issuing reassessment notices. Practitioners handling such appeals should check whether approval was obtained within the statutory time limit.",
+    "summary": "The Delhi Tribunal has held that a PCIT approval for reassessment is invalid when sought beyond three years from the end of the relevant assessment year. The ruling benefits taxpayers facing reopened income tax assessments and guides revenue authorities initiating them. Practitioners handling reassessment matters can rely on this decision when challenging notices issued outside the prescribed limitation period.",
     "category": "Judgments",
     "source": "TaxGuru",
     "link": "https://taxguru.in/income-tax/pcit-approval-invalid-reassessment-years-itat-delhi.html",
@@ -2988,15 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYnRyZXB1YkpTYU91OTRrenRnU2p5TUM5UThrOVA3TmY4Um1OSjl3cU5aUmctM3o2NmdOekpTSzRaWmhZbFE5VjBfX0x5UU53dXI0aFBvS0tIbGNEdWxPcGpFaGRiSmU0SVBmNVpSbUducno3eEZWeG9aMHpLZXk3QWZxNlFaRFJiV3pXcjN5bkFlZ0ljN09oeDlyLVNPVXdrSFpTcEgyQmtxZzl6UFBMMGZ2U3ZwMDV5aTJFejJaUVpVR2FuNElzUkZnenA3dmRkUFNR?oc=5",
     "published_at": "2026-12-03T06:17:36+00:00",
     "fetched_at": "2026-12-03T08:12:29.917671+00:00"
-  },
-  {
-    "id": "4598e4bcdde97e012f5e",
-    "headline": "Delhi HC: Customs Broker Licence Needs Reasons Before Revocation",
-    "summary": "The Delhi High Court held that a customs broker licence cannot be revoked unless the authority discloses reasons for rejecting the inquiry report. The ruling matters to customs brokers, licensing authorities and practitioners handling disciplinary proceedings. Authorities must communicate why inquiry findings were set aside before cancelling a licence, protecting brokers from unexplained revocation orders.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/custom-duty/customs-broker-licence-cannot-revoked-without-disclosing-reasons-rejecting-inquiry-report-delhi-hc.html",
-    "published_at": "2026-12-03T06:17:10+00:00",
-    "fetched_at": "2026-12-03T06:20:08.827633+00:00"
   }
 ]
