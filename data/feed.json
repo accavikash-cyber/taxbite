@@ -1,5 +1,25 @@
 [
   {
+    "id": "feb38915896746a3a004",
+    "headline": "RBI Raises Repo Rate to 6% and Announces FEMA Regulatory Measures",
+    "summary": "The Reserve Bank of India raised the repo rate by 50 basis points to 6% and projected 7.5% GDP growth for 2026–27. It also announced regulatory measures covering foreign debt investment, foreign exchange services and FDI records. Advocates, chartered accountants and corporate finance teams dealing with foreign investment and forex compliance should review the changes.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/rbi/rbi-raises-repo-rate-50-basis-points-6-percent-announces-regulatory-measures.html",
+    "published_at": "2026-12-04T11:30:43+00:00",
+    "fetched_at": "2026-12-04T11:31:38.192321+00:00"
+  },
+  {
+    "id": "44bd0417d6e541d3eaa2",
+    "headline": "ITAT Jaipur: Section 11 Exemption Cannot Be Denied for Rectified Audit Discrepancies",
+    "summary": "The Jaipur Bench of the Income Tax Appellate Tribunal has held that charitable trusts cannot be denied exemption under Section 11 merely because audit discrepancies were later rectified. The ruling protects trusts and their trustees who correct errors found during audit. Practitioners handling charitable trust assessments should review the full ruling before relying on it for similar matters.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-11-exemption-cannot-denied-rectified-audit-discrepancies-itat-jaipur.html",
+    "published_at": "2026-12-04T11:29:08+00:00",
+    "fetched_at": "2026-12-04T11:31:38.192508+00:00"
+  },
+  {
     "id": "76e1d941c286891e2b66",
     "headline": "ITAT Indore: Lump Sum Alimony for Lifetime Maintenance Not Taxable",
     "summary": "The Indore bench of the Income Tax Appellate Tribunal held that lump sum alimony paid for lifetime maintenance is not taxable as income. The ruling offers relief to individual taxpayers receiving such payments after a matrimonial dispute, and to tax practitioners advising them on assessment challenges. Advisers should review the full TaxGuru write-up and order before relying on the reasoning.",
@@ -8,6 +28,16 @@
     "link": "https://taxguru.in/income-tax/lump-sum-alimony-lifetime-maintenance-not-taxable-itat-indore.html",
     "published_at": "2026-12-04T11:13:47+00:00",
     "fetched_at": "2026-12-04T11:16:57.077886+00:00"
+  },
+  {
+    "id": "99fa9616c8106d0800b2",
+    "headline": "ITAT Indore: Lump Sum Alimony for Lifetime Maintenance Not Taxable",
+    "summary": "The Income Tax Appellate Tribunal, Indore Bench, has held that lump sum alimony paid to cover a spouse's lifetime maintenance is not taxable in the recipient's hands. The ruling gives relief to individuals receiving one-time settlement payments in matrimonial disputes and guides tax practitioners advising clients on similar settlements.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT2RldHNvbllQbC1sZE85S25ZdGN0WXNjeURobG52ck1xdHU4aUJuOFYzRWQ1LXVGUlJqZHcwQ2Jua0YzNGxpdVhrUWJMTkJ0Wk9QM0wxSVA4eF9pT3VMUkNjVmRMcFVjR1RpZm9CblZrbmFzY0tmdGVwQ2U5QTRyWEJwSnRTb3R1UTFFVE9vRV84V3FfQ2VVTmpScHM?oc=5",
+    "published_at": "2026-12-04T11:13:47+00:00",
+    "fetched_at": "2026-12-04T11:31:42.800611+00:00"
   },
   {
     "id": "06a54c59e08163f23454",
@@ -2968,35 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3BRVXcyeUZKajRmUTJIc3pzMFlDcDFmcnowSjFEWTNSYlhBQVBwbTZtaVE5RUZNdnk2Y3ZrWkhoWFMwZ3F3YzE4Q05rbzVlNFBtVDVQRDBIS3R5OEpUWURJc3BLMGhacXZLMGptSkp5T1hqbGI5NnBGS2dUaENuaEZrWEUxOFU?oc=5",
     "published_at": "2026-12-03T08:38:40+00:00",
     "fetched_at": "2026-12-03T08:48:31.655204+00:00"
-  },
-  {
-    "id": "f165d6677d0b25d94aa9",
-    "headline": "GST Refund Migration Does Not Reset the Limitation Clock",
-    "summary": "A TaxGuru article explains how GST refund limitation applies after the December 2026 RFD-01 changes. It covers ARN status, Rule 90 exclusions, deficiency memos and the BSNL judgment. Taxpayers and practitioners filing refund claims should note that migration to the new process does not restart the limitation period for refunds, so claims need to be tracked against the original timelines.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gst-refund-migration-not-reset-limitation-clock.html",
-    "published_at": "2026-12-03T08:36:43+00:00",
-    "fetched_at": "2026-12-03T08:38:33.030928+00:00"
-  },
-  {
-    "id": "0f07deca8827f08dd35e",
-    "headline": "GST Refund Migration Does Not Reset the Limitation Clock",
-    "summary": "Taxpayers whose GST refund claims were carried over during the migration should note that the migration does not reset the limitation clock. The time limit for filing a refund claim continues to run from its original date rather than restarting on migration. Practitioners advising clients on pending refund applications should track original deadlines carefully.",
-    "category": "GST/Indirect",
-    "source": "CBIC / GST",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb2FPdWJWQTZtR1A0ekdYZ185NXNxQXUwRW1LMlZSVVE1M3ZCckJxOEFUNVZNWVhQVEhPNHlaRVlUbW5rUDBVNmZIMDduMkplNlgxOVMyaXJJek5DT0lpbHE5NmdNQlJ2WS1KRDItdlZMeHNvY0ZEOERwcGt4STBSZ1N3QWdEN2xYckhXcFhOalZ5czVvUHIyeg?oc=5",
-    "published_at": "2026-12-03T08:36:43+00:00",
-    "fetched_at": "2026-12-03T08:43:33.145074+00:00"
-  },
-  {
-    "id": "72e2a7aab54c50d35202",
-    "headline": "FAST-DS 2026 Eligibility During Search, Survey and Penalty Proceedings Explained",
-    "summary": "TaxGuru explains when taxpayers can use FAST-DS 2026 while facing searches, surveys, BMA assessments, appeals or penalty proceedings. The discussion draws on CBDT FAQs 64, 65, 88 and 89, which set out the eligibility position. Income tax professionals advising clients under these proceedings should review those FAQs to confirm whether a taxpayer can opt into the dispute resolution scheme.",
-    "category": "Direct Tax",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/fast-ds-2026-eligibility-search-survey-bma-assessment-penalty-proceedings.html",
-    "published_at": "2026-12-03T08:33:47+00:00",
-    "fetched_at": "2026-12-03T08:38:33.031191+00:00"
   }
 ]
