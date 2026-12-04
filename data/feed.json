@@ -10,6 +10,16 @@
     "fetched_at": "2026-12-04T13:12:31.276776+00:00"
   },
   {
+    "id": "4caa4678091a0968cf26",
+    "headline": "Supreme Court Changes Approach to Court Fee Payment by Tax Authorities",
+    "summary": "The Supreme Court has changed how court fees are paid by tax authorities, clarifying that the State Tax Service holds no privilege exempting it from such payments. The ruling affects tax departments appearing in litigation and the practitioners who represent parties against them before courts.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX0RRN3dLV3gydkxVU3kwU3YtVTh1ZGVZdWtfY1FWN24yOGN1aWw3Y1FEVE1IQUJSejkzYXdLSDBXTVVrTVdUWGRVemVpTjhWWjVGX3YwR19rc0x2bUR4QkV1SHlzb2dfMlZUd3BNb09qVkNpX25ONHhxaWktbEdIV0dKTDRZdUZUUE9ya0hkNkdPcWZtQm90ckZ2ZnlNVFQybC1ueGJGeGlnMWNzdUZDcF9wQTRNaDN6WTJUaFd1anVDZ0tjYlJxaS00TTVjMkRsNl9UaHJrOHQ5NmVO?oc=5",
+    "published_at": "2026-12-04T13:10:00+00:00",
+    "fetched_at": "2026-12-04T13:18:16.525046+00:00"
+  },
+  {
     "id": "34a180d08fbc65cfa82b",
     "headline": "Bombay HC: Section 13(1)(c) Violation Doesn't Justify Denying Trust Income Exemption",
     "summary": "The Bombay High Court has held that a Section 13(1)(c) violation does not justify denying exemption on the entire income of a trust. The ruling indicates that such a breach does not automatically strip the whole trust income of tax exemption. Trustees, charitable trusts and tax practitioners handling assessments involving Section 13 should take note of this decision.",
@@ -738,6 +748,26 @@
     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbkEtOFFMRl9IaGpDYndaQnk4Q01KNll4RjFHa1dVTFo1VUkxNmp0Uy1FYl9nSUFTajVfazMyTmpZcUZTdDFhelpNa1JZMU1VMU1vazFITEhhRDhSU3QzdVQxbDJXMmNNaWxVbmJxRjA3WlliRDdhdkl6TmRBN2pkNFlNbVlienhhaEFZZHhQeDlkZjV4UGlLRVVDRTRYaDZwWEpxZnp6T3l2VUdrcjFLNXBLS3RSOXhDZHotdWlCcEJsNGV3dmNtOTdoV0lqSGtZZnRxcUFyNG42bmxsUjh3ZTNXT3dvTDB0?oc=5",
     "published_at": "2026-12-04T05:14:46+00:00",
     "fetched_at": "2026-12-04T05:21:39.024875+00:00"
+  },
+  {
+    "id": "15bca12c32e88ec478f4",
+    "headline": "SC Rules PMLA Proceedings Cannot Survive Discharge From Scheduled Offence",
+    "summary": "The Supreme Court has held that proceedings under the Prevention of Money Laundering Act cannot continue once the accused is discharged from the underlying scheduled offence. The ruling affects accused persons, advocates and compliance teams handling PMLA matters. Practitioners handling pending PMLA cases should note this position.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/pmla-proceedings-cannot-survive-discharge-scheduled-offence-supreme-court.html",
+    "published_at": "2026-12-04T05:14:04+00:00",
+    "fetched_at": "2026-12-04T13:18:10.858578+00:00"
+  },
+  {
+    "id": "97ff1a837077a08b2021",
+    "headline": "Acceptance of Closure Report Does Not Bar Further Investigation: SC",
+    "summary": "The Supreme Court has held that acceptance of a closure report does not bar further investigation. Closed complaints therefore cannot be treated as final for companies, directors and their advocates, as investigation may continue. Practitioners should review the full judgment to confirm the scope and conditions of this position.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/acceptance-closure-report-not-bar-investigation-supreme-court.html",
+    "published_at": "2026-12-04T05:12:24+00:00",
+    "fetched_at": "2026-12-04T13:18:10.858810+00:00"
   },
   {
     "id": "899327809b5468d67c25",
@@ -2968,35 +2998,5 @@
     "link": "https://taxguru.in/goods-and-service-tax/sc-grants-irctc-interim-relief-rs-50-41-crore-rail-neer-anti-profiteering-case.html",
     "published_at": "2026-12-03T10:46:14+00:00",
     "fetched_at": "2026-12-03T10:50:43.708201+00:00"
-  },
-  {
-    "id": "ee2e29ae8240078a7f32",
-    "headline": "SC: Empty LPG Cylinders Not Liable to Karnataka Entry Tax",
-    "summary": "The Supreme Court has held that empty LPG cylinders are not liable to Karnataka entry tax. The ruling benefits LPG distributors and transporters bringing empty cylinders into Karnataka, who should not pay this levy on them. Practitioners advising clients on state entry tax and cross-border movement of goods should note this judgment for their compliance and litigation planning.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/empty-lpg-cylinders-not-liable-karnataka-entry-tax-sc.html",
-    "published_at": "2026-12-03T10:45:48+00:00",
-    "fetched_at": "2026-12-03T11:05:41.579093+00:00"
-  },
-  {
-    "id": "5da8fdce1bf527c8e593",
-    "headline": "Automatic GST Registration Cancellation Under Rule 20 From 1 December 2026",
-    "summary": "Amended Rule 20 of the CGST Rules will provide for automatic cancellation of GST registrations from 1 December 2026. Affected taxpayers will need to address pending dues, reversal of input tax credit and filing of GSTR-10 after cancellation. The procedure involves form REG-38, so taxpayers and advisers should review the changes ahead of the effective date to plan compliance.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/automatic-gst-registration-cancellation-1-december-2026-rule-20-explained.html",
-    "published_at": "2026-12-03T10:43:25+00:00",
-    "fetched_at": "2026-12-03T10:45:46.286414+00:00"
-  },
-  {
-    "id": "1f180fe9bf6fd989833e",
-    "headline": "ITAT Delhi: Third-Party WhatsApp Chats Alone Cannot Sustain Tax Additions",
-    "summary": "The Delhi Income Tax Appellate Tribunal has held that tax additions cannot be sustained based on third-party WhatsApp chats without corroborative evidence. Assessing officers relying solely on such chat material may face reversal of additions. Taxpayers and practitioners dealing with similar assessment additions can cite this ruling in appellate proceedings.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/party-whatsapp-chats-without-corroborative-evidenc-cannot-sustain-tax-additions-itat-delhi.html",
-    "published_at": "2026-12-03T10:39:38+00:00",
-    "fetched_at": "2026-12-03T10:40:44.345351+00:00"
   }
 ]
