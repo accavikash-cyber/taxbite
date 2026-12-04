@@ -1,5 +1,25 @@
 [
   {
+    "id": "e71e0a0284c2f3508869",
+    "headline": "CBDT Notifies Revised Framework for Double Taxation Relief Under Tax Treaties",
+    "summary": "The CBDT has notified a revised framework for claiming double taxation relief under tax treaties. It strengthens verification of tax residency and aims to give foreign investors greater certainty when claiming treaty benefits. Chartered accountants, tax practitioners and corporate finance teams advising non-resident clients or handling cross-border income should review the revised process before claiming treaty relief.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQU0s2aGtTY1FHeGpUaTdMaTlhbW9TNUtiQ1llMk9XWlNFY3VxWEpreTV2OUFweDRLTVdkMWpTb3ozNmk1SFFVTVVHMEItRzB0TjQ0WTMtMFJYNHNKM0VOMmtmdXdpZUszSVNDUzRYTHRSbFFWZkp3VmJKT1M0N2hsS1hyNjM5TGxRLUdpTGpCb3M2SlZKa2FVTjEyZURLR2pqTWJDRFE5dFdEY011UWM3ZlduS3U3T0ZkNUFzb2VQSzJXMjRKYks3MElZNjlaYzdyWEpJTnQ3cTdCejVCUDJCWGdPVEg3NDZONTVBMlZMM0RSODZfUl9sMVY4SmNpR0Y3NzdhVDQ3bGJqZXA3X1JSZVRWaklVZmQ4UUZET0M5SQ?oc=5",
+    "published_at": "2026-12-04T10:31:58+00:00",
+    "fetched_at": "2026-12-04T10:37:35.489456+00:00"
+  },
+  {
+    "id": "c90c19667cea014d59f7",
+    "headline": "Paper industry seeks customs duty hike to 25% amid GST anomalies and import surge",
+    "summary": "The paper industry has flagged GST anomalies and a surge in imports, and is seeking an increase in import duty to 25%. The concerns affect domestic paper manufacturers competing with cheaper imported paper. The source text is limited to the headline and publication name, so no further details of the proposed duty change, the specific GST anomalies or the timeline are available from this report.",
+    "category": "Other",
+    "source": "Customs",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVU1BQWtWLUY1Tzd6ZENidW5TZ0RwbUtCcGpqQVViTVpVUnhYMWZYeHZuWU13a3VuN3Aza2JqYmdyaXBsRFotOUFvdG1IbEFQYVFlTXBRdFM2d2JqQ0pVSlJkTmF5WmoxR1dGVDdWZVZFTmh0eGFDaVV2Z21BS0hhSnBIOXVmWTlfTWgwcDlHNXFvRHBKRGJpVQ?oc=5",
+    "published_at": "2026-12-04T10:31:53+00:00",
+    "fetched_at": "2026-12-04T10:37:36.096713+00:00"
+  },
+  {
     "id": "65bd6ce7e41c2fb5bf41",
     "headline": "India gives Tax Residency Certificates more weight, with conditions",
     "summary": "India now gives Tax Residency Certificates more weight in treaty claims, but subject to conditions, Business Upturn reports. The shift follows the fallout from the Tiger Global matter. Foreign investors and funds claiming treaty benefits through TRCs are the group most affected, so they should check how the conditions apply to their holding structures.",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/earmarked-road-construction-funds-not-taxable-income-itat-delhi.html",
     "published_at": "2026-12-03T08:16:26+00:00",
     "fetched_at": "2026-12-03T09:15:12.945613+00:00"
-  },
-  {
-    "id": "4a25f150256d0c88a793",
-    "headline": "ITAT Delhi: TDS on Secondment Reimbursements Depends on Year-Specific Evidence",
-    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal has held that whether tax was required to be deducted at source on secondment reimbursements depends on evidence specific to each assessment year. Deductors and taxpayers paying or receiving such reimbursements should review year-wise documentation, including agreements and the nature of payments, before deciding TDS obligations.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/tds-secondment-reimbursements-depends-year-specific-evidence-itat-delhi.html",
-    "published_at": "2026-12-03T08:06:02+00:00",
-    "fetched_at": "2026-12-03T08:43:27.123533+00:00"
-  },
-  {
-    "id": "36a1c2f4d691528627bd",
-    "headline": "ITAT Rajkot: Section 148 Notice to Deceased Assessee Invalidates Reassessment",
-    "summary": "The ITAT Rajkot has held that reassessment is invalidated when a Section 148 notice is issued to a deceased assessee. Tax practitioners handling reassessment proceedings should check whether the assessee had died before the notice was issued. Pending matters with similar defects may warrant review, since the ruling directly affects how such notices are challenged.",
-    "category": "Direct Tax",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-148-notice-deceased-assessee-invalidates-reassessment-itat-rajkot.html",
-    "published_at": "2026-12-03T07:58:11+00:00",
-    "fetched_at": "2026-12-03T08:38:33.031677+00:00"
   }
 ]
