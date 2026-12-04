@@ -1,8 +1,8 @@
 [
   {
     "id": "f685299db0860b2693a2",
-    "headline": "ITAT Mumbai quashes ESOP revision lacking identified defect or revenue prejudice",
-    "summary": "The Income Tax Appellate Tribunal in Mumbai has quashed a revision order on employee stock option plan (ESOP) income. The tribunal held the revision was passed without any identified defect in the original assessment and without revenue prejudice. The ruling matters for taxpayers and practitioners handling ESOP taxation, since revisionary powers under the Income Tax Act require both an erroneous order and resulting prejudice to the revenue.",
+    "headline": "ITAT Mumbai Quashes ESOP Revision Lacking Identified Defect or Revenue Prejudice",
+    "summary": "The Income Tax Appellate Tribunal, Mumbai, has quashed a revision order concerning ESOP income because the revision identified no defect in the original assessment and showed no prejudice to revenue. The decision affects taxpayers who have employee stock option plan income and the practitioners handling their revision proceedings before the tribunal.",
     "category": "Judgments",
     "source": "TaxGuru",
     "link": "https://taxguru.in/income-tax/esop-revision-without-identified-defect-revenue-prejudice-quashed-itat-mumbai.html",
@@ -18,6 +18,16 @@
     "link": "https://taxguru.in/income-tax/itat-mumbai-rejects-retrospective-application-enhanced-section-115bbe-tax-rate.html",
     "published_at": "2026-12-04T14:03:18+00:00",
     "fetched_at": "2026-12-04T14:03:55.716336+00:00"
+  },
+  {
+    "id": "d761aee939b2f7b9db60",
+    "headline": "ITAT Mumbai Rejects Retrospective Application of Enhanced Section 115BBE Tax Rate",
+    "summary": "The Income Tax Appellate Tribunal in Mumbai has held that the enhanced tax rate under Section 115BBE cannot be applied retrospectively to earlier assessment years. It affects taxpayers facing additions treated as unexplained income, as the higher rate introduced later should not govern their returns. Practitioners handling pending appeals on such additions may rely on this decision.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOVY5MzNrcFRWLTZvbE1GWm5Wb21JbUFadUZWbWJOamRFQmJIV19ZaVktWTNXX1A4LUJzZ3hnbmxid05uYmd0STlVNGJ3OEtsQnZrdTZFQVljQ2N0dXRSQ2N3bC1BckxUcmJKejVUN3NnNFJVSHFwemJUM0c5Z1E3c1hqQXIwQktmQktMTjYtMzA1eERfWTJGVklDRVdvQmlwMjk3dGdKSmI2NUdDemM3ZGZvRQ?oc=5",
+    "published_at": "2026-12-04T14:03:18+00:00",
+    "fetched_at": "2026-12-04T14:09:29.390093+00:00"
   },
   {
     "id": "c8eeb35786c6d9b61dea",
@@ -2988,15 +2998,5 @@
     "link": "https://taxguru.in/income-tax/brought-business-loss-set-off-against-capital-gains-depreciable-assets-itat-mumbai.html",
     "published_at": "2026-12-03T11:39:53+00:00",
     "fetched_at": "2026-12-03T11:40:56.006546+00:00"
-  },
-  {
-    "id": "8f73a731395fb3b2c3ed",
-    "headline": "ITAT Mumbai Allows Brought Forward Business Loss Set-Off Against Depreciable Asset Capital Gains",
-    "summary": "The Mumbai Bench of the Income Tax Appellate Tribunal has held that brought forward business losses can be set off against capital gains from transferring depreciable assets. The ruling affects taxpayers and practitioners computing income under capital gains where an earlier business loss remains unabsorbed. Practitioners should read the full order before applying it to specific facts or assessment years.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa2FTZUJQOEs1YTFjZXd4cHE2WXJUZ1Vqb0p2aXVJZkVJZXBRMk02eXVQZnlaY252VUl0aFV4cXpURjRiRDRORnhwS0lpdm1yQ2lqQzlFMzZvWVRkWEZXS0F5UDZGZmhBSW5KaWJPUnFDSDF4WnZNNTlTUUJjX0JlN0RUVVoxVkE0T3V3b1VtLUFfNGphUEZDVjhyNk5mSFJWQUp6UnpyTERLT1JSZ1BFZy1fLW5IY1l2?oc=5",
-    "published_at": "2026-12-03T11:39:53+00:00",
-    "fetched_at": "2026-12-03T11:56:52.336117+00:00"
   }
 ]
