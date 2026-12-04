@@ -1,5 +1,15 @@
 [
   {
+    "id": "c593cca6fc68732e50c6",
+    "headline": "GST ITC Cannot Be Denied Solely for Lack of E-Way Bill",
+    "summary": "A TaxGuru analysis examines whether input tax credit under Section 16(2)(b) can be denied merely because an e-way bill was absent, even where the buyer has evidence of genuine receipt of goods. The question matters to registered purchasers and the advocates and accountants handling ITC disputes. Practitioners may need to focus on documentary proof of receipt when responding to such demands.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-itc-cannot-denied-solely-bill-genuine-purchaser.html",
+    "published_at": "2026-12-04T13:41:19+00:00",
+    "fetched_at": "2026-12-04T13:43:14.571832+00:00"
+  },
+  {
     "id": "af83b4e11330a1d7499d",
     "headline": "NCLAT Delhi Dismisses Appeal Over Illegal Withdrawals During IBC Moratorium",
     "summary": "The NCLAT Delhi has dismissed an appeal concerning illegal withdrawals made during an IBC moratorium. The moratorium under Section 14 of the Insolvency and Bankruptcy Code restricts a corporate debtor's dealings with its assets while insolvency resolution is pending. Companies, insolvency professionals and creditors dealing with such accounts should note the tribunal's position on unauthorised withdrawals during this period.",
@@ -88,6 +98,16 @@
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRVN1Z1ZvbXQwMVVuZkJQVkZnWVV5ckI4RFFUODlRUU1QWGN4LWZONzRoQ2gxQ2ZQRThPVHU5Tk9jVHhaOHhObkJJSDVIUnhDYTMxRVk5Z0NGRWFHYlp3YzlZRjM3ckVaNHZSM0t6MkhEYWFNcU90NkZvckp2WF9lRU9JUFpreTZ4Q05NdTlXQnlwTzRIX2g2NERKNzBEWFNNaXJrWDI1ajNZUjM2dlU5MVNDRnZFOFpkZUt6RzBrdjJ6M1l4Zkt1aEpyNUVTcVBYZVM1Q3dfa0VnSVE3MWs4?oc=5",
     "published_at": "2026-12-04T12:54:00+00:00",
     "fetched_at": "2026-12-04T12:57:09.542386+00:00"
+  },
+  {
+    "id": "443931739f8622f4b533",
+    "headline": "Bihar's GST collection rises 23% in November, beating national average",
+    "summary": "Bihar's GST collections grew 23% in November, outpacing the national average growth rate. The rise reflects stronger indirect tax receipts in the state, which matters for taxpayers and practitioners tracking GST trends across regions. The report comes from A2Z Taxcorp LLP, a tax advisory firm, and provides no detail on the sectors or taxpayer segments driving the increase.",
+    "category": "GST/Indirect",
+    "source": "Customs",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYTFXR0VDUHJLUVM4MWd5d1pkZ0xlTEt3NmNHYkpOZV9uYmhzenpvcEJjZDJGLXZHOGtKeVRDR3FuYTBMUlotdFREaktSX196QW82ZEozcmZUaG5zYXZFek1nY3dKREwwWDRjYzFEcDJQVTVVUmxpNXI5cVJkMkVyRHd5Wmo0ay1jZmFibEpOLWRCQWJI?oc=5",
+    "published_at": "2026-12-04T12:53:57+00:00",
+    "fetched_at": "2026-12-04T13:43:18.954981+00:00"
   },
   {
     "id": "abf914f4711ac210be38",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/section-148-notice-3-years-requires-section-151-ii-sanction-itat-delhi.html",
     "published_at": "2026-12-03T11:26:48+00:00",
     "fetched_at": "2026-12-03T12:01:47.530253+00:00"
-  },
-  {
-    "id": "652cef74a180ef6fd1f1",
-    "headline": "ITAT Mumbai: Additional Interest Under Section 244A(1A) Payable on Entire Refund",
-    "summary": "The Income Tax Appellate Tribunal, Mumbai, has held that additional interest under Section 244A(1A) is payable on the entire refund, including the interest component within it. Taxpayers claiming delayed income tax refunds and the practitioners computing their interest should note this treatment of the refund base when working out amounts due.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-244a-1a-additional-interest-payable-entire-refund-including-interest-component-itat-mumbai.html",
-    "published_at": "2026-12-03T11:26:33+00:00",
-    "fetched_at": "2026-12-03T11:30:58.471291+00:00"
-  },
-  {
-    "id": "aa594d108dbe1c94f804",
-    "headline": "ITAT Delhi: Paid Incidental Activities No Bar to Section 12A Registration",
-    "summary": "The Income Tax Appellate Tribunal, Delhi bench, has held that incidental paid activities do not bar a trade association from obtaining registration under Section 12A of the Income Tax Act. The ruling matters for trade associations seeking or holding Section 12A status and for their tax advisers. It indicates incidental paid activities alone cannot defeat such registration.",
-    "category": "Direct Tax",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/incidental-paid-activities-not-bar-section-12a-registration-trade-association-itat-delhi.html",
-    "published_at": "2026-12-03T11:15:05+00:00",
-    "fetched_at": "2026-12-03T11:46:37.083695+00:00"
   }
 ]
