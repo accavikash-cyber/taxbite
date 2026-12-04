@@ -1,5 +1,35 @@
 [
   {
+    "id": "5f583e6295a042917e8e",
+    "headline": "RBI Raises Standing Liquidity Facility Rate for Primary Dealers to 6%",
+    "summary": "The Reserve Bank of India, through Circular RBI/2026-27/323 dated December 4, 2026, increased the Standing Liquidity Facility rate for Primary Dealers from 5.50% to 6%, effective immediately. Primary Dealers that access this liquidity window will now pay the higher rate on borrowings, which affects their funding costs and treasury planning in the government securities market.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/rbi/rbi-raises-standing-liquidity-facility-rate-primary-dealers-6-percent-circular-323-2026-27.html",
+    "published_at": "2026-12-04T14:18:57+00:00",
+    "fetched_at": "2026-12-04T14:19:31.589198+00:00"
+  },
+  {
+    "id": "347695056013a1c7df64",
+    "headline": "RBI Revises Penal Interest on CRR, SLR Shortfalls After Bank Rate Hike",
+    "summary": "The Reserve Bank of India has revised penal interest rates applicable to shortfalls in Cash Reserve Ratio and Statutory Liquidity Ratio maintenance. The revision follows the increase in the Bank Rate to 6.25%. Banks and other entities maintaining these reserve requirements are affected by the revised penal charges on any shortfall.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/rbi/rbi-revises-penal-interest-rates-crr-slr-shortfalls-bank-rate-hike-6-25-percent.html",
+    "published_at": "2026-12-04T14:17:35+00:00",
+    "fetched_at": "2026-12-04T14:19:31.589402+00:00"
+  },
+  {
+    "id": "bc524ef62230134d9568",
+    "headline": "RBI Removes Corporate Bond Investment Limits for FPIs, NRIs and OCIs",
+    "summary": "RBI Circular No. 31 introduces a Single Access Route for foreign portfolio investor investments in corporate debt and removes specified investment limits. The changes widen access to debt investment for non-residents, including NRIs and OCIs. Fund managers, custodians and advisers handling foreign investors in Indian corporate bonds should review the revised framework and update their compliance processes and client advice accordingly.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/rbi/rbi-removes-corporate-bond-investment-limits-fpis-nris-ocis.html",
+    "published_at": "2026-12-04T14:16:54+00:00",
+    "fetched_at": "2026-12-04T14:19:31.589452+00:00"
+  },
+  {
     "id": "f4e39a38c0ffa20686d8",
     "headline": "RBI Introduces Single Access Route for Foreign Investment in Corporate Debt",
     "summary": "The Reserve Bank of India's 2026 debt investment directions introduce a Single Access Route for foreign investors in corporate debt securities. The framework discontinues fresh investments under the Voluntary Retention Route (VRR) and liberalises non-resident debt investment. Foreign investors and corporates issuing debt securities to them should review the revised conditions and adjust their investment and issuance planning accordingly.",
@@ -2968,35 +2998,5 @@
     "link": "https://taxguru.in/income-tax/charitable-trust-cannot-treated-religious-without-change-objects-itat-amritsar.html",
     "published_at": "2026-12-03T11:50:46+00:00",
     "fetched_at": "2026-12-03T11:51:46.342047+00:00"
-  },
-  {
-    "id": "caf55e2d8c06c68d0b66",
-    "headline": "Madras HC Quashes GST Penalties on Minor Breaches Below ₹5,000",
-    "summary": "The Madras High Court has quashed GST penalties imposed for minor breaches involving amounts below ₹5,000. The ruling affects taxpayers who received such penalty orders and suggests that small procedural lapses of this kind may not sustain a penalty. Practitioners handling GST notices for small value breaches should review the full judgment on the TaxGuru link to understand its basis and application.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gst-penalty-minor-breaches-rs-5-000-quashed-madras-high-court.html",
-    "published_at": "2026-12-03T11:50:32+00:00",
-    "fetched_at": "2026-12-03T11:51:46.342305+00:00"
-  },
-  {
-    "id": "ef731a2f9951e94c24e0",
-    "headline": "GSTAT Ghaziabad Excludes Interest and Penalty From Rs.20 Lakh GST Appeal Threshold",
-    "summary": "GSTAT Ghaziabad has held that interest and penalty must be excluded when computing the Rs.20 lakh threshold applicable to GST appeals. Tax in dispute alone, excluding interest and penalty, determines whether the threshold is met. Taxpayers and practitioners filing GST appeals before GSTAT should note this clarification.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/interest-penalty-excluded-computing-rs-20-lakh-gst-appeal-threshold-gstat-ghaziabad.html",
-    "published_at": "2026-12-03T11:50:05+00:00",
-    "fetched_at": "2026-12-03T11:51:46.342382+00:00"
-  },
-  {
-    "id": "6fa2dc5ff01561db5337",
-    "headline": "NCLT Ahmedabad Approves Merger Of Enertech Distribution With IRM Energy",
-    "summary": "The National Company Law Tribunal, Ahmedabad bench, has approved the merger of Enertech Distribution with IRM Energy, as reported by LiveLawBiz. Such sanctioned schemes bind the merging companies, their shareholders and creditors, and practitioners should review the order and filing requirements with the MCA once the order is received.",
-    "category": "MCA/Company Law",
-    "source": "MCA",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVkNCcE5PcUVGNEl4OGF3b2FRdVQyYnEtNUxvbnZqcGlRUWZWbm5BcFYxS0c4YXFrMkszdk5ORTFjUzBXanhnOVpyT3BZVGF3WktYQUFmcjBPbnJVa1NwYWFXejVfZU5hMGVId05WWTZCblFFMk5xUnlQUHN2ZGlFMWpXMmN3UnFzOFRHREhzX0xTQ2E1d0dvQ2p0OXlxMTRWVmNaVUVoSENoTGRpM3FKd0Yza9IBswFBVV95cUxQVkNCcE5PcUVGNEl4OGF3b2FRdVQyYnEtNUxvbnZqcGlRUWZWbm5BcFYxS0c4YXFrMkszdk5ORTFjUzBXanhnOVpyT3BZVGF3WktYQUFmcjBPbnJVa1NwYWFXejVfZU5hMGVId05WWTZCblFFMk5xUnlQUHN2ZGlFMWpXMmN3UnFzOFRHREhzX0xTQ2E1d0dvQ2p0OXlxMTRWVmNaVUVoSENoTGRpM3FKd0Yzaw?oc=5",
-    "published_at": "2026-12-03T11:48:41+00:00",
-    "fetched_at": "2026-12-03T12:50:15.302058+00:00"
   }
 ]
