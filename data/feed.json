@@ -1,5 +1,35 @@
 [
   {
+    "id": "3e1fde04546579811598",
+    "headline": "CBDT Notification 161/2026 Requires Economic Substance Proof for DTAA Claims",
+    "summary": "CBDT Notification 161/2026 revises Rule 75 of the Income Tax Rules, introducing Form 41A and expanded economic substance documentation. Non-residents claiming DTAA benefits must now establish genuine economic substance, not just hold a Tax Residency Certificate. Tax practitioners and advisors handling cross-border clients should review the revised documentation requirements and prepare clients accordingly to support treaty claims.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/trc-no-longer-genuine-economic-substance-established.html",
+    "published_at": "2026-12-04T12:58:04+00:00",
+    "fetched_at": "2026-12-04T13:02:17.676605+00:00"
+  },
+  {
+    "id": "c79d44712aa3220e90b2",
+    "headline": "CBDT Notifies Uniform Tax Residency Verification Mechanism for DTAA Benefits",
+    "summary": "The Central Board of Direct Taxes has notified a uniform mechanism for verifying tax residency to claim benefits under Double Taxation Avoidance Agreements under the Income-tax Act, 1961. The framework standardises how residency certificates and supporting documents are verified. Chartered accountants and tax practitioners advising cross-border clients should review the procedure and update DTAA claim documentation accordingly.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZDJwS0tUX2pnMk15aW5ZeEw5UlVjZmxZLXNMXzZZaE80cm1hRGNjVmZmNjdhbmphTWNjaXlQeU9ucF85T0J1bFpJMl9odHo5VFduQVhDRTc5bUdFODV5bmtfUTRWT01iQlpqT2ZYUGR6bk0tUkNoaWtMR0RubEtSN01faXZwR0VXczVPS0FoaHlrWHpHOHhtbDZWTEQ0cmRpWjRHQ0l0X2hrcjhFejZ5N2ZET1B1QlZwSnZLRmxlbmtLTTNnM19Land3?oc=5",
+    "published_at": "2026-12-04T12:55:25+00:00",
+    "fetched_at": "2026-12-04T13:02:22.102478+00:00"
+  },
+  {
+    "id": "c10ae147fb3b2778599d",
+    "headline": "Pernod Ricard moves Allahabad HC over customs guarantees for Scotch imports",
+    "summary": "Pernod Ricard has moved the Allahabad High Court challenging customs guarantees demanded for its imports of Scotch whisky. The petition questions the guarantee requirements imposed on these shipments. It is relevant to importers of liquor, customs practitioners and corporate finance teams who handle customs bonds, guarantees and clearance of imported goods in India.",
+    "category": "Judgments",
+    "source": "Customs",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVlZlc2JpNUt1YzEwUEFJdFExeENnOVlQanBGVjdXeHpwR0JRbDlTM2dZWlp3eW04eVhVQ0pNZ2o5WHhVNG00ejFRN05UamtyazRvSVBheUlLU0k1RnFKOVpSZThKQ0swTjRMb24tc3NuM2pzUW1fMl9nZEFlM24wb184UEJhMFZNRzFyWVI3eHFLXzlNXzQ0MG11RTltTWtq?oc=5",
+    "published_at": "2026-12-04T12:54:58+00:00",
+    "fetched_at": "2026-12-04T13:02:22.713412+00:00"
+  },
+  {
     "id": "5ded1dff96480ca3bdc5",
     "headline": "GST commissionerate inks pact for data analytics platform",
     "summary": "The CT & GST commissionerate has signed a pact with A2Z Taxcorp LLP to develop a data analytics platform. The agreement concerns building this tool for the commissionerate's use. Such platforms generally help officers analyse return data and flag mismatches. Tax practitioners serving GST registrants under this commissionerate should note the department is investing in analytics-driven compliance monitoring.",
@@ -392,7 +422,7 @@
   {
     "id": "e329fa5ce779d90289cf",
     "headline": "ITAT Delhi Quashes Section 143(3) Assessment Lacking Statutory Prior Approval",
-    "summary": "The Income Tax Appellate Tribunal Delhi has quashed a Section 143(3) assessment framed without prior approval that the department required internally, though no statute mandated it. Assessing officers obtaining such internal sanctions should note that approvals lacking a legal basis may not validate assessments. Taxpayers facing similar orders may challenge them on this ground, and practitioners should check whether the procedure followed in their cases complied with the law.",
+    "summary": "The Income Tax Appellate Tribunal, Delhi, has quashed a Section 143(3) assessment because it was framed without a prior approval that the department sought but the statute does not require. The ruling concerns assessing officers who relied on an approval mechanism outside the statutory framework. Taxpayers facing similar orders may use the decision to challenge assessments passed without valid approval.",
     "category": "Judgments",
     "source": "Judgments",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNjhfR2hBX2lIUlZwbXZxY2pjWld5ZUxuNmZxeHAyclN4RXBKaC1OX2hfUjNHRGdZc3lGTzQtUm5fb2ZkMzJGbmdWUjBpck1kdXJ2SlNwSzhnSUt0TmJtUUNlTjFwbDFJNmhIQXhsX3VrSnhOM05FajllRWNITmJHWnMySFRORjZCV1d5TmwxSktYM1puQ1dCRXltR01xM1doS21Fd1k5dEhITzA?oc=5",
@@ -2968,35 +2998,5 @@
     "link": "https://taxguru.in/income-tax/tax-neutral-book-depreciation-change-acceptable-subject-reconciliation-itat-delhi.html",
     "published_at": "2026-12-03T10:25:01+00:00",
     "fetched_at": "2026-12-03T10:40:44.345631+00:00"
-  },
-  {
-    "id": "6563475bc8186d7a92e8",
-    "headline": "Calcutta HC Orders GST Portal Reopening for Filing Pending Returns",
-    "summary": "The Calcutta High Court has held that cancellation of GST registration carries severe civil consequences for the taxpayer. Directing the GST portal to be reopened, the court allowed the affected registered person to file pending returns. The ruling matters for GST practitioners and businesses whose registrations were cancelled, since it restores their ability to complete outstanding return filings.",
-    "category": "GST/Indirect",
-    "source": "Taxscan",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOa1JmcDM3ckplNkJhdlEySGxTelJJVjhvUzF4S3hqUy0tWGpnRHNER0FUNEhrTGhXSXBfc1NuUXZrNUJldkEtRGZ6Vy1JVFRFck1zVmFvVmFYWmszZlQzYTJvWUp6d0g2V0NyWHNZck9DSm1vUjhKSWF2NzJMOVNRZmxKZktMR3d5UnhJSVZoVnJKd0xISkFEbmZMNmZMYlp0STRudGZoSlpGNThMX25zZGdSQ1Bydld2cUpRQktFLWhjbjhrSkFzcWdHXzNUTmNvUnVOMWpTYUtSc18zMFVCbkN1bTl3Q1dRZFE?oc=5",
-    "published_at": "2026-12-03T10:23:00+00:00",
-    "fetched_at": "2026-12-03T10:30:17.133313+00:00"
-  },
-  {
-    "id": "7e98d4062fb594267b1d",
-    "headline": "Over 50% of Companies Act forms may go under Budget 2027 plan",
-    "summary": "Reports indicate the government may discontinue more than 50% of forms under the Companies Act, as part of a plan linked to the Union Budget 2027. Companies and professionals who file MCA forms could see significant changes to their compliance process if the proposal goes ahead. Corporate finance teams and practitioners handling annual filings should track the proposal closely.",
-    "category": "MCA/Company Law",
-    "source": "MCA",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUGhwejItdFBwMTRkSVY2WDVBNVM3ckcxaDlZV253b015ZzRKM2NtS1JhOG5CNm9yVjFqSkh0WFlISXBQMXFHQUZoZ1Q0MnZOeGlzZXg2WWp1ZzhXQlV0b2JVRlR1YkFjZnlnbUhVeFp3cVdaV2VVc2k4N2dFY0pQMnF5QWFzcUNmeGVRSFpCbFRCNkVnOFVEd3MxVjRmR045ZUl5anVzdVF6V0xPTGIyTFFKZmVXbjUwaVJuc2FTTU9oQnQ0OG1iSTJRdw?oc=5",
-    "published_at": "2026-12-03T10:18:21+00:00",
-    "fetched_at": "2026-12-03T12:13:27.017623+00:00"
-  },
-  {
-    "id": "a1d955cea432750342eb",
-    "headline": "ITAT Delhi: Low Returned Income Alone Cannot Justify Section 68 Addition",
-    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal has held that a low level of returned income by itself cannot justify an addition under Section 68 of the Income Tax Act. The ruling matters for assessees facing unexplained cash credit additions and for practitioners defending such assessments in appeal.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/returned-income-cannot-justify-section-68-addition-itat-delhi.html",
-    "published_at": "2026-12-03T10:17:49+00:00",
-    "fetched_at": "2026-12-03T10:40:44.345659+00:00"
   }
 ]
