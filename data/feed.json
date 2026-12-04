@@ -350,6 +350,16 @@
     "fetched_at": "2026-12-04T10:52:35.438238+00:00"
   },
   {
+    "id": "87c4b9c018a7bdae6e53",
+    "headline": "Supreme Court Clarifies Director-Held Shares Count as Public Shareholding",
+    "summary": "The Supreme Court allowed an assessee's appeal in an income tax case, clarifying the meaning of 'public' shareholding. The court ruled that shares held by directors and their relatives cannot be automatically excluded from being treated as held by the public. This clarification affects how shareholding is classified for income tax purposes.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3ZThKUTNWUVBtM2JkZlFpMVBWb0NpLVBJTGVsUFN2V0RTX3lNTURqSkd1dGhnNmR5WUg5OFQ0Z3hPZnU0S19OMjhPR1FaTGNLSWloWFFWQW9pTGJxdUxKT1VuWVNZQQ?oc=5",
+    "published_at": "2026-12-04T10:20:19+00:00",
+    "fetched_at": "2026-12-04T13:23:20.297647+00:00"
+  },
+  {
     "id": "b5d488d48b4e462d4a22",
     "headline": "Kalpataru Ltd secures ITAT order waiving ₹2.38 crore tax liability",
     "summary": "Kalpataru Ltd has obtained an Income Tax Appellate Tribunal (ITAT) order waiving a tax liability of ₹2.38 crore. The decision matters for tax practitioners tracking tribunal rulings on disputed demands. As the second appellate forum for income tax matters, ITAT orders often settle contested assessments and guide similar disputes. Advisers handling comparable appeals may find it useful.",
@@ -610,6 +620,16 @@
     "fetched_at": "2026-12-04T07:16:58.099269+00:00"
   },
   {
+    "id": "181e0db636d43482374c",
+    "headline": "Madras HC: Earlier Interim Release Orders Cannot Bind Customs in Changed Legal Regime",
+    "summary": "The Madras High Court has held that interim release orders passed under an earlier legal regime do not bind Customs authorities once the legal framework changes. Importers holding older interim release orders for seized goods may find customs officers not bound to follow them. Practitioners should review pending release orders and assess how the changed regime affects their clients' goods.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/earlier-interim-release-orders-cannot-bind-customs-changed-legal-regime-madras-hc.html",
+    "published_at": "2026-12-04T07:15:45+00:00",
+    "fetched_at": "2026-12-04T13:23:15.287431+00:00"
+  },
+  {
     "id": "1626eaae26aa05c26ab3",
     "headline": "ITAT Delhi: AO Cannot Repeat Search Additions Without Following Remand Directions",
     "summary": "The Delhi Income Tax Appellate Tribunal has ruled that an Assessing Officer cannot repeat additions made in search cases without following the directions issued on remand. The AO must stay within the tribunal's remand directions when framing fresh additions. Tax professionals handling remanded search assessments should check that any renewed additions comply with those directions before responding.",
@@ -738,6 +758,26 @@
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWlRuR0dGaHZpUFRkWFF6dlRMSVlGb015c0NzSldBM3l3LXpkOXd5ZDJfYUc3MEVzc1FTRWhjSHRqUXpSTHBXUXMxTTV6NGxQSjd4OTVKR191bW0wNWxzLVlVVF9tRmJiUWt3MHMxaWs4QW1zS1FtWkRPZkE3bGxCRkQzb0d6djg3bU82Si1TTmMtWmMxdTZKeXIzNVNkVlJDQ3BKQjhwREpSbElKdmJfX2pCSkIzb01uNVYwYXVnTnEzQ3kxemhISEszYW01MjVtVzdyUFNQcktNcWdkcjRPaA?oc=5",
     "published_at": "2026-12-04T06:33:00+00:00",
     "fetched_at": "2026-12-04T06:41:47.214936+00:00"
+  },
+  {
+    "id": "74e0b1e68f37384c0a0a",
+    "headline": "SC Stays Confiscation of Used Multifunction Printers, Allows Provisional Release",
+    "summary": "The Supreme Court has stayed the confiscation of used multifunction printers and allowed their provisional release, pending the outcome of the matter before it. The order concerns customs confiscation proceedings, so importers facing similar action should note the relief. Customs practitioners and importers dealing with such equipment will find this useful.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/sc-stays-confiscation-provisional-release-multifunction-printers.html",
+    "published_at": "2026-12-04T06:15:42+00:00",
+    "fetched_at": "2026-12-04T13:23:15.287710+00:00"
+  },
+  {
+    "id": "ef26d4440133877ca70a",
+    "headline": "Bombay HC Orders Release of Seized Diamonds on 20% FOB Bank Guarantee",
+    "summary": "The Bombay High Court has ordered release of seized diamonds on furnishing a bank guarantee equal to 20% of the FOB value. The order affects importers and traders whose consignments were held under customs seizure. Practitioners handling similar seizure matters should review the full order for the exact conditions applied.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/bombay-hc-orders-release-seized-diamonds-20-percent-fob-bank-guarantee.html",
+    "published_at": "2026-12-04T05:15:39+00:00",
+    "fetched_at": "2026-12-04T13:23:15.287754+00:00"
   },
   {
     "id": "8656b1e81785b2d82144",
@@ -2958,45 +2998,5 @@
     "link": "https://economictimes.indiatimes.com/wealth/tax/these-foreigners-working-in-india-need-to-file-new-form-173b-to-claim-full-income-tax-exemption-for-their-abroad-income-know-who-is-eligible-for-this/articleshow/136414681.cms",
     "published_at": "2026-12-03T11:09:56+00:00",
     "fetched_at": "2026-12-03T11:20:40.418023+00:00"
-  },
-  {
-    "id": "0cef48c0fe36daa6763c",
-    "headline": "ITAT Dehradun: Section 69A Addition Restricted Where Retail Turnover Explains Deposits",
-    "summary": "The Income Tax Appellate Tribunal, Dehradun, held that a Section 69A addition can be restricted where retail turnover explains cash deposits made during demonetisation. The ruling affects taxpayers and practitioners facing unexplained money additions linked to demonetisation-period deposits. It shows retail turnover records may substantiate such deposits. Practitioners defending similar assessments should review turnover evidence closely before accepting any addition.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-69a-addition-restricted-retail-turnover-explains-demonetisation-deposits-itat-dehradun.html",
-    "published_at": "2026-12-03T11:03:44+00:00",
-    "fetched_at": "2026-12-03T11:25:54.400545+00:00"
-  },
-  {
-    "id": "c434e3457959819eba67",
-    "headline": "ITAT Dehradun Limits Section 69C Bogus Purchase Addition to Gross Profit",
-    "summary": "The Dehradun bench of the Income Tax Appellate Tribunal held that an addition under Section 69C for bogus purchases is restricted to the gross profit element where the corresponding sales are undisputed. Assessees facing such additions on alleged bogus purchases can use this ruling to argue against the full purchase value being added back to income.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-69c-addition-bogus-purchases-limited-gross-profit-sales-undisputed-itat-dehradun.html",
-    "published_at": "2026-12-03T10:54:40+00:00",
-    "fetched_at": "2026-12-03T11:15:40.605910+00:00"
-  },
-  {
-    "id": "e9a1dce44b42a04d41af",
-    "headline": "Supreme Court: no entry tax on empty LPG cylinders for Karnataka OMCs",
-    "summary": "The Supreme Court has ruled that empty LPG cylinders are not liable to entry tax for oil marketing companies in Karnataka. The judgment settles the position for such companies. Entry tax is a state levy on goods brought into a state, so the decision matters for LPG distributors and finance teams reviewing liabilities.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPblgycjVGRzBBZ3lYQUJHWklBNFhHX003X2NqWmdDNXBHMEt4VDF2aUFMcXQyZGFuVVBvSG84cG1OSVFzRnhiRXJkUDNSeG9IXzYybFJUWk1KcjI1a2FyaWxHN0FUSkFGWVhtWnZqNmpqdEFQY0dZTzk4MXVEOURYdHdmOTBiZmF2UUZYNVhwYjdITFY5ckFZZmZ0MXhSckVoNEpRVUZJZFFvLUtxclV6RHdDX3Y0a0pqU0hJSXB3ckhmYnZuT1llbnd6b1owRDlQQ2Z0WDU2a2hGaGRTUmhDbUVYMWthZWUybEVxNVNXby1RQzY3dElybWRBQdIBgAJBVV95cUxNYWo5cjdLRXZQb055Wl8wYlU5S0xqc2hYWUE3TFdrbDhIMWdqZVVkSVBGcFZOV0Z3TzRQdWVvQno1a0lWOVlwNVNUell6blNDeDlsTXUwT2tnakd1WlBQTS16VFNDTV82bHFOQ3EtWlJwYmhrUlloLTRhaWhfRXZnQ2NJWkx0QUlaOWZrWTMzZTI2cEtzbWs4Mm1abkdJUTVTSXY2SGdwWkV4TlZJNDlKbjVlVmhLcmhzamNzWEZzMTFhSEJXYmsyVkpDUnZXTl81cktDYTdEME95TWFSQ0VMeGtQM2xUVlZJcmF2ZzFUTG1HLU80Z2lkczlxRk5VeEVI?oc=5",
-    "published_at": "2026-12-03T10:47:29+00:00",
-    "fetched_at": "2026-12-03T21:38:13.793657+00:00"
-  },
-  {
-    "id": "dba712143406bdbbbe49",
-    "headline": "SC Grants IRCTC Interim Relief in ₹50.41 Crore Rail Neer Case",
-    "summary": "The Supreme Court has granted interim relief to IRCTC in the anti-profiteering case concerning Rail Neer, involving an amount of ₹50.41 crore. The matter arises under GST, where anti-profiteering provisions require suppliers to pass tax reductions on to customers. Tax practitioners and corporate finance teams handling similar GST anti-profiteering proceedings should track this interim order closely for developments.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/sc-grants-irctc-interim-relief-rs-50-41-crore-rail-neer-anti-profiteering-case.html",
-    "published_at": "2026-12-03T10:46:14+00:00",
-    "fetched_at": "2026-12-03T10:50:43.708201+00:00"
   }
 ]
