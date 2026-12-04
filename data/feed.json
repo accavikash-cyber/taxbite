@@ -1,5 +1,35 @@
 [
   {
+    "id": "67721a712ffae27e4341",
+    "headline": "SHCV Seeks GST ITC Protection for Buyers Against Supplier Defaults",
+    "summary": "SHCV has sought protection of input tax credit for genuine buyers whose suppliers default on GST payments. It proposes a supplier-first recovery approach and safeguards under a proposed Section 16A. The representation also seeks relief from GSTR-3B locking. The submission aims to protect bona fide recipients of supplies from losing credits due to supplier non-compliance.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/shcv-seeks-gst-itc-protection-against-supplier-defaults-gstr-3b-locking-relief.html",
+    "published_at": "2026-12-04T07:31:19+00:00",
+    "fetched_at": "2026-12-04T07:32:56.331247+00:00"
+  },
+  {
+    "id": "9e775d6bbeec913c7d88",
+    "headline": "Section 332 NGO Registration Under Income-tax Act, 2025: Forms and Deadlines",
+    "summary": "TaxGuru has published a guide to NGO registration under Section 332 of the Income-tax Act, 2025. It covers eligibility criteria, Forms 104 and 105, registration validity, renewal procedure, required documents and ongoing compliance requirements. Trusts, societies and non-profit organisations seeking registration, and the advisers handling their filings, will find it useful for planning applications and renewals under the new Act.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-332-ngo-registration-income-tax-act-2025-forms-eligibility-deadlines.html",
+    "published_at": "2026-12-04T07:28:19+00:00",
+    "fetched_at": "2026-12-04T07:32:56.331570+00:00"
+  },
+  {
+    "id": "83a07a733618dccf1374",
+    "headline": "Excess Stock Found in GST Search Needs Tax Assessment, Not Confiscation: GSTAT",
+    "summary": "GSTAT Varanasi has ruled that excess stock found during a GST search must be dealt with through tax determination under Sections 73 or 74 of the CGST Act. Confiscation under Section 130 is not the correct route for such stock. The ruling helps taxpayers facing search action, and their advocates and tax practitioners can use it to challenge confiscation proceedings.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/excess-stock-gst-search-requires-tax-assessment-not-confiscation-gstat-varanasi.html",
+    "published_at": "2026-12-04T07:24:08+00:00",
+    "fetched_at": "2026-12-04T07:32:56.331623+00:00"
+  },
+  {
     "id": "b6635467a4b87a3c6e5d",
     "headline": "RBI Revises Small Finance Bank Transition Norms for Universal Banking",
     "summary": "The Reserve Bank of India has amended its universal bank licensing guidelines for 2026, revising transition norms for Small Finance Banks seeking universal banking status. Under the revised framework, such banks must maintain a net worth of ₹1,000 crore and average total assets of ₹50,000 crore. The change affects Small Finance Banks planning conversion, along with the advisers and finance teams handling their licensing applications.",
@@ -38,6 +68,16 @@
     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPcGlaRUhvN1RsMGpiZDlzbHQ5YWxBcU5NRk96bGpnZGxaWDhva1ZSY2M2Tk1scEVSUHJ0ZmNzSjdaNmo1SFE0QUpPa0E0R0t5VlBXOWxaaGR3dm9MQTl3cGs1Y1ljRndZVVZ1c1J6N3RMb3hXN0J4eDVVY25vR0RPUW10MW02VUJkUnFTdy1jQnlNQmxBb0EyMlJwWUl1UDJFczRwcEJRdDhpZHZmcTVFdVlhOVM0a1BuQl9hQlBhMmVuYzlhcVhnR3FaRXFNZG0tbDFFOTNEUDJJLWVMSFhXalJUOEZZY290aHRPZXRtWFZTdmRqVDl6cTMwdGNkRFZtUGpwbXU2RmZwMnRHU1J0S2FLdTg?oc=5",
     "published_at": "2026-12-04T07:01:00+00:00",
     "fetched_at": "2026-12-04T07:11:40.782234+00:00"
+  },
+  {
+    "id": "514eb2626f820457296e",
+    "headline": "ITAT Delhi: Jain Principles No Bar to Section 80G Approval for Charities",
+    "summary": "The Delhi bench of the Income Tax Appellate Tribunal has held that a charitable trust's adherence to Jain principles does not disqualify it from Section 80G approval. The ruling confirms that inclusive charities open to all communities can qualify for donor tax deduction benefits. Tax practitioners advising trusts and donors on 80G registration should note this decision.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/jain-principles-no-bar-section-80g-approval-inclusive-charities-itat-delhi.html",
+    "published_at": "2026-12-04T07:00:44+00:00",
+    "fetched_at": "2026-12-04T07:32:56.331931+00:00"
   },
   {
     "id": "a2db4e52c2e28803d727",
@@ -2958,45 +2998,5 @@
     "link": "https://taxguru.in/goods-and-service-tax/itc-reversal-not-discharge-gst-liability-without-statutory-adjustment-gstat-lucknow.html",
     "published_at": "2026-12-03T06:20:53+00:00",
     "fetched_at": "2026-12-03T06:25:22.458490+00:00"
-  },
-  {
-    "id": "6ee798e4934e1296227f",
-    "headline": "GSTAT Ghaziabad: Commissioner's Approval Cannot Override Departmental GST Appeal Monetary Limit",
-    "summary": "The GST Appellate Tribunal Ghaziabad has held that a Commissioner's mere approval cannot override the monetary limit applicable to departmental appeals under GST law. The ruling affects tax officers filing departmental appeals and taxpayers facing them. Practitioners handling GST disputes should review the ruling and check whether pending departmental appeals fall below the applicable limit.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/commissioners-mere-approval-cannot-override-monetary-limit-departmental-gst-appeals-gstat-ghaziabad.html",
-    "published_at": "2026-12-03T06:19:19+00:00",
-    "fetched_at": "2026-12-03T06:20:08.827378+00:00"
-  },
-  {
-    "id": "974fe8c466c6da4976ce",
-    "headline": "Fresh Bogus Purchase Evidence May Justify Reopening Despite Section 153A Assessment",
-    "summary": "Fresh material showing bogus purchases can reportedly support reopening an assessment even after a Section 153A assessment has been completed. Income tax practitioners handling search-related assessments and bogus purchase disputes should review the full article and the underlying decision before advising clients on this position.",
-    "category": "Direct Tax",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/fresh-bogus-purchase-evidence-justify-reopening-section-153a-assessment.html",
-    "published_at": "2026-12-03T06:18:46+00:00",
-    "fetched_at": "2026-12-03T06:46:28.519776+00:00"
-  },
-  {
-    "id": "c45c493a3f3887493393",
-    "headline": "GSTAT Lucknow Upholds Penalty Deletion for E-Way Bill After Interception",
-    "summary": "GSTAT Lucknow has upheld deletion of a penalty where an e-way bill was generated after interception of goods but before detention. The ruling affects taxpayers and transporters facing penalty proceedings over e-way bill timing during goods movement checks. Practitioners handling interception and detention cases may find this decision relevant to similar disputes.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gstat-lucknow-upholds-penalty-deletion-bill-generated-interception-detention.html",
-    "published_at": "2026-12-03T06:18:45+00:00",
-    "fetched_at": "2026-12-03T06:20:08.827566+00:00"
-  },
-  {
-    "id": "998bea0f13e18752c2d0",
-    "headline": "TDS on Land Rent Triggered by Escalation From November 2026",
-    "summary": "Land rent arrangements may attract TDS once monthly rent exceeds ₹50,000, and an escalation effective November 2026 can push rent past this threshold. Tenants and landlords, including businesses paying land rent, should check whether revised monthly payments now cross the limit. Where applicable, deduction obligations apply from the point the escalated rent exceeds ₹50,000 each month.",
-    "category": "Direct Tax",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM1BEQllEZmROOF9wWXNERlVtdEJZNFE1c0lxeEJEbmpiTlZVOU40NmVxR0hIb3BIbW1OeXg1NDlST0FLMzJHU2JhazVRRVBxZHNVaTYzalBHNklPOUdWOHVKRlBlOU5YNXJLa2dSZ0JzTE1fczNTc19pMGZ1NFdLWFl0U1JjNVFEcDQySEI0ZGxUMzJRVmU0Wl9UVHlsYVFJU3pPanNiX2o2d00xQTYzZWJXRWk5OXFaQlhHdlBnR19yMk5GWTE4TG1LejZDaE5lMUlvNzhZbVBtQjlLTXJWZlpZVnI?oc=5",
-    "published_at": "2026-12-03T06:18:00+00:00",
-    "fetched_at": "2026-12-03T07:22:10.586641+00:00"
   }
 ]
