@@ -1,5 +1,15 @@
 [
   {
+    "id": "62471513b73230f01fc4",
+    "headline": "RBI Raises Repo Rate to 6%, SDF to 5.75%, MSF to 6.25%",
+    "summary": "The Reserve Bank of India has raised its repo rate from 5.50% to 6%, effective immediately. The standing deposit facility rate moves up to 5.75% and the marginal standing facility rate rises to 6.25%. Banks, lenders and borrowers across the financial system will see revised borrowing and deposit costs, and corporate finance teams should factor the higher rates into treasury planning and loan obligations.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/rbi/rbi-hikes-repo-rate-6-percent-sdf-5-75-percent-msf-6-25-percent.html",
+    "published_at": "2026-12-04T14:21:05+00:00",
+    "fetched_at": "2026-12-04T14:24:32.353297+00:00"
+  },
+  {
     "id": "5f583e6295a042917e8e",
     "headline": "RBI Raises Standing Liquidity Facility Rate for Primary Dealers to 6%",
     "summary": "The Reserve Bank of India, through Circular RBI/2026-27/323 dated December 4, 2026, increased the Standing Liquidity Facility rate for Primary Dealers from 5.50% to 6%, effective immediately. Primary Dealers that access this liquidity window will now pay the higher rate on borrowings, which affects their funding costs and treasury planning in the government securities market.",
@@ -2988,15 +2998,5 @@
     "link": "https://taxguru.in/corporate-law/patna-hc-quashes-disproportionate-assets-proceedings-applying-cbdt-gold-jewellery-guidelines.html",
     "published_at": "2026-12-03T11:51:59+00:00",
     "fetched_at": "2026-12-03T11:56:46.265043+00:00"
-  },
-  {
-    "id": "444bcd73028b556cb028",
-    "headline": "ITAT Amritsar: Trust Cannot Be Treated as Religious Without Change in Objects",
-    "summary": "The Amritsar bench of the Income Tax Appellate Tribunal has held that a charitable trust cannot be treated as a religious trust unless its objects have actually been changed. The ruling matters for trusts seeking religious-trust status and for practitioners handling income tax assessments and exemption claims under the Act.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/charitable-trust-cannot-treated-religious-without-change-objects-itat-amritsar.html",
-    "published_at": "2026-12-03T11:50:46+00:00",
-    "fetched_at": "2026-12-03T11:51:46.342047+00:00"
   }
 ]
