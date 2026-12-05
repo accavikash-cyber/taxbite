@@ -1,5 +1,25 @@
 [
   {
+    "id": "984b7ee37d3cfb02437a",
+    "headline": "Calcutta HC: AO Cannot Expand Limited Scrutiny Without Prior Approval",
+    "summary": "The Calcutta High Court has held that an Assessing Officer cannot expand the scope of a limited scrutiny assessment before obtaining the required approval. The ruling affects taxpayers facing income tax scrutiny proceedings and the officers handling them. Practitioners should check whether the scope of any limited scrutiny notice was widened without the necessary sanction, as this may be a ground to challenge the assessment.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/ao-cannot-expand-limited-scrutiny-obtaining-approval-calcutta-hc.html",
+    "published_at": "2026-12-05T08:20:00+00:00",
+    "fetched_at": "2026-12-05T08:22:38.253429+00:00"
+  },
+  {
+    "id": "4f8356bb708d10dca6d5",
+    "headline": "Delhi ITAT Holds Additions Beyond Limited Scrutiny Invalid Without Mandatory Approval",
+    "summary": "The Delhi Income Tax Appellate Tribunal has held that additions made beyond the scope of limited scrutiny are invalid where the mandatory approval has not been obtained. The ruling affects assessing officers handling limited scrutiny cases and taxpayers facing such additions. Practitioners dealing with reassessment-style additions in limited scrutiny matters may use this ruling to challenge orders lacking the required approval before the tribunal.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/additions-limited-scrutiny-without-mandatory-approval-invalid-delhi-itat.html",
+    "published_at": "2026-12-05T08:19:33+00:00",
+    "fetched_at": "2026-12-05T08:22:38.253701+00:00"
+  },
+  {
     "id": "5d9e9ef1d2a01166cc72",
     "headline": "Supreme Court Dismisses Revenue Review Petition in Income Tax Matter",
     "summary": "The Supreme Court has dismissed a Revenue department review petition in an income tax matter, rejecting the department's challenge to its earlier ruling. A review petition asks the court to reconsider its own judgment, usually only on limited grounds such as an apparent error on the record.",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/tds-credit-cannot-denied-bona-fide-delay-assessees-control-delhi-hc.html",
     "published_at": "2026-12-03T19:32:35+00:00",
     "fetched_at": "2026-12-03T19:37:15.285579+00:00"
-  },
-  {
-    "id": "9617d53d7c417e915cba",
-    "headline": "Delhi HC: TDS Credit Cannot Be Denied for Bona Fide Delay Beyond Assessee's Control",
-    "summary": "The Delhi High Court has held that TDS credit cannot be denied where a delay was bona fide and beyond the assessee's control. The ruling protects taxpayers from losing credit for TDS deducted on their behalf when delays arise from circumstances outside their reasonable control. Tax practitioners and corporate finance teams handling TDS claims should note this position when responding to department rejections.",
-    "category": "Judgments",
-    "source": "Due dates",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSTdXeWlHREp1d1BIdWt1aGVlZHBIUjhPVWxDNmJzWEhhTUlfdEFaSk5yb192VkhCZG5pOFRyR25EbUtCZnFWQkNwTU5QLTlUSVRNcm15cjZwX1ZfMy1jbXJzZnJUYWtVdnZZMzJ1dnFHU3cxRGNlM1BkdU9TSE5Xd0g5RG14YnhfNjN0MTVTWkVnbnlWQ3FWZmwzX1RzUGZMSXVpNg?oc=5",
-    "published_at": "2026-12-03T19:32:35+00:00",
-    "fetched_at": "2026-12-03T19:42:20.878563+00:00"
-  },
-  {
-    "id": "3763ac40967ab9e64af4",
-    "headline": "Gauhati HC Quashes GST Registration Cancellation Based on Vague Show Cause Notice",
-    "summary": "The Gauhati High Court has quashed an order cancelling a taxpayer's GST registration, holding that the show cause notice on which the cancellation was based was vague. The ruling matters to taxpayers facing registration cancellation and to tax officers issuing show cause notices, as it shows that a notice lacking clear grounds cannot support cancellation of registration.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gst-registration-cancellation-based-vague-show-notice-quashed-gauhati-hc.html",
-    "published_at": "2026-12-03T19:30:10+00:00",
-    "fetched_at": "2026-12-03T19:32:01.238561+00:00"
   }
 ]
