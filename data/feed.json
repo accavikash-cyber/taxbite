@@ -1,5 +1,55 @@
 [
   {
+    "id": "b4b1336f7e6e2479af30",
+    "headline": "Supreme Court: CCDs classified as equity are not financial debt",
+    "summary": "The Supreme Court has held that compulsorily convertible debentures, when contractually classified as equity, do not qualify as financial debt. The ruling affects companies, investors and insolvency practitioners dealing with such instruments, since it shapes how these debentures are treated in debt-related disputes. Practitioners should review the full judgment before relying on this position in advice or pleadings.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/compulsorily-convertible-debentures-contractually-classified-equity-not-financial-debt-sc.html",
+    "published_at": "2026-12-05T08:02:16+00:00",
+    "fetched_at": "2026-12-05T08:02:43.881079+00:00"
+  },
+  {
+    "id": "7093e4f0e7bc160d3e00",
+    "headline": "Bombay HC Allows Broken Period Interest, Debenture Issue Expenses as Deduction",
+    "summary": "The Bombay High Court has held that broken period interest and convertible debenture issue expenses are allowable as deductions for income tax purposes. The decision affects taxpayers who have claimed such expenses and tax professionals advising on their treatment. Practitioners handling similar claims may find this judgment useful when assessing deductibility of these costs in client matters.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/broken-period-interest-convertible-debenture-issue-expenses-allowable-deduction-bombay-hc.html",
+    "published_at": "2026-12-05T08:01:52+00:00",
+    "fetched_at": "2026-12-05T08:02:43.881295+00:00"
+  },
+  {
+    "id": "31e954a6df0f028dd1ed",
+    "headline": "ITAT Hyderabad Holds IT Park Rental, Allied Services Income Taxable as Business",
+    "summary": "The Income Tax Appellate Tribunal, Hyderabad, has held that rental income from IT park premises and allied service income are taxable as business income. The ruling affects taxpayers earning rental and allied service income from IT parks, who should review how such receipts are classified in their returns. Advisers should factor this ITAT position into client assessments.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/park-rental-allied-service-income-taxable-business-income.html",
+    "published_at": "2026-12-05T08:01:07+00:00",
+    "fetched_at": "2026-12-05T08:02:43.881374+00:00"
+  },
+  {
+    "id": "bc2742518bc467363c8f",
+    "headline": "ITAT Hyderabad: Rupee CCD Interest Must Be Benchmarked Against SBI PLR",
+    "summary": "The Income Tax Appellate Tribunal in Hyderabad has held that interest on rupee-denominated compulsorily convertible debentures must be benchmarked against the SBI prime lending rate for transfer pricing. The ruling affects companies with intercompany CCD funding and their advisers, who should review rates charged on such instruments and prepare defensible transfer pricing documentation.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/interest-rupee-denominated-ccds-benchmarked-against-sbi-plr-itat-hyderabad.html",
+    "published_at": "2026-12-05T07:57:53+00:00",
+    "fetched_at": "2026-12-05T08:02:43.881416+00:00"
+  },
+  {
+    "id": "4aa00207fc3321cb2a92",
+    "headline": "ITAT Hyderabad: Interest on Rupee CCDs Must Be Benchmarked Against SBI PLR",
+    "summary": "The Income Tax Appellate Tribunal Hyderabad has held that interest on rupee-denominated compulsorily convertible debentures must be benchmarked against the State Bank of India prime lending rate for transfer pricing purposes. The ruling affects companies with related-party CCD funding and their advisers, who should review the interest rate benchmarking used and the supporting documentation maintained for such transactions.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeldVT21PQlh5eFQzZVhXVVhGR3M4cEdyMW9NZGlMaFFZMG55TWpqekV0RDlpSmVkYW9LZmJIRVN3S2xOcHFyZWI4X1F4VWFHMjJLSzhYcHJrWHplU19XZ2NTMDVCMldUX1ViM0t5Mk1mM1RLbFY5V1p1dFk2dWhCRks1azFfR3FHc2gtcm9MWjhobW14MWVVbkNQTGtUMXJhMkNxaUtRT1NYNHhLRHc?oc=5",
+    "published_at": "2026-12-05T07:57:53+00:00",
+    "fetched_at": "2026-12-05T08:02:49.319653+00:00"
+  },
+  {
     "id": "93b6d834035cca293f36",
     "headline": "ITAT Hyderabad: Interest on Rupee CCDs Benchmarked Against Domestic Lending Rates",
     "summary": "The Income Tax Appellate Tribunal, Hyderabad, has held that interest paid on rupee-denominated compulsorily convertible debentures must be benchmarked against domestic lending rates. The ruling affects companies with related-party CCD funding and their advisers, who should review interest rates charged on such instruments for transfer pricing compliance.",
@@ -2948,55 +2998,5 @@
     "link": "https://taxguru.in/income-tax/religious-charitable-activities-cannot-justify-section-80g-rejection-itat-chennai.html",
     "published_at": "2026-12-03T19:19:11+00:00",
     "fetched_at": "2026-12-03T19:20:10.761167+00:00"
-  },
-  {
-    "id": "e2abce06efea25343f9b",
-    "headline": "NCLT Bengaluru Restores Struck-Off Company Despite Statutory Filing Defaults",
-    "summary": "The National Company Law Tribunal, Bengaluru, has restored a struck-off company to the register despite its statutory filing defaults, as reported by TaxGuru. Companies and directors dealing with MCA strike-off proceedings may find the decision relevant when assessing restoration applications. Practitioners should read the full ruling for the tribunal's reasoning on how filing defaults were treated.",
-    "category": "MCA/Company Law",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/company-law/struck-off-company-restored-statutory-filing-defaults-nclt-bengaluru.html",
-    "published_at": "2026-12-03T19:18:24+00:00",
-    "fetched_at": "2026-12-03T19:20:10.761224+00:00"
-  },
-  {
-    "id": "f302cd691b53a240c37d",
-    "headline": "NCLT Bengaluru Restores Struck-Off Company Despite Statutory Filing Defaults",
-    "summary": "The National Company Law Tribunal Bengaluru has restored a company that had been struck off from the register, even though it had statutory filing defaults. The order is relevant for companies, directors and professionals handling strike-off and restoration matters under company law. Practitioners dealing with MCA struck-off companies should review the tribunal's reasoning on how pending filing defaults were treated while deciding the restoration application.",
-    "category": "MCA/Company Law",
-    "source": "MCA",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdTZnQmE2RFdabkhWa3V1N1ZqWG9MYjVzaURaTzZ3bGg4SmFmZlBGY0drSm9XbTVvcWs4cUJfOGZxNWF2Y1puNTdYV0RwVWs4cTFXdXRoeThJb2RmbjZsLTctWGN1SXpwZEx3LUYxdTFlb0dQeFVWNThCOWJocUVNQm45UFI1RGtQS1FMVmJIRVhaUE1HRVBzZUFrSjlnUjhFT2JpVkpXWQ?oc=5",
-    "published_at": "2026-12-03T19:18:24+00:00",
-    "fetched_at": "2026-12-03T19:32:06.004316+00:00"
-  },
-  {
-    "id": "e3760d5b8e5ac7db7650",
-    "headline": "Later Surrender of ₹6 Crore Commission Does Not Avert Section 270A Penalty: ITAT",
-    "summary": "The Mumbai bench of the Income Tax Appellate Tribunal held that a taxpayer who surrendered a ₹6 crore commission later cannot escape the penalty under Section 270A. The ruling confirms that a belated surrender of income does not cancel underreporting liability, which matters for taxpayers and practitioners handling income disclosure and penalty proceedings.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/surrender-rs-6-crore-commission-not-avert-section-270a-penalty-itat-mumbai.html",
-    "published_at": "2026-12-03T19:15:19+00:00",
-    "fetched_at": "2026-12-03T19:20:10.761292+00:00"
-  },
-  {
-    "id": "3f184ce3bbdd9bc4f15b",
-    "headline": "GSTAT Lucknow Refuses to Condone Three-Day Delay in GST Refund Filing",
-    "summary": "The GST Appellate Tribunal at Lucknow has held that a GST refund application filed three days late cannot be condoned. The ruling signals that refund claims submitted beyond the prescribed time limit may be rejected, so taxpayers and practitioners dealing with refund filings should track statutory deadlines closely and avoid relying on delay condonation for refund claims.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gst-refund-filed-days-late-cannot-condoned-gstat-lucknow.html",
-    "published_at": "2026-12-03T19:13:51+00:00",
-    "fetched_at": "2026-12-03T19:14:42.299109+00:00"
-  },
-  {
-    "id": "12ff31c9614a9a4d0703",
-    "headline": "GSTAT Lucknow Refuses to Condone Three-Day Delay in GST Refund Filing",
-    "summary": "The GST Appellate Tribunal at Lucknow has held that a GST refund application filed three days late cannot be condoned. The ruling confirms that refund claims must be filed within the prescribed time limit, and delays of even a few days may result in rejection. Taxpayers and practitioners handling refund claims should ensure timely filing and track statutory deadlines carefully to avoid losing refund entitlements.",
-    "category": "Judgments",
-    "source": "CBIC / GST",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnBBbzRaUFBUSGE4SHg3X3RPaWluNVV3cVZ1aWxBODFseXcwWWo2ZGI0Q3IyVnl5dU9NQ1piSkFyWGtrT094X0QxeDlwbF9vd0pBLVJWbE1XaXFhUDBkRHEtOXIwZXpGWWE3LUtQMGRHaGphQWtWdnZ5emQtMkZocTRJTTF1RFl3NEdjSHZwYS1vYnM0M0ZpbmowZTlYN2VMUkk4dg?oc=5",
-    "published_at": "2026-12-03T19:13:51+00:00",
-    "fetched_at": "2026-12-03T19:20:15.197657+00:00"
   }
 ]
