@@ -1,5 +1,75 @@
 [
   {
+    "id": "5668275f0a9122dc477b",
+    "headline": "Telangana HC Urges Disposal of Pending Income Tax Appeal Within Three Months",
+    "summary": "The Telangana High Court has directed that a pending income tax appeal be disposed of preferably within three months. Taxpayers and practitioners with income tax appeals pending in Telangana may note this timeline when planning follow-up with the appellate authority. The direction underscores the court's push for prompt resolution of tax disputes.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/telangana-hc-directs-disposal-pending-income-tax-appeal-preferably-months.html",
+    "published_at": "2026-12-05T16:58:50+00:00",
+    "fetched_at": "2026-12-05T17:00:22.606266+00:00"
+  },
+  {
+    "id": "432e5e0349c104711767",
+    "headline": "Telangana HC: Technical Glitch Cannot Deny Assessee Personal Hearing in Income Tax Appeal",
+    "summary": "The Telangana High Court has held that a technical glitch cannot deprive an assessee of a personal hearing in an income tax appeal. The ruling protects taxpayers who lose a hearing opportunity because of system or portal failures. Practitioners handling appeals should note the decision and document any technical issues promptly to seek relief.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/technical-glitch-cannot-deprive-assessee-personal-hearing-income-tax-appeal-telangana-hc.html",
+    "published_at": "2026-12-05T16:58:24+00:00",
+    "fetched_at": "2026-12-05T17:00:22.606496+00:00"
+  },
+  {
+    "id": "1a4e37bc52222b3553ff",
+    "headline": "ITAT Chennai: Foreign Tax Credit Not Denied for Belated Form 67",
+    "summary": "The Income Tax Appellate Tribunal, Chennai, has held that foreign tax credit cannot be denied merely because Form 67 was filed belatedly. Taxpayers claiming credit for foreign taxes paid on overseas income may therefore not lose the benefit solely on account of a late Form 67 filing. Form 67 is the form used to claim foreign tax credit.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/foreign-tax-credit-cannot-denied-belated-filing-form-67-itat-chennai.html",
+    "published_at": "2026-12-05T16:57:26+00:00",
+    "fetched_at": "2026-12-05T17:00:22.606550+00:00"
+  },
+  {
+    "id": "4ae62620a1f20507741d",
+    "headline": "ITAT Mumbai: Foreign Tax Credit Cannot Be Denied Solely for Delayed Form 67",
+    "summary": "The Income Tax Appellate Tribunal Mumbai has held that foreign tax credit cannot be denied merely because the taxpayer filed Form 67 late. The ruling protects taxpayers claiming credit for foreign taxes paid on overseas income from being penalised for a procedural delay alone. Tax practitioners advising clients with foreign income should review pending claims where a late Form 67 was the sole ground for denial.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/foreign-tax-credit-cannot-denied-solely-delayed-filing-form-67-itat-mumbai.html",
+    "published_at": "2026-12-05T16:57:11+00:00",
+    "fetched_at": "2026-12-05T17:00:22.606603+00:00"
+  },
+  {
+    "id": "33b06bcf7ed5e490d6b7",
+    "headline": "Karnataka HC Allows Section 263 Revision of Assessment Order Passed Under DRP Directions",
+    "summary": "The Karnataka High Court has held that the Commissioner can revise an assessment order under Section 263 of the Income Tax Act even where that assessment was passed pursuant to Dispute Resolution Panel directions. The ruling affects taxpayers and practitioners handling assessments framed after DRP directions, as such orders may now face Commissioner revision.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-263-revision-permissible-against-assessment-order-passed-pursuant-drp-directions-karnataka-hc.html",
+    "published_at": "2026-12-05T16:56:30+00:00",
+    "fetched_at": "2026-12-05T17:00:22.606661+00:00"
+  },
+  {
+    "id": "d797fef524fdaabedeeb",
+    "headline": "Madras HC: Charitable Payments Mandated by Will Are Diversion of Income",
+    "summary": "The Madras High Court has held that charitable payments mandated by a will constitute diversion of income by overriding title. The ruling clarifies how income applied under a testamentary charitable direction is treated for income tax purposes. Tax practitioners advising estates, executors and beneficiaries with charitable bequests should note this position when assessing such income.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/charitable-payments-mandated-constitute-diversion-income-overriding-title-madras-hc.html",
+    "published_at": "2026-12-05T16:56:06+00:00",
+    "fetched_at": "2026-12-05T17:00:22.606705+00:00"
+  },
+  {
+    "id": "374f5d83e0e670ee4090",
+    "headline": "Gujarat HC: Section 148 notice to deceased assessee is void despite legal heir's participation",
+    "summary": "The Gujarat High Court has held that a Section 148 reassessment notice issued to a deceased assessee is void. This applies even though the assessee's legal heir participated in the proceedings. The ruling affects tax practitioners handling reassessments involving deceased taxpayers. Practitioners dealing with notices addressed to deceased persons should note this position.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-148-notice-issued-deceased-assessee-void-participation-legal-heir-gujarat-hc.html",
+    "published_at": "2026-12-05T16:55:50+00:00",
+    "fetched_at": "2026-12-05T17:00:22.606757+00:00"
+  },
+  {
     "id": "1120394a45de1ffb780d",
     "headline": "Section 148 Notice to Deceased Assessee Cannot Be Cured Under Section 292BB: Jharkhand HC",
     "summary": "The Jharkhand High Court has held that a Section 148 notice issued to a deceased assessee cannot be cured under Section 292BB. The ruling affects income tax practitioners handling reassessment proceedings where the taxpayer had died before the notice was issued, and it clarifies that the procedural defect is not saved by that provision.",
@@ -2928,75 +2998,5 @@
     "link": "https://taxguru.in/income-tax/cbdt-extends-dtaa-residence-verification-rules-ay-2026-27-earlier-years.html",
     "published_at": "2026-12-04T14:12:00+00:00",
     "fetched_at": "2026-12-04T14:14:24.555100+00:00"
-  },
-  {
-    "id": "d599c40ff7dbee14fd36",
-    "headline": "CBDT Extends New DTAA Residence Verification Rules to AY 2026-27 and Earlier Years",
-    "summary": "The CBDT has extended its new DTAA residence verification rules so they now apply to Assessment Year 2026-27 and earlier years. Taxpayers claiming treaty benefits under Double Taxation Avoidance Agreements must satisfy the revised residence verification requirements for those years. Tax practitioners should review past filings and pending assessments against the extended rules to confirm treaty eligibility.",
-    "category": "Direct Tax",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWxOd2hPZnhDdjhQeVdDRE5GU0ZSOUNISlJQQWFLdzZwS3lyY1hpbHNGTF90enJ0TFdFcExEc3RwUkZnRUlmLVFONHBLUldTdTR1Z3BpYjZaaTYtZEZDdzdnSmlwNnkzemJIRnpSR2JRb1hudVNmVFF6SEoyaDN4UjlYVFJJNnZadGU0TTFIdVp0aDNpZFhwN1ZXR1lONjItalNZam5ZZ2RVZw?oc=5",
-    "published_at": "2026-12-04T14:12:00+00:00",
-    "fetched_at": "2026-12-04T14:14:28.901529+00:00"
-  },
-  {
-    "id": "9d51a59386e9cfdeb832",
-    "headline": "CBDT Revises DTAA Documentation Rules, Substitutes Form 41, Introduces Form 41A",
-    "summary": "CBDT has issued Notification 161/2026, which substitutes Rule 75 of the Income Tax Rules. The notification revises Form 41 and introduces a new Form 41A for non-residents who claim relief under Double Taxation Avoidance Agreements. Non-residents seeking DTAA benefits and the professionals who file on their behalf should review the revised documentation requirements and the new form before making their next claims.",
-    "category": "Direct Tax",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/cbdt-revises-dtaa-documentation-rules-substitutes-form-41-introduces-form-41a.html",
-    "published_at": "2026-12-04T14:09:56+00:00",
-    "fetched_at": "2026-12-04T14:14:24.555177+00:00"
-  },
-  {
-    "id": "6dac212fc1c71f98b0f1",
-    "headline": "CBDT Revises DTAA Documentation Rules, Substitutes Form 41, Introduces Form 41A",
-    "summary": "The Central Board of Direct Taxes has revised the documentation rules for claiming Double Taxation Avoidance Agreement benefits. Form 41 has been substituted with a revised version, and a new Form 41A has been introduced. Taxpayers claiming treaty benefits, and tax practitioners and corporate finance teams handling cross-border payments, should review the updated forms and filing requirements.",
-    "category": "Direct Tax",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbTNlTjlWZEhQN1dnaUJEUmluYWVsMTR1VExQalM5c0ZLYWpXZWdEdWstNy1zWXJHSmlVWVRObDFpd3B3bC1DeEU1ZmNMSkRxTC1RRTJaQXdsel96QXlIbGJJYTZRRTVNSXZuMkxxQzRtNFRaa0lBWEd5R2FucjdGRWkzdWNuX0RWcXZxX2FzTkN2VTk1RW5SV2drWDNGdW9BODlNa2llTjg2T0Vfd0dzZ2lR?oc=5",
-    "published_at": "2026-12-04T14:09:56+00:00",
-    "fetched_at": "2026-12-04T14:14:28.901219+00:00"
-  },
-  {
-    "id": "f685299db0860b2693a2",
-    "headline": "ITAT Mumbai Quashes ESOP Revision Lacking Identified Defect or Revenue Prejudice",
-    "summary": "The Income Tax Appellate Tribunal, Mumbai, has quashed a revision order concerning ESOP income because the revision identified no defect in the original assessment and showed no prejudice to revenue. The decision affects taxpayers who have employee stock option plan income and the practitioners handling their revision proceedings before the tribunal.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/esop-revision-without-identified-defect-revenue-prejudice-quashed-itat-mumbai.html",
-    "published_at": "2026-12-04T14:03:47+00:00",
-    "fetched_at": "2026-12-04T14:03:55.716107+00:00"
-  },
-  {
-    "id": "2d7659c0b8930a7ddb54",
-    "headline": "ITAT Mumbai Quashes ESOP Revision Lacking Identified Defect or Revenue Prejudice",
-    "summary": "The Mumbai bench of the Income Tax Appellate Tribunal has quashed a revision order passed against an employee stock option plan (ESOP) assessment. The tribunal held the revision invalid because no defect in the original order was identified and the Revenue showed no prejudice. The ruling matters to taxpayers with ESOP perquisite income and to practitioners handling revision proceedings under the Income Tax Act.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTGNldUtQMmpUR1IwTzk0Y2ZSZk1wVThmc1JTdTlRdmVKOHV5TTRiMi1UUEZyb2lveEhkQjJxWVZDVU1tdm41NFhCMnRhSzZ0N01Pa0NDVjV0cksteENSWGdORGEtV1RadS1Qc0MyYW1uZWJRYmlkUF84dm41alE0eEI4a3BsX1B5WkttYkhaQy1UOW1wRzdzSkZ1S25Ic1Q0b1IzaExWa25QMHJzRHF2aFhn?oc=5",
-    "published_at": "2026-12-04T14:03:47+00:00",
-    "fetched_at": "2026-12-04T14:29:34.935388+00:00"
-  },
-  {
-    "id": "4bcdc3c06924dc38cb86",
-    "headline": "ITAT Mumbai Rejects Retrospective Application of Enhanced Section 115BBE Tax Rate",
-    "summary": "The Income Tax Appellate Tribunal in Mumbai held that the enhanced tax rate under Section 115BBE cannot be applied retrospectively. Section 115BBE prescribes a special tax rate on certain unexplained income found during assessment. Taxpayers and representatives handling earlier-year assessments may rely on this ruling when contesting the higher rate applied to past income.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/itat-mumbai-rejects-retrospective-application-enhanced-section-115bbe-tax-rate.html",
-    "published_at": "2026-12-04T14:03:18+00:00",
-    "fetched_at": "2026-12-04T14:03:55.716336+00:00"
-  },
-  {
-    "id": "d761aee939b2f7b9db60",
-    "headline": "ITAT Mumbai Rejects Retrospective Application of Enhanced Section 115BBE Tax Rate",
-    "summary": "The Income Tax Appellate Tribunal in Mumbai has held that the enhanced tax rate under Section 115BBE cannot be applied retrospectively to earlier assessment years. It affects taxpayers facing additions treated as unexplained income, as the higher rate introduced later should not govern their returns. Practitioners handling pending appeals on such additions may rely on this decision.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOVY5MzNrcFRWLTZvbE1GWm5Wb21JbUFadUZWbWJOamRFQmJIV19ZaVktWTNXX1A4LUJzZ3hnbmxid05uYmd0STlVNGJ3OEtsQnZrdTZFQVljQ2N0dXRSQ2N3bC1BckxUcmJKejVUN3NnNFJVSHFwemJUM0c5Z1E3c1hqQXIwQktmQktMTjYtMzA1eERfWTJGVklDRVdvQmlwMjk3dGdKSmI2NUdDemM3ZGZvRQ?oc=5",
-    "published_at": "2026-12-04T14:03:18+00:00",
-    "fetched_at": "2026-12-04T14:09:29.390093+00:00"
   }
 ]
