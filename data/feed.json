@@ -1,5 +1,25 @@
 [
   {
+    "id": "9f070fa22447cce2cf3b",
+    "headline": "UK Audit Recognition for Indian CAs: Reading the FT Report",
+    "summary": "UK recognition of Indian chartered accountant qualifications is still under discussion, according to a Financial Times report that TaxGuru examines. The explainer reviews existing routes for Indian CAs to join ICAEW, audit rights, and the limits of UK audit exemptions.",
+    "category": "Audit/ICAI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/chartered-accountant/uk-audit-recognition-indian-cas-reading-ft-report-without-hype.html",
+    "published_at": "2026-12-05T18:51:29+00:00",
+    "fetched_at": "2026-12-05T18:51:43.438884+00:00"
+  },
+  {
+    "id": "f21da80d1830d5aa078f",
+    "headline": "ITAT Delhi: Non-specification of penalty limb vitiates Section 271(1)(c) proceedings",
+    "summary": "The Income Tax Appellate Tribunal, Delhi, held that penalty proceedings under Section 271(1)(c) stand vitiated where the penalty limb is not specified. The ruling means a notice failing to specify the limb can invalidate proceedings for taxpayers and their representatives. Practitioners should check whether penalty notices identify the applicable limb before responding.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/non-specification-penalty-limb-vitiates-proceedings-section-271-1-itat-delhi.html",
+    "published_at": "2026-12-05T18:47:56+00:00",
+    "fetched_at": "2026-12-05T18:51:43.439149+00:00"
+  },
+  {
     "id": "b2aeda7f26b60774f3ac",
     "headline": "New DTAA documentation rules replace Form 10F with Forms 41 and 41A",
     "summary": "Revised Rule 75 under the Income Tax Rules introduces Forms 41, 41A, 42 and 43 for claiming DTAA benefits, replacing the earlier Form 10F requirement. The changes affect non-resident taxpayers claiming treaty relief. The framework also covers tax residency certificates and economic substance documentation needed to access treaty benefits. Practitioners advising cross-border clients should review the new forms before claiming DTAA relief.",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObjFITnpiNjI4M0ZTa0JiX0lSbWhUR3ZmVm5QcTM5Vmd5dE1CeVRROEFxWWgwcnJRT1pCUGNTV1NOM3l1bVAzM2R4ZmVob1pMR3RyWGo3VGQ0WGtmTmpzTFlkS1NEN3prNXFjSXVDSVBMcWJyaDNVSGRzZExnWWJELUhRUmdGNlM1NzU0OGttTU5aYXRnSXRvblpLZDJaRTVDUzc1a0d0bDR6QQ?oc=5",
     "published_at": "2026-12-04T14:49:18+00:00",
     "fetched_at": "2026-12-04T16:15:29.420421+00:00"
-  },
-  {
-    "id": "106fb7803837c1327075",
-    "headline": "ITAT Indore Deletes Rs. 15 Lakh Section 69 Addition on Lump Sum Alimony",
-    "summary": "The Income Tax Appellate Tribunal, Indore, has deleted a Rs. 15 lakh addition made under Section 69 against a divorced woman. The tribunal treated the lump sum alimony she received as a capital receipt, not income. Tax practitioners defending unexplained investment or income additions based on matrimonial settlement receipts may find this ruling useful for similar cases.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc3M1ZWk3WlB6Nk1mT180V1VubzdJSXdCcHdKUGdoN28tZ3NqeG1XZTdrdHVqQTM4TlVqYTdmM2xRRDVmWElCSHJBYzdRN3hlUk1lMHhNeTZJYUg3NVZJem9MM0pWMHpSTnYxVXBVVE5qLTRnY1htUm9xd2ZTbHBoSUtDYU5YdGJmX1VoajUzbVEzT2NzZlhWVUFiQUxWYkVQSkhVR1FfT3I?oc=5",
-    "published_at": "2026-12-04T14:49:17+00:00",
-    "fetched_at": "2026-12-04T16:40:54.627303+00:00"
-  },
-  {
-    "id": "6684e26013988e4c741b",
-    "headline": "Orissa HC Overrules DGFT: Inadvertent 'No' on EDI Shipping Bill Cannot Defeat MEIS Reward",
-    "summary": "The Orissa High Court held that an inadvertent 'No' answer on an EDI shipping bill cannot defeat an exporter's entitlement to MEIS reward benefits. The ruling overrules the DGFT's view and offers relief to exporters whose claims were rejected over a data-entry error. Practitioners handling MEIS and foreign trade policy disputes before the DGFT and courts should take note of the decision.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdHFRNG83NUUxdFllOXhwMFdTclNaOXlsNmdfb1BuMWU2dmwxcFp3Q2pzbjdGcVZNMFN6YmVOVExtS3VDWXBybi1YU3NNOVM1Mm9IamhpMWFxWnYtUDE0b3ducWVzdUtQVlBrazFoRmJHT1dKd0pTV0tld0Q1ODNYNGhVelAxdEpzRFhZc0t3RE1XZjJ5c1BjS0F0alJ4TnRVNEo5Snd1bXg?oc=5",
-    "published_at": "2026-12-04T14:49:16+00:00",
-    "fetched_at": "2026-12-04T15:43:19.267943+00:00"
   }
 ]
