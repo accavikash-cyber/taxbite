@@ -1,5 +1,15 @@
 [
   {
+    "id": "d4ffbe3d2212c4a959d5",
+    "headline": "CBDT Notifies Income-tax (Eleventh Amendment) Rules, 2026 Revising Rule 75",
+    "summary": "The CBDT has notified the Income-tax (Eleventh Amendment) Rules, 2026, revising Rule 75 and introducing a new Form 41A for claiming relief under Double Taxation Avoidance Agreements. Taxpayers claiming DTAA relief and their advisers will need to use the new form when filing such claims. Practitioners should review the amended Rule 75 and the revised procedure to ensure compliant filings.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdUxDckR5LWgyV25vRmxuM241WjFzVnZ6UzRjejlMeFkzTWtSbndxYnd2MHpMVDlQSU1XckpmcXdhMm5Nb0ZfMEx6RmRjeUlITFpySldDNDRWX2ZISGgxV1FwX1VWNEhXNUhFNWpNQ1NMbkhZV2JmNDhlN1lkZno4eUtEajNQS1RzemUwc0JTYUhubHRmUEc4c2xHbm5Gb0JucEVRejQ1OXlWb1l0cGtkMlJSV1NSRlJpT0ZFdEtPRTlJMU9XeGJMbEY4ckZHUFpkSW5NMEdwZldxUm5IOEo0UjIxZkQ?oc=5",
+    "published_at": "2026-12-05T10:33:29+00:00",
+    "fetched_at": "2026-12-05T10:36:39.636537+00:00"
+  },
+  {
     "id": "7b358077aadd94dd64b1",
     "headline": "Import IGST Credit Denied Without Reassessed Bill, Timely Claim: Tamil Nadu AAR",
     "summary": "The Tamil Nadu Authority for Advance Ruling has held that IGST credit on imports can be denied where the bill of entry was not reassessed and the credit was not claimed within time. Importers and GST practitioners handling import ITC should check bill of entry reassessment status and claim timelines before availing credit on imported goods.",
@@ -18,6 +28,16 @@
     "link": "https://taxguru.in/goods-and-service-tax/protein-bars-attract-5-percent-gst-subject-correct-hsn-classification-tamil-nadu-aar.html",
     "published_at": "2026-12-05T10:25:54+00:00",
     "fetched_at": "2026-12-05T10:31:39.056112+00:00"
+  },
+  {
+    "id": "d6012f8681b3325c38df",
+    "headline": "Protein Bars Attract 5% GST Only With Correct HSN Classification",
+    "summary": "The Tamil Nadu Authority for Advance Ruling has held that protein bars attract GST at 5%, but only when correctly classified under the applicable HSN code. Businesses making, trading or importing protein bars should verify their HSN classification. Incorrect classification could lead to a different tax rate, so invoicing and return filing should reflect the correct code.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZFlEQm1KTGpZSjVOdm9lcmZuTHFPeHFoWGlwQlB5ODh1UEowanZXVS1rYjhxMmg3LUJKcmxDUXFVX2RQTUNKeGpNX2h0RTVxbjFaUWx2UzlTMWVwaDByWW52bERGRFBTbGUyZHJ2OUJuUHQzbUpHLWtHNjRZNUhUZjB2Zm9aQlJJT2lnNk9XMmVpRGkyRW9GVTRJWnlXR2FPR3VMeElQUjhsTFBvbDZ3cHN6QVFadmRFMkw4SVJsQkNFcnNTSS1PRWd3?oc=5",
+    "published_at": "2026-12-05T10:25:54+00:00",
+    "fetched_at": "2026-12-05T10:36:39.850754+00:00"
   },
   {
     "id": "f340b2ba899bdc49e8aa",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY29GMTN3aUxycjhvRi1oSGo5TWhwb0JLb1F4Q0RweWN2Qngya2FCZ0VhTnZqN05KZ2NWUmRHa1JOVHZMUzVKR2tlM3gyb1hvWTc2Slg2V3Q4UHhJekg4M3VIdGpUVFRHSHZTVXVzVDJIZ05sRWQxNDd2TTdVTExKOEY2SUU2Z3otWUx4ZEVJZEdlNWpvZHRPblNJM3RiYll0emF3?oc=5",
     "published_at": "2026-12-04T02:04:18+00:00",
     "fetched_at": "2026-12-04T12:57:11.268360+00:00"
-  },
-  {
-    "id": "7491ff7d8bc149f008a5",
-    "headline": "ITAT Delhi rejects plea over Rs 45 lakh cash in cousin's car",
-    "summary": "The ITAT Delhi treated Rs 45 lakh cash found in a property dealer's cousin's car as unexplained income, rejecting his plea despite his filed income tax return declaring Rs 1.08 crore. The tribunal partly upheld the department's rulings on unsecured loans and undeclared wealth. The case affects property and used-car dealers facing scrutiny over unexplained cash flows.",
-    "category": "Judgments",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/rs-45-lakh-cash-found-in-cousins-car-treated-as-unexplained-income-of-property-dealer-who-filed-itr-with-rs-1-08-crore-income-itat-delhi-rejects-his-plea-for-this-reason/articleshow/136417565.cms",
-    "published_at": "2026-12-04T01:30:00+00:00",
-    "fetched_at": "2026-12-04T01:41:54.629602+00:00"
-  },
-  {
-    "id": "022728dc727d0dbd29c6",
-    "headline": "Supreme Court Upholds Deduction Claims, Clarifies Section 10(2)(vii) Applicability",
-    "summary": "The Supreme Court has upheld deduction claims in an income tax case and clarified how Section 10(2)(vii) applies. The ruling bears on taxpayers claiming deductions under this provision. Chartered accountants and tax practitioners handling similar deduction claims should review the clarified scope before advising clients on their own filings.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GU0RyTGJXVU9TdUxpRXY2REpMaHNEbEVNYmlxNVZMWGZqNXZhQ2RNbEUtUHlubk1yTjhKUnZCZi1nb1IzX3FlaVdJN1gzUDRjS2M2YVpjVHA2TjU4T3pHZW1ZRV90Zw?oc=5",
-    "published_at": "2026-12-04T00:34:35+00:00",
-    "fetched_at": "2026-12-04T18:42:18.413605+00:00"
   }
 ]
