@@ -1,5 +1,25 @@
 [
   {
+    "id": "1120394a45de1ffb780d",
+    "headline": "Section 148 Notice to Deceased Assessee Cannot Be Cured Under Section 292BB: Jharkhand HC",
+    "summary": "The Jharkhand High Court has held that a Section 148 notice issued to a deceased assessee cannot be cured under Section 292BB. The ruling affects income tax practitioners handling reassessment proceedings where the taxpayer had died before the notice was issued, and it clarifies that the procedural defect is not saved by that provision.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-148-notice-issued-deceased-assessee-cannot-cured-section-292bb-jharkhand-hc.html",
+    "published_at": "2026-12-05T16:39:23+00:00",
+    "fetched_at": "2026-12-05T16:39:46.802381+00:00"
+  },
+  {
+    "id": "41468d9caae7eb6e62e3",
+    "headline": "Section 263 Revision Invalid for Assessment Framed Against Deceased Assessee",
+    "summary": "The Income Tax Appellate Tribunal at Rajkot has held that a revision under Section 263 is invalid where the original assessment was framed against an assessee who had already died. Section 263 allows the Principal Commissioner or Commissioner to revise orders considered erroneous and prejudicial to revenue. The ruling matters for practitioners handling such revisions.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-263-revision-invalid-original-assessment-framed-against-deceased-assessee-itat-rajkot.html",
+    "published_at": "2026-12-05T16:36:43+00:00",
+    "fetched_at": "2026-12-05T16:39:46.802595+00:00"
+  },
+  {
     "id": "fceef325764eb5f4aba9",
     "headline": "ITAT Delhi Remands Section 68 Addition for Verification of Loan Creditors",
     "summary": "The Delhi Income Tax Appellate Tribunal has remanded a Section 68 addition for fresh verification of loan creditors, though the reassessment itself was held valid. The assessing officer must re-examine the identity, creditworthiness and genuineness of the loan transactions before deciding the addition. The ruling affects taxpayers who received unsecured loans treated as unexplained cash credits, and their representatives in reassessment and appellate proceedings.",
@@ -418,6 +438,16 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUjZxSW1QeEc0VVN2X0NPcWptNm5pTTBVcXYtZU4wQlB5YUZVa0ZaY0ZOOVNPV0NTSEp4UXR6aGJIVVNuRmRGdGlUcHo3Qmx0UkFnUzFzeHFldzQwY1BIMmFoY0RtcUEtZXB4ZDdsU0NTOFRncENIQkwyaHZjWDVZQlhvcjd4MlVUTXRCa3lXQThnWjdEZW5UQkE3MXoxU0tyNFBPam9zcw?oc=5",
     "published_at": "2026-12-05T14:52:04+00:00",
     "fetched_at": "2026-12-05T15:53:30.445978+00:00"
+  },
+  {
+    "id": "1b27a2c149c1822ca06d",
+    "headline": "ITAT Delhi Upholds Deletion of Section 68 Additions on Hallow Securities Loans",
+    "summary": "The Income Tax Appellate Tribunal, Delhi, dismissed seven Revenue appeals and upheld the deletion of Section 68 additions on unsecured loans received from Hallow Securities Pvt. Ltd. The ruling means assessees who established the identity, creditworthiness and genuineness of such loan transactions avoid these additions. Tax practitioners handling similar unsecured loan cases should review the decision for their pending matters.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUktQV1BZZnFiM253U1YwbU5lOHJieDU3ZHhqYTRxRTZUNVkybU5NX1dTbXFSTFZjbjQxNEdYMldmZk9HNFRPeHlJdVA2ZG5KMHNRNkN0b2VJYmRrX1ZSdWgtODAtSlgtN2E4MGptdnFEckgyMTBURDRqNEpJWlZLdWhoRS15bl9TTU5xZ0QyZDBqTndrX0FnaVYxM0FQeUZwSEJrczlR?oc=5",
+    "published_at": "2026-12-05T14:52:03+00:00",
+    "fetched_at": "2026-12-05T16:39:52.348025+00:00"
   },
   {
     "id": "01cdc1f626a112ad49f9",
@@ -2968,35 +2998,5 @@
     "link": "https://taxguru.in/income-tax/spam-email-justifies-condonation-83-day-appeal-delay-itat-mumbai.html",
     "published_at": "2026-12-04T14:00:39+00:00",
     "fetched_at": "2026-12-04T14:03:55.716414+00:00"
-  },
-  {
-    "id": "2e53a846161f06b1f6d0",
-    "headline": "Bombay HC: ECIR Cannot Survive Final Closure of Predicate Offence",
-    "summary": "The Bombay High Court has held that an ECIR cannot survive once the predicate offence underlying it is finally closed. The ECIR is the starting document in PMLA money laundering proceedings, so the ruling affects Enforcement Directorate cases tied to such offences. Advocates and tax practitioners handling PMLA matters should note this position.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/ecir-cannot-survive-final-closure-of-predicate-offence-bombay-hc.html",
-    "published_at": "2026-12-04T13:57:56+00:00",
-    "fetched_at": "2026-12-04T13:58:52.355216+00:00"
-  },
-  {
-    "id": "9d5b527209e67c1676d6",
-    "headline": "Madras HC: TDS Credit Cannot Be Restricted Without Prior Notice Under Section 143(1)(a)",
-    "summary": "The Madras High Court has held that the Centralised Processing Centre cannot restrict a taxpayer's TDS credit under Section 143(1)(a) without first issuing a prior notice. The ruling affects taxpayers whose TDS claims were reduced during intimation-stage processing without notice. Practitioners handling CPC-processed returns should review pending intimations where TDS credit was cut back.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/cpc-issue-prior-notice-restricting-taxpayers-tds-credit-madras-high-court.html",
-    "published_at": "2026-12-04T13:49:42+00:00",
-    "fetched_at": "2026-12-04T13:53:49.472310+00:00"
-  },
-  {
-    "id": "0420f1d3c1d039453f4d",
-    "headline": "Madras HC: TDS Credit Cannot Be Restricted Without Prior Notice Under Section 143(1)(a)",
-    "summary": "The Madras High Court has held that the Assessing Officer cannot restrict TDS credit claimed by a taxpayer under Section 143(1)(a) without first issuing prior notice. The ruling protects taxpayers from unilateral adjustments of TDS credit during processing of returns. Tax practitioners handling intimation disputes should check whether the department followed the required notice procedure before accepting any reduction in claimed TDS credit.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcDN1LS1xdTF4T3ViaHRwU0JzbFFUQWgwWkpPNFMyYmtJSkR4U201NHJVQ0I5OWRHWl9OcDFJVWVmR3U4M1JQS3ZJdXdTcGdKd1NBTm1sTFMtSWRPR05IWEJyUWJfaktfUjhoTXhFd0FXUDFNbk5xQ01fQXZDOGdJdHJaTmdzaHVnUFBnaGVGY1pramhfWlNiYi0tVlAyTUdJN3Y3eHJiY3JmVW8z?oc=5",
-    "published_at": "2026-12-04T13:49:42+00:00",
-    "fetched_at": "2026-12-04T13:58:56.923133+00:00"
   }
 ]
