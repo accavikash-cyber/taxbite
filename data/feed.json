@@ -1,5 +1,25 @@
 [
   {
+    "id": "1cd2a04d2c49fda51df1",
+    "headline": "EPCG Scheme for New Manufacturing Unit: How 6x Export Obligation Works",
+    "summary": "An explainer examines how the export obligation under the EPCG (Export Promotion Capital Goods) scheme works for a new manufacturing unit, specifically the six-times export obligation. It is relevant to manufacturers, exporters and tax advisers considering EPCG authorisations for capital goods imports, particularly those seeking to understand the 6x export commitment in practice.",
+    "category": "Other",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQU5rZnIwcC1ka3lzZWFUMGg3VFNZak9DcmhHMTF0ZVk3UzNqakZpeUFPTE1mQkZ3U3JzWXJUNm5wR0NQSzBESjFldEVCYk10WTk1YVF0b3cwdk5GMFVHWVRrdVBUVVB5a1VHNGJrcDZaVFYzRTNwZjJUVlBfY3l5R1I1c0hIRWk1NjBEdU41S2J1Y1Z1aEEwYm9ZWUo1d1ZlYjgwcjJHWk5sTC1IVFZoVk9LZURYMEZIdUllVzFFSl9oT0lNcnlzQg?oc=5",
+    "published_at": "2026-12-05T03:31:00+00:00",
+    "fetched_at": "2026-12-05T03:41:43.971090+00:00"
+  },
+  {
+    "id": "3bb148a068519dc8914c",
+    "headline": "ESOP Expenses Allowable Under Section 37(1): Key High Court and ITAT Rulings",
+    "summary": "A CAclubindia article explains key High Court and ITAT rulings on whether employee stock option plan (ESOP) expenses are allowable under Section 37(1) of the Income Tax Act. It sets out how these decisions treat ESOP-related costs claimed as business expenditure. Practitioners handling ESOP costs can use these rulings to review claims.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMjI3eWw0bDNvQlVxRGJzV1JrMXRweC1naWgxSExmNHpiTVk1blZ2dEhOWkhuaE9BYTc5elRnTlI3SDdpQVc0SmtEZ3hLVDJxb1o3WEREdzVKWTljLWROM3YyUzc1UFQzMW9aVGE2ZVlVM1pUUVpITnVZNXdtR2VNQTdyOThqUXA0VmhQelN6S3Q4VmF5cGsxV3FSbXM0NmVIVG9Hd1JtVHhKMExjWmE0RWM4RjBtNmNId1RrcVlLN3MyS0NZb0I3Mm13?oc=5",
+    "published_at": "2026-12-05T03:29:00+00:00",
+    "fetched_at": "2026-12-05T03:41:43.971364+00:00"
+  },
+  {
     "id": "5f84934997022d09341d",
     "headline": "Supreme Court Rules Cold Storage Activities Not Processing Under Section 2(7)(c) Finance Act 1973",
     "summary": "The Supreme Court dismissed a cold storage company's appeal on its tax classification. The court held that cold storage activities do not amount to processing of goods under Section 2(7)(c) of the Finance Act, 1973. The ruling affects cold storage operators and tax practitioners advising them on classification of such activities, and clarifies how the processing definition applies to their business for tax purposes.",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZHUxZENuUlUzODdnMGRtaFdCT3NDeVNQdFBSbkhtcHR1ckJHV3lXbkdNNFAzNXFmMHBraEtUQUVPeEVqSGZSQjFlWFR3amFvUzgxTE5BY1phWnI1U0lLV0ZGdDc4X3l6cjFtcTlDdTJzWWcyak9qdVh2WFhoTmQwb0w5ZFhKdG1JNV9kbkVQX1hyN3M4cjhrTEJvWEVmMkFybDJqRE5wRQ?oc=5",
     "published_at": "2026-12-03T12:55:59+00:00",
     "fetched_at": "2026-12-03T13:00:16.640195+00:00"
-  },
-  {
-    "id": "34793d2cdc561b72061d",
-    "headline": "GSTR-9 FY 2025-26: Reconciling Export and SEZ Supplies for Practitioners",
-    "summary": "A practitioner guide covers reconciling export and SEZ supply figures ahead of filing the GSTR-9 annual return for FY 2025-26. GSTR-9 requires taxpayers to report annual outward supplies, and export and SEZ turnover must tie out against the amounts declared in monthly and quarterly returns. The guide helps practitioners identify mismatches before the annual return is filed.",
-    "category": "GST/Indirect",
-    "source": "Due dates",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaC11aTlneUdNbGZSWmRpV1hMcExwLU9UXy1QdUx4TkdxbVlxZ0Yxb3p6VV9USXVCVzNiZ0wzSlBkR19IdVNiNVpzUlUzem8tdUlJMmQ5MEtiaU1VeXI4dVVSSDlTN1V6SURWcGh2eERIR3RudHBUakU0d1RrdzUxRzRRWjE1Si1EWTJreXgwRkk4eGl4cEc4SlRqX0FWU1E?oc=5",
-    "published_at": "2026-12-03T12:55:59+00:00",
-    "fetched_at": "2026-12-03T13:00:17.003892+00:00"
-  },
-  {
-    "id": "43744ee6200ea76054aa",
-    "headline": "Kerala HC: Best judgment GST assessment invalid when return already filed",
-    "summary": "The Kerala High Court held that a GST best judgment assessment is invalid where the taxpayer had already filed its return before the assessment order was served. The ruling affects GST taxpayers facing best judgment assessments under the CGST framework. Practitioners challenging such orders should check return filing dates against the date of service of the notice.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZHJ1dG1vbkhFYWJrd2JQbks3S0JfWE4tWkJfZmNvMDVkd1p4V0g1R2hRcVNqOXA2cm9UVGhDb2c2NmNpdkNydFE4b21zNlh0cjJ1d1BIX0gxVTB5azUzVUx1dWRGZ1g0OHMtVzBmQmZ6SE11NnF6SHc0QVFtM2tTWnlTVnVTb0g1cFRKdmhfRkxnbW1rS0ZDd2dBaEFGaF8yUk1zLU5Vdw?oc=5",
-    "published_at": "2026-12-03T12:55:57+00:00",
-    "fetched_at": "2026-12-03T13:00:16.640343+00:00"
   }
 ]
