@@ -1,5 +1,105 @@
 [
   {
+    "id": "2df67e8e66bdbcb8ce29",
+    "headline": "Madras HC: ED Cannot Supervise Investigation Conducted by Another Agency",
+    "summary": "The Madras High Court has held that the Enforcement Directorate cannot supervise an investigation being conducted by another investigating agency. The ruling clarifies the limits of ED's authority over probes run by other bodies. It matters for practitioners advising clients facing parallel or multi-agency investigations, where the scope of each agency's role may be contested before courts.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/ed-cannot-supervise-investigation-conducted-investigating-agency-madras-hc.html",
+    "published_at": "2026-12-05T07:51:34+00:00",
+    "fetched_at": "2026-12-05T07:51:59.288477+00:00"
+  },
+  {
+    "id": "daa6ba74f272e4613c91",
+    "headline": "NCLAT Delhi Allows Restoration of Company Struck Off by ROC Due to Substantial Assets",
+    "summary": "The National Company Law Appellate Tribunal in Delhi has held that substantial company assets can justify restoring a name struck off the register by the Registrar of Companies. The ruling affects companies facing strike-off proceedings and the professionals who represent them. Directors and advisors should review whether their company's asset position supports seeking restoration before the appropriate forum.",
+    "category": "MCA/Company Law",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/company-law/substantial-company-assets-justify-restoration-struck-off-roc-nclat-delhi.html",
+    "published_at": "2026-12-05T07:49:59+00:00",
+    "fetched_at": "2026-12-05T07:51:59.288702+00:00"
+  },
+  {
+    "id": "8c40dc655444abbbeb73",
+    "headline": "Madras HC Dismisses Customs Writ Appeals After Adjudication Completed",
+    "summary": "The Madras High Court has dismissed customs writ appeals after adjudication proceedings were completed. Importers and customs litigants facing writ petitions in similar situations should note this outcome when assessing pending challenges. Readers can refer to the TaxGuru report for the complete details of the matter.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/madras-high-court-dismisses-customs-writ-appeals-completion-adjudication-proceedings.html",
+    "published_at": "2026-12-05T07:49:18+00:00",
+    "fetched_at": "2026-12-05T07:51:59.288744+00:00"
+  },
+  {
+    "id": "4ce156909edf45c41a13",
+    "headline": "ITAT Hyderabad excludes six transfer pricing comparables, orders receivables interest recalculation",
+    "summary": "The Income Tax Appellate Tribunal in Hyderabad excluded six comparable companies from a transfer pricing analysis and directed the assessing officer to recalculate interest on receivables. The ruling affects taxpayers with international related-party transactions and their transfer pricing consultants, who may need to revisit comparable sets and arm's length margins in their documentation.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-hyderabad-excludes-transfer-pricing-comparables-directs-receivables-interest-recalculation.html",
+    "published_at": "2026-12-05T07:48:59+00:00",
+    "fetched_at": "2026-12-05T07:51:59.288781+00:00"
+  },
+  {
+    "id": "4b97a08dd41162653d52",
+    "headline": "ITAT Bangalore Deletes Section 14A Disallowances for Lack of Account-Based Satisfaction",
+    "summary": "The Income Tax Appellate Tribunal, Bangalore, has deleted disallowances made under Section 14A of the Income Tax Act. The tribunal found the disallowances were made without the required account-based satisfaction by the assessing officer. Section 14A disallows expenditure incurred in earning exempt income. Taxpayers and practitioners handling assessments with exempt income may use this ruling in similar appeals.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-bangalore-deletes-section-14a-disallowances-lack-account-based-satisfaction.html",
+    "published_at": "2026-12-05T07:48:38+00:00",
+    "fetched_at": "2026-12-05T07:51:59.288815+00:00"
+  },
+  {
+    "id": "bced075832583c9825c3",
+    "headline": "ITAT Mumbai Deletes Section 14A Disallowance, Allows 80G Deduction on CSR Donations",
+    "summary": "The Income Tax Appellate Tribunal in Mumbai has deleted a disallowance under Section 14A and allowed a deduction under Section 80G for CSR donations. The ruling benefits companies and taxpayers who claimed such donations and faced adjustments on their returns. Practitioners handling similar assessments may rely on this decision when defending clients before the department in appeal.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-mumbai-deletes-section-14a-disallowance-section-80g-deduction-csr-donations.html",
+    "published_at": "2026-12-05T07:48:17+00:00",
+    "fetched_at": "2026-12-05T07:51:59.288842+00:00"
+  },
+  {
+    "id": "a0e4b80ea02956c781b7",
+    "headline": "ITAT Delhi Quashes Reassessment for Sub-Rs 50 Lakh Escapement and Invalid PCIT Approval",
+    "summary": "The Delhi bench of the Income Tax Appellate Tribunal quashed a reassessment where the income escaping assessment was below Rs 50 lakh and the approval given by the Principal Commissioner of Income Tax was found invalid. The ruling affects assessing officers and taxpayers facing reopened assessments, as it confirms that procedural defects in reassessment approvals can lead to the entire reassessment being set aside.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-delhi-quashes-reassessment-rs-50-lakh-escapement-invalid-pcit-approval.html",
+    "published_at": "2026-12-05T07:48:07+00:00",
+    "fetched_at": "2026-12-05T07:51:59.288881+00:00"
+  },
+  {
+    "id": "b8ffed03ffe1e59e0e7c",
+    "headline": "Delhi HC Quashes Reassessment Notice Over Invalid Section 151 Approval Beyond Three Years",
+    "summary": "The Delhi High Court has quashed a reassessment notice because the approval under Section 151 of the Income Tax Act was obtained beyond the three-year limit. The ruling affects taxpayers facing reassessment proceedings and the officers who issue them, since approval timelines must be strictly followed. Practitioners handling reassessment matters should check whether the sanction for any pending notice was granted within the statutory period.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/delhi-high-court-quashes-reassessment-notice-invalid-section-151-approval-years.html",
+    "published_at": "2026-12-05T07:47:50+00:00",
+    "fetched_at": "2026-12-05T07:51:59.288902+00:00"
+  },
+  {
+    "id": "74447b7a9828747a994e",
+    "headline": "ITAT Bangalore Directs Exclusion of Functionally Dissimilar Companies From TP Comparables",
+    "summary": "The Bangalore bench of the Income Tax Appellate Tribunal has directed exclusion of functionally dissimilar companies from transfer pricing comparables. Comparables benchmark related-party international transactions under the arm's length principle, so affected taxpayers should review their benchmarking sets. Practitioners defending transfer pricing assessments for multinational groups may find this ruling useful before tax authorities.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-bangalore-directs-exclusion-functionally-dissimilar-companies-transfer-pricing-comparables.html",
+    "published_at": "2026-12-05T07:47:36+00:00",
+    "fetched_at": "2026-12-05T07:51:59.288929+00:00"
+  },
+  {
+    "id": "81516d949861e93f7a77",
+    "headline": "CESTAT Chennai Sets Aside Service Tax Demand on Foreign Selling Commission",
+    "summary": "The CESTAT Chennai bench has set aside a service tax demand raised on selling commission received from a foreign entity. The tribunal's ruling provides relief to the assessee who received the commission from overseas. Tax practitioners handling export-linked commission income and similar service tax disputes should note this decision for their client matters.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/service-tax/cestat-chennai-sets-service-tax-demand-selling-commission-received-foreign-entity.html",
+    "published_at": "2026-12-05T07:47:18+00:00",
+    "fetched_at": "2026-12-05T07:51:59.288957+00:00"
+  },
+  {
     "id": "33daa64e575bb63e98b1",
     "headline": "ITAT Ahmedabad Deletes Rs. 3.45 Crore Domestic TP Adjustment",
     "summary": "The Income Tax Appellate Tribunal, Ahmedabad, deleted a domestic transfer pricing adjustment of Rs. 3.45 crore after Section 92BA(i) was omitted. The ruling affects taxpayers with domestic related-party transactions whose assessments or appeals relied on that adjustment. Practitioners handling similar pending transfer pricing matters may find the decision useful for their submissions and appeal strategy.",
@@ -2898,105 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZGhTZGRIc0VKMXpHek9zWDZrZmNzV0ZiLUd3b3BYbUNwVnlFMjZ6SnZIUFJ5RzhxaXVwb0hfV0Fqdjg0ZjZjUzVUVGRfRjF5U3YwQ3RvZ0lZVEJtRnR4bk5pN2JEZWgyaF83ZU4zeWhMWjRDeUZKSjFWYWxITHJXUGg0THhGTTFzTFJvWmh1N0dTdG5ZQlZveDZKX245ejA4VUFmeEs5V2lJNjZZdTdQWmpsYVM?oc=5",
     "published_at": "2026-12-03T19:09:33+00:00",
     "fetched_at": "2026-12-04T13:38:22.750526+00:00"
-  },
-  {
-    "id": "a55db05f0770d47a8fcd",
-    "headline": "ESOP Book Debit Alone Cannot Establish Section 192 TDS Liability: ITAT Mumbai",
-    "summary": "The ITAT Mumbai has held that a mere debit entry in the books for ESOP expenses does not, by itself, establish a liability to deduct TDS under Section 192 of the Income Tax Act. The ruling affects employers offering employee stock options and their payroll teams. Payroll teams should note that an accounting entry alone is insufficient.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/esop-book-debit-cannot-establish-section-192-tds-liability-itat-mumbai.html",
-    "published_at": "2026-12-03T19:08:07+00:00",
-    "fetched_at": "2026-12-03T19:09:20.569319+00:00"
-  },
-  {
-    "id": "bd001f2be0c9e9836585",
-    "headline": "ITAT Delhi: Dealer Discounts Are Not Commission Liable to TDS Under Section 194H",
-    "summary": "The Delhi bench of the Income Tax Appellate Tribunal has held that discounts given to dealers are not commission and so are not liable to tax deduction at source under Section 194H. The ruling affects companies paying dealer discounts and their tax advisers, who must decide whether TDS applies. Practitioners should check how clients record these discounts and whether any withholding was wrongly made.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/dealer-discounts-not-commission-liable-tds-section-194h-itat-delhi.html",
-    "published_at": "2026-12-03T19:06:58+00:00",
-    "fetched_at": "2026-12-03T19:09:20.569556+00:00"
-  },
-  {
-    "id": "8cd1592f2fda703ff0d5",
-    "headline": "ITAT Delhi: Dealer Discounts Not Commission Liable to TDS Under Section 194H",
-    "summary": "The Delhi bench of the Income Tax Appellate Tribunal held that dealer discounts do not qualify as commission under Section 194H, so they are not liable to tax deducted at source. Payers such as companies and distributors who pay dealers through discounts should note this position. The ruling clarifies the scope of TDS on commission payments.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONUdHWUtVY3BHcUdjV3dpQUFKU1NxZmZ1NzVGVnpBdGhsN21sOUYyVjlrWmp0Ny1NQzNXX2JkMmIyaEd5MEhtcl9KVUFqWjEweDlMdW1WWnlSYkxuZ0pkVUhtTFN0eDdVVkVPMnh6TzhuTXhDRGVyenJDeVJiWDJLa0xBb1c3aUZkVnN2UFBLWUF4amFRWU16SFhVMkdoeVc2NTVZ?oc=5",
-    "published_at": "2026-12-03T19:06:58+00:00",
-    "fetched_at": "2026-12-04T12:57:11.268052+00:00"
-  },
-  {
-    "id": "df04099fc2a03b40eb1d",
-    "headline": "Late Return Cannot Defeat Government-Aided College's Section 10(23C)(iiiab) Exemption: ITAT Kolkata",
-    "summary": "The ITAT Kolkata has held that a government-aided college cannot lose its exemption under Section 10(23C)(iiiab) merely because its return of income was filed late. The ruling affects educational institutions claiming this exemption and their tax advisers, who should check how it applies to their own filing timelines.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/late-return-cannot-defeat-government-aided-colleges-section-10-23c-iiiab-exemption-itat-kolkata.html",
-    "published_at": "2026-12-03T19:06:06+00:00",
-    "fetched_at": "2026-12-03T19:09:20.569600+00:00"
-  },
-  {
-    "id": "d0f27f0c8dd6c1e5c73b",
-    "headline": "ITAT Mumbai: Mere Revenue Generation Cannot Justify Denial of NCPA's Charitable Exemption",
-    "summary": "The ITAT Mumbai has ruled that mere generation of revenue cannot justify denying charitable exemption to NCPA. The decision matters for trusts and charitable institutions whose exemption claims were rejected on the ground that they earn income. Tax practitioners can rely on this tribunal ruling when contesting similar denials.",
-    "category": "Direct Tax",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/mere-revenue-generation-cannot-justify-denial-ncpas-charitable-exemption-itat-mumbai.html",
-    "published_at": "2026-12-03T19:05:39+00:00",
-    "fetched_at": "2026-12-03T19:09:20.569633+00:00"
-  },
-  {
-    "id": "b6f0238bcd58cab4c650",
-    "headline": "Bombay HC Says Tata Sons Chairman Reappointment Dispute Needs Detailed Examination",
-    "summary": "The Bombay High Court has observed that the dispute over the reappointment of the Tata Sons chairman requires a detailed examination. The matter falls under company law, so practitioners advising Tata Group entities or shareholders should track the case. Readers handling corporate governance or board appointment matters may find the court's approach relevant to similar disputes.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/company-law/tata-sons-chairman-reappointment-dispute-requires-detailed-examination-bombay-hc.html",
-    "published_at": "2026-12-03T19:00:45+00:00",
-    "fetched_at": "2026-12-03T19:04:22.759172+00:00"
-  },
-  {
-    "id": "ddf3cde790c0293bb1f0",
-    "headline": "Media Urged to Verify Accused 'Accountants' Before Calling Them Chartered Accountants",
-    "summary": "A TaxGuru article argues that news reports often wrongly describe accused persons as Chartered Accountants. It explains who qualifies as a Chartered Accountant in law and how membership can be verified. The piece says media should check credentials before publishing, since inaccurate labels harm the CA profession's reputation in coverage of criminal cases involving accountants.",
-    "category": "Audit/ICAI",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/chartered-accountant/wrong-news-surat-newspapers-bribery-case-involving-charity-commissioner-maligned-ca-profession.html",
-    "published_at": "2026-12-03T18:40:36+00:00",
-    "fetched_at": "2026-12-04T03:46:56.497329+00:00"
-  },
-  {
-    "id": "53c55e0a248110a5784b",
-    "headline": "Board Cannot Reject Valid Shareholder Requisition for EGM: Bombay HC",
-    "summary": "The Bombay High Court has ruled that a company board cannot reject a valid shareholder requisition for an extraordinary general meeting. The decision affects company boards, shareholders and their advisers handling EGM requisitions under company law. Boards cannot refuse a requisition that meets the legal requirements, so requests must be processed rather than dismissed.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/company-law/company-board-cannot-reject-valid-shareholder-requisition-extraordinary-general-meeting-bombay-hc.html",
-    "published_at": "2026-12-03T18:23:52+00:00",
-    "fetched_at": "2026-12-03T18:26:29.905307+00:00"
-  },
-  {
-    "id": "27753180ae6b2ad64a2b",
-    "headline": "CENVAT Credit Cannot Be Denied Without Cogent Corroborative Evidence: CESTAT Delhi",
-    "summary": "CESTAT Delhi has ruled that CENVAT credit cannot be denied without cogent and corroborative evidence supporting the denial. The decision concerns excise duty credit disputes, affecting manufacturers, their tax advisers and litigators defending credit claims before the tribunal. Practitioners handling pending CENVAT matters may find the reasoning useful when reviewing evidence in show-cause and appeal proceedings.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/excise-duty/cenvat-credit-cannot-denied-without-cogent-corroborative-evidence-cestat-delhi.html",
-    "published_at": "2026-12-03T18:05:40+00:00",
-    "fetched_at": "2026-12-03T18:06:32.821318+00:00"
-  },
-  {
-    "id": "dfa8be3053be65288dde",
-    "headline": "Madras HC Allows Provisional Release of Imported Multifunction Devices",
-    "summary": "The Madras High Court has allowed provisional release of imported multifunction devices held by customs authorities. The order lets importers take possession of the goods while the underlying customs matter remains pending before the court. Importers and customs practitioners handling similar held-up imports should review the ruling and its implications for their pending matters with customs authorities.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/custom-duty/madras-hc-provisional-release-imported-multifunction-devices.html",
-    "published_at": "2026-12-03T18:03:21+00:00",
-    "fetched_at": "2026-12-03T18:06:32.821606+00:00"
   }
 ]
