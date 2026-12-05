@@ -1,5 +1,15 @@
 [
   {
+    "id": "cf86ca91ce0d57906089",
+    "headline": "CBDT Permits Sharing of Taxpayer Data with West Bengal for Welfare Scheme Eligibility",
+    "summary": "The CBDT has allowed sharing of taxpayer data with the West Bengal government to identify beneficiaries eligible for its welfare schemes. The move means income tax information held by the department can now be used by the state to verify whether applicants qualify for benefits. Tax professionals advising clients on such schemes, or handling data-related queries, should take note of the change for their practice.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX190c0YwRHlXTU8xRzBKQzh6Vjl2MEo3bHJ4dUZiTjVWckZtME9ZcnlSYkxCb2FHcXlZdjJpWkhFNTMzSlYyZ0R6UlZHeklGYURvOGJRVWRGcldKeU5GLUJKLVZ6R3R1MVRiV2Fpd3VpaEpuYTBTcjlnajdoNHZFUHJEWEVkLXFOZDBTSWZYMTZmM3A0ZkxLMjktODUyUmFJQ0JiZ3lCY1hZZlpTNzh0TFVqOE5sQXdlSzlzemJSWF9lbVB3U1dmQjg2MGYxZVZkVkE?oc=5",
+    "published_at": "2026-12-05T06:23:02+00:00",
+    "fetched_at": "2026-12-05T06:26:02.500066+00:00"
+  },
+  {
     "id": "35725600764723df8518",
     "headline": "GSTAT: ITC of Earlier Months Eligible for Refund Within Same FY",
     "summary": "The Goods and Services Tax Appellate Tribunal (GSTAT) has addressed whether input tax credit pertaining to earlier months can be refunded within the same financial year. The matter concerns registered taxpayers who accumulate unutilised ITC and seek refunds under GST. Practitioners handling refund claims and ITC reconciliations should note this tribunal position for the current financial year.",
@@ -8,6 +18,16 @@
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vR0xCbWp6SFFhUndCTDhld0NyNl82eFJBVXdyTGpzZ21OZDFXWFZIN2Q3RmZIT2FpNnNwX2NtYXVRYnRlLUZTZDBDcEo2QzZPTHlCWkdKTEZ6SkNmaFF0V3djN1BISlNWbnh0Q1BFakZvdw?oc=5",
     "published_at": "2026-12-05T06:08:36+00:00",
     "fetched_at": "2026-12-05T06:20:54.482788+00:00"
+  },
+  {
+    "id": "4c5d3cc5280a6311ca98",
+    "headline": "ITAT Ranchi: Section 50C Valuation Does Not Bar Section 54F Exemption",
+    "summary": "The ITAT Ranchi has held that a stamp duty valuation adopted under Section 50C does not, by itself, disqualify a taxpayer from claiming exemption under Section 54F on capital gains from sale of a long-term capital asset. The ruling affects individuals and HUFs claiming reinvestment relief who face a 50C adjustment on property sales, and it may help practitioners defend such claims in appeals.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-50c-valuation-not-bar-section-54f-exemption-itat-ranchi.html",
+    "published_at": "2026-12-05T05:41:05+00:00",
+    "fetched_at": "2026-12-05T06:25:50.305120+00:00"
   },
   {
     "id": "2eee51bbcb0e4cbb333d",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/sebi/bse-revises-sme-migration-criteria-rs-100-crore-market-cap-revenue-requirements.html",
     "published_at": "2026-12-03T13:48:14+00:00",
     "fetched_at": "2026-12-03T13:52:27.101710+00:00"
-  },
-  {
-    "id": "82ff058378c3e98b94ff",
-    "headline": "SEBI Revises REIT Exit Offer Framework for Sponsor Change and Dissenting Unitholders",
-    "summary": "SEBI has revised the exit offer framework for Real Estate Investment Trusts, covering dissenting unitholder eligibility, transaction timelines and restoration of minimum public unitholding. The changes apply when a REIT undergoes a change in sponsor, affecting REIT managers, sponsors and unitholders. Compliance teams advising REIT sponsors and investors should review the revised conditions before the next transaction.",
-    "category": "SEBI/RBI",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/sebi/sebi-revises-reit-exit-offer-framework-change-sponsor-dissenting-unitholders.html",
-    "published_at": "2026-12-03T13:46:35+00:00",
-    "fetched_at": "2026-12-03T13:46:59.576233+00:00"
-  },
-  {
-    "id": "6698ed058d2844288923",
-    "headline": "SEBI Revises InvIT Conversion Approval Threshold and Sponsor Exit Offer Framework",
-    "summary": "SEBI has revised the 75% voting threshold that private InvITs must meet to convert into public InvITs. It has also modified the timelines for exit offers and the safeguards available to dissenting unitholders. Sponsors and managers of private InvITs, along with unitholders considering conversion or exit, should review the revised framework to understand how the approval requirements and exit mechanics now operate.",
-    "category": "SEBI/RBI",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/sebi/sebi-revises-invit-conversion-approval-threshold-sponsor-exit-offer-framework.html",
-    "published_at": "2026-12-03T13:46:02+00:00",
-    "fetched_at": "2026-12-03T13:46:59.576445+00:00"
   }
 ]
