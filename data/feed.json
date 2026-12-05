@@ -1,5 +1,25 @@
 [
   {
+    "id": "35725600764723df8518",
+    "headline": "GSTAT: ITC of Earlier Months Eligible for Refund Within Same FY",
+    "summary": "The Goods and Services Tax Appellate Tribunal (GSTAT) has addressed whether input tax credit pertaining to earlier months can be refunded within the same financial year. The matter concerns registered taxpayers who accumulate unutilised ITC and seek refunds under GST. Practitioners handling refund claims and ITC reconciliations should note this tribunal position for the current financial year.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vR0xCbWp6SFFhUndCTDhld0NyNl82eFJBVXdyTGpzZ21OZDFXWFZIN2Q3RmZIT2FpNnNwX2NtYXVRYnRlLUZTZDBDcEo2QzZPTHlCWkdKTEZ6SkNmaFF0V3djN1BISlNWbnh0Q1BFakZvdw?oc=5",
+    "published_at": "2026-12-05T06:08:36+00:00",
+    "fetched_at": "2026-12-05T06:20:54.482788+00:00"
+  },
+  {
+    "id": "2eee51bbcb0e4cbb333d",
+    "headline": "Reconciled Cash Deposits in Accepted Books Not Taxable U/s 69A: ITAT Ranchi",
+    "summary": "The Ranchi bench of the Income Tax Appellate Tribunal held that cash deposits reconciled in books of accounts already accepted are not taxable as unexplained money under section 69A. The ruling is relevant to assessees and practitioners dealing with section 69A additions on cash deposits in income tax proceedings.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/reconciled-cash-deposits-accepted-books-not-taxable-69a-itat-ranchi.html",
+    "published_at": "2026-12-05T05:40:13+00:00",
+    "fetched_at": "2026-12-05T06:20:49.544202+00:00"
+  },
+  {
     "id": "38744915cd081962ce57",
     "headline": "GSTAT Upholds Rs. 40.92 Lakh Deemed Export Refund to EPCG Holder",
     "summary": "The GST Appellate Tribunal (GSTAT) upheld a refund of Rs. 40.92 lakh on deemed exports to an EPCG authorisation holder. It held that the procedure meant specifically for EOUs does not apply to such a claim. The ruling matters for exporters and tax practitioners handling deemed export refunds under the EPCG scheme.",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/sebi/sebi-revises-invit-conversion-approval-threshold-sponsor-exit-offer-framework.html",
     "published_at": "2026-12-03T13:46:02+00:00",
     "fetched_at": "2026-12-03T13:46:59.576445+00:00"
-  },
-  {
-    "id": "a5c7f1b0e75df848e999",
-    "headline": "SEBI Tightens Business Continuity and Disaster Recovery Framework for MIIs",
-    "summary": "SEBI has revised the business continuity and disaster recovery framework for market infrastructure institutions. The changes require shorter disaster recovery drills, stronger IT resilience measures, and enhanced trade data recovery arrangements. Stock exchanges, clearing corporations and depositories, which are MIIs, will need to update their systems and processes to comply with the revised requirements set out by the regulator.",
-    "category": "SEBI/RBI",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/sebi/sebi-strengthens-business-continuity-disaster-recovery-framework-miis.html",
-    "published_at": "2026-12-03T13:45:20+00:00",
-    "fetched_at": "2026-12-03T13:46:59.576501+00:00"
-  },
-  {
-    "id": "a6ca6c5c5cc27b307c09",
-    "headline": "Crypto Tax in India 2026-27: Schedule VDA, TDS and Common Mistakes",
-    "summary": "A TaxGuru guide explains crypto taxation for tax year 2026-27, covering VDA taxation, Schedule VDA reporting, 1% TDS, AIS reconciliation and reporting requirements. It also flags common filing mistakes that taxpayers and practitioners should avoid when reporting virtual digital asset income and transactions in their returns.",
-    "category": "Direct Tax",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/crypto-tax-india-2026-27-schedule-vda-tds-common-mistakes.html",
-    "published_at": "2026-12-03T13:40:27+00:00",
-    "fetched_at": "2026-12-03T13:41:56.679808+00:00"
   }
 ]
