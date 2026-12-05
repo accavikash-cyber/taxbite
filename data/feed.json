@@ -1,5 +1,25 @@
 [
   {
+    "id": "5d9e9ef1d2a01166cc72",
+    "headline": "Supreme Court Dismisses Revenue Review Petition in Income Tax Matter",
+    "summary": "The Supreme Court has dismissed a Revenue department review petition in an income tax matter, rejecting the department's challenge to its earlier ruling. A review petition asks the court to reconsider its own judgment, usually only on limited grounds such as an apparent error on the record.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/revenue-review-petition-dismissed-supreme-court-rejects-challenge.html",
+    "published_at": "2026-12-05T08:14:50+00:00",
+    "fetched_at": "2026-12-05T08:17:38.377480+00:00"
+  },
+  {
+    "id": "6a0c477f0ba23e9d4e30",
+    "headline": "SC Dismisses SLP Against Quashing of Section 153C Loose-Sheet Assessments",
+    "summary": "The Supreme Court has dismissed a special leave petition challenging the quashing of Section 153C assessments based on loose-sheet material. Taxpayers facing similar assessments arising from seized loose papers may find this outcome relevant. Practitioners handling search-related Section 153C matters should review the order and assess its implications for pending cases.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/sc-dismisses-slp-against-quashing-section-153c-loose-sheet-assessments.html",
+    "published_at": "2026-12-05T08:13:54+00:00",
+    "fetched_at": "2026-12-05T08:17:38.377721+00:00"
+  },
+  {
     "id": "7a3ce0b76e4461808844",
     "headline": "Section 153C Proceedings Against Searched Person Invalid: Karnataka High Court",
     "summary": "The Karnataka High Court has held that proceedings initiated under Section 153C against a searched person are invalid. Section 153C governs assessment of income belonging to persons other than the searched person, based on seized material. The ruling affects tax practitioners handling search-related assessments and taxpayers facing similar notices.",
@@ -988,6 +1008,16 @@
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tZzV2NFRYQVlGLUJ5RldtZmJvQXdLaVZzTkRPUk9zT3JyZk5yZ1ZTM25kTEhrNElyVkRwUVh3TjZoeFJqR2FSbWdpS0VUd3VuOHVOWGdXeVpNY0p5Ym5iSDYtUUdwQQ?oc=5",
     "published_at": "2026-12-04T19:54:16+00:00",
     "fetched_at": "2026-12-05T06:31:00.347329+00:00"
+  },
+  {
+    "id": "7087555e516860ecabb6",
+    "headline": "Supreme Court Upholds Inclusion of Minor Sons' Income in Mother's Total Income",
+    "summary": "The Supreme Court has upheld a tax assessment that added minor sons' income to their mother's total income under the Income Tax Act. The ruling also clarifies the definition of 'individual' under the Act. Tax practitioners and assessees dealing with clubbing provisions for minor children should review the judgment for its application to similar assessments.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PUk8xb1U5b3NZTjZNMjNLOEZQSUNJSHhPcUpoc1IwRVRCbDNSNkdxTEgtdmFGYWJGYjAxZW1NR3pHc1EzN3JTUjBYZ2V2SE1MbndnM1VTbWs1emJpZHhCVEhpM3VZQQ?oc=5",
+    "published_at": "2026-12-04T19:37:58+00:00",
+    "fetched_at": "2026-12-05T08:17:42.639866+00:00"
   },
   {
     "id": "102ac4cde0be216ca277",
@@ -2968,35 +2998,5 @@
     "link": "https://taxguru.in/goods-and-service-tax/gst-registration-cancellation-based-vague-show-notice-quashed-gauhati-hc.html",
     "published_at": "2026-12-03T19:30:10+00:00",
     "fetched_at": "2026-12-03T19:32:01.238561+00:00"
-  },
-  {
-    "id": "f4b73d8ba9c419774db9",
-    "headline": "Gauhati HC Sets Aside GST Registration Cancellation, Allows 30 Days to File Returns",
-    "summary": "The Gauhati High Court has set aside an order cancelling a taxpayer's GST registration and gave the taxpayer 30 days to file pending returns. Practitioners handling GST registration cancellations, especially in the Northeast, may now seek restoration of registrations. The ruling gives affected businesses a chance to comply before cancellation takes effect, offering practical relief in similar disputes.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gauhati-hc-sets-gst-registration-cancellation-taxpayer-30-days-file-returns.html",
-    "published_at": "2026-12-03T19:29:05+00:00",
-    "fetched_at": "2026-12-03T19:32:01.238770+00:00"
-  },
-  {
-    "id": "8d789cfb27e9c758b0b9",
-    "headline": "Madras HC: Income Tax Prosecution Withdrawn On Full Settlement Payment",
-    "summary": "The Madras High Court has held that income tax prosecution can be withdrawn once the assessee pays the full settlement amount. The ruling matters for taxpayers facing prosecution proceedings and for their advocates and tax practitioners handling settlement negotiations. Beyond the headline holding, the available source text offers no further details on the facts, the bench, or the reasoning applied in the decision.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/income-tax-prosecution-withdrawn-full-settlement-payment-madras-hc.html",
-    "published_at": "2026-12-03T19:28:27+00:00",
-    "fetched_at": "2026-12-03T19:32:01.238821+00:00"
-  },
-  {
-    "id": "be77de4ee3bfa021c4da",
-    "headline": "Delayed GST Return Filing Alone Cannot Justify Section 74: GSTAT Kolkata",
-    "summary": "The Goods and Services Tax Appellate Tribunal (GSTAT) Kolkata has held that delay in filing GST returns by itself cannot justify proceedings under Section 74 of the CGST Act. Section 74 deals with demands involving fraud, wilful misstatement or suppression of facts, carrying a longer limitation period and higher penalty. Taxpayers facing such notices may cite this ruling.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/delayed-gst-return-filing-cannot-justify-section-74-gstat-kolkata.html",
-    "published_at": "2026-12-03T19:24:46+00:00",
-    "fetched_at": "2026-12-03T19:25:51.304008+00:00"
   }
 ]
