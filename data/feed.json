@@ -1,5 +1,45 @@
 [
   {
+    "id": "93b6d834035cca293f36",
+    "headline": "ITAT Hyderabad: Interest on Rupee CCDs Benchmarked Against Domestic Lending Rates",
+    "summary": "The Income Tax Appellate Tribunal, Hyderabad, has held that interest paid on rupee-denominated compulsorily convertible debentures must be benchmarked against domestic lending rates. The ruling affects companies with related-party CCD funding and their advisers, who should review interest rates charged on such instruments for transfer pricing compliance.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/interest-rupee-denominated-ccds-benchmarked-against-domestic-lending-rates-itat-hyderabad.html",
+    "published_at": "2026-12-05T07:56:50+00:00",
+    "fetched_at": "2026-12-05T07:57:37.637959+00:00"
+  },
+  {
+    "id": "ead1ec1a6d000c1ea499",
+    "headline": "ITAT Hyderabad: CCDs Retain Debt Character Until Conversion Into Equity",
+    "summary": "The Income Tax Appellate Tribunal, Hyderabad, has held that compulsorily convertible debentures keep their debt character until they are actually converted into equity shares. The ruling affects taxpayers and advisors dealing with CCD investments, since the classification governs how these instruments are treated for tax purposes before conversion takes place.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/compulsorily-convertible-debentures-retain-debt-character-conversion-equity-itat-hyderabad.html",
+    "published_at": "2026-12-05T07:55:32+00:00",
+    "fetched_at": "2026-12-05T07:57:37.638195+00:00"
+  },
+  {
+    "id": "bf4db0962773897b9dd4",
+    "headline": "NCLT Kolkata: Separate Capital Reduction Not Needed Under Composite Amalgamation Scheme",
+    "summary": "NCLT Kolkata has held that a company need not run separate capital reduction proceedings when its amalgamation is approved through a composite scheme. The ruling affects companies planning mergers and their advisers, who can fold capital reduction into a single amalgamation scheme rather than pursuing it independently.",
+    "category": "MCA/Company Law",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/company-law/separate-capital-reduction-proceedings-not-required-composite-amalgamation-scheme-nclt-kolkata.html",
+    "published_at": "2026-12-05T07:53:10+00:00",
+    "fetched_at": "2026-12-05T07:57:37.638249+00:00"
+  },
+  {
+    "id": "d83560840bf45db9f725",
+    "headline": "NCLT Delhi Approves Demerger Scheme With Resultant Company Share Capital Reduction",
+    "summary": "The National Company Law Tribunal, Delhi Bench, has approved a demerger scheme that includes a reduction of the resultant company's share capital. The approval affects the companies involved in the demerger and their shareholders. Professionals advising on corporate restructurings should note this NCLT-approved treatment of share capital reduction within a demerger.",
+    "category": "MCA/Company Law",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/company-law/nclt-delhi-approves-demerger-scheme-incorporating-reduction-resultant-companys-share-capital.html",
+    "published_at": "2026-12-05T07:52:11+00:00",
+    "fetched_at": "2026-12-05T07:57:37.638312+00:00"
+  },
+  {
     "id": "2df67e8e66bdbcb8ce29",
     "headline": "Madras HC: ED Cannot Supervise Investigation Conducted by Another Agency",
     "summary": "The Madras High Court has held that the Enforcement Directorate cannot supervise an investigation being conducted by another investigating agency. The ruling clarifies the limits of ED's authority over probes run by other bodies. It matters for practitioners advising clients facing parallel or multi-agency investigations, where the scope of each agency's role may be contested before courts.",
@@ -2958,45 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnBBbzRaUFBUSGE4SHg3X3RPaWluNVV3cVZ1aWxBODFseXcwWWo2ZGI0Q3IyVnl5dU9NQ1piSkFyWGtrT094X0QxeDlwbF9vd0pBLVJWbE1XaXFhUDBkRHEtOXIwZXpGWWE3LUtQMGRHaGphQWtWdnZ5emQtMkZocTRJTTF1RFl3NEdjSHZwYS1vYnM0M0ZpbmowZTlYN2VMUkk4dg?oc=5",
     "published_at": "2026-12-03T19:13:51+00:00",
     "fetched_at": "2026-12-03T19:20:15.197657+00:00"
-  },
-  {
-    "id": "914d6a9072f31429a43e",
-    "headline": "GSTAT Allows Export ITC Refund After Excess Drawback Repaid With Interest",
-    "summary": "The Goods and Services Tax Appellate Tribunal, Thiruvananthapuram, has allowed an exporter's refund of input tax credit after the exporter repaid excess duty drawback along with interest. The ruling addresses exporters who claimed drawback and later returned the excess amount. Exporters and advisers handling export ITC refund claims and drawback adjustments should note the decision and its treatment of interest on the repaid amount.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gst-export-itc-refund-allowed-excess-drawback-repaid-interest-gstat-thiruvananthapuram.html",
-    "published_at": "2026-12-03T19:11:07+00:00",
-    "fetched_at": "2026-12-03T19:14:42.299357+00:00"
-  },
-  {
-    "id": "e0b11092c64e077d0a00",
-    "headline": "GSTAT Thiruvananthapuram Allows Export ITC Refund Despite Excess Drawback Repaid With Interest",
-    "summary": "The GST Appellate Tribunal at Thiruvananthapuram has allowed a refund of input tax credit on exports to a taxpayer who had already repaid excess drawback with interest. The ruling indicates that such repayment does not bar the exporter from claiming the ITC refund. Exporters and advisers handling drawback and ITC refund claims should review pending applications where similar excess drawback repayments were made.",
-    "category": "GST/Indirect",
-    "source": "CBIC / GST",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbHVxb1FLdUZWNGpHZU5nWndELVBhVkNNMmRaRFRIR0hjbzhINU5aTU5iU3gzMEhpcGRqMk5CS0tpX0pJb3Bwems4cnhjeFFHYzBpclJGSkh3REU5WC1iajZ6d1BFaEVGQUx3NGxNTWZ6QVE0MUtfaU1IU3BDR1lvUWZCWjdGUmVJS2E3bEZUYkpxZmhrQ2x1YWRDMWJHaVBfN3VjUmFTSERfeVlUS09vYTZrbkhEZGgyMVJJamNtTjJqSWI5YWQ2NERKQkE?oc=5",
-    "published_at": "2026-12-03T19:11:07+00:00",
-    "fetched_at": "2026-12-04T12:11:06.620748+00:00"
-  },
-  {
-    "id": "9f1411ee7903ac5cce9b",
-    "headline": "GSTAT Delhi Holds Own-Account Freight Forwarding Qualifies as GST Export of Services",
-    "summary": "The GST Appellate Tribunal in Delhi has held that own-account freight forwarding can qualify as an export of services under GST. The ruling matters for exporters and logistics providers arranging freight for their own goods shipped abroad, as it may determine whether such transactions are treated as zero-rated exports under GST law.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/account-freight-forwarding-qualifies-gst-export-services-gstat-delhi.html",
-    "published_at": "2026-12-03T19:09:33+00:00",
-    "fetched_at": "2026-12-03T19:14:42.299403+00:00"
-  },
-  {
-    "id": "1327d8b1c73d1b7930cd",
-    "headline": "GSTAT Delhi: Own-Account Freight Forwarding Qualifies as GST Export of Services",
-    "summary": "The GST Appellate Tribunal, Delhi, has held that own-account freight forwarding can qualify as an export of services under GST. The ruling matters for exporters and logistics providers who arrange freight for their own goods and claim export treatment. Practitioners handling refund claims or export invoicing for such arrangements should review the decision and assess its application to their clients' facts before relying on it.",
-    "category": "Judgments",
-    "source": "CBIC / GST",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZGhTZGRIc0VKMXpHek9zWDZrZmNzV0ZiLUd3b3BYbUNwVnlFMjZ6SnZIUFJ5RzhxaXVwb0hfV0Fqdjg0ZjZjUzVUVGRfRjF5U3YwQ3RvZ0lZVEJtRnR4bk5pN2JEZWgyaF83ZU4zeWhMWjRDeUZKSjFWYWxITHJXUGg0THhGTTFzTFJvWmh1N0dTdG5ZQlZveDZKX245ejA4VUFmeEs5V2lJNjZZdTdQWmpsYVM?oc=5",
-    "published_at": "2026-12-03T19:09:33+00:00",
-    "fetched_at": "2026-12-04T13:38:22.750526+00:00"
   }
 ]
