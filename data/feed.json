@@ -1,13 +1,83 @@
 [
   {
+    "id": "a0f89c88c82dea982baf",
+    "headline": "ITAT Bangalore Holds Plug-and-Play Office Income Taxable as Business Income",
+    "summary": "The Income Tax Appellate Tribunal in Bangalore has held that income from providing plug-and-play office facilities is taxable as business income. The ruling affects taxpayers offering shared or ready-to-use office spaces and their advisors handling returns and appeals. Practitioners facing similar income classification disputes may find this decision relevant when preparing submissions before the tribunal or revenue authorities.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/income-plug-play-office-facilities-taxable-business-income-itat-bangalore.html",
+    "published_at": "2026-12-06T11:32:38+00:00",
+    "fetched_at": "2026-12-06T11:33:22.190425+00:00"
+  },
+  {
+    "id": "b4297f751e3a237c371b",
+    "headline": "ITAT Chennai Upholds 1% Corporate Guarantee Commission Based on Internal CUP",
+    "summary": "The Chennai bench of the Income Tax Appellate Tribunal (ITAT) has upheld a 1% commission on corporate guarantees, based on an internal comparable uncontrolled price (CUP) analysis. The ruling matters for transfer pricing practitioners advising on group guarantee arrangements. Advisers should review how guarantee commissions are benchmarked and documented.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-chennai-upholds-1-percent-corporate-guarantee-commission-based-internal-cup.html",
+    "published_at": "2026-12-06T11:32:12+00:00",
+    "fetched_at": "2026-12-06T11:33:22.190672+00:00"
+  },
+  {
+    "id": "324f1e427d25f493fbbb",
+    "headline": "ITAT Mumbai Holds Carbon Credit Receipts Taxable Under Section 115BBG",
+    "summary": "The Income Tax Appellate Tribunal Mumbai has held that receipts from carbon credits are taxable under Section 115BBG of the Income Tax Act. The ruling affects taxpayers earning carbon credit income and their advisers handling assessments and appeals. Practitioners facing similar disputes should review the tribunal's reasoning, since it may guide future assessments.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/carbon-credit-receipts-taxable-section-115bbg-itat-mumbai.html",
+    "published_at": "2026-12-06T11:31:31+00:00",
+    "fetched_at": "2026-12-06T11:33:22.190702+00:00"
+  },
+  {
+    "id": "a266abf689fac3c2e2ef",
+    "headline": "ITAT Delhi: Offshore Supplies Not Taxable Without Income Attribution to Indian Operations",
+    "summary": "The ITAT Delhi has held that offshore supplies are not taxable in India unless income is attributed to Indian operations. The decision clarifies that taxability depends on income linked to Indian business activity. Companies and tax practitioners dealing with cross-border supply arrangements should note this attribution requirement when assessing Indian tax exposure.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/offshore-supplies-not-taxable-without-income-attribution-indian-operations-itat-delhi.html",
+    "published_at": "2026-12-06T11:29:33+00:00",
+    "fetched_at": "2026-12-06T11:33:22.190747+00:00"
+  },
+  {
+    "id": "8cf7250e96701a08d6c9",
+    "headline": "ITAT Delhi: Offshore Supplies Not Taxable Without Income Attribution to Indian Operations",
+    "summary": "The Income Tax Appellate Tribunal, Delhi bench, has held that income from offshore supplies is not taxable in India unless it is attributed to Indian operations. The ruling affects non-resident suppliers and Indian entities dealing with overseas sales contracts. Advisers assessing Indian tax exposure on such transactions should check whether any income is linked to Indian operations.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUXV5OWVuTXNtSFNKS2VwcXJtNG1aWFFrLUpCa3F5OWszcjVzaFVRV00tbXdUQ2V0dWd2OGN3WHIxakk1eFRvT1AtQjNiU1U3RUhIOTFJbl90V290aUtlVng5N1RGd0N0VzdVT3hKdnVXem5EUm5aMlR5VF9mTnVUNW13aEZKOE1PVnFTM19qUHJIZFdZSVBIQk85S2xMSU80Ymsxb3NkRVVfVGROaUVueXpfUkViZ201SUtLQw?oc=5",
+    "published_at": "2026-12-06T11:29:33+00:00",
+    "fetched_at": "2026-12-06T11:33:27.361559+00:00"
+  },
+  {
+    "id": "409b1df08c143b914550",
+    "headline": "ITAT Chandigarh: No Notional Interest Where AE, Non-AE Receivables Treated Equally",
+    "summary": "The Income Tax Appellate Tribunal, Chandigarh, has held that no notional interest can be added on receivables owed by associated enterprises where the same receivables from non-associated enterprises are treated on an equal footing. The ruling matters for taxpayers facing transfer pricing adjustments on receivables from group companies, and for practitioners defending such positions before tax authorities.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/no-notional-interest-ae-non-ae-receivables-treated-equally-itat-chandigarh.html",
+    "published_at": "2026-12-06T11:29:07+00:00",
+    "fetched_at": "2026-12-06T11:33:22.190775+00:00"
+  },
+  {
     "id": "180f1e946fb5bf6a8cc4",
-    "headline": "ITAT Dehradun: Stamp Vendor's Commission Alone Is Turnover for Tax Audit",
-    "summary": "The Income Tax Appellate Tribunal at Dehradun has held that, for a stamp vendor, only the commission earned qualifies as turnover when determining tax audit applicability. The ruling settles that the gross value of stamps sold on behalf of the government is not counted in turnover. Stamp vendors and practitioners advising them on tax audit thresholds should note that the commission amount alone is the relevant figure.",
+    "headline": "ITAT Dehradun: Stamp Vendor's Commission Alone Constitutes Tax Audit Turnover",
+    "summary": "The Income Tax Appellate Tribunal, Dehradun, has held that a stamp vendor's commission alone constitutes turnover for tax audit. Under this ruling, the face value of stamps sold is not treated as turnover. Chartered accountants handling tax audits for stamp vendors should treat commission income as the relevant turnover.",
     "category": "Judgments",
     "source": "TaxGuru",
     "link": "https://taxguru.in/income-tax/stamp-vendors-commission-constitutes-turnover-tax-audit-itat-dehradun.html",
     "published_at": "2026-12-06T11:28:13+00:00",
     "fetched_at": "2026-12-06T11:28:22.365679+00:00"
+  },
+  {
+    "id": "233b780edd0d42b2a397",
+    "headline": "ITAT Dehradun: Stamp Vendor's Commission Alone Is Turnover for Tax Audit",
+    "summary": "The Income Tax Appellate Tribunal at Dehradun held that for stamp vendors, only the commission earned counts as turnover for tax audit purposes under Section 44AB. Gross sales of stamps and papers sold on behalf of the government are excluded. Stamp vendors and their tax auditors must now determine audit applicability based on commission income alone.",
+    "category": "Judgments",
+    "source": "ICAI",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV3dPc1RxN1pabWVrWi1lTmd1VVUzQWpvZXlOOVhhdWlJTXEyWWVhNThUcXJUSWs5cnRnZDJYOWlFUENjZ0h2TkFmZUtzMXVMSGpVam5HNW11dWc1MzR0RTdXZ1otcVdSTnEweUk4WnJaVVhkSXFmLU1oWW9nSUhjODJTZkJwQ2ZOQkRCMFFaWkdzUGJZLXB3VktNRVZsb1ZSOGxza3pRdw?oc=5",
+    "published_at": "2026-12-06T11:28:13+00:00",
+    "fetched_at": "2026-12-06T11:33:26.974728+00:00"
   },
   {
     "id": "e98f920aa2b0587ec04f",
@@ -18,6 +88,16 @@
     "link": "https://taxguru.in/income-tax/section-263-revision-based-borrowed-satisfaction-unsustainable-itat-delhi.html",
     "published_at": "2026-12-06T11:26:26+00:00",
     "fetched_at": "2026-12-06T11:28:22.365932+00:00"
+  },
+  {
+    "id": "187639ff3acb1564a5cd",
+    "headline": "ITAT Delhi Quashes Section 263 Revision Based On Borrowed Satisfaction",
+    "summary": "The Income Tax Appellate Tribunal, Delhi, has held that a revision order under Section 263 cannot stand where the Principal Commissioner's satisfaction was borrowed from an audit objection without independent application of mind. The ruling stresses that the revising authority must examine the assessment record itself. Practitioners handling Section 263 proceedings should note that such revisions may be set aside on appeal.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0pJdzZCTHlCWFhKY3RfTXNOVkRkWHptQkd5SWtVXzQwZ1o1Vzc5QmNfR0ViZWRzSG9oOWlmMXFhOGxWSTR5WkFmTGJCUXQ2N2MzaGdZV1B1SENBU0tvbmduUVg0VHdxVWxzMWd3dFZBMUpTSzdJMXZQaGh1Q3dXSXk3OHFjOC0zTzlFV29ORHZKdnRnQXhnWFhaU2hnOWxrT0lCVXRTdVFBb1Zx?oc=5",
+    "published_at": "2026-12-06T11:26:26+00:00",
+    "fetched_at": "2026-12-06T11:33:27.361836+00:00"
   },
   {
     "id": "40be97b17fbcd27a7c62",
@@ -2918,85 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMkJ1SXRYQVlsblhSVDNhQ29JZnh3aS1pYUJQTE16b0tFdy1xdVcxY0lMdkM5NEFwSTIxWkF4alQ4ODRmM0pNN3A4Y2kzTWdteWhpWTBZZ2hUNHJGaks3QmNQUjdZSEx3TDJzeGtSWEVXRHRBeFJIZXNnU2ItcE9idUZLcndvLXlrTUJjNjVRYi12SHBSaEUyUllhclRHek52QUpxeTZQdzllZEtfY3RNSVA3Rm9LZnNfTWo0RzZPbnlaOFU?oc=5",
     "published_at": "2026-12-05T07:55:32+00:00",
     "fetched_at": "2026-12-05T14:52:34.417588+00:00"
-  },
-  {
-    "id": "bf4db0962773897b9dd4",
-    "headline": "NCLT Kolkata: Separate Capital Reduction Not Needed Under Composite Amalgamation Scheme",
-    "summary": "NCLT Kolkata has held that a company need not run separate capital reduction proceedings when its amalgamation is approved through a composite scheme. The ruling affects companies planning mergers and their advisers, who can fold capital reduction into a single amalgamation scheme rather than pursuing it independently.",
-    "category": "MCA/Company Law",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/company-law/separate-capital-reduction-proceedings-not-required-composite-amalgamation-scheme-nclt-kolkata.html",
-    "published_at": "2026-12-05T07:53:10+00:00",
-    "fetched_at": "2026-12-05T07:57:37.638249+00:00"
-  },
-  {
-    "id": "d83560840bf45db9f725",
-    "headline": "NCLT Delhi Approves Demerger Scheme With Resultant Company Share Capital Reduction",
-    "summary": "The National Company Law Tribunal, Delhi Bench, has approved a demerger scheme that includes a reduction of the resultant company's share capital. The approval affects the companies involved in the demerger and their shareholders. Professionals advising on corporate restructurings should note this NCLT-approved treatment of share capital reduction within a demerger.",
-    "category": "MCA/Company Law",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/company-law/nclt-delhi-approves-demerger-scheme-incorporating-reduction-resultant-companys-share-capital.html",
-    "published_at": "2026-12-05T07:52:11+00:00",
-    "fetched_at": "2026-12-05T07:57:37.638312+00:00"
-  },
-  {
-    "id": "2df67e8e66bdbcb8ce29",
-    "headline": "Madras HC: ED Cannot Supervise Investigation Conducted by Another Agency",
-    "summary": "The Madras High Court has held that the Enforcement Directorate cannot supervise an investigation being conducted by another investigating agency. The ruling clarifies the limits of ED's authority over probes run by other bodies. It matters for practitioners advising clients facing parallel or multi-agency investigations, where the scope of each agency's role may be contested before courts.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/ed-cannot-supervise-investigation-conducted-investigating-agency-madras-hc.html",
-    "published_at": "2026-12-05T07:51:34+00:00",
-    "fetched_at": "2026-12-05T07:51:59.288477+00:00"
-  },
-  {
-    "id": "daa6ba74f272e4613c91",
-    "headline": "NCLAT Delhi Allows Restoration of Company Struck Off by ROC Due to Substantial Assets",
-    "summary": "The National Company Law Appellate Tribunal in Delhi has held that substantial company assets can justify restoring a name struck off the register by the Registrar of Companies. The ruling affects companies facing strike-off proceedings and the professionals who represent them. Directors and advisors should review whether their company's asset position supports seeking restoration before the appropriate forum.",
-    "category": "MCA/Company Law",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/company-law/substantial-company-assets-justify-restoration-struck-off-roc-nclat-delhi.html",
-    "published_at": "2026-12-05T07:49:59+00:00",
-    "fetched_at": "2026-12-05T07:51:59.288702+00:00"
-  },
-  {
-    "id": "832ff1797cb051258fc8",
-    "headline": "NCLAT Delhi Restores Company Struck Off by ROC Due to Substantial Assets",
-    "summary": "The National Company Law Appellate Tribunal in Delhi has held that a company struck off by the Registrar of Companies can be restored to the register where it holds substantial assets. The ruling means significant assets can justify restoration, which may matter to companies, directors and shareholders facing ROC strike-off proceedings. Practitioners advising on strike-off matters should note this reasoning when considering revival petitions.",
-    "category": "Judgments",
-    "source": "MCA",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX21JbWZORHVmQXJ0WmZrZDN4SFB3eWhjM3NGS1NwLWFiQi02OExxX1RjVXZ4QmlnUzBFaXZveTZ3SWtESVBSVnl4Uk1mNDZBZDlMc3phSl94TGhsSmJfNS05bE15R0xZUGJVWU1MM2dHdmRPcmU2WGlGQnppU1NuTHdlMkZGdU51Nkt3dmNwMzV6MjVqNnFiUW5KODNyb1E3ampPWHk2R01QVS1Ca2c?oc=5",
-    "published_at": "2026-12-05T07:49:59+00:00",
-    "fetched_at": "2026-12-05T08:27:45.428006+00:00"
-  },
-  {
-    "id": "8c40dc655444abbbeb73",
-    "headline": "Madras HC Dismisses Customs Writ Appeals After Adjudication Completed",
-    "summary": "The Madras High Court has dismissed customs writ appeals after adjudication proceedings were completed. Importers and customs litigants facing writ petitions in similar situations should note this outcome when assessing pending challenges. Readers can refer to the TaxGuru report for the complete details of the matter.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/custom-duty/madras-high-court-dismisses-customs-writ-appeals-completion-adjudication-proceedings.html",
-    "published_at": "2026-12-05T07:49:18+00:00",
-    "fetched_at": "2026-12-05T07:51:59.288744+00:00"
-  },
-  {
-    "id": "4ce156909edf45c41a13",
-    "headline": "ITAT Hyderabad excludes six transfer pricing comparables, orders receivables interest recalculation",
-    "summary": "The Income Tax Appellate Tribunal in Hyderabad excluded six comparable companies from a transfer pricing analysis and directed the assessing officer to recalculate interest on receivables. The ruling affects taxpayers with international related-party transactions and their transfer pricing consultants, who may need to revisit comparable sets and arm's length margins in their documentation.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/itat-hyderabad-excludes-transfer-pricing-comparables-directs-receivables-interest-recalculation.html",
-    "published_at": "2026-12-05T07:48:59+00:00",
-    "fetched_at": "2026-12-05T07:51:59.288781+00:00"
-  },
-  {
-    "id": "61d2bc893961bd67b1c9",
-    "headline": "ITAT Hyderabad Excludes Six Transfer Pricing Comparables, Orders Receivables Interest Recalculation",
-    "summary": "The Income Tax Appellate Tribunal (ITAT) Hyderabad has excluded six comparables from a transfer pricing analysis and directed recalculation of interest on receivables. Comparables are benchmark companies used to test whether related-party transactions were at arm's length. Taxpayers with international related-party dealings and their advisors should review how benchmarking and receivables interest were computed in this ruling.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaTlQcnZjcFFDem5EeklLMGpPQW93Z1RLMlE3NnNaMmZwbGNVNnNUajFnYlRBT2tSbl9rSnJsX2dpeEVvbWEyS0pUYlI3eGphR1F0SEkwa2lBVGlWLWw5XzVDUmgwMmJlQ3ludy1GRjNRVnFPa3ZFYnZuNDNtTGlFUk9JTkdFTmZqSUQ3XzBwTjdTaFpGUTdWMkVMRm5keFAtUGVWUWtuYTJ6WnlKTHB1MzVieWRGZzdmY0RacVBZeEU4Z3YyUjZ5UEtn?oc=5",
-    "published_at": "2026-12-05T07:48:59+00:00",
-    "fetched_at": "2026-12-05T14:52:34.416879+00:00"
   }
 ]
