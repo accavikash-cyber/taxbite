@@ -22,12 +22,22 @@
   {
     "id": "d80cd26a4841ad460ab7",
     "headline": "ITAT Delhi Quashes Additions Beyond Limited Scrutiny Scope Lacking Mandated Approval",
-    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal held that additions made beyond the scope of a limited scrutiny assessment, without the mandatorily required approval, are invalid. The Revenue's appeal in ACIT vs Lex & Legal Service was dismissed. The ruling matters for assessing officers who expand limited scrutiny without prescribed approvals, and for taxpayers facing such additions who can challenge them on procedural grounds.",
+    "summary": "The Income Tax Appellate Tribunal Delhi held that additions made beyond the scope of a limited scrutiny assessment, without the mandated approval, are invalid. The Revenue's appeal in ACIT vs Lex & Legal Service was dismissed. The ruling matters for assessing officers and taxpayers, since scrutiny confined to specific issues cannot be used for unrelated additions without required procedural approvals.",
     "category": "Judgments",
     "source": "Judgments",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOEVsUk5wQXlDd3NFR3NJdjg4VW1ZZFRrRUN2MUJqbEk2cWdLeFhtU0VwOVBsUWJvbGVtTElPbGVGTUZCeEJ5T2w0VmVIYW4tZ2VrZjh3eUdySkFJZmFHblFhZFV6cE5udXRjZ2ZicFd3T1VIMkpuWU9laXdDeHpNMjFybnYxOFlZU0lKNjU1Z09Kc2hQcDl1X2VMczZQczFiUUp5dnVBbnR2dw?oc=5",
     "published_at": "2026-12-06T02:12:13+00:00",
     "fetched_at": "2026-12-06T05:05:13.004656+00:00"
+  },
+  {
+    "id": "6781a463627bd38b5a22",
+    "headline": "Supreme Court Lets Courts Award Compensation for Delayed Statutory Interest on Refunds",
+    "summary": "The Supreme Court dismissed the Revenue's appeal and held that courts can award compensation where there is inordinate delay in paying statutory interest on a tax refund. The ruling protects taxpayers who wait unreasonably long for interest already due. Practitioners advising clients on refund claims may now seek compensation alongside statutory interest where the department's delay is inordinate, strengthening recovery options.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX3Y3ZG9GUE41OE9GdHdsdHU1M3JEVkZCRDVxU19fTC10Y0Y5QnRfNUF4WHhzV3kwRVJOc2g2WnIwbmZRODFtZllNU1d5RFpfTTNpQ1FWNGFod01UTGh2Zm5yaWFIYm9HWTVlYW1mRFptR04tVkI5X01Jd1hmeHZHMi1iV1FUdnM0b1VNaHUxc3J5N1pxa3BBMHpYUXpuQXJGM213YVV3ZnFIVVNBeXc?oc=5",
+    "published_at": "2026-12-06T02:09:43+00:00",
+    "fetched_at": "2026-12-06T05:10:17.905607+00:00"
   },
   {
     "id": "948fa198953259b050d2",
@@ -68,6 +78,16 @@
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNm9XZW4xbEU2azZQOUtJdl8zdU12MmFWd2hnRHhReDNVX3dUYzEwbGI3WmI4WDBHT3FwSHFCVzdwRW9uendnOUtwd2QyUHpLaE1ZckZMaUVpOE5EWnlvVkhfeGg5UWxnb2ZxLVVPR0RIaUM3Zk1YcnB5TVNuU2VQaDg5bjFRNk5LR0J4bUZVcTZoYWhLX3Z3Q185M21JcWtoN1F4Ng?oc=5",
     "published_at": "2026-12-06T01:14:18+00:00",
     "fetched_at": "2026-12-06T04:25:44.242380+00:00"
+  },
+  {
+    "id": "6c501182709a3f127bc4",
+    "headline": "ITAT Ranchi Allows Section 115BAC Claim Despite Late Form 10-IE Filing",
+    "summary": "The Income Tax Appellate Tribunal in Ranchi allowed an assessee's appeal, holding that a Form 10-IE on record before the return due date permits a claim under Section 115BAC. The ruling offers relief to taxpayers who opted for the concessional regime but whose Form 10-IE was filed late. Practitioners handling similar Section 115BAC disputes may rely on this decision.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHloSVlYU25yMkdVZkZyNUJpcjU3aDZNQzNqR0MzZGR3SDJwdjlvS2ZzSXRuQjlqTUI0QTdhV1Q5Zy1zNkZIbk9ReFU3blNCaEs4QjBrVnpBWmduazRWN0czMUk5OTh6QUxzc1pJS09QRGJtenAzTThlLTh4eTFNOFpMbkJmRTIyeGhtSUtTRTBQdUxHT0VkQ3ZrNE1JUkMwZDFqcEdGNDRhZw?oc=5",
+    "published_at": "2026-12-06T01:14:18+00:00",
+    "fetched_at": "2026-12-06T05:10:17.906062+00:00"
   },
   {
     "id": "430aae69604237e10d1f",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMjI3eWw0bDNvQlVxRGJzV1JrMXRweC1naWgxSExmNHpiTVk1blZ2dEhOWkhuaE9BYTc5elRnTlI3SDdpQVc0SmtEZ3hLVDJxb1o3WEREdzVKWTljLWROM3YyUzc1UFQzMW9aVGE2ZVlVM1pUUVpITnVZNXdtR2VNQTdyOThqUXA0VmhQelN6S3Q4VmF5cGsxV3FSbXM0NmVIVG9Hd1JtVHhKMExjWmE0RWM4RjBtNmNId1RrcVlLN3MyS0NZb0I3Mm13?oc=5",
     "published_at": "2026-12-05T03:29:00+00:00",
     "fetched_at": "2026-12-05T03:41:43.971364+00:00"
-  },
-  {
-    "id": "d5c20bbd97096a5b3636",
-    "headline": "Supreme Court Upholds Strawboard as Paper and Pulp Under Income Tax Act",
-    "summary": "The Supreme Court has dismissed the Revenue's appeal on the classification of strawboard. The court affirmed that strawboard falls within the definition of 'paper and pulp' under the Income Tax Act, entitling the manufacturer to the associated tax benefits. The ruling settles the classification question in the manufacturer's favour, and is relevant to paper and pulp manufacturers claiming these benefits.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ObGoxbzJaa0JRUF95N1h3UlZXQ3RyenBpeU1MeGZxZkJ4RkRNbDhJaE1BLUxoMGhyZWhDeTNkQjNhQ3JPakRLZU9HV0lZR2xDZlhmY2hRZTJkalByeURJRzdISlR2dw?oc=5",
-    "published_at": "2026-12-05T01:04:12+00:00",
-    "fetched_at": "2026-12-05T14:27:38.577309+00:00"
-  },
-  {
-    "id": "5f84934997022d09341d",
-    "headline": "Supreme Court Rules Cold Storage Activities Not Processing Under Section 2(7)(c) Finance Act 1973",
-    "summary": "The Supreme Court dismissed a cold storage company's appeal on its tax classification. The court held that cold storage activities do not amount to processing of goods under Section 2(7)(c) of the Finance Act, 1973. The ruling affects cold storage operators and tax practitioners advising them on classification of such activities, and clarifies how the processing definition applies to their business for tax purposes.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrRWdkUi13QTgzWGJSQ0p0YVE5VTdkMHFSN2FRcXkyeEhWRWdWRGk5M2wtQmhTZ2FiTWZWSXpDNXJiblg0ZmxNcExOYVBDSDdDQ0U0WVI2ZmttbzhQb3ctMDNhVU5QQQ?oc=5",
-    "published_at": "2026-12-05T00:15:54+00:00",
-    "fetched_at": "2026-12-05T01:34:59.657558+00:00"
   }
 ]
