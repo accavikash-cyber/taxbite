@@ -1,5 +1,35 @@
 [
   {
+    "id": "b99c6d1cc4910c136652",
+    "headline": "ITAT Ahmedabad Upholds 65:35 Profit Split for Oncology Formulation Sales",
+    "summary": "The Income Tax Appellate Tribunal at Ahmedabad has upheld a 65:35 profit split applied to sales of oncology formulations. The decision matters to pharmaceutical companies and their tax advisers using similar profit allocation arrangements. Practitioners handling profit split disputes in the pharma sector should review the ruling and its reasoning before advising clients.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-ahmedabad-upholds-65-35-profit-split-oncology-formulation-sales.html",
+    "published_at": "2026-12-06T10:02:29+00:00",
+    "fetched_at": "2026-12-06T10:03:05.755356+00:00"
+  },
+  {
+    "id": "465e465e4f0dab0a04b1",
+    "headline": "Sandstone Tile Conversion Qualifies for Section 80-IB Deduction: Rajasthan HC",
+    "summary": "The Rajasthan High Court has held that converting sandstone blocks into polished tiles qualifies for the deduction under Section 80-IB of the Income Tax Act. The ruling matters to assessees running stone processing units that claim this deduction, since it confirms polishing and tile conversion can satisfy eligibility. Practitioners handling similar Section 80-IB claims should review the judgment.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/conversion-sandstone-blocks-polished-tiles-qualifies-section-80-ib-deduction-rajasthan-hc.html",
+    "published_at": "2026-12-06T10:01:51+00:00",
+    "fetched_at": "2026-12-06T10:03:05.755591+00:00"
+  },
+  {
+    "id": "62a13fa07b2b34ef849e",
+    "headline": "Retrospective Section 9(1)(vii) Amendment Cannot Justify TDS Disallowance: ITAT Panaji",
+    "summary": "The ITAT Panaji bench held that a retrospective amendment to Section 9(1)(vii) of the Income Tax Act cannot justify disallowance for non-deduction of TDS. Taxpayers and practitioners facing TDS disallowances based on this retrospective change now have a tribunal ruling to cite in their defence against such additions.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/retrospective-amendment-section-9-1-vii-cannot-justify-tds-disallowance-itat-panaji.html",
+    "published_at": "2026-12-06T10:01:22+00:00",
+    "fetched_at": "2026-12-06T10:03:05.755654+00:00"
+  },
+  {
     "id": "659ea2975a66ea1e68bd",
     "headline": "SC clears Adani's Dharavi project; NCLAT issues Rs 1,571-crore Jet Airways order",
     "summary": "The Supreme Court has cleared Adani's Dharavi project, and the National Company Law Appellate Tribunal (NCLAT) has issued an order involving Rs 1,571 crore in a Jet Airways matter. Both developments feature in a legal roundup of court and tribunal decisions, with the NCLAT order carrying a Rs 1,571-crore figure.",
@@ -108,6 +138,16 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX3Y3ZG9GUE41OE9GdHdsdHU1M3JEVkZCRDVxU19fTC10Y0Y5QnRfNUF4WHhzV3kwRVJOc2g2WnIwbmZRODFtZllNU1d5RFpfTTNpQ1FWNGFod01UTGh2Zm5yaWFIYm9HWTVlYW1mRFptR04tVkI5X01Jd1hmeHZHMi1iV1FUdnM0b1VNaHUxc3J5N1pxa3BBMHpYUXpuQXJGM213YVV3ZnFIVVNBeXc?oc=5",
     "published_at": "2026-12-06T02:09:43+00:00",
     "fetched_at": "2026-12-06T05:10:17.905607+00:00"
+  },
+  {
+    "id": "dff0e00eacc7f6d8d0eb",
+    "headline": "Bombay HC Partly Admits Revenue Appeal on Cash Donation Addition, Section 13(1)(c) Question Declined",
+    "summary": "The Bombay High Court has partially admitted the Revenue's appeal against an addition made on account of cash donations. However, it declined to entertain the question on the scope of exemption denial under Section 13(1)(c) of the Income-tax Act. Trusts and charitable institutions claiming exemptions should note the ruling, which affects how the Revenue's remaining appeal grounds proceed.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNFBCTHV4akNJbUdvdVF0U0FsVmZUNkktZlQ1ZWxqZU15NXB0Z3lzNXhzSmhEemR2N3dxdjY3dE5QYmpKcF9kdFhtQW5NOEVMc2NwZzlueF9ieEh0TWNOTDJCTjVXcElFUUdNUl9nTndOVTY4Y1RiYkIyNUpSbnlUMURoU1NuajUyUU1td0Qtd2FhdXJoRlE0RmZ4ckZ0WWJ1OHY0ZHhJcWxZZw?oc=5",
+    "published_at": "2026-12-06T02:08:01+00:00",
+    "fetched_at": "2026-12-06T10:03:11.799101+00:00"
   },
   {
     "id": "ea4d9ebbf20eb9ea99f7",
@@ -2958,45 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxObEdUd2lQMFE3WTBKQlhBdjc4MlRuYWxNb2M2U1RjM3gzSGNIUk9ERTNJQWFNSF9KMmdScWQzTnRTNDB5ems2SzFiN0ZRTHNCc1ZTNl9hZEV3bWNCZnplVjc2OXJjYlFxZDhXUVVRbWxaR0p5QmtCQ2pSQzZ5c1Mtd0JvWWVlNW1qV0lmZDZJYmZzbExyQmVfRDMzYTRUT0dDbXg3aHdST3V6UC10UFBDVWZpbGl1NDJJZWhqS3lCaS14UEpNT3RXOWJodkM2aVFQR3o4V2oyZXl5dE1rbGJ0OUlpRXJ3QkptU0NISnhfQmw3VGp3T1JIUl9FZlpXQWRvUVB2eHo0SGJFclJwUUlXYjRUQllqbXUtWGw4RXR0cndXY2c4QzFaRnhZdkd1QllvR083WmtlRGk2bnJoa3ZsbWZ3MHFnVFFlTTJSMldNUDlRSF9qYm9SOE5BN1BWbHlCTHFsY09vTWNCUzJ4M0dqMll3OHp2TmNhZVltai1ENGJrR2Z1b3VOVGlSRmZYSEVtNnVHNlZxVHJVbXMxdkt0SNIBpgNBVV95cUxOTlBDX2NYQjQyT3JaM3g5bFBHWDljc1hnMmM2NTNBY0NYaS1fR1hYT1RCXzlwMHpJcVBnb2M1WGYwRU5wb2FzeUFJNGFPYVE5S2wzeDk1MUJncWpGblVWQ1NobWZjQ3pGSDhFUVF2QVlsMlh1VnBuWUppdlFOUXItNFB1bHpoOXZndFlES2RsQVNCNDh5SG1TWk13Z1dKcllUcXhOTmdrVG5pOTFvcHdCUHF1eXRuUkZlbm5zeWdqajJVVDRQcHhKdnZuV2hVd1NlTlRjU3dRd1NoanZKY1J3UGZ2RTRDbmZaYl9fRE1JQVR5Z0w2WXAzaDhLTW9Mak5DS1BXc2FzUElGY0JQd1FEaVBIcENnbXAwYTVDdDk4aWVxcFJlM1VHdVlUZGZBQk95d21iUTZNRFBSaUI0Zk9ES2c1M0dPbDlHYlQ2bDZCMkl3dTk1ODFrb1lRZllmcTZQREtjQXJRUG5Yc05lZl9OQkR1enY2X3FCUm14TEtIMXhqSXY0bXVQbk1SbUU1Nm04OXExc3Y5OUo5WVZEckVsTFhBcUhlQQ?oc=5",
     "published_at": "2026-12-05T04:31:00+00:00",
     "fetched_at": "2026-12-05T06:46:19.791430+00:00"
-  },
-  {
-    "id": "1b20027785e8d4e4ca05",
-    "headline": "SEBI's new advertisement code from April 2027: clients asking yet?",
-    "summary": "SEBI's new advertisement code is scheduled to take effect from April 2027, prompting practitioners to ask whether their clients are already raising questions about it. Professionals advising SEBI-regulated clients should track the timeline and plan for the change well before that date. Relevant advertising norms for regulated entities will apply from the April 2027 start date.",
-    "category": "SEBI/RBI",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHlBdUoxRDYtTXN6ZmlncURGTUVNMGU4enh4TWpOVG02SDdtcUhoWUhKVFFmLS10ZXBpYXhTcmJINEVjLW0wY0xlT1A0ZTQ1UUdEellXMGRKeWRHYTlfTzRaR1ZQS1pfd3NqbGVjREdiWGtZSWFGTnhPWHFvOENLclluRXR6N1JuNkVma0VmeXpZZ1RzRWxwRVpCN0xPUUpGZHU5SjBhcGlyMW00cGJyNnNFTjVKSElJTzI0cVQxa0ZKdTBLWmtz?oc=5",
-    "published_at": "2026-12-05T04:23:00+00:00",
-    "fetched_at": "2026-12-05T07:16:32.888875+00:00"
-  },
-  {
-    "id": "ebd1feca5dd370cb0c7d",
-    "headline": "CBDT simplifies requirements for claiming DTAA benefits",
-    "summary": "The Central Board of Direct Taxes has simplified the requirements for claiming benefits under Double Taxation Avoidance Agreements, making treaty relief easier to obtain. Taxpayers, including non-residents and Indian residents, are affected by the change. Chartered accountants and tax practitioners advising clients on treaty claims should review the revised requirements and update their compliance procedures accordingly.",
-    "category": "Direct Tax",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc2FJR3dTeEJSYkczVGlULUNMZkNxQXdiSEJFZ1haLVB1SlZtXzhyenc1b0RBMTFzTnVsTzZSdVYxSXRMNFVoaVd1WGZ5a2RKM1RKaEFOelZUSkN2eDJSaDZ1X3lCbFVZdnd5NlphSDRXd3g4aXJoVHpWblptUlVpMkhpNzcwQTJLSktjYXRHdkhTeDdRd04xN1l5ZDJkdVlaV21NYm52amE2bmdnZURnWkFCZy1XZnNfNFR1R09TLWM?oc=5",
-    "published_at": "2026-12-05T04:18:01+00:00",
-    "fetched_at": "2026-12-05T13:46:57.837553+00:00"
-  },
-  {
-    "id": "7d055299c4579b3c8d33",
-    "headline": "CBDT Notifies New Forms 41 and 41A for DTAA Relief Claims",
-    "summary": "The CBDT has notified new Forms 41 and 41A under the Income Tax Rules 2026 for claiming relief under Double Taxation Avoidance Agreements. Taxpayers seeking DTAA benefits, including residents with foreign-source income, must use these forms when making such claims. Chartered accountants and tax practitioners should review the new forms and filing requirements to ensure correct and timely treaty relief claims.",
-    "category": "Direct Tax",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNXR1WmFDNW8xMGp6Q3BoNmI1MmpDa09WSG9RSTJlUVN5dU81VFlDNEpEcjl6c2JVamdmWkg1TzVlLVh2RG9YRU0tb2NsU0hoemJ6WjJXZ0VfOFlwQWNyLWQ0c3NiV2JsVG5kTnpGVjV0QkpkZDBhYzktanNCeE9VdDNXVUlJU09nbGNMZTh5Z3JIRDdyRTlTNWJ1eHdNb0J3T1VSUFl3ZjJrNGdNWUlFQlRiTmN0MHl2Nkx3bWxuTnktdUNwOFdTYm5R?oc=5",
-    "published_at": "2026-12-05T04:16:00+00:00",
-    "fetched_at": "2026-12-05T04:27:08.199898+00:00"
-  },
-  {
-    "id": "bdf677ecc0b7430b05b3",
-    "headline": "RBI Standing Liquidity Facility for Primary Dealers Fixed at 6.00%",
-    "summary": "The Reserve Bank of India has issued Notification No. RBI/2026-27/323 on the Standing Liquidity Facility for Primary Dealers, fixed at 6.00%. The notified rate applies to primary dealers seeking liquidity support from the central bank under this facility. Advisors serving primary dealers, including finance teams and compliance professionals, should review the notification and its terms for treasury planning.",
-    "category": "SEBI/RBI",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR3JJOHJuQUFtVEFtdkdBSEctaV9iTjVrU2JCdXlhM01Jd3BhWmpjeW16M3hURFZhRE53STZISmMtTk11aS14eVk0Si1BaVN0TVMwRF94RkprSEFPWTlsY3FoS21oanJYcXotWkRPT0hGTVRRTXhoRlFPOEZCNE9jR01OUTdwRGZiNlZ2RnhXUG5hNXlEQjJMY1NmRENOc0sxQTFTakpSZWQtb1lJMU92cXp5TE1ZUVY4VnVWU2RWemxranVUM0xINzRNY2cwTXFSNXpuLVBVSE40YjRiOGpHWg?oc=5",
-    "published_at": "2026-12-05T04:11:00+00:00",
-    "fetched_at": "2026-12-05T04:17:21.892278+00:00"
   }
 ]
