@@ -1,5 +1,15 @@
 [
   {
+    "id": "72d91f317a61a87d9cf1",
+    "headline": "Delhi HC Allows Delay Condonation Where CA's Inadvertent Error Caused Lapse Under Section 119(2)(b)",
+    "summary": "The Delhi High Court held that a chartered accountant's inadvertent error can justify condoning a delay under Section 119(2)(b) of the Income Tax Act. The ruling affects taxpayers whose filings were late because their CA made an honest mistake, allowing them to seek CBDT relief. Practitioners handling belated claims or filings should note that bona fide professional errors may support a condonation request, subject to the facts of each case.",
+    "category": "Judgments",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLWFfUkt3TGs3emkwWDdBTjE4bVdLMWd3ZlQzbnBjQklVS3BlMklxQjdDWUtweVNSWkdraWZwb1lJTm9Yc3VTdWVEbmR0cTRKMVBrTEpCUVdyYVZUQnJCZU50OFlUWVBISHNuRko4MzB4SnZ4eHpYNUFJZ3FMT0dkUHQ1RngwUnJnUEFtTWZEeHZnNTVncndNNURXeVBUQkItUlR5QlE4dFAzRVE?oc=5",
+    "published_at": "2026-12-06T10:50:10+00:00",
+    "fetched_at": "2026-12-06T10:53:03.587505+00:00"
+  },
+  {
     "id": "6d2eff4871932be52802",
     "headline": "Calcutta HC: Sections 112, 114 Penalties Disqualify Warehouse Licence Applicants",
     "summary": "The Calcutta High Court has held that penalties imposed under Sections 112 and 114 of the Customs Act can disqualify a person from obtaining a warehouse licence. Customs importers and warehouse operators who have faced such penalties should review their licence applications carefully. Tax practitioners advising clients on bonded warehouse licensing should assess whether past penalty orders could affect eligibility before filing fresh applications.",
@@ -448,6 +458,16 @@
     "link": "https://taxguru.in/income-tax/dcf-share-valuation-cannot-reduced-without-demonstrable-errors-itat-mumbai.html",
     "published_at": "2026-12-06T10:03:21+00:00",
     "fetched_at": "2026-12-06T10:08:13.091122+00:00"
+  },
+  {
+    "id": "2cd00c3c671e62b58558",
+    "headline": "ITAT Mumbai Rejects Reducing DCF Share Valuation Without Demonstrable Errors",
+    "summary": "The Income Tax Appellate Tribunal in Mumbai has held that a discounted cash flow (DCF) share valuation cannot be reduced unless its errors are clearly demonstrated. The ruling matters for tax practitioners and assessees handling share valuation disputes, since the tax authority must point to concrete mistakes rather than substitute its own view.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWFhfMHBkYVMxM3NSUTI0UmRLYWptZUpuWXVCU2FPaEtpVU42Tm5ONlRfT01ud1JmaGhsTEJLRkFFc2g5SjZtdTkyM2I0MEhnZDBhNlN2VWozQ2ItTFluNlM4NkViMVp3Qi1FNUlQNHRPdE5CNVBSY1JRNk1wSGpPLTZGaXJzYXdxc0lKdmlVOHRucWNOQ2pBa3k0VXVkX1R4RFZDU29ja20wLVF3a2c?oc=5",
+    "published_at": "2026-12-06T10:03:21+00:00",
+    "fetched_at": "2026-12-06T10:53:05.014230+00:00"
   },
   {
     "id": "b99c6d1cc4910c136652",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/goods-and-service-tax/rs-20-93-lakh-gst-demand-missing-bill-quashed-allahabad-high-court.html",
     "published_at": "2026-12-05T07:28:10+00:00",
     "fetched_at": "2026-12-05T07:31:43.367186+00:00"
-  },
-  {
-    "id": "8dec9802015acff4ae0b",
-    "headline": "UP E-Way Bill Seizure Quashed and Refund Allowed: Allahabad HC",
-    "summary": "The Allahabad High Court has quashed the seizure of goods under Uttar Pradesh e-way bill proceedings and allowed the taxpayer's refund claim. The ruling benefits consignors in Uttar Pradesh whose goods were seized in transit under GST. GST practitioners handling e-way bill seizure challenges in the state should note this decision.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/bill-seizure-quashed-refund-allowed-allahabad-hc.html",
-    "published_at": "2026-12-05T07:27:50+00:00",
-    "fetched_at": "2026-12-05T07:31:43.367263+00:00"
-  },
-  {
-    "id": "cf82d00fa9b365fb8795",
-    "headline": "Allahabad HC Quashes UP E-Way Bill Penalty for March 2018 Interstate Transport",
-    "summary": "The Allahabad High Court has quashed a penalty imposed under UP GST for an e-way bill linked to interstate transport of goods in March 2018. The ruling affects transporters and taxpayers facing e-way bill penalties for interstate movements from that period. Practitioners handling similar penalty or detention disputes should review the full judgment on TaxGuru before relying on it.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/bill-penalty-quashed-march-2018-interstate-transport-allahabad-hc.html",
-    "published_at": "2026-12-05T07:27:22+00:00",
-    "fetched_at": "2026-12-05T07:31:43.367323+00:00"
   }
 ]
