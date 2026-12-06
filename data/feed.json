@@ -1,5 +1,85 @@
 [
   {
+    "id": "3ee9b2436b1a27ce52cb",
+    "headline": "ITAT Chandigarh: Rejecting Funding Explanation Alone Cannot Sustain Section 69A Addition",
+    "summary": "The Chandigarh Bench of the Income Tax Appellate Tribunal held that an addition under Section 69A cannot be sustained merely because the explanation given for the source of funding was rejected. The ruling matters for assessees and practitioners defending unexplained investment or cash additions, since the Revenue must bring further material to support such an addition beyond rejecting the explanation offered by the taxpayer.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/rejection-funding-explanation-cannot-sustain-section-69a-addition-itat-chandigarh.html",
+    "published_at": "2026-12-06T10:37:41+00:00",
+    "fetched_at": "2026-12-06T10:38:01.905643+00:00"
+  },
+  {
+    "id": "3afa34a94a97a41e9493",
+    "headline": "Madras HC Quashes NRI Reassessment for Ignoring Reply and Omitting Draft Order",
+    "summary": "The Madras High Court has quashed a reassessment order passed against an NRI assessee. The court found the assessing officer ignored the assessee's reply and failed to issue the draft order before finalising the reassessment. The ruling is relevant to non-resident taxpayers facing reassessment proceedings and to practitioners handling similar cases where procedural safeguards were not followed by the tax department.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/madras-hc-quashes-nri-reassessment-ignoring-reply-omitting-draft-order.html",
+    "published_at": "2026-12-06T10:37:03+00:00",
+    "fetched_at": "2026-12-06T10:38:01.905883+00:00"
+  },
+  {
+    "id": "b46a325721dd21389733",
+    "headline": "ITAT Bangalore: Diageo's USL governance rights payment taxable under section 28(ii)(a)",
+    "summary": "The Income Tax Appellate Tribunal, Bangalore, has held that Diageo's payment for relinquishing governance rights in United Spirits Limited (USL) is taxable under section 28(ii)(a) of the Income Tax Act. The ruling matters for taxpayers and advisers handling compensation linked to giving up control rights in Indian companies. Practitioners should review similar arrangements carefully.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/diageo-payment-relinquishing-usl-governance-rights-taxable-28-ii-itat-bangalore.html",
+    "published_at": "2026-12-06T10:36:38+00:00",
+    "fetched_at": "2026-12-06T10:38:01.905927+00:00"
+  },
+  {
+    "id": "4248a03d38d4387075c0",
+    "headline": "ITAT Delhi: Creditor Write-Off Alone Cannot Establish Cessation of Liability",
+    "summary": "The ITAT Delhi has held that a creditor write-off alone cannot establish cessation of liability. The ruling affects taxpayers and practitioners who rely on such write-offs to reverse or claim income. Mere book entries are insufficient, so supporting evidence that the liability actually ended remains important when defending assessments and appeals.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/creditor-write-off-cannot-establish-cessation-liability-itat-delhi.html",
+    "published_at": "2026-12-06T10:36:09+00:00",
+    "fetched_at": "2026-12-06T10:38:01.905973+00:00"
+  },
+  {
+    "id": "3ec57b5935f7bb0d2b1c",
+    "headline": "ITAT Chennai: Mutuality Principle Cannot Bar Section 12AB Registration",
+    "summary": "The ITAT Chennai has held that the principle of mutuality cannot be used to bar registration under Section 12AB of the Income Tax Act. The ruling affects trusts and institutions seeking registration under this section. Practitioners handling Section 12AB applications, particularly for mutual bodies, should note that mutuality alone is not a ground for refusal.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/principle-mutuality-cannot-bar-registration-section-12ab-itat-chennai.html",
+    "published_at": "2026-12-06T10:35:16+00:00",
+    "fetched_at": "2026-12-06T10:38:01.906000+00:00"
+  },
+  {
+    "id": "73038d82f578692d4ba4",
+    "headline": "ITAT Chandigarh: Reassessment Limitation and Section 151 Approval Need Fresh Adjudication",
+    "summary": "The Income Tax Appellate Tribunal at Chandigarh has held that reassessment limitation and Section 151 approval issues require fresh adjudication. Section 151 governs the sanction a specified authority must give before a reassessment notice is issued. Taxpayers facing reassessment proceedings where these issues are contested should review the sanction and time-bar questions in their own cases.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/reassessment-limitation-section-151-approval-require-fresh-adjudication-itat-chandigarh.html",
+    "published_at": "2026-12-06T10:34:46+00:00",
+    "fetched_at": "2026-12-06T10:38:01.906047+00:00"
+  },
+  {
+    "id": "af691a36ea3ad6d35ce2",
+    "headline": "ITAT Mumbai allows Section 35(1)(ii) deduction for Herbicure donation",
+    "summary": "The Income Tax Appellate Tribunal, Mumbai bench, has allowed a deduction under Section 35(1)(ii) of the Income-tax Act in respect of a donation made to Herbicure. Section 35(1)(ii) provides a deduction for sums paid to approved scientific research associations, universities, colleges or institutions for research. Tax practitioners advising clients on similar donation claims should review this order.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-mumbai-section-35-1-ii-deduction-herbicure-donation.html",
+    "published_at": "2026-12-06T10:34:15+00:00",
+    "fetched_at": "2026-12-06T10:38:01.906088+00:00"
+  },
+  {
+    "id": "ca1ac3169c1efcd7947a",
+    "headline": "SC Sets Aside NCLAT Order Following Settlement in Jagran Dispute",
+    "summary": "The Supreme Court has set aside an order of the National Company Law Appellate Tribunal (NCLAT) in the Jagran dispute, following a settlement between the parties. The NCLAT is the appellate forum for orders of the National Company Law Tribunal, so company law practitioners and parties in similar corporate disputes should note the outcome.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/sc-sets-nclat-order-settlement-jagran-dispute.html",
+    "published_at": "2026-12-06T10:33:53+00:00",
+    "fetched_at": "2026-12-06T10:38:01.906112+00:00"
+  },
+  {
     "id": "ee29cb172466a091d0de",
     "headline": "Supreme Court: Quashing of FIR Does Not Bar SFIO Investigation",
     "summary": "The Supreme Court has ruled that quashing an FIR does not bar the Serious Fraud Investigation Office from investigating. This affects companies and directors facing SFIO probes under company law, since an earlier quashing of an FIR does not automatically end SFIO action. Practitioners should factor this into defence strategy where SFIO inquiries are pending.",
@@ -2918,85 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUE1vRnlpWnU4RHFuMllpaXFJMjU4SVdhNVRFeXpSLXdWbmVSSW5BeEpWYmxJejZqU0JHS05nVWR5MmcweUlYMHVRSGphQ2JocDVfRm1HTk5iVlpOOEtfZEgxM0pSNkpkN2ZfUGVCcXdqWXZlWnBKVmZ4QWRHQ2ZUdjJsY1ZjNlM5SWM2bnc1LWFHeGFMQnJYMUZtbGg2ZHdHZFBzMS1kOWZCVFY2NExqNnZ5X0hTVDBhaWtrYVJmQ3AxRVJaNTNj?oc=5",
     "published_at": "2026-12-05T07:18:00+00:00",
     "fetched_at": "2026-12-06T02:16:20.112637+00:00"
-  },
-  {
-    "id": "ae3c659db2ad976ca865",
-    "headline": "CESTAT Mumbai: No CENVAT Credit Reversal on Unsold Flats After Completion Certificate",
-    "summary": "The CESTAT Mumbai has ruled that CENVAT credit need not be reversed on unsold flats once a completion certificate has been obtained for the project. The decision affects real estate developers and service tax practitioners handling credit reversal on residential units left unsold after completion. Practitioners reviewing such projects should take note of this judgment.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/service-tax/no-cenvat-credit-reversal-unsold-flats-completion-certificate-cestat-mumbai.html",
-    "published_at": "2026-12-05T07:16:24+00:00",
-    "fetched_at": "2026-12-05T07:16:32.151891+00:00"
-  },
-  {
-    "id": "e9bb93b5dec01a7ec69b",
-    "headline": "CESTAT Mumbai Bars CENVAT Credit Reversal on Unsold Flats After Completion Certificate",
-    "summary": "The CESTAT Mumbai has held that builders need not reverse CENVAT credit on flats that remain unsold after the completion certificate is issued. The ruling offers relief to real estate developers facing demands for reversal of input service credit on unsold inventory. Tax practitioners advising builders should note this position when defending credit reversal demands before adjudicating authorities.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2wzQnRPNjIwTU8tS3VKQUFUQmhMelAxRmtkcXM3TzZuZTYzY2Z0X2hlNFdzam9vNWVNcXB0bk9EZEEwMUp3YURtZTBRX28zYjRXWnY0YkZnVW9kZHQ3X0lRN0V5NGEzVk12aFhmTDhqWTdIMVpBNlJOOXJQRXQtR3FkMEZ3TUxKeFlweHkxN2kyS1VlVUgyaWZkZXA4WnUxX3JrVWtSUHA1dXlwZUZPYg?oc=5",
-    "published_at": "2026-12-05T07:16:24+00:00",
-    "fetched_at": "2026-12-05T07:26:47.468837+00:00"
-  },
-  {
-    "id": "ca2a7cc0d41d7951e262",
-    "headline": "Cheque Dishonour Complaint Fails Without Proof of Payee's Proprietorship: HP HC",
-    "summary": "The Himachal Pradesh High Court has held that a cheque dishonour complaint fails where the complainant does not prove the payee's proprietorship. Practitioners handling cheque bounce matters, especially those involving sole proprietorship payees, should ensure such proof is placed on record before filing. The ruling underscores that the burden of establishing this link rests on the complainant.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/cheque-dishonour-complaint-fails-without-proof-payees-proprietorship-himachal-pradesh-high-court.html",
-    "published_at": "2026-12-05T07:15:29+00:00",
-    "fetched_at": "2026-12-05T07:16:32.152133+00:00"
-  },
-  {
-    "id": "b3bfe410abb4d24faaa0",
-    "headline": "ITAT Ranchi: Survey Disclosure Alone Cannot Justify Rs.3.96 Crore Addition",
-    "summary": "The Income Tax Appellate Tribunal at Ranchi has held that a disclosure made during a survey cannot by itself justify an addition of Rs.3.96 crore to income. The ruling affects assessees facing additions based solely on survey statements. Tax practitioners preparing appeals against similar additions should review the full order on TaxGuru before advising clients on the reasoning and facts relied upon.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/survey-disclosure-cannot-justify-rs-3-96-crore-addition-itat-ranchi.html",
-    "published_at": "2026-12-05T07:14:40+00:00",
-    "fetched_at": "2026-12-05T07:16:32.152187+00:00"
-  },
-  {
-    "id": "a630beb0c4869b944825",
-    "headline": "ITAT Ranchi: Survey Disclosure Alone Cannot Justify Rs.3.96 Crore Addition",
-    "summary": "The Income Tax Appellate Tribunal at Ranchi held that a disclosure made during a survey operation cannot, by itself, support an addition of Rs.3.96 crore to income. Assessing officers must now bring independent evidence before relying on survey-time statements for additions. The ruling affects taxpayers facing survey-based additions and practitioners appearing before the tribunal in such appeals.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVjAzcklfTURpQXdEclZrQmtldHJ2WEFNR3JRNXM4MkstY01RMnd4UFJOQnE3U1BLZExmOTltdmNDelZYWGc5ZWU2c0ZyVWhsTHVUVTN5OGZHUlVMV05ZdDVqVTdMZzIwR1JqYlljLVVQWHJTRUVvV3RXQmRxa3daOUNVaTdJcU5ZOW1LMHJsUThFRVhFX0dlMlNTQ1ZUUUhSX2J6YQ?oc=5",
-    "published_at": "2026-12-05T07:14:40+00:00",
-    "fetched_at": "2026-12-05T14:52:34.416608+00:00"
-  },
-  {
-    "id": "e5ec5611adb0610ca8d9",
-    "headline": "Supreme Court Holds Interest Under Sections 234A, 234B And 234C Mandatory",
-    "summary": "The Supreme Court has held that interest under Sections 234A, 234B and 234C of the Income Tax Act is mandatory. The ruling affects taxpayers who file returns late, default on advance tax, or pay insufficient advance tax, since the interest levy applies automatically. Practitioners advising clients on delayed filings and advance tax shortfalls should take note of this position.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/interest-sections-234a-234b-234c-mandatory-sc.html",
-    "published_at": "2026-12-05T07:14:25+00:00",
-    "fetched_at": "2026-12-05T07:16:32.152227+00:00"
-  },
-  {
-    "id": "edd95f9b2ac27a1397d8",
-    "headline": "ITAT Bangalore: AO Cannot Cherry-Pick Employee Statements to Disallow Business Expenditure",
-    "summary": "The Income Tax Appellate Tribunal (ITAT) Bangalore has held that an Assessing Officer cannot cherry-pick statements recorded from employees to disallow genuine business expenditure. The ruling means taxpayers claiming bona fide business expenses are protected where assessing officers rely selectively on such statements. Practitioners defending similar disallowances should cite this ruling before the tribunal.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/ao-cannot-cherry-pick-employee-statements-disallow-genuine-business-expenditure-itat-bangalore.html",
-    "published_at": "2026-12-05T07:12:09+00:00",
-    "fetched_at": "2026-12-05T07:16:32.152270+00:00"
-  },
-  {
-    "id": "a2ac92691b7bce72d479",
-    "headline": "ITAT Delhi Rejects Additions Based on Notional Stock Valuation and Over-Invoicing",
-    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal has set aside additions based on notional stock valuation and alleged over-invoicing. Taxpayers facing similar additions resting on estimated stock figures or invoice-price allegations may find this ruling useful in appeals. Practitioners needing the detailed findings can refer to the linked TaxGuru article.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/itat-delhi-rejects-additions-based-notional-stock-valuation-alleged-invoicing.html",
-    "published_at": "2026-12-05T07:11:29+00:00",
-    "fetched_at": "2026-12-05T07:16:32.152341+00:00"
   }
 ]
