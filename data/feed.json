@@ -1,5 +1,45 @@
 [
   {
+    "id": "f45179af87859fb23019",
+    "headline": "ITAT Ahmedabad Quashes Section 263 Revision Based on Seized Evidence From Another Year",
+    "summary": "The Ahmedabad bench of the Income Tax Appellate Tribunal has quashed a revision order under Section 263 of the Income Tax Act. The tribunal held that the seized material relied upon by the Principal Commissioner pertained to a different assessment year, so it could not support the revision. The ruling matters to assessees facing revisionary proceedings and to practitioners handling Section 263 disputes.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-263-revision-quashed-seized-evidence-pertained-year-itat-ahmedabad.html",
+    "published_at": "2026-12-06T11:17:49+00:00",
+    "fetched_at": "2026-12-06T11:18:27.480775+00:00"
+  },
+  {
+    "id": "6d08dc78b95b09989563",
+    "headline": "ITAT Jodhpur Sets Aside Section 270A Penalty Based on Estimated Profit Addition",
+    "summary": "The Income Tax Appellate Tribunal at Jodhpur has held that a penalty under Section 270A for under-reporting or misreporting of income cannot be sustained where it rests on an addition made by estimating profit. Taxpayers facing such penalties after estimate-based assessments may rely on this ruling. Practitioners should check whether their assessment orders rely on such additions.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-270a-misreporting-penalty-unsustainable-estimated-profit-addition-itat-jodhpur.html",
+    "published_at": "2026-12-06T11:17:10+00:00",
+    "fetched_at": "2026-12-06T11:18:27.481063+00:00"
+  },
+  {
+    "id": "1633a278adfd3aaab887",
+    "headline": "ITAT Hyderabad Restricts Section 270A Penalty to 50% Where Misreporting Unproved",
+    "summary": "The Income Tax Appellate Tribunal at Hyderabad held that a penalty under Section 270A for under-reporting of income should be restricted to 50 percent where misreporting has not been proved. Taxpayers facing penalty proceedings can rely on this ruling to seek reduction where the revenue has not established the misreporting case against them.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-270a-penalty-restricted-50-percent-misreporting-remains-unproved-itat-hyderabad.html",
+    "published_at": "2026-12-06T11:16:29+00:00",
+    "fetched_at": "2026-12-06T11:18:27.481145+00:00"
+  },
+  {
+    "id": "ef7c336f9e15e0b37a48",
+    "headline": "ITAT Delhi: CSR Donations Deductible Under 80G, Telecom Fees Amortisable",
+    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal has ruled that CSR donations are deductible under section 80G of the Income Tax Act. The tribunal also held that telecom licence fees can be amortised under section 35ABB. The ruling is relevant to companies claiming these deductions and to tax practitioners advising them on similar disputes.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/csr-donations-deductible-80g-telecom-licence-fees-amortisable-35abb-itat-delhi.html",
+    "published_at": "2026-12-06T11:14:12+00:00",
+    "fetched_at": "2026-12-06T11:18:27.481234+00:00"
+  },
+  {
     "id": "82b0517f9b78d641dc13",
     "headline": "ITAT Bangalore Allows Annual IPL Franchise Fees as Revenue Expenditure",
     "summary": "The Income Tax Appellate Tribunal, Bangalore, has held that annual IPL franchise fees paid by a franchisee are allowable as revenue expenditure. The ruling confirms that such recurring annual payments can be claimed as a business deduction rather than treated as capital outlay. Practitioners advising sports franchise operators may find this decision useful when framing positions before assessing officers.",
@@ -2958,45 +2998,5 @@
     "link": "https://taxguru.in/income-tax/delhi-high-court-quashes-reassessment-notice-invalid-section-151-approval-years.html",
     "published_at": "2026-12-05T07:47:50+00:00",
     "fetched_at": "2026-12-05T07:51:59.288902+00:00"
-  },
-  {
-    "id": "74447b7a9828747a994e",
-    "headline": "ITAT Bangalore Directs Exclusion of Functionally Dissimilar Companies From TP Comparables",
-    "summary": "The Bangalore bench of the Income Tax Appellate Tribunal has directed exclusion of functionally dissimilar companies from transfer pricing comparables. Comparables benchmark related-party international transactions under the arm's length principle, so affected taxpayers should review their benchmarking sets. Practitioners defending transfer pricing assessments for multinational groups may find this ruling useful before tax authorities.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/itat-bangalore-directs-exclusion-functionally-dissimilar-companies-transfer-pricing-comparables.html",
-    "published_at": "2026-12-05T07:47:36+00:00",
-    "fetched_at": "2026-12-05T07:51:59.288929+00:00"
-  },
-  {
-    "id": "1ae1aaa75da1d04a4e90",
-    "headline": "ITAT Bangalore Orders Exclusion of Functionally Dissimilar Companies From TP Comparables",
-    "summary": "The Income Tax Appellate Tribunal, Bangalore, has directed that functionally dissimilar companies be excluded from the transfer pricing comparables set. Taxpayers and transfer pricing officers dealing with international related-party transactions are affected, since comparable selection must rest on functional similarity. Benchmarking files and litigation strategy for multinational groups should be reviewed against this direction.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOW12blB4bTN6cV9hZ05IWkpxdlFMSGVxZm1iaXFoZlF2YUNCQ0JMd1VhZHAyb0JYWDJYWXJ3bGtpeTA3bVR1ZEZlZU9EZ0J5TWk3NlR6azNmaEVRQnZhV253RTd6Z0NBSWFSQm4wSDU0dHZRazBLVWFmNGRsTmdwOW9WaGVrMEJPWThSZGM5SnRGZWZhZk1tTllmY2JPMG9YQ1NTQ0l6TjliX05Hc2pScXl0bTNnbmZkUlpGT1hNb0Y4S2JwZkw1eXBn?oc=5",
-    "published_at": "2026-12-05T07:47:36+00:00",
-    "fetched_at": "2026-12-05T14:52:34.417060+00:00"
-  },
-  {
-    "id": "81516d949861e93f7a77",
-    "headline": "CESTAT Chennai Sets Aside Service Tax Demand on Foreign Selling Commission",
-    "summary": "The CESTAT Chennai bench has set aside a service tax demand raised on selling commission received from a foreign entity. The tribunal's ruling provides relief to the assessee who received the commission from overseas. Tax practitioners handling export-linked commission income and similar service tax disputes should note this decision for their client matters.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/service-tax/cestat-chennai-sets-service-tax-demand-selling-commission-received-foreign-entity.html",
-    "published_at": "2026-12-05T07:47:18+00:00",
-    "fetched_at": "2026-12-05T07:51:59.288957+00:00"
-  },
-  {
-    "id": "7f3456f643887adb18bb",
-    "headline": "CESTAT Chennai Sets Aside Service Tax Demand on Foreign Selling Commission",
-    "summary": "The CESTAT Chennai bench has set aside a service tax demand raised on selling commission received from a foreign entity. The ruling offers relief to assessees earning commission income from overseas principals, an issue common for exporters, agents and service providers. Practitioners facing similar show cause notices or appeals can rely on this decision before the tribunal.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVjRaUU9RVldSVm1CN0cyTXhrOElWLTAxdUVPdFhRZW5aTHVidFZQZ3NKTTV0Zmlnazh1NldHNXhMZlVuWmxYa0JWTHFYbk9xOXBwR0pNb2E2UDJMZUYxR1BySmx6TDhERXFxNHVTMFFHay1UT3BBS0htRmxUcko5ai05YzFBcERpYWJ3cjRoTURMSVFBYlA3OVRaQzNTYVdVZDZqTTEwcUJhelMyYjdBcEE0dk9NYlFG?oc=5",
-    "published_at": "2026-12-05T07:47:18+00:00",
-    "fetched_at": "2026-12-05T08:27:46.087821+00:00"
   }
 ]
