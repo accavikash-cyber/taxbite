@@ -1,5 +1,75 @@
 [
   {
+    "id": "20556843f05578215bed",
+    "headline": "ITAT Chennai: AO Cannot Exceed Limited Remand Directions on Section 10B Deduction",
+    "summary": "The Income Tax Appellate Tribunal, Chennai, has held that an Assessing Officer cannot travel beyond the limited remand directions while examining a deduction claimed under Section 10B. The ruling affects assessees claiming Section 10B relief and tax practitioners handling remanded appeals, where fresh examination must stay within the remand scope.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/ao-cannot-travel-limited-remand-directions-examining-section-10b-deduction-itat-chennai.html",
+    "published_at": "2026-12-06T10:16:36+00:00",
+    "fetched_at": "2026-12-06T10:18:04.909378+00:00"
+  },
+  {
+    "id": "7a0462fcaca6fd1e6dee",
+    "headline": "Joint Development Agreement Gains Taxable in Society's Hands, Says ITAT Hyderabad",
+    "summary": "The ITAT Hyderabad has held that capital gains from a joint development agreement are taxable in the hands of the society, not its members. For practitioners advising societies and their members, this places the assessment of such gains at the society level rather than with individual members. The ruling guides how such arrangements are assessed going forward.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/capital-gains-joint-development-agreement-taxable-societys-hands-not-members-hands-itat-hyderabad.html",
+    "published_at": "2026-12-06T10:16:09+00:00",
+    "fetched_at": "2026-12-06T10:18:04.909618+00:00"
+  },
+  {
+    "id": "60dc251a4eff4e3e2945",
+    "headline": "Madras HC Allows Balance 50% Additional Depreciation in Subsequent Assessment Year",
+    "summary": "The Madras High Court has held that the balance 50% additional depreciation can be claimed in the subsequent assessment year when the full 20% additional depreciation could not be availed in the year the asset was first put to use. The ruling is relevant to taxpayers and practitioners computing depreciation under the Income Tax Act and dealing with assets acquired for business use.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/balance-50-percent-additional-depreciation-allowable-subsequent-assessment-year-madras-hc.html",
+    "published_at": "2026-12-06T10:15:28+00:00",
+    "fetched_at": "2026-12-06T10:18:04.909668+00:00"
+  },
+  {
+    "id": "8b2bf12cd5318bcf7df7",
+    "headline": "Pre-2017 Cash Loans Reportable to Tax Authorities Without PAN Disclosure: Delhi HC",
+    "summary": "The Delhi High Court has held that cash loans taken before 2017 are reportable to tax authorities even where PAN has not been disclosed. The ruling affects lenders and borrowers holding such pre-2017 cash loan transactions. Chartered accountants and tax practitioners handling older loan entries and reporting obligations should review their clients' positions carefully.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/pre-2017-cash-loans-reportable-tax-authorities-without-pan-disclosure-delhi-hc.html",
+    "published_at": "2026-12-06T10:15:06+00:00",
+    "fetched_at": "2026-12-06T10:18:04.909731+00:00"
+  },
+  {
+    "id": "687e70360e16c9ebec9d",
+    "headline": "Bank Guarantee Rates Cannot Mechanically Benchmark Corporate Guarantees, Mumbai ITAT Rules",
+    "summary": "The Mumbai ITAT has held that bank guarantee commission rates cannot be applied mechanically to benchmark the fee charged on corporate guarantees for transfer pricing purposes. Companies giving corporate guarantees to associated enterprises, and their advisers, should assess comparability on its own merits rather than adopt bank guarantee pricing as a fixed benchmark.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/bank-guarantee-rates-cannot-mechanically-benchmark-corporate-guarantees-mumbai-itat.html",
+    "published_at": "2026-12-06T10:14:40+00:00",
+    "fetched_at": "2026-12-06T10:18:04.909766+00:00"
+  },
+  {
+    "id": "56e7f0fe76f44bd71b70",
+    "headline": "CESTAT Kolkata Allows CENVAT Credit on Advertisement Expenses for Brand Promotion",
+    "summary": "The Customs, Excise and Service Tax Appellate Tribunal (CESTAT) Kolkata has allowed CENVAT credit on advertisement expenses incurred for brand promotion. The ruling helps manufacturers and service providers whose credits on such costs were disputed by the department. Practitioners defending similar claims before adjudicating authorities can rely on this decision. Review the full order on TaxGuru to confirm the facts and reasoning.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/excise-duty/cestat-kolkata-cenvat-credit-advertisement-expenses-brand-promotion.html",
+    "published_at": "2026-12-06T10:13:58+00:00",
+    "fetched_at": "2026-12-06T10:18:04.909799+00:00"
+  },
+  {
+    "id": "563600363095356a812b",
+    "headline": "ITAT Delhi Allows Business Revival Expenses Despite Substantial Turnover Decline",
+    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal has held that business revival expenses remain allowable as deduction even where the assessee's turnover declined substantially. The ruling confirms that a sharp fall in revenue does not, by itself, disallow expenditure incurred to revive the business. Practitioners handling similar disallowance appeals may find it useful.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/business-revival-expenses-allowable-substantial-decline-turnover-itat-delhi.html",
+    "published_at": "2026-12-06T10:13:14+00:00",
+    "fetched_at": "2026-12-06T10:18:04.909848+00:00"
+  },
+  {
     "id": "d0645e5b073a49b37646",
     "headline": "CESTAT Kolkata: Performance-Based Trade Incentives Not Taxable as Business Auxiliary Services",
     "summary": "The CESTAT Kolkata has held that performance-based trade incentives cannot be subjected to service tax under business auxiliary services. The ruling gives relief to businesses receiving such incentives, as they should not face tax demands on these amounts under that head. Practitioners handling pending service tax matters involving similar incentive receipts can rely on this decision when defending their clients' positions before authorities.",
@@ -2928,75 +2998,5 @@
     "link": "https://taxguru.in/income-tax/section-270a-penalty-unsustainable-higher-section-148-income-itat-ranchi.html",
     "published_at": "2026-12-05T05:30:06+00:00",
     "fetched_at": "2026-12-05T06:15:53.861604+00:00"
-  },
-  {
-    "id": "aeacbe5bc6533af1c1d1",
-    "headline": "ITAT Ranchi: Section 270A Penalty Not Sustainable Merely On Higher Section 148 Income",
-    "summary": "The Income Tax Appellate Tribunal, Ranchi, held that a penalty under Section 270A cannot be sustained merely because income assessed under Section 148 exceeds the income originally returned. Taxpayers facing reassessment under Section 148 and their advisers handling penalty appeals should note the ruling. It supports challenging penalty orders that rest only on the gap between assessed and returned income.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdW54dUJIV2pqUjZoV2RRRW5lQ3ljZTBfdkhJWGZhZVQ2NGczOVJidm1STVFRb1hTYy05dGp4ZmNBalZTYXpRc0VHUl9VdHdNamVvMGFVR0hOTHNJMGxNT0d0aFhSbkZnSWlUNm9PMWZpN3ZoM0hiV3gtVlRDMmlIeFJVWWh6Q3B4NHpfamVqWjlqYkIyVHp0RU5zMFVtUzY2QjNGZ19wNzhoTmc?oc=5",
-    "published_at": "2026-12-05T05:30:06+00:00",
-    "fetched_at": "2026-12-05T13:12:13.684375+00:00"
-  },
-  {
-    "id": "1919d2792bba82dea909",
-    "headline": "ITAT Ranchi: Bona Fide Additional Depreciation Claim Not Misreporting Under Section 270A(9)",
-    "summary": "The Income Tax Appellate Tribunal, Ranchi bench, held that a bona fide claim for additional depreciation does not amount to misreporting under section 270A(9). Taxpayers making an honest additional depreciation claim should not face the higher misreporting penalty under section 270A. The ruling is useful for assessees and practitioners defending penalty proceedings involving depreciation claims before tribunals.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/bona-fide-additional-depreciation-claim-not-misreporting-270a-9-itat-ranchi.html",
-    "published_at": "2026-12-05T05:27:33+00:00",
-    "fetched_at": "2026-12-05T06:05:51.584369+00:00"
-  },
-  {
-    "id": "fc9641b0b6b59cdd65d1",
-    "headline": "ITAT Ranchi: Bona Fide Additional Depreciation Claim Not Misreporting Under Section 270A(9)",
-    "summary": "The ITAT Ranchi has held that a bona fide claim for additional depreciation does not amount to misreporting of income under section 270A(9) of the Income-tax Act. The ruling protects assessees who claim additional depreciation in good faith from misreporting penalties. Tax practitioners handling depreciation claims and penalty proceedings should note that a genuine claim, even if disallowed, may not attract such penalties.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdlMyRURiZUhtV0l2TzF4ZHVqVmFoQkhxd3M0MGtLZWExYlV1ZEdETThwdG9mVTN6SXlBMVM0clRLQkJKSzhnLVkzSHlIdEtWM1pmdGY5cUl1SVI0NUNwQWlyNlpHV1ZpMmx2eC1hMWJNRGpjS0F1dzJXdDMxREc0eW4tWjhuZEZmRVV0eTdZX2NpRzE4cmFrdHBLdUl0N0NKVlJ0eWFNODV3UjFFSERn?oc=5",
-    "published_at": "2026-12-05T05:27:33+00:00",
-    "fetched_at": "2026-12-05T14:52:34.417661+00:00"
-  },
-  {
-    "id": "f99a9cda5975645728b5",
-    "headline": "ITAT Ranchi: Jewellery stock discrepancy taxable as business income",
-    "summary": "The Income Tax Appellate Tribunal (ITAT) Ranchi has held that a discrepancy found in jewellery stock is taxable as business income. The ruling concerns how stock shortfalls in the jewellery trade are treated for income tax purposes. Chartered accountants, tax practitioners and jewellers facing similar stock discrepancy additions in assessments may find this decision relevant when preparing submissions.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/jewellery-stock-discrepancy-taxable-business-income-itat-ranchi.html",
-    "published_at": "2026-12-05T05:19:28+00:00",
-    "fetched_at": "2026-12-05T05:46:22.057327+00:00"
-  },
-  {
-    "id": "54eae12c2d099d3d7439",
-    "headline": "ITAT Ranchi Treats Jewellery Stock Discrepancy as Business Income",
-    "summary": "The Income Tax Appellate Tribunal at Ranchi has held that a discrepancy found in a jeweller's stock is taxable as business income. The ruling matters for jewellery traders and tax advisers dealing with stock differences found during assessments. Practitioners facing similar stock-variation disputes should review the full order to understand how the tribunal reached this conclusion before relying on it.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZWN0QUNuRzZsOTlZNG5CaXUzb0Z6QXF0d1E5eG9rQ1dER3ExMkoxZGpnallYRzZHeVJfREtKaTZQckVyczloU0p1cUNFZlZxNVExSTdIY2xjOEdEck83dUFBZmhJbGN3NlpWMmNIYzl0U3d2RFRMMWRRMVB3M3Z6UUpTSmdBSVE4Vm03RDlhdGJYMEZRQmpaVTNHX0N6V3M?oc=5",
-    "published_at": "2026-12-05T05:19:28+00:00",
-    "fetched_at": "2026-12-05T14:52:34.417402+00:00"
-  },
-  {
-    "id": "4f5b92e42bb31ab2f8b3",
-    "headline": "Supreme Court Dismisses Income Tax Appeal on Jurisdictional Grounds",
-    "summary": "The Supreme Court has dismissed an appeal in an income tax matter, addressing jurisdictional issues. The court held that the Appellate Tribunal's order was not valid under the Income-tax Act, so no competent reference arose from it. Practitioners handling pending tribunal matters should review the jurisdictional position before relying on such orders.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pWkZFRG9yei1ibVctX3ViUnQ4RGtIOXdyWVZPUEJPU3FfRXk0SGtGY0N2RXpfemRmZU0zMjdMXzBfQnhpWndxVV9McnNONVJMQmJIM1BWSmhsbjA1bV9HbXR5NERtQQ?oc=5",
-    "published_at": "2026-12-05T05:16:46+00:00",
-    "fetched_at": "2026-12-05T22:13:35.190958+00:00"
-  },
-  {
-    "id": "7fd4e77d85727baa805b",
-    "headline": "ITAT Ranchi Denies Full Leave Encashment Exemption for Unproven Government Employee Status",
-    "summary": "The Income Tax Appellate Tribunal, Ranchi, has denied full leave encashment exemption under section 154 because the taxpayer's government employee status was not proven. The ruling affects assessees claiming full exemption on leave encashment and shows the exemption depends on establishing government service with proper evidence before tax authorities.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/full-leave-encashment-exemption-denied-154-unproven-govt-employee-status-itat-ranchi.html",
-    "published_at": "2026-12-05T05:11:36+00:00",
-    "fetched_at": "2026-12-05T05:41:10.700763+00:00"
   }
 ]
