@@ -1,5 +1,35 @@
 [
   {
+    "id": "804214507afae34c5579",
+    "headline": "ITAT Mumbai: Mere Non-Filing of ITR Does Not Establish Income Misreporting",
+    "summary": "The Income Tax Appellate Tribunal, Mumbai bench, has held that merely failing to file an income tax return does not by itself establish that income was misreported. For tax practitioners and assessees facing additions where non-filing is the sole basis, the ruling offers a defence point.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/mere-non-filing-itr-not-establish-income-misreporting-itat-mumbai.html",
+    "published_at": "2026-12-06T14:31:14+00:00",
+    "fetched_at": "2026-12-06T14:33:06.518655+00:00"
+  },
+  {
+    "id": "0228c832a99228cb9199",
+    "headline": "GSTAT Bengaluru Imposes Exemplary Costs for Ignoring Binding Circulars and Judgments",
+    "summary": "The GST Appellate Tribunal at Bengaluru has imposed exemplary costs for ignoring binding circulars and judgments. The order shows that GST authorities and litigants are expected to follow binding circulars and judicial precedents. Practitioners handling GST appeals should note that disregarding these binding instructions can invite costs, and should factor this into their arguments and litigation strategy.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gstat-bengaluru-imposes-exemplary-costs-ignoring-binding-circulars-judgments.html",
+    "published_at": "2026-12-06T14:30:54+00:00",
+    "fetched_at": "2026-12-06T14:33:06.519034+00:00"
+  },
+  {
+    "id": "05b9aebf334f54e45319",
+    "headline": "GSTAT Chandigarh: Entire ITC Cannot Be Denied Without Determining Ineligible Credit",
+    "summary": "The Goods and Services Tax Appellate Tribunal (GSTAT) at Chandigarh has held that a taxpayer's entire input tax credit (ITC) cannot be denied without first determining the ineligible portion of that credit. The decision affects GST businesses facing ITC disallowance and the officers issuing such orders. Practitioners should quantify the ineligible component separately before responding to any demand.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/entire-itc-cannot-denied-without-determining-ineligible-credit-gstat-chandigarh.html",
+    "published_at": "2026-12-06T14:29:49+00:00",
+    "fetched_at": "2026-12-06T14:33:06.519167+00:00"
+  },
+  {
     "id": "7449fccb0c14577cad33",
     "headline": "Madras HC: Second-hand digital photocopiers need import licence before entry",
     "summary": "The Madras High Court has held that second-hand digital photocopiers cannot be imported without a licence. The ruling affects importers and traders dealing in used office equipment, who must obtain the required licence before bringing such machines into India. Practitioners advising customs clients should review the full judgment before advising on import compliance for used digital photocopiers.",
@@ -2968,35 +2998,5 @@
     "link": "https://taxguru.in/income-tax/sc-dismisses-slp-against-quashing-section-153c-loose-sheet-assessments.html",
     "published_at": "2026-12-05T08:13:54+00:00",
     "fetched_at": "2026-12-05T08:17:38.377721+00:00"
-  },
-  {
-    "id": "7a3ce0b76e4461808844",
-    "headline": "Section 153C Proceedings Against Searched Person Invalid: Karnataka High Court",
-    "summary": "The Karnataka High Court has held that proceedings initiated under Section 153C against a searched person are invalid. Section 153C governs assessment of income belonging to persons other than the searched person, based on seized material. The ruling affects tax practitioners handling search-related assessments and taxpayers facing similar notices.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-153c-proceedings-against-searched-person-invalid-karnataka-high-court.html",
-    "published_at": "2026-12-05T08:11:44+00:00",
-    "fetched_at": "2026-12-05T08:12:44.763651+00:00"
-  },
-  {
-    "id": "605a2b996a565e4e9e27",
-    "headline": "Karnataka HC Holds Section 153C Proceedings Against Searched Person Invalid",
-    "summary": "The Karnataka High Court has held that proceedings under Section 153C initiated against a searched person are invalid. The ruling affects assessees whose search-related assessments rest on Section 153C, limiting how revenue authorities can proceed against them. Practitioners handling search cases should review pending Section 153C matters in light of this decision.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZWxpOWF0YXVoRmpEZWRPWTlMS0tFaWV1OE5TdGlYZ2Q5SFJHbEdCUlFneE1NQUoyMWRHSkxEUmI2TXQwSU9SdkVfS0Fwa0tkSk5ZaDlhc19oZC1kdjZOV1FuS01oREZRaUxFYXR1dE00aTB1LWYwWHVLYnB2SUdOTzdpX05tR25XQzFkc3B4THVOZE5pTk40Z0lsUGVtOHZsUktYSi1FMXdVTkVrd3k4Y2lR?oc=5",
-    "published_at": "2026-12-05T08:11:44+00:00",
-    "fetched_at": "2026-12-05T15:02:49.111561+00:00"
-  },
-  {
-    "id": "5cc271d76138690bc131",
-    "headline": "SC: Article 226 Relief Cannot Revive Stale Claims After Unreasonable Delay",
-    "summary": "The Supreme Court has held that relief under Article 226 of the Constitution cannot be used to revive stale claims where the delay in approaching the court is unreasonable. Writ petitioners who sit on their rights for too long may therefore find their claims barred. Litigants should weigh delay before filing writ petitions.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/article-226-relief-cannot-revive-stale-claims-unreasonable-delay-sc.html",
-    "published_at": "2026-12-05T08:08:46+00:00",
-    "fetched_at": "2026-12-05T08:12:44.763908+00:00"
   }
 ]
