@@ -1,5 +1,45 @@
 [
   {
+    "id": "de240c27b743adb36326",
+    "headline": "GSTAT Bengaluru: E-Way Bill Cancellation for Batch Correction Not a GST Penalty Ground",
+    "summary": "The GST Appellate Tribunal Bengaluru has held that cancelling an e-way bill to correct a batch error does not by itself justify imposing a GST penalty. The ruling matters to taxpayers and consignors who cancel and regenerate e-way bills for clerical corrections, and to practitioners handling related penalty proceedings. Those advising on similar disputes should consult the full decision for its facts and reasoning.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/bill-cancellation-batch-correction-not-justify-gst-penalty-gstat-bengaluru.html",
+    "published_at": "2026-12-06T11:02:29+00:00",
+    "fetched_at": "2026-12-06T11:03:20.073913+00:00"
+  },
+  {
+    "id": "56bcd8be100f4256583a",
+    "headline": "Madras HC: GST Refund Cannot Be Denied After Adjudication Proceedings Dropped",
+    "summary": "The Madras High Court has held that GST refund cannot be denied once adjudication proceedings are dropped. The ruling affects taxpayers whose refund claims were withheld on the basis of such proceedings. Tax practitioners handling GST refund matters can rely on this decision when responding to refund rejections or delays linked to dropped adjudication.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-refund-cannot-denied-adjudication-proceedings-dropped-madras-hc.html",
+    "published_at": "2026-12-06T10:59:27+00:00",
+    "fetched_at": "2026-12-06T11:03:20.074111+00:00"
+  },
+  {
+    "id": "f226caeae9ddf4714a15",
+    "headline": "GSTAT Kolkata: GST Appellate Authority Cannot Review and Rewrite Its Own Order",
+    "summary": "The GST Appellate Tribunal in Kolkata (GSTAT) has held that a GST appellate authority cannot review and rewrite its own order. The ruling clarifies the limits on appellate authorities' powers under GST, which affects taxpayers and practitioners handling appeals before GSTAT Kolkata. Advisors should account for this position when deciding how to challenge appellate orders.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-appellate-authority-cannot-review-rewrite-order-gstat-kolkata.html",
+    "published_at": "2026-12-06T10:59:02+00:00",
+    "fetched_at": "2026-12-06T11:03:20.074167+00:00"
+  },
+  {
+    "id": "9d4be2f51f868e856cbc",
+    "headline": "Madras HC: SAD exemption on SEZ stock transfers needs proof of taxable sale",
+    "summary": "The Madras High Court has held that importers seeking exemption from special additional duty on stock transfers to Special Economic Zones must show the transfer was a taxable sale. Customs authorities and importers dealing with SEZ supplies should keep documentary evidence of that underlying sale to support any SAD exemption claim. The ruling affects customs compliance for SEZ units and their suppliers.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/sad-exemption-sez-stock-transfers-requires-taxable-sale-proof-madras-hc.html",
+    "published_at": "2026-12-06T10:58:40+00:00",
+    "fetched_at": "2026-12-06T11:03:20.074198+00:00"
+  },
+  {
     "id": "4b22ed301e74e3c557d1",
     "headline": "CESTAT Delhi: Anti-Dumping Duty Cannot Rest on Another Importer's Transaction Value",
     "summary": "The CESTAT Delhi has held that anti-dumping duty cannot be computed using the transaction value of a different importer's imports. The ruling matters for importers facing anti-dumping demands, as duty must rest on the transactions of the importer concerned. Customs practitioners and litigators handling anti-dumping disputes should note this principle when reviewing duty assessments and preparing appeals before the tribunal on valuation grounds.",
@@ -50,6 +90,16 @@
     "fetched_at": "2026-12-06T10:58:23.683452+00:00"
   },
   {
+    "id": "c92c7525c3ab5d6e8558",
+    "headline": "CESTAT Delhi: Rule 26 Penalty Unsustainable Without Confiscation or Confiscability Finding",
+    "summary": "CESTAT Delhi has held that a penalty under Rule 26 of the Customs Rules cannot be sustained unless the goods were confiscated or a finding of confiscability was recorded. Importers, customs brokers and their advisors should check whether the adjudication order records confiscation or confiscability before defending or challenging such penalties in appeal. The decision was reported by TaxGuru and is relevant to customs litigation practice.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUURVMW9HN05sbjJ4Y2dqaDZ1LVdxWnRrNncwaWFTamJLTG81U09GR0pFcTNEUTh2VjRYWmFwS1U0UXlvLUg2T2hHcHBQd214NVdnQjV5TVNNVXFqaXQ5WkxSVWh2bVFfZ1daQWp1dFVuRUllTjFVX2pfNm41SHlxZ2J5RzJyeFhIV2MxMXN3VzRJTW5jemN4VkE0ZlBBMGpMTFVfYXNoakxOM0lRNTRpaV9zTzFWb1dnX3ZTdEdURQ?oc=5",
+    "published_at": "2026-12-06T10:54:51+00:00",
+    "fetched_at": "2026-12-06T11:03:25.812738+00:00"
+  },
+  {
     "id": "b248e1d997d44fedc262",
     "headline": "GSTAT Raipur: GST Credit Reversal Alone Cannot Establish Refund Entitlement",
     "summary": "The GST Appellate Tribunal (GSTAT) Raipur bench has held that a mere reversal of GST input tax credit cannot, on its own, establish a taxpayer's entitlement to a refund. The ruling matters for GST-registered businesses, advocates and tax practitioners handling refund claims where credit reversal is the basis.",
@@ -81,8 +131,8 @@
   },
   {
     "id": "c00faa55bba7ad43da47",
-    "headline": "Delhi HC Upholds Section 263 Revision for Inadequate Inquiry Into Penny Stock Surge",
-    "summary": "The Delhi High Court has upheld a Section 263 revision order against an assessee whose assessment did not adequately inquire into a surge in a penny stock's price. The ruling confirms that the Assessing Officer must conduct proper inquiry where unusual share price movements raise doubts. Tax professionals handling assessments involving penny stocks or share price spikes should note the court's reasoning on adequacy of inquiry.",
+    "headline": "Delhi HC Upholds Section 263 Revision Over Inadequate Inquiry Into Penny Stock Surge",
+    "summary": "The Delhi High Court has upheld a Section 263 revision order, holding that the Assessing Officer did not make adequate inquiry into a sudden price surge in a penny stock. The ruling confirms that the Principal Commissioner may revise an assessment where inquiry is found lacking. Taxpayers trading in penny stocks and their assessing officers should note that unexplained price movements can invite scrutiny.",
     "category": "Judgments",
     "source": "TaxGuru",
     "link": "https://taxguru.in/income-tax/section-263-revision-upheld-inadequate-inquiry-penny-stock-price-surge-delhi-hc.html",
@@ -2948,55 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54Yk80SW9nNTZoUGlEUnlFb3ZBeUUtcGI1cWxUQllpZkh4TEpaUHhxQThHbEJmZU1iV2JDX0lYM3JpSlZ2cG1lZWlIR2xxaVlKMEFkdVZxUXRlUDZjMkxsckhjS3Q5OVhY?oc=5",
     "published_at": "2026-12-05T07:43:42+00:00",
     "fetched_at": "2026-12-05T23:13:40.349530+00:00"
-  },
-  {
-    "id": "c305084af1c833e7e873",
-    "headline": "GAAR, PPT and tax residency: how India addressed three concerns after Tiger Global ruling",
-    "summary": "Following the Tiger Global ruling, India has taken steps to address three tax concerns: the General Anti-Avoidance Rule (GAAR), the Principal Purpose Test (PPT) and tax residency. The changes matter to foreign investors routing investments through treaty jurisdictions and to the advisers and finance teams who structure those deals.",
-    "category": "Direct Tax",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQY3J5Qkx2N3U0ampQXzQ1TzFfSk5XTWNnM0F3T20zZmRCVkQxTEh2aklfUTlxMUlncDVrZ2RBcFNmSTRwQWlhZ0lUWlVsS2R3S0FWYm15MmliUndEUnJsdWlTbWZOTkR5T3dJQko1UGQzeDZpZW14VkxmN1l5VG1mUnBfeDI5ZDBMdU9GMmtQWkVIdG92ellmVW5wbDRFQUZXeEJ3eFVrYVRGcVZwV3VsLXh6SEpTcTE5RENiaEp4bnJmRXdOT2NpRzJYcGh5SFpScTNvM1Eyd2E3M1dpWm9vQjM3UllXVUhNYnFLcmlRTnBVNlpoNngzYk1JWUctbC1qUkZN0gGDAkFVX3lxTFBjcnlCTHY3dTRqalBfNDVPMV9KTldNY2czQXdPbTNmZEJWRDFMSHZqSV9ROXExSWdwNWtnZEFwU2ZJNHBBaWFnSVRaVWxLZHdLQVZibXkyaWJSd0RScmx1aVNtZk5ORHlPd0lCSjVQZDN4NmllbXhWTGY3WXlUbWZScF94MjlkMEx1T0Yya1BaRUh0b3Z6WWZVbnBsNEVBRld4Qnd4VWthVEZxVnBXdWwteHpISlNxMTlEQ2JoSnhucmZFd05PY2lHMlhwaHlIWlJxM28zUTJ3YTczV2lab29CMzdSWVdVSE1icUtyaVFOcFU2Wmg2eDNiTUlZRy1sLWpSRk0?oc=5",
-    "published_at": "2026-12-05T07:43:24+00:00",
-    "fetched_at": "2026-12-05T08:37:35.601345+00:00"
-  },
-  {
-    "id": "33daa64e575bb63e98b1",
-    "headline": "ITAT Ahmedabad Deletes Rs. 3.45 Crore Domestic TP Adjustment",
-    "summary": "The Income Tax Appellate Tribunal, Ahmedabad, deleted a domestic transfer pricing adjustment of Rs. 3.45 crore after Section 92BA(i) was omitted. The ruling affects taxpayers with domestic related-party transactions whose assessments or appeals relied on that adjustment. Practitioners handling similar pending transfer pricing matters may find the decision useful for their submissions and appeal strategy.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/domestic-tp-adjustment-rs-3-45-crore-deleted-section-92ba-omission-itat-ahmedabad.html",
-    "published_at": "2026-12-05T07:37:58+00:00",
-    "fetched_at": "2026-12-05T07:42:07.502058+00:00"
-  },
-  {
-    "id": "172ad95e8c1c9c12db9c",
-    "headline": "ITAT Ahmedabad Deletes Rs. 3.45 Crore TP Adjustment After Section 92BA(i) Omission",
-    "summary": "ITAT Ahmedabad has deleted a domestic transfer pricing adjustment of Rs. 3.45 crore following the omission of Section 92BA(i) of the Income-tax Act. The ruling benefits taxpayers facing domestic transfer pricing additions tied to the omitted clause. Practitioners handling pending domestic TP matters involving similar transactions should check whether their adjustments rely on the omitted provision.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU0wyTk5lZlN0WmxZNllMX1ZyYTN0dmV3UnZqM3lYdlJ4S1JMRVRLaW50UlhsMVdOZXhfZlRuVGtWQ0JiNWdfMEtqbm5yNWNHQVZVMXoxWFZmdHQ0MkswdllWX3ZRd2V4SkNNbm1SVmlQZWtlekF0MXNoanBTeFFNNk5Sb2dDaXY3ZGU2eTZpUUdVQmpCZXpyTnkwOEVPc3YtUlZJWFNBVExESXA2cS1IS3BJQ3ZwMnc?oc=5",
-    "published_at": "2026-12-05T07:37:58+00:00",
-    "fetched_at": "2026-12-05T15:02:49.111122+00:00"
-  },
-  {
-    "id": "563f869d72839f9acf59",
-    "headline": "Gujarat HC Upholds Quashing of Domestic TP Adjustment Under Omitted Section 92BA(i)",
-    "summary": "The Gujarat High Court has upheld the quashing of a domestic transfer pricing adjustment made under Section 92BA(i) of the Income Tax Act, a provision since omitted. The ruling affects taxpayers facing older domestic TP assessments, confirming that adjustments resting on the omitted provision cannot be sustained. Practitioners handling pending domestic TP disputes should review how this judgment applies to their cases.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/gujarat-hc-upholds-quashing-domestic-tp-adjustment-omitted-section-92ba.html",
-    "published_at": "2026-12-05T07:36:27+00:00",
-    "fetched_at": "2026-12-05T07:36:38.826109+00:00"
-  },
-  {
-    "id": "6a4f494722e3971d9fb3",
-    "headline": "Full Pre-Deposit of RERA Compensation Mandatory for Promoter Appeals: Karnataka HC",
-    "summary": "The Karnataka High Court has held that promoters must make a full pre-deposit of the RERA compensation amount before their appeals can be considered. The ruling affects real estate developers who wish to challenge orders directing them to pay compensation under the Real Estate (Regulation and Development) Act. It applies to promoter appeals against RERA compensation orders.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/full-pre-deposit-rera-compensation-mandatory-promoter-appeals-karnataka-hc.html",
-    "published_at": "2026-12-05T07:35:51+00:00",
-    "fetched_at": "2026-12-05T07:36:38.826300+00:00"
   }
 ]
