@@ -1,13 +1,93 @@
 [
   {
+    "id": "4b22ed301e74e3c557d1",
+    "headline": "CESTAT Delhi: Anti-Dumping Duty Cannot Rest on Another Importer's Transaction Value",
+    "summary": "The CESTAT Delhi has held that anti-dumping duty cannot be computed using the transaction value of a different importer's imports. The ruling matters for importers facing anti-dumping demands, as duty must rest on the transactions of the importer concerned. Customs practitioners and litigators handling anti-dumping disputes should note this principle when reviewing duty assessments and preparing appeals before the tribunal on valuation grounds.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/custom-duty/anti-dumping-duty-cannot-based-importers-transaction-cestat-delhi.html",
+    "published_at": "2026-12-06T10:58:06+00:00",
+    "fetched_at": "2026-12-06T10:58:23.682988+00:00"
+  },
+  {
+    "id": "c1ca451e168b20bc6e26",
+    "headline": "NCLT Chandigarh: Amalgamation Sanction Does Not Extinguish Tax Liabilities",
+    "summary": "NCLT Chandigarh has held that sanctioning an amalgamation does not extinguish existing or future tax liabilities. The ruling affects companies undergoing mergers and their advisers. Practitioners handling corporate restructurings should account for tax dues and future obligations in due diligence, scheme drafting and post-merger compliance for the successor entity.",
+    "category": "MCA/Company Law",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/company-law/amalgamation-sanction-not-extinguish-existing-future-tax-liabilities-nclt-chandigarh.html",
+    "published_at": "2026-12-06T10:57:42+00:00",
+    "fetched_at": "2026-12-06T10:58:23.683222+00:00"
+  },
+  {
+    "id": "f34f30737a319d6879fe",
+    "headline": "Madras HC Allows Derivative Valuation Loss on Stock-in-Trade as Business Expenditure",
+    "summary": "The Madras High Court has held that a loss from valuing derivatives held as stock-in-trade is allowable as business expenditure under the Income Tax Act. The ruling affects taxpayers holding derivative positions as stock-in-trade, particularly when computing business income and defending valuation losses claimed in returns. Practitioners handling assessments with similar derivative valuation claims may find it useful when preparing submissions before the department.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/derivative-valuation-loss-stock-trade-allowable-business-expenditure-madras-hc.html",
+    "published_at": "2026-12-06T10:57:11+00:00",
+    "fetched_at": "2026-12-06T10:58:23.683295+00:00"
+  },
+  {
+    "id": "77f721f90bedd7a695a4",
+    "headline": "ITAT Bangalore: CSR Donations Can Qualify for Section 80G Deduction With Conditions",
+    "summary": "The Income Tax Appellate Tribunal at Bangalore has held that CSR donations can be eligible for deduction under Section 80G of the Income Tax Act, subject to certain conditions. The ruling matters for companies making CSR contributions and for tax practitioners advising them on claiming the deduction under Section 80G.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/csr-donations-eligible-section-80g-deduction-subject-conditions-itat-bangalore.html",
+    "published_at": "2026-12-06T10:55:15+00:00",
+    "fetched_at": "2026-12-06T10:58:23.683358+00:00"
+  },
+  {
+    "id": "cc58c689a862431d4d6f",
+    "headline": "CESTAT Delhi: Rule 26 Penalty Needs Confiscation or Confiscability Finding",
+    "summary": "CESTAT Delhi has held that a Rule 26 penalty is unsustainable unless the goods are confiscated or there is a finding that they are liable to confiscation. The decision matters for excise assessees facing Rule 26 penalties, as it limits penalty exposure absent these findings. Practitioners can use this to challenge penalties lacking such findings.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/excise-duty/rule-26-penalty-unsustainable-without-confiscation-finding-confiscability-cestat-delhi.html",
+    "published_at": "2026-12-06T10:54:51+00:00",
+    "fetched_at": "2026-12-06T10:58:23.683452+00:00"
+  },
+  {
+    "id": "b248e1d997d44fedc262",
+    "headline": "GSTAT Raipur: GST Credit Reversal Alone Cannot Establish Refund Entitlement",
+    "summary": "The GST Appellate Tribunal (GSTAT) Raipur bench has held that a mere reversal of GST input tax credit cannot, on its own, establish a taxpayer's entitlement to a refund. The ruling matters for GST-registered businesses, advocates and tax practitioners handling refund claims where credit reversal is the basis.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-credit-reversal-cannot-establish-refund-entitlement-gstat-raipur.html",
+    "published_at": "2026-12-06T10:54:32+00:00",
+    "fetched_at": "2026-12-06T10:58:23.683514+00:00"
+  },
+  {
     "id": "72d91f317a61a87d9cf1",
-    "headline": "Delhi HC Allows Delay Condonation Where CA's Inadvertent Error Caused Lapse Under Section 119(2)(b)",
-    "summary": "The Delhi High Court held that a chartered accountant's inadvertent error can justify condoning a delay under Section 119(2)(b) of the Income Tax Act. The ruling affects taxpayers whose filings were late because their CA made an honest mistake, allowing them to seek CBDT relief. Practitioners handling belated claims or filings should note that bona fide professional errors may support a condonation request, subject to the facts of each case.",
+    "headline": "Delhi HC Condones Delay Due to CA's Inadvertent Error Under Section 119(2)(b)",
+    "summary": "The Delhi High Court has held that a chartered accountant's inadvertent error can justify condonation of delay under Section 119(2)(b) of the Income Tax Act. The ruling offers relief to taxpayers whose belated filings resulted from professional mistakes. Practitioners handling late claims may now seek condonation on similar grounds, subject to the Board's discretion under the section.",
     "category": "Judgments",
     "source": "CBDT / Income Tax",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLWFfUkt3TGs3emkwWDdBTjE4bVdLMWd3ZlQzbnBjQklVS3BlMklxQjdDWUtweVNSWkdraWZwb1lJTm9Yc3VTdWVEbmR0cTRKMVBrTEpCUVdyYVZUQnJCZU50OFlUWVBISHNuRko4MzB4SnZ4eHpYNUFJZ3FMT0dkUHQ1RngwUnJnUEFtTWZEeHZnNTVncndNNURXeVBUQkItUlR5QlE4dFAzRVE?oc=5",
     "published_at": "2026-12-06T10:50:10+00:00",
     "fetched_at": "2026-12-06T10:53:03.587505+00:00"
+  },
+  {
+    "id": "4051697ae5c807c000ee",
+    "headline": "Delhi HC Allows Delay Condonation Where CA's Inadvertent Error Caused Filing Lapse",
+    "summary": "The Delhi High Court has held that a chartered accountant's inadvertent error can justify condoning a delay under Section 119(2)(b) of the Income Tax Act. The ruling offers relief to taxpayers whose filings were late because of their advisers' mistakes. Practitioners seeking CBDT-level condonation for missed income tax deadlines should note this decision.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/cas-inadvertent-error-justifies-delay-condonation-section-119-2-delhi-hc.html",
+    "published_at": "2026-12-06T10:50:10+00:00",
+    "fetched_at": "2026-12-06T10:58:23.683574+00:00"
+  },
+  {
+    "id": "c00faa55bba7ad43da47",
+    "headline": "Delhi HC Upholds Section 263 Revision for Inadequate Inquiry Into Penny Stock Surge",
+    "summary": "The Delhi High Court has upheld a Section 263 revision order against an assessee whose assessment did not adequately inquire into a surge in a penny stock's price. The ruling confirms that the Assessing Officer must conduct proper inquiry where unusual share price movements raise doubts. Tax professionals handling assessments involving penny stocks or share price spikes should note the court's reasoning on adequacy of inquiry.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-263-revision-upheld-inadequate-inquiry-penny-stock-price-surge-delhi-hc.html",
+    "published_at": "2026-12-06T10:49:38+00:00",
+    "fetched_at": "2026-12-06T10:58:23.683638+00:00"
   },
   {
     "id": "6d2eff4871932be52802",
@@ -658,6 +738,16 @@
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZG5XSWJjaU1Ydnd0VGoySGJXcjBScGEwYzZHeEtyYy02eXRTQ2hhY2h3WDJFTHQtS2JFTVBvdTJNeFh1WlJWYTR0VGNkMzBNNXRXWmFuTDU5NTBtZGdDM3Vrell4QnVqUmxPR0dGUU54a01idmd5TWxDOFJuTVllQ21aODdUOEh2MHNiQm5POVBHM0FMOFlidEpJcm1HQnBHQ0VSRw?oc=5",
     "published_at": "2026-12-06T02:03:08+00:00",
     "fetched_at": "2026-12-06T06:30:18.909557+00:00"
+  },
+  {
+    "id": "72173890b55fc2bb6783",
+    "headline": "Supreme Court Upholds Agricultural Income-tax Assessment, Affirms Authority to Revise Orders",
+    "summary": "The Supreme Court has upheld an agricultural income-tax assessment and affirmed the authority of tax authorities to revise their own orders. It matters for practitioners handling agricultural income-tax assessments and revision proceedings. Assessees with agricultural income matters should review pending orders where authorities may seek revision of earlier orders.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiQ3NXU18zYmJGdUktVmtWQV8wUlRLNXd3TDVJdHNfTy1lZ19DbEJYM2FkOHVMMEJRMXJuVmt1WHFaMElNUXc4Q3MzaWhRcmtKV3hBQ3p6Wk5SWGpQV2NCSWZmT3pXbEJE?oc=5",
+    "published_at": "2026-12-06T01:49:53+00:00",
+    "fetched_at": "2026-12-06T10:58:27.975480+00:00"
   },
   {
     "id": "948fa198953259b050d2",
@@ -2908,95 +2998,5 @@
     "link": "https://taxguru.in/corporate-law/full-pre-deposit-rera-compensation-mandatory-promoter-appeals-karnataka-hc.html",
     "published_at": "2026-12-05T07:35:51+00:00",
     "fetched_at": "2026-12-05T07:36:38.826300+00:00"
-  },
-  {
-    "id": "582c064e8fb52e7c3d92",
-    "headline": "ITAT Delhi: Section 56(2)(vii)(b) Not Applicable to Agricultural Land Not a Capital Asset",
-    "summary": "The Delhi Income Tax Appellate Tribunal has held that Section 56(2)(vii)(b) does not apply where the land transferred is agricultural land that does not constitute a capital asset. The ruling affects taxpayers and practitioners dealing with property transfers below stamp duty value, clarifying when the deemed income provision on immovable property can be invoked for such land.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-56-2-vii-inapplicable-agricultural-land-not-constituting-capital-asset-itat-delhi.html",
-    "published_at": "2026-12-05T07:35:06+00:00",
-    "fetched_at": "2026-12-05T07:36:38.826338+00:00"
-  },
-  {
-    "id": "a9fc67f88755b014c83a",
-    "headline": "ITAT Delhi: Section 56(2)(vii)(b) Does Not Apply to Non-Capital Agricultural Land",
-    "summary": "The Income Tax Appellate Tribunal, Delhi, has held that Section 56(2)(vii)(b) does not apply to agricultural land that does not constitute a capital asset. The ruling clarifies that the deemed-income provision for receipts of immovable property without adequate consideration is not triggered in such cases. Practitioners handling agricultural land transactions should note this position.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVWJBdjVxWFpSMUZVSW5HS3dvQUU0aGRkSER4d2NKNDcyZGo3eW0zUVN0UGxKR1dWOTR2TXBHVmFlMTdISl9VZDlkOGpTTWJDLWRnbVpGVUdkZ2tlQXhsbnUzaXdFWmJ4ZVd2WDZXam56RFZWNG83U2xwSFFmSDdzajhBaGZWZlBnR1VEcWVHMlB4Y1BuVHVGc3RaVG41a3ZNQW0tZ0NCV1M5QmZFay1PajB6MjlaNURKcmtpRFNLS2wzZw?oc=5",
-    "published_at": "2026-12-05T07:35:06+00:00",
-    "fetched_at": "2026-12-05T14:52:34.416950+00:00"
-  },
-  {
-    "id": "6f89fa13197ae13d5183",
-    "headline": "GST on Rent: When Is RCM Applicable For FY 2026-27?",
-    "summary": "GST on rent under reverse charge mechanism (RCM) for FY 2026-27 is the focus of this CAclubindia article. It explains when RCM applies to rent payments, showing who must pay GST on rented premises. Tax practitioners and finance teams handling rental agreements can use it to check compliance for the coming year.",
-    "category": "GST/Indirect",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQjgtYXhfLXVCYVRkRUJDLWNhOGZ6Zlc5OF9UZ3hNNGw1X1lmdVRPbGt3QWtaVDMxcmNEM01ycXFJeFBjSldrYk5fMVBoQjBQRDZLcGtBaWlQdktWTFlxZDdVU1Y3MGYwbXZrVHZQamRvRUJHSHBoQnF0WXRmRW9yRHlRaWU2U203SG5NMXRaYWRQOHhVLWxiVEFYVQ?oc=5",
-    "published_at": "2026-12-05T07:33:00+00:00",
-    "fetched_at": "2026-12-05T11:20:38.762530+00:00"
-  },
-  {
-    "id": "90c1636fd89ee416640b",
-    "headline": "India gives foreign investors greater tax certainty after Tiger Global",
-    "summary": "India is giving foreign investors greater tax certainty in the wake of the Tiger Global dispute, according to a CNBC TV18 report. The development matters to advisors handling cross-border investments, share transfers and capital gains for overseas funds with Indian holdings. Practitioners should review the report for specific measures and dates before advising clients.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOODlqUWplYUR1TFlHNFppLUJTRW5sbjZ4Y18yRWk3TDVHc0w1S2VUY3ptVkp4eXNKYkV6YjYxclRIdXg4WlUzYUlQc2FyZkNwOE1rRllmb24zYUJuVVlwalZnV0hRLVpWdUpubi1uZk9oNmFaOEZhdUt1WjdaVjRTSjNKTUxjajluQi14QXV1NGJkcVFIUzFfdWlBeGtmeGx0WDQtTWx5bmdNcGJWWGZ4d2lvTXcyUdIBuwFBVV95cUxNejdCbmFxRUJmdkx2aGVydmtVcUk5YjRyejF4dGxSYjJka0dnSGJZZ3ozUTVMclJ2VEo4OFJ5ZWVIWkRXcWZ2TG5mX0pHSHVCUEZ3UVNNMEhJbXM5aDR6TWZDWGZyM0pnbkNRX0JiYklZX2FnVTNMN3RFT2FEemVVZzBzQkt6c0c5WGdZb3pwSVNGREdmUklwOG5xbzVBYXM1UXJ1WnBiRk9XVGhZcHppR0E5ak1EUmlWTU1B?oc=5",
-    "published_at": "2026-12-05T07:32:16+00:00",
-    "fetched_at": "2026-12-05T15:18:01.614619+00:00"
-  },
-  {
-    "id": "30f9b4555dadd7d6c868",
-    "headline": "ITAT Rajkot Deletes Protective Gold Addition Absent Substantive Addition",
-    "summary": "The Income Tax Appellate Tribunal, Rajkot, has deleted a protective addition relating to gold made in an assessee's income tax case. The tribunal held that a protective addition cannot survive where no substantive addition has been made on the same issue. The ruling benefits taxpayers facing protective assessments on gold holdings and is useful for practitioners handling similar appeals.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/itat-rajkot-deletes-protective-gold-addition-absence-substantive-addition.html",
-    "published_at": "2026-12-05T07:31:44+00:00",
-    "fetched_at": "2026-12-05T07:36:38.826365+00:00"
-  },
-  {
-    "id": "e8a0b95cd082bd35404e",
-    "headline": "ITAT Delhi Upholds 19.93% Profit Addition on Bogus Purchases, Validates Reassessment",
-    "summary": "The Income Tax Appellate Tribunal, Delhi, upheld a 19.93% profit addition made on bogus purchases and validated the reassessment proceedings. Practitioners handling bogus purchase disputes and reassessment challenges should note this outcome when advising assessees on similar additions. Such additions arise when purchases are treated as unverifiable, and tribunals may sustain them alongside reassessment validity.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/itat-delhi-upholds-19-93-percent-profit-addition-bogus-purchases-validates-reassessment.html",
-    "published_at": "2026-12-05T07:31:29+00:00",
-    "fetched_at": "2026-12-05T07:31:43.366785+00:00"
-  },
-  {
-    "id": "09ed698cad3406c3a006",
-    "headline": "ITAT Mumbai Quashes Union Bank Reassessments Based on Change of Opinion",
-    "summary": "The Income Tax Appellate Tribunal, Mumbai, has quashed reassessments against Union Bank of India, holding that the reopening rested merely on a change of opinion by the Assessing Officer. Taxpayers and practitioners handling reassessment notices should note that reopening cannot be based on a mere re-examination of issues already considered in earlier assessments.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/itat-mumbai-quashes-union-bank-reassessments-based-change-opinion.html",
-    "published_at": "2026-12-05T07:31:13+00:00",
-    "fetched_at": "2026-12-05T07:31:43.367073+00:00"
-  },
-  {
-    "id": "f6c58df35962c43333b5",
-    "headline": "ITAT Mumbai Quashes Union Bank Reassessments Based on Change of Opinion",
-    "summary": "The Income Tax Appellate Tribunal, Mumbai, has quashed reassessment proceedings against Union Bank, holding that the reopening was based on a change of opinion by the Assessing Officer. Practitioners, banks and corporate taxpayers facing reopened assessments may check whether a notice rests on fresh material or merely a revised view of existing facts.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNVVsX29ncmwyUzVoNHNHQkh6cFVySEE0VURVZUlmV09COWMwal9VT0RELVNQWjZ6dVJSYUMta1l0SEh1ZlBvUjJMSHNUM0ZZWGhzZnBGVXBFNjIwRk9fcEYySmJ3MjlkSU4wR0lXaWYyd1NlVUpydjhncFpRRHFNUWFxTWlBMUxMTDd4OUNab0FKWGtURzhrUmpIeGhyWnJGNkE?oc=5",
-    "published_at": "2026-12-05T07:31:13+00:00",
-    "fetched_at": "2026-12-05T14:52:34.416806+00:00"
-  },
-  {
-    "id": "ef7301913cd9775bb1a1",
-    "headline": "Allahabad HC Quashes Rs.20.93 Lakh GST Demand Over Missing UP E-Way Bill",
-    "summary": "The Allahabad High Court has quashed a GST demand of Rs.20.93 lakh raised over a missing e-way bill in Uttar Pradesh. The ruling benefits taxpayers facing similar e-way bill demands in the state. Practitioners handling transit documentation disputes under GST may rely on this decision when responding to show cause notices or demand orders involving missing e-way bills.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/rs-20-93-lakh-gst-demand-missing-bill-quashed-allahabad-high-court.html",
-    "published_at": "2026-12-05T07:28:10+00:00",
-    "fetched_at": "2026-12-05T07:31:43.367186+00:00"
   }
 ]
