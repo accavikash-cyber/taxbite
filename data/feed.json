@@ -1,5 +1,15 @@
 [
   {
+    "id": "3cc1a4a01b651c8f80e2",
+    "headline": "Arweave guide covers permanent storage, mining, wallet risks and Indian VDA tax",
+    "summary": "TaxGuru has published a guide on Arweave (AR) covering permanent-data storage economics, mining, wallets and transaction risks. It also covers Indian virtual digital asset (VDA) tax, TDS and anti-money laundering context. Crypto holders, traders and tax practitioners dealing with VDA transactions in India may find the explainer useful when reviewing wallet exposure and reporting obligations.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/finance/crypto/arweave-ar-permanent-storage-mining-wallet-risks-indian-vda-tax.html",
+    "published_at": "2026-12-07T15:29:51+00:00",
+    "fetched_at": "2026-12-07T15:34:29.512846+00:00"
+  },
+  {
     "id": "214741a9d64dd0c94775",
     "headline": "GSTAT Rejects Rs 44.70 Lakh Refund; Refund Authority Cannot Reassess Supplier's Tax Liability",
     "summary": "The GST Appellate Tribunal (GSTAT) has held that a refund authority cannot reassess the supplier's tax liability while deciding a recipient's refund claim. It rejected a Rs 44.70 lakh refund on this basis. Recipients claiming GST refunds should not expect officers to reopen their suppliers' tax positions, and practitioners handling such claims should note this limit on the refund authority's scope.",
@@ -2988,15 +2998,5 @@
     "link": "https://taxguru.in/excise-duty/rule-26-penalty-unsustainable-without-confiscation-finding-confiscability-cestat-delhi.html",
     "published_at": "2026-12-06T10:54:51+00:00",
     "fetched_at": "2026-12-06T10:58:23.683452+00:00"
-  },
-  {
-    "id": "c92c7525c3ab5d6e8558",
-    "headline": "CESTAT Delhi: Rule 26 Penalty Unsustainable Without Confiscation or Finding of Confiscability",
-    "summary": "CESTAT Delhi has held that a penalty under Rule 26 cannot be sustained unless the goods were confiscated or there is a specific finding that they were liable to confiscation. Customs and indirect tax practitioners facing similar Rule 26 penalty orders should check whether such a confiscation finding exists on record before accepting the penalty.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUURVMW9HN05sbjJ4Y2dqaDZ1LVdxWnRrNncwaWFTamJLTG81U09GR0pFcTNEUTh2VjRYWmFwS1U0UXlvLUg2T2hHcHBQd214NVdnQjV5TVNNVXFqaXQ5WkxSVWh2bVFfZ1daQWp1dFVuRUllTjFVX2pfNm41SHlxZ2J5RzJyeFhIV2MxMXN3VzRJTW5jemN4VkE0ZlBBMGpMTFVfYXNoakxOM0lRNTRpaV9zTzFWb1dnX3ZTdEdURQ?oc=5",
-    "published_at": "2026-12-06T10:54:51+00:00",
-    "fetched_at": "2026-12-06T11:03:25.812738+00:00"
   }
 ]
