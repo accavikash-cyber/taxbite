@@ -1,5 +1,15 @@
 [
   {
+    "id": "741e23e0f49043d24f2b",
+    "headline": "Updated Return under Section 139(8A): Rules, Deadline and Additional Tax",
+    "summary": "A guide explains the updated return option under Section 139(8A) of the Income-tax Act, covering the rules, the filing deadline and the additional tax payable. Taxpayers who missed or need to correct an earlier filing can use this route, though the extra tax applies on top of the amount due. Chartered accountants advising clients on late or revised compliance should review the conditions before filing.",
+    "category": "Direct Tax",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYXhRZThXdE8tZHBfMF9acVZhMlEzbFJQWC0zcXNPQ3RDNy1LUG5SMmRRa09yTXRfbHRtd1I5YlpZOEdoVlVqLU9ZRzZiQnFjdktfUUtSdlgyUmZzT19xdVB4VnRsUUQ3Q05Hak1GUVQ0NURhN0x4MUV0NTJDMzI1TkRHTm5ZZkRHc1E4MUZDOFpoWnl3RlBXaGRQZnFJck1EUkRrT0dQUjR6YW11dV9KUDBsV3QzbHc?oc=5",
+    "published_at": "2026-12-07T11:16:00+00:00",
+    "fetched_at": "2026-12-07T11:24:30.127654+00:00"
+  },
+  {
     "id": "ee9b65c3adf21f2f41bd",
     "headline": "P&H HC Quashes Huawei Reassessment Beyond Section 153(2) Limit Without Stay",
     "summary": "The Punjab and Haryana High Court has quashed reassessment proceedings against Huawei because the Section 153(2) limitation expired without any court-ordered stay. The ruling indicates that e-assessment proceedings completed after the statutory deadline are invalid unless a court has stayed the time limit. Tax practitioners handling reassessment matters where limitation periods have run out should review pending proceedings against this precedent.",
@@ -8,6 +18,16 @@
     "link": "https://taxguru.in/income-tax/eassessment-section-153-2-time-limit-invalid-without-stay-hc.html",
     "published_at": "2026-12-07T11:15:17+00:00",
     "fetched_at": "2026-12-07T11:19:29.639985+00:00"
+  },
+  {
+    "id": "89e399ce476f16489864",
+    "headline": "P&H HC Quashes Huawei Reassessment Beyond Section 153(2) Time Limit",
+    "summary": "The Punjab and Haryana High Court has quashed reassessment proceedings against Huawei because the Section 153(2) limitation period expired without any court-ordered stay. The ruling confirms that reassessment completed after the statutory deadline is invalid where no stay was granted. Taxpayers and practitioners handling reassessment matters should review pending proceedings for similar time-bar defences.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/reassessment-section-153-2-time-limit-invalid-without-stay-hc.html",
+    "published_at": "2026-12-07T11:15:17+00:00",
+    "fetched_at": "2026-12-07T11:24:29.558286+00:00"
   },
   {
     "id": "7eeae0db7bee2741a8a9",
@@ -90,6 +110,16 @@
     "fetched_at": "2026-12-07T11:08:47.177379+00:00"
   },
   {
+    "id": "bab823cd9e592d1cd7d7",
+    "headline": "No Section 68 Addition for Recorded Sales or Debtor Recoveries: ITAT Jaipur",
+    "summary": "The Income Tax Appellate Tribunal, Jaipur, held that no addition under Section 68 can be made for amounts that correspond to recorded sales or recoveries from debtors. The ruling is relevant for assessees and tax practitioners facing unexplained cash credit additions where sales records or debtor receipts support the credits. Practitioners handling similar disputes may find this decision useful.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/no-section-68-addition-recorded-sales-debtor-recoveries-itat-jaipur.html",
+    "published_at": "2026-12-07T10:57:34+00:00",
+    "fetched_at": "2026-12-07T11:24:29.558728+00:00"
+  },
+  {
     "id": "0b53e82aae3dc15569fb",
     "headline": "CESTAT Kolkata sets aside service tax demand raised beyond normal period without suppression evidence",
     "summary": "The CESTAT Kolkata has set aside a service tax demand issued beyond the normal limitation period because the department produced no evidence of suppression of facts by the assessee. The tribunal held the demand time-barred. The ruling matters to service tax assessees and practitioners facing show cause notices that invoke the extended period, as it confirms that extended limitation requires proof of suppression.",
@@ -148,6 +178,16 @@
     "link": "https://taxguru.in/goods-and-service-tax/gst-appeal-limitation-mere-portal-upload-sufficient-communication.html",
     "published_at": "2026-12-07T10:50:55+00:00",
     "fetched_at": "2026-12-07T10:53:42.044117+00:00"
+  },
+  {
+    "id": "2b02d4d4a591f20bbbbd",
+    "headline": "Disputed Purchase Addition May Be Restricted to Profit Element: ITAT Rajkot",
+    "summary": "ITAT Rajkot indicates that where purchases are disputed, the resulting income addition may be restricted to the profit element rather than the full purchase value. The point matters to assessees and tax practitioners facing additions on disputed purchases, since it could reduce the taxable amount in such appeals before the tribunal and limit exposure considerably.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/disputed-purchase-addition-restricted-profit-element-itat-rajkot.html",
+    "published_at": "2026-12-07T10:48:53+00:00",
+    "fetched_at": "2026-12-07T11:24:29.558910+00:00"
   },
   {
     "id": "4bda08c97ed7790cdb1e",
@@ -2958,45 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeVJYblRFMW1kVW5BZ0djNDhqcjRPWktYLUNKVV9XUVU5RnZ5OXZldEpncTk1TUhDMmtqM3ZOb2ZtZmNJSDJHN3FWQlMtbUhxcGUxb0NWTmJnNG5teTlNRkQ5LWI5RldiVEIzTlpfSVhJaUxHNTdtSGQ4cW15SG9ic0xfd0Foak5hM21uZFZRT2hMa0dMcVBfNWMtRFF4Q2ZmdUZobWdR?oc=5",
     "published_at": "2026-12-06T00:35:28+00:00",
     "fetched_at": "2026-12-06T07:48:07.542667+00:00"
-  },
-  {
-    "id": "430aae69604237e10d1f",
-    "headline": "ITAT Delhi Upholds Deletion of Section 68 and 56 Additions for AY 2014-15",
-    "summary": "The Income Tax Appellate Tribunal Delhi dismissed the Revenue's appeal, upholding the deletion of additions made under Section 68 and Section 56 for assessment year 2014-15. The ruling favours the assessee on both additions. Practitioners handling similar unexplained credit or income from other sources additions for the same year may find the decision useful for assessing litigation risk.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOXzF1eTJmVFlxV2x4MFpQY1ptanp4enlaZ0tKTk9IUmFHUnVxYkhlMEJYYWxaQ3BmVTlMT012RFpvc2JMeUpjd29adVQxSWtKdk1rbjZ2MEJWbUlpcmV1bTlpUmNCSGFkVG94eTBEdGpJNFI4dEZ6NTF0Y0JTM09aNV9NTGpvU3k1WHZhQzQzZXhWUEY4MTVvYnVqTWF0UXlXd3UxbHhrRkdwb3F1a0E?oc=5",
-    "published_at": "2026-12-06T00:27:12+00:00",
-    "fetched_at": "2026-12-06T00:29:06.311828+00:00"
-  },
-  {
-    "id": "a8e8c2e4275bba4d9d12",
-    "headline": "ITAT Delhi Upholds CIT(A) Deletions on Over-Invoicing and Notional Stock Valuation",
-    "summary": "The Income Tax Appellate Tribunal Delhi has upheld CIT(A) orders deleting additions for alleged over-invoicing and notional stock valuation, dismissing the Revenue's appeals. The ruling affects taxpayers facing similar additions based on assumed price inflation or estimated closing stock values. Practitioners defending purchase price or stock valuation adjustments before the tribunal may find this order useful.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc0FLVFlNam9ZUTIyRTFtS1pBTHZkNkhhdEFLaDE1MVVnZjZvYXc5akRjdmxQY2EzbkFldWFJWFVSRXlFV1lQenREZjJUUlFCNXk3VWxVQ0VhQmtobHZOcHVxcW9HRkNwejRuYnpwTVRmOXNVa2I0dFgzS1dwWFhBQWZvLWNHeEVldmtlcVZ3MDlwYTVheFVsQlFPUDZGZGtPdmNtTkRlUWltU2pDX1E?oc=5",
-    "published_at": "2026-12-06T00:27:11+00:00",
-    "fetched_at": "2026-12-06T00:29:06.312417+00:00"
-  },
-  {
-    "id": "1230c100c85dbc5df19d",
-    "headline": "ITAT Partly Allows Hyderabad Infratech Appeal on Transfer Pricing and Section 80-IAB",
-    "summary": "The Income Tax Appellate Tribunal partly allowed Hyderabad Infratech's appeal, upholding PLR-based benchmarking for FCCD interest and the classification of income as business income. However, it denied the deduction claimed under Section 80-IAB. Companies in the infrastructure sector with FCCD transactions, and their tax advisers handling transfer pricing and deduction claims, should note the ruling.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmVjQmI4RGVuZnBLZmpzQnNtdzlYMmhHSDVHWkxRSHd2VDMzSzg3dk9PZG83Nmc1c1hMMzJaWkg3SEhOdFZvdnhYcGprdjV3YThZVUgyNU9pMU1iQ2lzYjBPOHAyNDBERFNLVTlIMzRiOHQybzBqd1o1NHJnS3B3d3FoXzJ5ZFpMZE9ueE9wcXcydlRBNXdqSUpZWl95RmdYUFEweg?oc=5",
-    "published_at": "2026-12-06T00:27:11+00:00",
-    "fetched_at": "2026-12-06T05:15:03.870503+00:00"
-  },
-  {
-    "id": "4ad60f6cf8a24c206be5",
-    "headline": "ITAT Mumbai deletes Section 68 addition on demonetisation cash deposits in Allibhai Premji Tyrewalla",
-    "summary": "The ITAT Mumbai condoned an 83-day delay in filing and deleted an addition made under Section 68 of the Income-tax Act on cash deposits made during demonetisation. The case is Allibhai Premji Tyrewalla. The ruling is relevant for taxpayers facing unexplained cash credit additions on demonetisation-period deposits, and for practitioners handling appeals where filing delays must be condoned before the merits are examined.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaEQtbnRSaXVLODlSVTVUQnIyek5HMGw0cWhIbGg1VjhSd2dUOVNWenBPX0l4RDdaeDU4aGJqOXJrc0NkZE9xV29iQV8yak8tMVprcnJRMWhnVEN1RFlhck8tNGVOMDdXTS1DLW1CMUJFTERyRDNZWkl2eURIYThMWE1rRFREOW9CcTR6ZE5pcnpuWHZNUWhyaElKd2N2Zw?oc=5",
-    "published_at": "2026-12-06T00:27:00+00:00",
-    "fetched_at": "2026-12-06T08:29:20.901946+00:00"
   }
 ]
