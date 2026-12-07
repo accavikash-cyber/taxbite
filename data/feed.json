@@ -70,6 +70,16 @@
     "fetched_at": "2026-12-07T12:15:55.614774+00:00"
   },
   {
+    "id": "72a54a4901627ba87ca6",
+    "headline": "ITAT Agra: Section 153C Prevails Over Section 148 for Pre-April 2021 Material",
+    "summary": "The Agra bench of the Income Tax Appellate Tribunal held that Section 153C prevails over Section 148 where the material relating to the pre-April 2021 search is concerned. Practitioners handling reassessment matters arising from searches conducted before April 2021 should review this ITAT ruling for their clients' cases, since it sets out which provision governs the proceedings.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-153c-prevails-section-148-pre-april-2021-search-material-itat-agra.html",
+    "published_at": "2026-12-07T12:09:43+00:00",
+    "fetched_at": "2026-12-07T12:35:54.289911+00:00"
+  },
+  {
     "id": "e85d7581f4bf24380586",
     "headline": "RBI Seeks Comments on Draft NBFC and HFC Deposit Acceptance Amendments",
     "summary": "The RBI has released draft amendment directions on deposit acceptance for NBFCs and HFCs, inviting public comments by 24 December 2026. The proposals include sending 14-day alerts before deposit maturity and harmonising interest payable on premature deposit repayment. Compliance teams and finance heads of NBFCs and housing finance companies should review the draft and submit feedback within the deadline to shape the final directions.",
@@ -138,6 +148,16 @@
     "link": "https://taxguru.in/income-tax/section-250-6-mandates-reasoned-decision-substantive-ground-itat-delhi.html",
     "published_at": "2026-12-07T11:56:14+00:00",
     "fetched_at": "2026-12-07T12:30:46.940751+00:00"
+  },
+  {
+    "id": "9b18508114fff2ce6c24",
+    "headline": "ITAT Delhi: Section 250(6) Requires Reasoned Decision on Every Substantive Ground",
+    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal has reiterated that Section 250(6) of the Income Tax Act requires the first appellate authority to pass a reasoned order dealing with every substantive ground of appeal raised by the assessee. Tax practitioners before CIT(Appeals) should ensure each ground is specifically addressed, as unaddressed grounds may become a basis for challenge.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbHBvNFV5RXEyUS1IUV9IMUtycFZWdUhtTkpINFBhLVQxaDBZNElvaGt1aHVkM1ZVVFJWUHpoOVJkb2prb0hROWxCc1RlWkRqTDM1dWFlOUc2Z2xNS2xHZUVFTUF3ZE1kQWJmYktlcHREREd6ZU4tYTNyRzhoNGdnWlhPZEFTbnNpMTdNMHpzQWFFZEEtc2NuZWFocHExc0hxeUdlWlZjQkw?oc=5",
+    "published_at": "2026-12-07T11:56:14+00:00",
+    "fetched_at": "2026-12-07T12:36:04.549690+00:00"
   },
   {
     "id": "ed9ddda5338a64b400a1",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUbXVqWnJ1Qlk5NkZfcHNtSkNVbmxJWGwwcUVzNW9pQVA1UWlfbDZPWndjNEE5ZmdVT1pyTkFwMHo4ODk3SlpSSXFqMzVyZktpdDh6N0l4aGpybmNYNVB4US0waTk4UQ?oc=5",
     "published_at": "2026-12-06T09:54:13+00:00",
     "fetched_at": "2026-12-06T21:05:53.573045+00:00"
-  },
-  {
-    "id": "c3d6439e9050b08d8dd5",
-    "headline": "Supreme Court Upholds Tax on Success Fee Paid to Non-Resident Company",
-    "summary": "The Supreme Court has upheld tax liability on a success fee paid to a non-resident company, clarifying the scope of technical services under the Income Tax Act. The ruling affects payers making cross-border payments to foreign service providers, since it confirms when such fees fall within technical services and attract withholding obligations. Practitioners advising on payments to non-residents should review existing contracts and withholding positions.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIb3RRNFUzM1EteWhlUktncjJaZkt4bDNQeWs3dER3N1V5UDh5cXh0Sk9Bb0VhRmFxa2R2ZTNiQTUxSGxmcGZ6dUs5NFdFbWFGaFNERDN0a1JJR1F1TE5sWm40U19wUQ?oc=5",
-    "published_at": "2026-12-06T09:02:44+00:00",
-    "fetched_at": "2026-12-06T16:48:16.457483+00:00"
-  },
-  {
-    "id": "100a9c43113fc6cc642a",
-    "headline": "Supreme Court Sets Aside High Court Order on Kerala Land Conversion",
-    "summary": "The Supreme Court has set aside a High Court order on land conversion under the Kerala Land Tax Act. The court held that land's nature cannot be altered through tax record changes alone. Statutory procedures must be complied with before conversion is recognised. Landowners and practitioners handling Kerala land tax matters should note that record changes do not alter land classification.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4ybDBiYzloR0Z3N2RldmZMSXdDbC1mcGVIY3JLVEkzSzFBMVg5eDNHR2IwSEw5dWdBYTBWT1M5ckhRbE10aGJpVXJGQk0yWkN4d0FNalNxSGM5LThTNml6OU1hdEFaZw?oc=5",
-    "published_at": "2026-12-06T08:49:21+00:00",
-    "fetched_at": "2026-12-06T16:48:16.458209+00:00"
   }
 ]
