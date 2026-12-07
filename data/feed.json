@@ -1,5 +1,15 @@
 [
   {
+    "id": "9e7a1ff29a8ad7e1a545",
+    "headline": "PMLA Anti-Money Laundering Obligations Explained for Chartered Accountants",
+    "summary": "TaxGuru has published a guide on India's anti-money laundering framework under the PMLA, tailored for Chartered Accountants. It covers reporting entities, customer due diligence, beneficial ownership, risk assessment and the AML obligations applicable to CAs. Practitioners can use it to understand how these PMLA duties relate to their client work.",
+    "category": "Other",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/chartered-accountant/indias-anti-money-laundering-framework-tailored-perspective-chartered-accountants.html",
+    "published_at": "2026-12-07T17:50:03+00:00",
+    "fetched_at": "2026-12-07T17:52:58.001924+00:00"
+  },
+  {
     "id": "837941bbb2d4733e052e",
     "headline": "Karnataka High Court: Trust Income Already Taxed Cannot Be Taxed Again",
     "summary": "The Karnataka High Court has held that income of a trust which has already been subjected to tax cannot be taxed a second time. The ruling is relevant to trusts, trustees and tax practitioners handling exemption and assessment disputes under the Income Tax Act. Readers should review the full judgment before relying on it in a client matter.",
@@ -8,6 +18,16 @@
     "link": "https://taxguru.in/income-tax/trust-income-taxed-cannot-taxed-karnataka-high-court.html",
     "published_at": "2026-12-07T17:44:45+00:00",
     "fetched_at": "2026-12-07T17:48:04.199040+00:00"
+  },
+  {
+    "id": "33d931afcadfbfb93a2d",
+    "headline": "Karnataka HC: Trust Income Already Taxed Cannot Be Taxed Again",
+    "summary": "The Karnataka High Court has held that trust income which has already been taxed cannot be taxed again. The ruling is relevant to trustees and trusts facing tax demands on income that was previously assessed. Tax practitioners handling trust assessments in Karnataka should review the judgment and assess its application to their clients' cases.",
+    "category": "Judgments",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdVJPWExqU01mVXB5NWVOQ3ZwU244VGRrcXAtVGZBUUlkbkZFVnZycWRKeWEzSm5EcG83NDFwR1JfWG1yMmtIeHlFRUkyRGJHZUFidHFncHlUWE5wRU9OdW1ZX1Q0SFViVjQ1Y0tXQjlFbXo5ZXVsVi10eE5RaFhzQWNsdERBc3VxRnJ6RExTRVE?oc=5",
+    "published_at": "2026-12-07T17:44:45+00:00",
+    "fetched_at": "2026-12-07T17:53:03.507475+00:00"
   },
   {
     "id": "6424ecb41297e2e4c6b8",
@@ -2310,6 +2330,16 @@
     "fetched_at": "2026-12-07T10:53:48.647325+00:00"
   },
   {
+    "id": "e2356f9a272c7838ed58",
+    "headline": "Supreme Court Upholds Revenue's Claim on Dividend Income Deduction Under DTAA",
+    "summary": "The Supreme Court has upheld the Revenue's claim in an income tax case concerning deduction of dividend income. The ruling also clarifies how a Double Taxation Avoidance Agreement applies to such income. Taxpayers claiming treaty benefits on dividend receipts, and tax practitioners advising them, should review the judgment's reasoning on how the DTAA applies to their claims.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54X0xEcHk1NWVxQ1BBRnpVQnlmdVBmTUZaSVZJbFozLXFtLTZGRXcxOGdkYjFFcnUzQmZMMWNYQVdldW56Z001b1FzOEd6R3FpWjZWQWVhOHhULWlseE10UUZrUDZHUQ?oc=5",
+    "published_at": "2026-12-06T20:33:10+00:00",
+    "fetched_at": "2026-12-07T17:53:05.051185+00:00"
+  },
+  {
     "id": "ed2c254dcde632f5718e",
     "headline": "Karnataka HC: Firm-to-company conversion is not a transfer under Section 2(47)",
     "summary": "The High Court of Karnataka dismissed the Revenue's appeal in a capital gains tax case, holding that converting a partnership firm into a private company is not a transfer under Section 2(47) of the Income Tax Act. The ruling protects taxpayers undergoing such conversions from capital gains tax on that basis, and is relevant to practitioners advising firms considering incorporation.",
@@ -2968,35 +2998,5 @@
     "link": "https://taxguru.in/income-tax/income-plug-play-office-facilities-taxable-business-income-itat-bangalore.html",
     "published_at": "2026-12-06T11:32:38+00:00",
     "fetched_at": "2026-12-06T11:33:22.190425+00:00"
-  },
-  {
-    "id": "b4297f751e3a237c371b",
-    "headline": "ITAT Chennai Upholds 1% Corporate Guarantee Commission Based on Internal CUP",
-    "summary": "The Chennai bench of the Income Tax Appellate Tribunal (ITAT) has upheld a 1% commission on corporate guarantees, based on an internal comparable uncontrolled price (CUP) analysis. The ruling matters for transfer pricing practitioners advising on group guarantee arrangements. Advisers should review how guarantee commissions are benchmarked and documented.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/itat-chennai-upholds-1-percent-corporate-guarantee-commission-based-internal-cup.html",
-    "published_at": "2026-12-06T11:32:12+00:00",
-    "fetched_at": "2026-12-06T11:33:22.190672+00:00"
-  },
-  {
-    "id": "324f1e427d25f493fbbb",
-    "headline": "ITAT Mumbai Holds Carbon Credit Receipts Taxable Under Section 115BBG",
-    "summary": "The Income Tax Appellate Tribunal Mumbai has held that receipts from carbon credits are taxable under Section 115BBG of the Income Tax Act. The ruling affects taxpayers earning carbon credit income and their advisers handling assessments and appeals. Practitioners facing similar disputes should review the tribunal's reasoning, since it may guide future assessments.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/carbon-credit-receipts-taxable-section-115bbg-itat-mumbai.html",
-    "published_at": "2026-12-06T11:31:31+00:00",
-    "fetched_at": "2026-12-06T11:33:22.190702+00:00"
-  },
-  {
-    "id": "7c5a753a6b7ba84835f9",
-    "headline": "ITAT Mumbai Holds Carbon Credit Receipts Taxable Under Section 115BBG",
-    "summary": "The Income Tax Appellate Tribunal, Mumbai, has held that carbon credit receipts are taxable under Section 115BBG. The ruling affects taxpayers earning income from carbon credit transactions and their tax advisers, who should review how such receipts are treated in returns. Practitioners should read the full decision before advising clients on treatment of such receipts.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSHZTNkRBdkdnbnF2eXFjdFFBNGdGSG9NU05PUWxPMXNiNnRPVXVVQ01LNGM1bENZQmQ0RXl0ek44MW11Y25IN0luMm5hVXlqTVMyT09SUGdnVjE0cWN4MTUzcDVpUjg4dTkwcHdJWlFBdUNwYjdQVXVOSkxiY1Judkl1cnc1RC0zblc2QW9rdVNpbUcyei1r?oc=5",
-    "published_at": "2026-12-06T11:31:31+00:00",
-    "fetched_at": "2026-12-06T11:38:24.699099+00:00"
   }
 ]
