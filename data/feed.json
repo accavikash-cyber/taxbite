@@ -1,5 +1,35 @@
 [
   {
+    "id": "4ef9bcc38a0d93478b55",
+    "headline": "Section 43B(h): Deductions for MSME Payments Depend on 45-Day Timelines",
+    "summary": "This TaxGuru explainer covers Section 43B(h) of the Income Tax Act, which governs deductions for payments made to micro and small enterprises. It addresses the MSME payment deadlines, the tax disallowance that applies when payments are late, and delayed payment interest. It also explains the reporting requirements in Form 3CD and the MSME-1 compliance obligations relevant to taxpayers and their advisers.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-43b-deduction-payments-micro-small-enterprises-45-days.html",
+    "published_at": "2026-12-07T10:12:46+00:00",
+    "fetched_at": "2026-12-07T10:13:39.713674+00:00"
+  },
+  {
+    "id": "786d2c1f769ffe7c555c",
+    "headline": "PMLA Bank Account Freezing: Reasons to Believe and Legal Remedies Explained",
+    "summary": "Bank accounts can be frozen under Section 17(1A) of the PMLA, which requires reasons to believe before action is taken. The framework sets 30-day and 180-day limits, provides appellate remedies to affected account holders, and includes judicial safeguards. Chartered accountants, advocates and corporate finance teams advising clients facing such freezes should review these remedies carefully.",
+    "category": "Other",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/pmla-bank-account-freezing-reasons-legal-remedies.html",
+    "published_at": "2026-12-07T10:10:36+00:00",
+    "fetched_at": "2026-12-07T10:13:39.713907+00:00"
+  },
+  {
+    "id": "9da2649a318241f41e7e",
+    "headline": "CBDT amends Rule 75 via Notification 161/2026, introducing Form 41A",
+    "summary": "The CBDT has amended Rule 75 of the Income Tax Rules through Notification 161/2026. The amendment introduces Form 41A, a revised Form 41, and enhanced DTAA documentation requirements for foreign investors. Tax practitioners and corporate finance teams advising foreign investors should review the revised filing and documentation obligations, including Tax Residency Certificate compliance, to ensure treaty benefits are claimed correctly under the new framework.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/dtaa-rule-75-form-41a-trc-foreign-investor-compliance.html",
+    "published_at": "2026-12-07T10:09:27+00:00",
+    "fetched_at": "2026-12-07T10:13:39.713950+00:00"
+  },
+  {
     "id": "e4ed82b6d694a1df661e",
     "headline": "Practical Guide to GST First Appeals Under Section 107",
     "summary": "TaxGuru has published a practical guide to filing GST first appeals under Section 107 of the CGST Act. It covers the limitation period, pre-deposit requirements, Rule 108 and Form APL-01, hearing procedure, appellate orders, and remedies before GSTAT. Practitioners handling departmental orders will find it useful for understanding timelines and the steps to follow when challenging a decision.",
@@ -18,6 +48,46 @@
     "link": "https://taxguru.in/company-law/mca-extends-aoc-4-mgt-7-filing-deadlines-fy-2025-26.html",
     "published_at": "2026-12-07T10:05:43+00:00",
     "fetched_at": "2026-12-07T10:08:42.493857+00:00"
+  },
+  {
+    "id": "998f94bcbd206271d169",
+    "headline": "MCA Extends AOC-4 and MGT-7 Filing Deadlines for FY 2025–26",
+    "summary": "The Ministry of Corporate Affairs has extended the filing deadlines for Form AOC-4 and Form MGT-7 for financial year 2025–26. Companies filing annual financial statements and annual returns under the Companies Act, along with their directors and compliance teams, should note the revised timelines and confirm new due dates against the official MCA notification.",
+    "category": "MCA/Company Law",
+    "source": "MCA",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSEdDeE1pc2ZpNVNUY0Z1REMxbXB4ajQ3QUJIcUNKXzJmSFE1S0h4NkVCLWVpQ0ZCd29QLWRxMlhWeUFtei1FQ011ZmppRG1OSi14TzBaeWpOTUluYzdFVVY0UEpTbW0zYlJ4N1JESEVrenVMakhNaTBiUDA3QlZtc0hwUUFJZlpfb3RKTGlsQTE?oc=5",
+    "published_at": "2026-12-07T10:05:43+00:00",
+    "fetched_at": "2026-12-07T10:13:44.425690+00:00"
+  },
+  {
+    "id": "45cb1caa0edcd6e047de",
+    "headline": "CBIC Notifies New Customs Warehouse Regulations Effective January 1, 2027",
+    "summary": "CBIC has notified new customs warehouse regulations to digitise cargo movement and strengthen inventory management. The rules aim to facilitate trade and take effect from January 1, 2027. Importers, exporters, warehouse operators and logistics firms handling bonded cargo will need to prepare for the new digital processes and inventory controls.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNd3FlWC11ZGpvU0lLamhLM3FDMlJwemU0LW43YVJ0RXdjVTdfRFFhbnJrUzFjUFlKNmtlSEVmazZIeFRXQmJJeFYtN2l5Tjdpc1VxcEs2M0hMUmRrVHJ3UFA2ekp3UTdFTWlaeTdsRm9HNmduNVVTQllEWkpPcl9SZGV2ZXhEeVBqM0w1NUlseWxXalF6dzhKVW4yczZlTzdEOVFZSU43WDFQQ0FZZUxvbURNaE9SVHo2LVNXQnpGSnJPeEc4S0ZESy10V0t4SW5XLWs4X0xHVlpMek81ZHU1Yi04UDhybk9sRVRBeDhYbnh3TTA0cWpRNDJnbTlBMGVMUWZwYjhXdzlXUUR5X0E?oc=5",
+    "published_at": "2026-12-07T10:05:01+00:00",
+    "fetched_at": "2026-12-07T10:13:43.885425+00:00"
+  },
+  {
+    "id": "737dd8f2404f8a76dd10",
+    "headline": "CBIC Notifies Unified Customs Warehouse Licensing Regulations, 2026, Effective January 1, 2027",
+    "summary": "CBIC has notified the Unified Customs Warehouse Licensing Regulations, 2026, aimed at simplifying warehouse licensing and promoting digitisation. The regulations take effect from January 1, 2027. They are intended to enhance ease of doing business for customs warehouse licence holders and applicants, who will need to review the new licensing framework before the effective date to plan compliance and transition.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPalBXV0hpT0lxalN1YWtLVF9JWmRJcTFGSHBWWDdDUUU3T1lIclJxRkZPUjM5clkzd1dMWmdQWFJLSWR1amphdE9GQks5d1FySDVrQjBkOU56eERkSEd1N0laeFBjMnNjY01FdXpNbTZsbGxMRXRWcFRDdkgxVUhfZEV4ZWhSM3JDa1ZVRUV0RFpRQ3c1MHJnSVVaNmdSaXZETFRzTV9qY0pMcFR1V1ZFYjdXNmpGTG1SN1hkWFJWS1dZWnVPMkJaV0NpTUpZRG1nZG1yZk11c3pWQklsQTNjZ3dWT29FaXN6TUIzSHplcktGclM3ZDhOOWh2T0YyREFlYlVtZjZoOGlLYnJZLTBuZXN3QkxmNElFNUtSMnpRWVRYV25S?oc=5",
+    "published_at": "2026-12-07T10:04:58+00:00",
+    "fetched_at": "2026-12-07T10:13:43.885639+00:00"
+  },
+  {
+    "id": "ff535a024b9fd2bfec25",
+    "headline": "Zydus Healthcare gets partial relief in Rs 3.87 million GST demand",
+    "summary": "Zydus Healthcare has secured partial relief against a GST demand and penalty of Rs 3.87 million, as reported by A2Z Taxcorp LLP. The outcome affects the company's GST liability, with part of the demand and penalty set aside. Tax professionals handling GST disputes may find this useful.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb1hFYnRQR3VIZ1A2ZHRiUEtyWGFTLUNmUTZ6djBRQnlXSldJLTdYanBVOWdJTDFWSm9JWUVtcmY1Zk5SemdxYmpJZzh3Z1p2QjVLZi1tN1ZfeHg3eTc5Q2NrSl9WQ3RhRjhzblFkMVNSTUlDQzN6ZzlqV0wwX1NtYVVLbzVBVEdvRXEwb0JxZWZELV9NYTRLOU9FREJzRjk0Ni1ud0N4YVY?oc=5",
+    "published_at": "2026-12-07T10:04:58+00:00",
+    "fetched_at": "2026-12-07T10:13:43.885803+00:00"
   },
   {
     "id": "3b8323ab13b456dcd506",
@@ -70,6 +140,16 @@
     "fetched_at": "2026-12-07T10:08:42.932389+00:00"
   },
   {
+    "id": "0f307206c065b71cf632",
+    "headline": "Customs Notification 105/2026 amends MOOWR regulations to cite new licensing rules",
+    "summary": "Customs Notification No. 105/2026-Customs (N.T) amends the Manufacture and Other Operations in Warehouse Regulations, known as MOOWR, so they now cite the new licensing rules. Importers, exporters and warehouse operators using MOOWR bonded facilities should review their licence and compliance processes against the updated references in their day-to-day operations.",
+    "category": "GST/Indirect",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcWNZY1lCR2tNOTdOQnNGcDJkZi1HWXRsaTI2eHhEZGtWQkVJNmh0LWUyZkRqMEc5UTBZa3EtNHc0Q3JMQ3IySWFGeDdYNDJGVFBwM3RxUVVSa05HaUpobUlWZ2tyd05WV2lYWTZ1b25VRHhBblFYWkc4akJjR3JzOTZOOFZVV0RrUS1WYVJWUWNSU2VILW1PMzVHdWlGYV9hN1drbU9fYzhzYU00eFNGaUxkbmtNSV9ZY2IzdDR5eWhuRDMySG5pQzZ0Zl9ZRDJPWlB0cXJadUJXbHVwWTYxQXIwZDNIdTIz?oc=5",
+    "published_at": "2026-12-07T10:01:00+00:00",
+    "fetched_at": "2026-12-07T10:13:40.248976+00:00"
+  },
+  {
     "id": "999c825134472fe77a58",
     "headline": "CESTAT Mumbai: Duty demand on duty saved under invalidation letters time-barred under extended period",
     "summary": "The CESTAT Mumbai has held that a central excise duty demand on duty saved under invalidation letters was time-barred because it was raised under the extended period of limitation. The ruling matters for manufacturers and their tax advisers facing excise demands that invoke the extended period, since such demands can fail on limitation grounds.",
@@ -98,6 +178,16 @@
     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUUZWUUItaW44WFZJY29sOVhrVlhEOFNhQUROVTJ6Ql9maEstVHpkb3BpYktFMTNYUFMxb3dmVmZWY3A2clR0ZXZ6Q2NsVWJ0MGFlT0RXQW5jOWZIMEowT1dFRmNGV2VUUHpEblZmelFJV19FU3JpcnhKQTRkdk5lcWwwMUt6S1pYOVVaWXJuamZ5ZlpVOVJzSXlNUFJqT0NlellwV1pkRjZ0dFRMNEZ1TGJKUVhkN29mZklDZmw3MFlQcGhLUWdoak5OMlRvTVNEUnNjc3BwTU5OWTNHWm1VTlVOZWQ2TEplY1Z0VC1Qa1VVNzd0TThCUzl2cw?oc=5",
     "published_at": "2026-12-07T09:53:00+00:00",
     "fetched_at": "2026-12-07T10:08:42.932457+00:00"
+  },
+  {
+    "id": "f1aee1093f25af1fdd5e",
+    "headline": "CESTAT Mumbai sets aside customs assessable value enhancement based on single NIDB import transaction",
+    "summary": "The CESTAT Mumbai has set aside an order enhancing the assessable value of imported goods under customs law. The enhancement was based solely on one transaction recorded in the National Import Database (NIDB). The ruling affects importers and customs practitioners, limiting how far authorities can rely on a single NIDB entry when re-determining value. Importers facing similar enhancements based on isolated NIDB data may cite this decision before appellate forums.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORVI1RE9iNFRINzNCeExYVXR6RUpVb3BCV19JSDdEeU40cThsd3VhV2lWR1FOSDlubFZKeTZiaGF6UW5iOGN1N2hYVlk2THRWc19qdkpVOVY4S2V6dThROXktcWFaY25wZ01tTjFseWJ4Zk50aU9tcmZRSWFUNzRGSU0zX3lES2FTbGN6R1hkLTNBRmY0Mlh1X3lCV3Q3bjFkRGJlVUlTTERKeFFWaWRtamtYcFdHR2dOcjFhRWZjQ2doSnY5dXRneTBxNXR5RkcyeUpueUhONXFicGVucWo4ZFdobVBaUHdWaEUw?oc=5",
+    "published_at": "2026-12-07T09:53:00+00:00",
+    "fetched_at": "2026-12-07T10:13:40.249547+00:00"
   },
   {
     "id": "f65fca5543530038ca3c",
@@ -2908,95 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX3NHcFNTVV9vZnVwNHl2anNDWm1FamFMMGVCSVZZTkRCUHgxckFtVGJGUVdwbWVtb1BtamdvSFhzczNIS2d3QXJ3VzM2ZTlxcnRDaGxSZk1uT0tJOWgzYkZUNnEzcHYyc21WYnNoWWIzMzZDcVFJZFhxWnpLVlBnTHh4SkpBNFRXSmFONDVzUi1IM3BYOG1TTjNaSHh3aGRWRm9aX25sYUliaEg4NHc?oc=5",
     "published_at": "2026-12-05T16:53:41+00:00",
     "fetched_at": "2026-12-05T18:01:41.040134+00:00"
-  },
-  {
-    "id": "d9896d72cf9de6a5deca",
-    "headline": "ITAT Rajkot Deletes Rs.14.01 Lakh Protective Addition Under Section 69A",
-    "summary": "The Income Tax Appellate Tribunal, Rajkot, deleted a protective addition of Rs.14,01,303 made under Section 69A. The tribunal held that the addition could not stand because no substantive addition had been made in the hands of the true owner of the amount. The ruling benefits assessees facing protective additions where the actual owner has not been taxed.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb3VpemJDeDBabFEwX1R1OU1TTU45X1dKcTBkamg1ZHpQT3ljR1AtY0xZeGhUNTVDWDhlVHM0Z3dkNDI0YmFxN3NLMUJMb1RrOTFud0xNTlRlVmJ6djJMQmJfalNYdkdMcFo0TFJSN3d3MnlEb0wzV3BuYVktRGNSTWRES3VHNWtia1BqWlE5OV94WjJRWkt2bXdOUmViUTJlcWNPSUhDeFhIamFhWlE?oc=5",
-    "published_at": "2026-12-05T16:53:41+00:00",
-    "fetched_at": "2026-12-06T08:29:20.901883+00:00"
-  },
-  {
-    "id": "a60c73ccd0b1dc800dff",
-    "headline": "ITAT Hyderabad partly allows Neovantage group appeals on CCD interest, Section 14A and NCD issues",
-    "summary": "The Income Tax Appellate Tribunal at Hyderabad partly allowed appeals of the Neovantage group. The transfer pricing adjustment on interest on compulsorily convertible debentures (CCDs) was deleted, and the Section 14A disallowance along with notional interest additions was removed. The issues relating to non-convertible debentures (NCDs) and limitation were remanded or partly allowed for statistical purposes, affecting the group's assessment outcome.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTEFnSEppeGFudjhSTUZkOEIzelUydi1LeENtNWVYUk0tMmJ3Z2JkWDBkSDJFX1JZV1JJYklvbEVRcmY3ZHpEQ0lxdDRvSWQxb1UxZTFzcTZPTjgtT18tVTloS201blZMUUIzdUIyNnJVWHhpTmxCd1JtM091YWVKcnNTZldpSE5iMEJZS2N1dWxKV2xKcUJaQjgwNXY5VFUy?oc=5",
-    "published_at": "2026-12-05T16:53:40+00:00",
-    "fetched_at": "2026-12-05T17:41:23.791156+00:00"
-  },
-  {
-    "id": "74bbba6b88021634496a",
-    "headline": "Supreme Court Rules Service Tax Not Leviable on Indivisible Works Contracts Before 2007",
-    "summary": "The Supreme Court has held that service tax could not be levied on indivisible works contracts before the 2007 amendment to the law. The court stressed that taxing such contracts requires clear legislative provisions. Works contract service providers with pre-amendment periods under dispute may benefit, so practitioners should review the judgment for their open cases and appeals.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82M0Vpd092aElQeVZzb1JIVlBlaTBuRGtZYzVwcWM4SVM0Q2dOZXhZMUMxNE5ld2hkNFJyR3pyRVh5QUVvajI4R1BHSFBMZk1VcWZSbEc2bzdGSlBzTDBUU1BmMXpyUQ?oc=5",
-    "published_at": "2026-12-05T16:53:40+00:00",
-    "fetched_at": "2026-12-06T06:49:38.543706+00:00"
-  },
-  {
-    "id": "1120394a45de1ffb780d",
-    "headline": "Section 148 Notice to Deceased Assessee Cannot Be Cured Under Section 292BB: Jharkhand HC",
-    "summary": "The Jharkhand High Court has held that a Section 148 notice issued to a deceased assessee cannot be cured under Section 292BB. The ruling affects income tax practitioners handling reassessment proceedings where the taxpayer had died before the notice was issued, and it clarifies that the procedural defect is not saved by that provision.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-148-notice-issued-deceased-assessee-cannot-cured-section-292bb-jharkhand-hc.html",
-    "published_at": "2026-12-05T16:39:23+00:00",
-    "fetched_at": "2026-12-05T16:39:46.802381+00:00"
-  },
-  {
-    "id": "41468d9caae7eb6e62e3",
-    "headline": "Section 263 Revision Invalid for Assessment Framed Against Deceased Assessee",
-    "summary": "The Income Tax Appellate Tribunal at Rajkot has held that a revision under Section 263 is invalid where the original assessment was framed against an assessee who had already died. Section 263 allows the Principal Commissioner or Commissioner to revise orders considered erroneous and prejudicial to revenue. The ruling matters for practitioners handling such revisions.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-263-revision-invalid-original-assessment-framed-against-deceased-assessee-itat-rajkot.html",
-    "published_at": "2026-12-05T16:36:43+00:00",
-    "fetched_at": "2026-12-05T16:39:46.802595+00:00"
-  },
-  {
-    "id": "2eab61b6423251904918",
-    "headline": "Centre overhauls customs warehousing rules, tightens licensing and tracking",
-    "summary": "The Centre has overhauled customs warehousing rules, tightening licensing and tracking requirements for warehouse operators handling imported goods. The changes affect customs warehouse licence holders and importers storing dutiable goods in bonded facilities. Reporting of goods movement and oversight of warehouse operations are expected to become stricter. Practitioners advising operators and importers should review the revised framework and assess compliance changes for clients.",
-    "category": "GST/Indirect",
-    "source": "Customs",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ0dWRlQ1Z3ZZeWxrUk9XS0FFMmpOS2trVmVROXVYZV9MU0UxME5Hbjg0eVMxUmVWVTNsN0xVRWdzOGNnUUx3SlBWOGRuNXpNeGt6WERRNW5TRUFIWnkyX0N1SmtQSDFoLW42SDd0N3F6N0djV1UxZlJfUXBxbzFNcmxOZVZjZlJLeTItWC1YT2hodm9uOHl4NzF4aW9ER2VYcmpvYktoSGhUbUZHRGNpSnJZMzNOR2xqc0RXb1JtdHBueG1rZEhkUXdR0gHPAUFVX3lxTFBKMEZHXzZVUkVjbms2dUN0T2w2ekwtWkhrQkNJcGFPYnpCZWx1MlgzOWV4QWlWc2xmNERmZzV5MnpXcFhiN29faUpYQmNRcDdEOUlGUE5mZGtyVldQSzQzdEM1UDBHZHBCRHNiYzVDSWEtR1Z0TUtMV016R2xvXzhpT2Iwbk4zTW1WT29lTjd4V0xPRG9JUkt4dkgtczZueFpuUG1CbFlpY2FSbmd5cnQ4Y2FIOGFyLTdtMmdESF9POWlIOVFmLTgtQkJSdkpDTQ?oc=5",
-    "published_at": "2026-12-05T16:16:45+00:00",
-    "fetched_at": "2026-12-06T13:18:56.983013+00:00"
-  },
-  {
-    "id": "d120a4046bdc4dc477e1",
-    "headline": "Bombay HC Rules SEBI Regulatory Fees Not Taxable Under Service Tax",
-    "summary": "The Bombay High Court dismissed the Revenue's appeal in a service tax dispute involving SEBI. The court held that regulatory fees collected under the SEBI Act, 1992 are statutory levies and not consideration for a taxable service under the Finance Act, 1994. The ruling benefits SEBI-regulated entities and tax professionals handling service tax matters, as it confirms such fees fall outside the service tax net.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tWXhqbVFnTGVZRmswTzdGTm4xRDlNX2VVR0lLNUpfdWtzbjBNWDBYeUhXVTllLTU4cFpGQ01PYjVGMV8xYU53SHVzY3RVVWdwd3ZvQnJFamdJdzVEV21qc1JqbzRmSFJP?oc=5",
-    "published_at": "2026-12-05T15:42:48+00:00",
-    "fetched_at": "2026-12-06T01:47:23.229093+00:00"
-  },
-  {
-    "id": "fceef325764eb5f4aba9",
-    "headline": "ITAT Delhi Remands Section 68 Addition for Verification of Loan Creditors",
-    "summary": "The Delhi Income Tax Appellate Tribunal has remanded a Section 68 addition for fresh verification of loan creditors, though the reassessment itself was held valid. The assessing officer must re-examine the identity, creditworthiness and genuineness of the loan transactions before deciding the addition. The ruling affects taxpayers who received unsecured loans treated as unexplained cash credits, and their representatives in reassessment and appellate proceedings.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-68-addition-remanded-verification-loan-creditors-valid-reassessment-itat-delhi.html",
-    "published_at": "2026-12-05T15:31:16+00:00",
-    "fetched_at": "2026-12-05T15:33:29.237340+00:00"
-  },
-  {
-    "id": "8827561d6149fbc33f3b",
-    "headline": "ITAT Ahmedabad Holds Offshore Discretionary Trust Corpus Taxable on Dissolution",
-    "summary": "The Ahmedabad bench of the Income Tax Appellate Tribunal has held that the corpus of an offshore discretionary trust is taxable on its dissolution. The ruling is relevant to tax practitioners advising resident beneficiaries, settlors and trustees of foreign trusts holding Indian-linked assets, who should review how distributions and dissolution proceeds are treated under the Income Tax Act and assess their clients' exposure accordingly.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/offshore-discretionary-trust-corpus-taxable-dissolution-itat-ahmedabad.html",
-    "published_at": "2026-12-05T15:30:12+00:00",
-    "fetched_at": "2026-12-05T15:33:29.237545+00:00"
   }
 ]
