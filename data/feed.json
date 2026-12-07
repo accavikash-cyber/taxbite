@@ -1,5 +1,35 @@
 [
   {
+    "id": "97756e051bcd1c19ecc5",
+    "headline": "SEBI Allows AMC Independent Director to Sit on Sponsor Group Company Board",
+    "summary": "SEBI has told SBI Funds Management that an independent director of an asset management company may also join the board of a sponsor group company. The permission is conditional: the director must continue to meet applicable independence requirements. AMCs and mutual fund sponsors reviewing board composition and governance compliance should note this clarification.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/sebi/amc-independent-director-serve-sponsor-group-company-board-sebi.html",
+    "published_at": "2026-12-07T12:04:29+00:00",
+    "fetched_at": "2026-12-07T12:05:58.341949+00:00"
+  },
+  {
+    "id": "c1a65375e2a4b879b272",
+    "headline": "DGGI Patna Detects Over ₹88 Crore GST Refund Fraud on Cigarette Supplies",
+    "summary": "The Directorate General of GST Intelligence, Patna, has reported detecting over ₹88 crore of GST refund fraud linked to cigarette supplies. At Falta SEZ, officers placed cigarettes with an aggregate MRP above ₹150 crore under prohibition. The action is a warning for exporters, SEZ units and refund claimants to ensure supply chains and refund claims are genuine and well documented.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/dggi-patna-detects-rs-88-crore-gst-refund-fraud-cigarette-supplies.html",
+    "published_at": "2026-12-07T12:01:51+00:00",
+    "fetched_at": "2026-12-07T12:05:58.342177+00:00"
+  },
+  {
+    "id": "9ec8d3f3ebabf5d00e72",
+    "headline": "IFSCA Gives Regulated Entities 30 Days to Set Up CERT-In Advisory Tracking",
+    "summary": "IFSCA has directed its regulated entities to set up CERT-In advisory tracking within 30 days. Entities must carry out risk-based remediation of these advisories. Delayed remediation requires documented approval. The requirement affects financial entities regulated by IFSCA and their compliance and information security teams. Teams should plan the tracking setup and approval records within the 30-day window.",
+    "category": "Other",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/finance/ifsca-regulated-entities-30-days-set-cert-advisory-tracking.html",
+    "published_at": "2026-12-07T12:01:13+00:00",
+    "fetched_at": "2026-12-07T12:05:58.342226+00:00"
+  },
+  {
     "id": "3b0afbe27aa10fdedd72",
     "headline": "Essentra ROC Order: Record Preservation and Due Diligence Lessons",
     "summary": "Cyril Amarchand Mangaldas analyses the Essentra Registrar of Companies order in detail. The article looks beyond board minutes to highlight record preservation and due diligence lessons for companies and directors. It draws practical takeaways for company secretaries and teams maintaining statutory registers, supporting documents and governance records.",
@@ -98,6 +128,16 @@
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY0ctRVZoWHU4YzdnZ1pGUWRad0RQOHV0ajZfbUhKR3ZNOHBZUmpMbmdlMVdfZm92Zzh2ZWg3Z25LZnhoOXVtZDF1Z0JJUk5CckROanphRmhWYXprMEtZbkhwaEI0Zm42LVI0ejRrM0g2a0EtbTJNRHNCdlA1S1pSNWRlVG9MZGJzX2NXSzhDT1NUS3FrS2xFTkN2b296Q1laTExkWWlyeW5oYzl1azZEdzQxWkxYR1Z4NVh0LUxNWFNuMzl4Y2lfSXJhNHZ5d01hRXQtWmN6UUY?oc=5",
     "published_at": "2026-12-07T11:40:00+00:00",
     "fetched_at": "2026-12-07T11:45:25.799094+00:00"
+  },
+  {
+    "id": "94d50a9e7bf02e087d40",
+    "headline": "ITAT Jaipur: Cultivation Records Can Support Agricultural Income Without Sale Bills",
+    "summary": "The ITAT Jaipur has held that cultivation records can be accepted as support for claimed agricultural income even where the assessee cannot produce sale bills. This ruling matters for taxpayers claiming agricultural income exemption and for practitioners handling such assessments. It recognises alternative evidence of cultivation activity, so practitioners should review how cultivation records are maintained and presented during assessment proceedings.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/cultivation-records-support-agricultural-income-without-sale-bills-itat-jaipur.html",
+    "published_at": "2026-12-07T11:28:11+00:00",
+    "fetched_at": "2026-12-07T12:05:58.342361+00:00"
   },
   {
     "id": "0f0988d395a73ec0c5f2",
@@ -2958,45 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORXpXNHFMdV94Z2tuQ29wZVFldzNoMEU4U2RrVU5mamxuXzB5eFVvN1dSeWR5Uk54amFXdjFLNUE3NHp5ZjBEU1NsNG1BSGVjTUxVRktkRmJ6VjRvOEE2QlVjOTRKVUc1V3lmQncyRTlsZHotMGpJazhuWjQ0ZXlMTFBkTmx1QlJzalBkUy1XMHhyalB3SHp0TEFrTEpfdXNsT2hPZg?oc=5",
     "published_at": "2026-12-06T02:52:46+00:00",
     "fetched_at": "2026-12-06T06:59:20.130303+00:00"
-  },
-  {
-    "id": "7654a811d56227887f69",
-    "headline": "CESTAT Chennai Quashes Service Tax Demand on Selling Commission from Japanese Entity",
-    "summary": "The CESTAT Chennai bench has quashed a service tax demand raised on selling commission received from a Japanese entity. The ruling affects service providers and agents earning commission from foreign principals, who may cite it in contesting similar service tax demands. Practitioners handling such disputes should review the full order to understand the reasoning and the provisions relied upon before applying it.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTmlvd2x4alRLbG5wQ21WX1k5MGFUQzBManBRcTBPbWVxLWNlNWpWVjFtOTRCbmM4Q2E0QnJPNnpmd3hZMkFUbFNxRWRsRGJYOWtwSGQzcVdtVFZPN1dMYzVVbmVyX2MyQnBlTkdOQmRfY1RBcC1pcUZrMzNNWVR2Z2tWU3RlQkh4Q0JxTGM5V2M5aTRHVzhsY25rR1c1a18wd1RFbFNPWHNhLXc?oc=5",
-    "published_at": "2026-12-06T02:29:36+00:00",
-    "fetched_at": "2026-12-06T06:35:08.631231+00:00"
-  },
-  {
-    "id": "14125e1befb591f0d24c",
-    "headline": "Telangana HC Restores ITAT Appeal Delayed by 202 Days With Rs 15,000 Costs",
-    "summary": "The Telangana High Court has restored an income tax appeal before the Income Tax Appellate Tribunal that was filed 202 days late. The restoration is subject to payment of Rs. 15,000 as costs. Taxpayers whose appeals were dismissed for delay can seek reinstatement on similar terms. Practitioners handling condonation of delay matters should note that courts may allow such appeals on payment of costs.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM3h6X0FpVkdkVmQ3Z0M5R2FfZ0VpZlp2R1dLdHJzZklkUnAyOUQ3MW1kOFlYVjUtd0p1Mm9vT25TOHI4V0Q1V2puUlFHODRyaDZJUmQ0SnVEdE9kZHRMUEVSUUw3OUxKZ1JpVU42TkZlQTVLSVVaQ1p3Z3lveHpKRFlDMUE4TFNtT3BIU2FGN3QxVU05WEJwbzA5QnZkeW8ySmY4WUc3Q3k?oc=5",
-    "published_at": "2026-12-06T02:26:18+00:00",
-    "fetched_at": "2026-12-06T04:36:15.632068+00:00"
-  },
-  {
-    "id": "4030e11e8e4adb91ab2c",
-    "headline": "ITAT Ranchi Deletes ₹3 Lakh Section 69C Addition for Land Advance",
-    "summary": "The Income Tax Appellate Tribunal at Ranchi deleted a ₹3 lakh addition under Section 69C made for an unexplained expenditure on a land advance. The tribunal relied on the fact that the source of funds was not doubted and the payment was made through banking channels. Assessees facing similar Section 69C additions may find this ruling useful where bank-traceable payments are involved.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb3drdEFWN2FldTJNNmxhTm0tQnlvU2dmNGg4V1ZRMmdBclN5ei10bEdQd29vYXB6bVlUd2VUbThrS19abkppMFBZcnp1LVNMTmlmVlhDWVpOWjhrM2pXM0xBOUl2U3U4UVQ0Rm16bmlFWnczMDlGZzRPRVdRbzNxdWVuV3dRNG5mMTFEOWJKcmFDemhRLVNqbk92WTZmd1J3ZGJmSlIxNi1oZ1E?oc=5",
-    "published_at": "2026-12-06T02:23:39+00:00",
-    "fetched_at": "2026-12-06T08:29:20.902292+00:00"
-  },
-  {
-    "id": "c627873e24a2277bcb1d",
-    "headline": "ITAT Mumbai Quashes Section 263 Revision Order on ESOP Expenditure",
-    "summary": "The Income Tax Appellate Tribunal in Mumbai has quashed a Section 263 revision order that questioned the treatment of ESOP expenditure in an assessee's return. The tribunal restored the original assessment, so the Assessing Officer's revisionary action on the employee stock option expenses no longer stands. The ruling matters to companies and practitioners claiming ESOP deductions and to assessing officers considering Section 263 proceedings.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVWRHWTNaalRnbDFwUHJYeUc2YnBqZUYzeE5Fcldpb1Y4VVlsQ1lSaHlVV1ZBMU5LNDBkUlNvZDBmQjJQVEZKeWR0VXVKa242NEQ4VXg2QWpfc2hHR0dTTG4tVWZiUk9hYy1CcG1jYnRJRGlaNHZQUFVBbU5DZldZNmg2U3NlVjF3R3ZZZEQyN0h1MGlMY2dOQ1RnT1BSOFJycjVuejd3M2c?oc=5",
-    "published_at": "2026-12-06T02:15:59+00:00",
-    "fetched_at": "2026-12-06T15:18:45.134031+00:00"
   }
 ]
