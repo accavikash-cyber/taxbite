@@ -1,5 +1,15 @@
 [
   {
+    "id": "83f16eda42a38418219f",
+    "headline": "CBDT Notifications 161 and 162 of 2026 set new Rule 75 treaty relief documentation",
+    "summary": "CBDT Notifications 161 and 162 of 2026 introduce new Rule 75 on treaty relief documentation under the Income-tax Act, 2025. The rule covers Form 41, Form 41A, Tax Residency Certificate and evidence of treaty entitlement, including beneficial ownership. Taxpayers claiming treaty benefits and deductors paying non-residents should review these requirements. TaxGuru has published a practical guide on applying them.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/rule-75-treaty-relief-documentation-form-41-form-41a-beneficial-ownership-evidence.html",
+    "published_at": "2026-12-07T15:59:00+00:00",
+    "fetched_at": "2026-12-07T16:00:31.529452+00:00"
+  },
+  {
     "id": "3cc1a4a01b651c8f80e2",
     "headline": "Arweave guide covers permanent storage, mining, wallet risks and Indian VDA tax",
     "summary": "TaxGuru has published a guide on Arweave (AR) covering permanent-data storage economics, mining, wallets and transaction risks. It also covers Indian virtual digital asset (VDA) tax, TDS and anti-money laundering context. Crypto holders, traders and tax practitioners dealing with VDA transactions in India may find the explainer useful when reviewing wallet exposure and reporting obligations.",
@@ -2050,6 +2060,16 @@
     "fetched_at": "2026-12-07T10:28:50.153642+00:00"
   },
   {
+    "id": "3629f72096dba2ee71a8",
+    "headline": "NCLT directs ROC to process Reliance Comms AGM extension application",
+    "summary": "The National Company Law Tribunal has directed the Registrar of Companies to process an application filed by Reliance Communications seeking an extension for holding its Annual General Meeting. The company's request for more time to convene the AGM is now before the ROC for processing. Compliance teams tracking Reliance Communications' filings should note this development.",
+    "category": "MCA/Company Law",
+    "source": "MCA",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmdxS01YUmt6M3poaHFUSnpSbkJ5SXZ6ckkwRHBDeUlDNU5HR1lmTWtyUzZ2eWlnZ041cGRmUmgtUnhHOTg4cVZEay1uZjRmVDAtVGQzaXJhbFVLWlpOemtrNlZ5VkFFRkJTX2s4bmU1OFY3QTk1WGM1elI4Y3BJVUQ3TW9OejVMRlhna3ZWYU12SW9PLWJBTi1rcWU0c0hyN1B5M0hoWHRRb1VPWDFDU1NCSEowSy0zWlRKUTRjOW8?oc=5",
+    "published_at": "2026-12-06T19:21:41+00:00",
+    "fetched_at": "2026-12-07T16:00:36.618843+00:00"
+  },
+  {
     "id": "a99cc63d7025c29709b4",
     "headline": "Foreign investors raise concerns over onerous disclosure rules",
     "summary": "Foreign investors have voiced concern that disclosure rules applicable to them are onerous, as reported by The Economic Times. The report highlights the compliance burden that overseas investors in India may face under current disclosure requirements. Investors and advisers dealing with foreign portfolio or direct investment compliance should track how these requirements develop and what obligations they impose.",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/derivative-valuation-loss-stock-trade-allowable-business-expenditure-madras-hc.html",
     "published_at": "2026-12-06T10:57:11+00:00",
     "fetched_at": "2026-12-06T10:58:23.683295+00:00"
-  },
-  {
-    "id": "77f721f90bedd7a695a4",
-    "headline": "ITAT Bangalore: CSR Donations Can Qualify for Section 80G Deduction With Conditions",
-    "summary": "The Income Tax Appellate Tribunal at Bangalore has held that CSR donations can be eligible for deduction under Section 80G of the Income Tax Act, subject to certain conditions. The ruling matters for companies making CSR contributions and for tax practitioners advising them on claiming the deduction under Section 80G.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/csr-donations-eligible-section-80g-deduction-subject-conditions-itat-bangalore.html",
-    "published_at": "2026-12-06T10:55:15+00:00",
-    "fetched_at": "2026-12-06T10:58:23.683358+00:00"
-  },
-  {
-    "id": "cc58c689a862431d4d6f",
-    "headline": "CESTAT Delhi: Rule 26 Penalty Needs Confiscation or Confiscability Finding",
-    "summary": "CESTAT Delhi has held that a Rule 26 penalty is unsustainable unless the goods are confiscated or there is a finding that they are liable to confiscation. The decision matters for excise assessees facing Rule 26 penalties, as it limits penalty exposure absent these findings. Practitioners can use this to challenge penalties lacking such findings.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/excise-duty/rule-26-penalty-unsustainable-without-confiscation-finding-confiscability-cestat-delhi.html",
-    "published_at": "2026-12-06T10:54:51+00:00",
-    "fetched_at": "2026-12-06T10:58:23.683452+00:00"
   }
 ]
