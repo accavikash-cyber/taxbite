@@ -1,5 +1,15 @@
 [
   {
+    "id": "8c60b8c8c68c1f5978f3",
+    "headline": "ITAT Mumbai on LIBOR, EURIBOR rates for foreign currency loans to AEs",
+    "summary": "The Income Tax Appellate Tribunal, Mumbai, has ruled on which LIBOR and EURIBOR rates apply when benchmarking foreign currency loans extended to associated enterprises. The decision matters for transfer pricing teams and multinational groups that lend in foreign currency to overseas group companies, as it bears on arm's length interest rate determination.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/libor-euribor-rates-applicable-benchmarking-foreign-currency-loans-aes-itat-mumbai.html",
+    "published_at": "2026-12-07T21:10:58+00:00",
+    "fetched_at": "2026-12-07T21:13:16.576341+00:00"
+  },
+  {
     "id": "fd06fe28855da95bca8e",
     "headline": "ITAT Bangalore Caps Corporate Guarantee Fee at 0.5%, Directs LIBOR Benchmarking",
     "summary": "The Bangalore Bench of the Income Tax Appellate Tribunal restricted the arm's length corporate guarantee fee in an international transaction to 0.5 per cent. It also directed that interest on the related loan be benchmarked using LIBOR. Taxpayers with cross-border group guarantees and loans should expect transfer pricing adjustments to follow this benchmark.",
@@ -12,7 +22,7 @@
   {
     "id": "723863ada4cbde3e6960",
     "headline": "ITAT Bangalore Caps Corporate Guarantee Fee at 0.5%, Orders LIBOR-Based Interest Benchmarking",
-    "summary": "The Bangalore bench of the Income Tax Appellate Tribunal restricted the arm's length corporate guarantee fee to 0.5 per cent. The tribunal also directed that interest on the related international loan be benchmarked using LIBOR. Multinational groups and Indian companies giving guarantees to overseas associated enterprises should review their transfer pricing positions on guarantee fees and interest rates, as this ruling may affect how those rates are justified.",
+    "summary": "The Bangalore Bench of the Income Tax Appellate Tribunal has restricted the arm's length fee for corporate guarantees to 0.5 per cent in a transfer pricing dispute. The tribunal also directed that interest on related loans be benchmarked using LIBOR-based rates. The ruling affects multinational groups and Indian taxpayers giving guarantees to overseas associated enterprises, who should review their transfer pricing benchmarking studies.",
     "category": "Judgments",
     "source": "Judgments",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbnN6Nm40b0ZnUk9zc1QwdFJKY0hwOUNjYnNHa2VBanJDVFlVSEdpeS1uU25jMmR6WlRoWlJJd0xhbVdmUWhhMXdmVm54R2lNNzNEcTI4QVpJQWlNU2R6aXhrdnFCVHlaaHFJN0YtU19KSW54VGk4dzRfTTlyeGFJLWpNZVowM0R0aVpTejExa1NWbXZLdndZaTBseGpWaUhrNEZqSUZJWVFNMWVFM2VlZlpJQmZOME9LV3ljbm9zMXZ5UzJCYlBtUTdnWndJZUZEclZN?oc=5",
@@ -2988,15 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHl1YmcyVm93cGdlYjZ3dy1SSnZuNExFVWwxLTRUQTBQSWdCRXowc3pzZHVkZ2w3RDZNSU5EMllsSE5aVEw4Y29jWkp1MXl5U2o4eHRkUC0yZFJRME1UWG0tbUpvSVl0d08xQmhJQ0pEcTBxM0NWbXp0Xy1NUUhWZWRXZUF2NFcxVFNpNmhDZ0czZjlMQ295UnJsNTlxMnZfSldSNXlB?oc=5",
     "published_at": "2026-12-06T14:53:52+00:00",
     "fetched_at": "2026-12-06T16:18:36.196152+00:00"
-  },
-  {
-    "id": "40f5506fe8d1a8ed56f7",
-    "headline": "Delhi HC Voids Compulsory PAN Disclosure, Forwards Pre-2017 Cash Loan Suit Documents to Tax Authorities",
-    "summary": "The Delhi High Court partly allowed a petition, setting aside the requirement of compulsory PAN disclosure in a matter involving pre-2017 cash loans. However, it directed that the suit documents be forwarded to the Income Tax authorities. Taxpayers who gave cash loans before 2017, and parties in related litigation, should review how PAN and transaction records are handled in similar disputes.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDFuWElDSG9VcnpMdUxVVVJxQ2hZTWZRMU1QYjh3aWF6QUtxWUZmbVhJMUZmeGItbjEySnpDNG55TGMxQTBCQnBkODJlMHN1Q0Q0X3BQQzEzNjl5NWMwWVIxQ0tPaEFyYzRwanpxOUVLQnBuLTNhS2pHdUFLVkNxYWRadE8wMVFjc3VlQTNEWVdKZnN0U2ZZUDVQLUFEd2oxZVlsNHhIc0NJQQ?oc=5",
-    "published_at": "2026-12-06T14:53:51+00:00",
-    "fetched_at": "2026-12-06T15:53:28.085896+00:00"
   }
 ]
