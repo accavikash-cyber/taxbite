@@ -1,5 +1,35 @@
 [
   {
+    "id": "362534c03cd54be786d7",
+    "headline": "SEBI issues completion certificate against Ankit Yarns over SCORES lapses",
+    "summary": "SEBI has issued a Certificate of Completion under RC No. 4382 of 2021 against Ankit Yarns Limited. The matter concerns the company's failure to obtain SCORES authentication and to redress investor grievances. Listed companies and their compliance teams should promptly verify their SCORES registration and grievance redressal records.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-of-completion-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106106.html",
+    "published_at": null,
+    "fetched_at": "2026-12-07T12:30:50.174408+00:00"
+  },
+  {
+    "id": "14c52bde6d82ac998aaf",
+    "headline": "SEBI issues release order against Ankit Yarns over SCORES non-compliance",
+    "summary": "SEBI has issued a release order dated December 07, 2026 under RC No. 4382 of 2021 against Ankit Yarns Limited. The matter concerns the company's failure to obtain SCORES authentication and redress investor grievances. SCORES is SEBI's online platform for investor complaints. The release order was published on SEBI's recovery proceedings page for December 2026.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-4382-of-2021-drawn-against-ankit-yarns-limited-in-the-matter-of-failure-to-obtain-scores-authentication-and-redress-investor-grievances-_106112.html",
+    "published_at": null,
+    "fetched_at": "2026-12-07T12:30:50.174353+00:00"
+  },
+  {
+    "id": "935acf912a0053d6c723",
+    "headline": "SEBI adjudicates Jatesh Jain over suspected front running",
+    "summary": "SEBI has issued an adjudication order on trading activities of Jatesh Jain, suspected of front running trades of a client called Big Client. Front running means trading ahead of a large client's orders to profit from expected price movements. Brokers, intermediaries and compliance teams should note this enforcement action on suspected front running in the securities market.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-trading-activities-of-jatesh-jain-suspected-to-be-front-running-the-trades-of-big-client_106114.html",
+    "published_at": null,
+    "fetched_at": "2026-12-07T12:30:50.174158+00:00"
+  },
+  {
     "id": "454e10a1448d39a34259",
     "headline": "CESTAT Allahabad: Service Tax Cannot Be Demanded Twice on Same Transaction",
     "summary": "CESTAT Allahabad held that service tax cannot be demanded twice on the same transaction, applying the principle that revenue cannot enrich itself. Taxpayers facing duplicate service tax demands can rely on this ruling to challenge them. Under this principle, the government cannot retain tax collected twice for the same service.",
@@ -98,6 +128,16 @@
     "link": "https://taxguru.in/income-tax/assessment-against-company-dissolved-section-560-5-void-high-court.html",
     "published_at": "2026-12-07T11:58:05+00:00",
     "fetched_at": "2026-12-07T12:00:45.936459+00:00"
+  },
+  {
+    "id": "4a241efb39fd460e9a0d",
+    "headline": "Section 250(6) Mandates Reasoned Decision on Every Substantive Ground: ITAT Delhi",
+    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal has held that Section 250(6) requires a reasoned decision on every substantive ground raised in an appeal. The ruling underscores that appellate orders must address each substantive ground, which matters for assessees and tax practitioners preparing appeals and reviewing orders passed under this provision.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-250-6-mandates-reasoned-decision-substantive-ground-itat-delhi.html",
+    "published_at": "2026-12-07T11:56:14+00:00",
+    "fetched_at": "2026-12-07T12:30:46.940751+00:00"
   },
   {
     "id": "ed9ddda5338a64b400a1",
@@ -2958,45 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4ybDBiYzloR0Z3N2RldmZMSXdDbC1mcGVIY3JLVEkzSzFBMVg5eDNHR2IwSEw5dWdBYTBWT1M5ckhRbE10aGJpVXJGQk0yWkN4d0FNalNxSGM5LThTNml6OU1hdEFaZw?oc=5",
     "published_at": "2026-12-06T08:49:21+00:00",
     "fetched_at": "2026-12-06T16:48:16.458209+00:00"
-  },
-  {
-    "id": "659ea2975a66ea1e68bd",
-    "headline": "SC clears Adani's Dharavi project; NCLAT issues Rs 1,571-crore Jet Airways order",
-    "summary": "The Supreme Court has cleared Adani's Dharavi project, and the National Company Law Appellate Tribunal (NCLAT) has issued an order involving Rs 1,571 crore in a Jet Airways matter. Both developments feature in a legal roundup of court and tribunal decisions, with the NCLAT order carrying a Rs 1,571-crore figure.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPWUVZNGk1TXpaeUx3NDNybDIySXk3WmNrUWNhSHBHdFF2MW9jN0ZiREYwVVFMclZqUTBoa1JNVUVydnFWYU5lZlB6cE80WVRJekhQaHc1YUx0RjhfZmZva0dKRkFwOXVFVzNVLURvbEgydUJwSHlCaEZXb0swZzFmUDRxenEzMi1TeXJacnpoLWlOck9hdHFBXzEtaXhzNVJrVTh3alAwVGptNUlid2xUMFpkb2locEdsNlhjMWJxbjZ6cWF6ZmVzSTVBSDRhdGFoZmZVRHR5OXFMUWMwYUdoVUNTRjYyMnlUX2NsMjdEelktcHpYTzlmRDdCSG13X3FwUVBhRFFYRnRkcGc4dVBud2J3WlRHM2xSN1BOeHFHdzV5b0xVUU5wdNIBrgJBVV95cUxQM3RPT3NjaHdqVmdncUkzZTBpdXBjVDBmMWNEdVVwZmFHNUxncWRpVWNSV3hiZkJGdmRIZ1JKV3U0U25Lakt6U0kyTXVLV0hOaTUxRlItaDRLeUt6UkR3cDh4UnNSVEtHQ2RQUTFjZTI2WThZU3U2NHItRTRZZTRhRzJJNVdqamRuRmxLVTZNUnhkTlE5VDlUQUcySmk3OEk2M1lFdTdjQVlkRVRSSlJJZkxZYkZ1Wi1PUldyNGdCM1VkbzhZYUtqZWUtVXI5dGRhLWMzWnpzeDJnV0d5eUhtUXdRZkxWN0JUUU1CRERWTk42MTdNbVRhUEdPRmJSM0NqQTVyUGVlTmd5RDVQM0pfTlIwc1VJSE9FR1lUSjkwd1ZfSWZIQ0ZERnphSnY3UQ?oc=5",
-    "published_at": "2026-12-06T08:32:35+00:00",
-    "fetched_at": "2026-12-06T08:43:57.983875+00:00"
-  },
-  {
-    "id": "746b00d202b5089411bb",
-    "headline": "CBIC set for major customs warehousing overhaul from January 1",
-    "summary": "Central Board of Indirect Taxes and Customs is set to bring a major overhaul of customs warehousing from January 1. Customs warehousing allows imported goods to be stored in bonded facilities before duty is paid, so importers and warehouse operators are directly affected. Practitioners should track the changes closely and review the revised framework once details are issued.",
-    "category": "GST/Indirect",
-    "source": "Customs",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd2k5WTNpV01oYnVySV9JWGlGbzRFam9VNjFZU3BSVHQ0V0FmTDFxM1Nqc0t5M3NWTERUS3Y4cFdfSUlKdzNBSmZIMmw0TmM1WGVuX1U5LTBJbzlKaDFndWpBNWdSb3VJTkVqZWlRZmV0aDVLR0Q5YURKT2QwYW5ZbmwwUGZjbjBvWGRWbnhzdlllVFVNUVIwcTZCaDhVY1h3d08wV2tZNUx2VVpIZlpVaGhqOF9OMktpSFFsTTc4RkE3N2N6M2NCMnRoSHY?oc=5",
-    "published_at": "2026-12-06T08:29:28+00:00",
-    "fetched_at": "2026-12-06T08:53:47.406662+00:00"
-  },
-  {
-    "id": "e5979bbd6a33793d1bc4",
-    "headline": "Supreme Court Upholds Penalty for Missing Form ST 18A Under Rajasthan Sales Tax Act",
-    "summary": "The Supreme Court has upheld a penalty under the Rajasthan Sales Tax Act for failure to furnish a duly filled Declaration Form ST 18A. The court held that the missing declaration was a breach of statutory obligation, justifying the penalty. Practitioners advising clients on Rajasthan sales tax transactions should ensure such declaration forms are properly completed and retained.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Xa2tTb0hXQTNmMjg0Z2VkbFBORnhfakdHX3NraTVsUHBDRFZFaHlIY1V4UTZYWGtlV1N4eXU4SDJ1dllHVzVqNWVzQUJQcjQxMUpRSmVoNkRJZzRIbldRZXV0NmxXZw?oc=5",
-    "published_at": "2026-12-06T08:27:12+00:00",
-    "fetched_at": "2026-12-07T00:04:09.101379+00:00"
-  },
-  {
-    "id": "e8e9575b8cb2bc311ad2",
-    "headline": "Supreme Court Upholds Tax Authority on Director Control in Excess Profits Case",
-    "summary": "The Supreme Court has upheld a tax authority's decision on director control in an excess profits tax case. The ruling clarifies the definition of controlling interest, a point relevant to tax practitioners and corporate finance teams. Practitioners handling excess profits tax matters should review the judgment for how controlling interest is now defined.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yNlBNRlFGVjQ4SWU2Nk1ab2JMbWU3b3pwckNrRmp3Tld2OTRKcjFyc1ZHRllVMDFkal9GZHpoSGQ4QzhfOVBvd1pIWFJxeUhSZzlIRW40emVTb2tieDFKTjZvc0xIdw?oc=5",
-    "published_at": "2026-12-06T08:18:19+00:00",
-    "fetched_at": "2026-12-06T20:56:03.991287+00:00"
   }
 ]
