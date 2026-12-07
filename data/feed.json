@@ -1,5 +1,25 @@
 [
   {
+    "id": "a5b3168d05d5d6909c5c",
+    "headline": "SEBI Sets March and June 2027 Roadmap for MII BCP-DR Compliance",
+    "summary": "SEBI has laid out an implementation roadmap requiring stock exchanges, clearing corporations and depositories to put business continuity and disaster recovery measures in place in phases. The measures stem from SEBI's 3 December 2026 circular and must be implemented by March 2027 and June 2027. Compliance teams and advisers serving these market infrastructure institutions should plan internal timelines and documentation to meet both deadlines.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/sebi/sebi-mii-bcp-dr-circular-2026-march-june-2027-implementation-roadmap.html",
+    "published_at": "2026-12-07T13:21:44+00:00",
+    "fetched_at": "2026-12-07T13:25:50.643979+00:00"
+  },
+  {
+    "id": "a59e3ad9fb896e829103",
+    "headline": "ITAT Jaipur: Section 148 Notice Invalid for Breach of CBDT's Income-Based Jurisdiction",
+    "summary": "The Jaipur bench of the ITAT has held that a Section 148 notice is invalid for breaching the CBDT's income-based jurisdiction. The ruling matters for assessees who receive reassessment notices, and for practitioners who must check whether the jurisdictional limits were followed before responding to such notices.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-148-notice-invalid-breach-cbdts-income-based-jurisdiction-itat-jaipur.html",
+    "published_at": "2026-12-07T13:07:47+00:00",
+    "fetched_at": "2026-12-07T13:25:50.644170+00:00"
+  },
+  {
     "id": "b7a3400a9da8d3fa45f0",
     "headline": "Pendency of Writ Petition Does Not Extend Reassessment Limitation: P&H HC",
     "summary": "The Punjab and Haryana High Court has held that merely pending a writ petition does not extend the limitation period for reassessment under the Income Tax Act. Taxpayers and assessing officers should note that the reassessment window keeps running despite a pending writ challenge, unless a court order specifically stays it. The ruling matters for practitioners handling reopened assessments and section 148 notices.",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/goods-and-service-tax/gst-officers-cannot-business-premises-sealed-search-gauhati-hc.html",
     "published_at": "2026-12-06T10:20:53+00:00",
     "fetched_at": "2026-12-06T10:23:04.927243+00:00"
-  },
-  {
-    "id": "aa0f7f3061d9fb0ec2f9",
-    "headline": "GSTAT Chandigarh: GST Export Refund Cannot Be Denied Over FIRC Address Mismatch",
-    "summary": "The GST Appellate Tribunal at Chandigarh has held that an export refund cannot be rejected merely because the address on the FIRC differs from the address in GST registration records. Exporters facing refund denials on this ground can rely on the ruling. Practitioners handling export refund claims and appeals may use this decision to contest similar rejections.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gst-export-refund-cannot-denied-firc-address-mismatch-gstat-chandigarh.html",
-    "published_at": "2026-12-06T10:20:24+00:00",
-    "fetched_at": "2026-12-06T10:23:04.927277+00:00"
-  },
-  {
-    "id": "b8d8e92dc80bf0d25408",
-    "headline": "GSTAT Raipur: GST Paddy Milling Exemption Requires Proof of Composite Supply",
-    "summary": "The Goods and Services Tax Appellate Tribunal at Raipur has held that a GST exemption claimed on paddy milling depends on proof of composite supply. Milling businesses seeking the exemption must therefore establish that their activity qualifies as a composite supply, rather than relying on the exemption alone. The ruling affects rice millers claiming this exemption.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gst-exemption-paddy-milling-requires-proof-composite-supply-gstat-raipur.html",
-    "published_at": "2026-12-06T10:20:00+00:00",
-    "fetched_at": "2026-12-06T10:23:04.927339+00:00"
   }
 ]
