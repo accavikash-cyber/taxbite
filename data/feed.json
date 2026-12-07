@@ -1,5 +1,15 @@
 [
   {
+    "id": "15d861ccd28019241cc2",
+    "headline": "ITAT Allows Gross R&D Deduction Under Section 35(2AB), Restricts Guarantee Commission to 0.5%",
+    "summary": "The Income Tax Appellate Tribunal allowed a company's claim for a gross research and development deduction under Section 35(2AB) of the Income Tax Act. The tribunal also restricted commission paid on corporate guarantees to 0.5 per cent. Companies claiming such R&D deductions and those paying guarantee commissions to group entities should review the order for its reasoning.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-gross-deduction-section-35-2ab-restricts-corporate-guarantee-commission-0-5-percent.html",
+    "published_at": "2026-12-07T22:10:31+00:00",
+    "fetched_at": "2026-12-07T22:15:43.911112+00:00"
+  },
+  {
     "id": "35761499435fd8f20fe8",
     "headline": "ITAT Kolkata Restricts Corporate Guarantee Commission to 0.35% for Actual Period",
     "summary": "The Income Tax Appellate Tribunal, Kolkata, has restricted the commission paid for a corporate guarantee to 0.35 per cent, calculated only for the actual period the guarantee remained in force. The ruling is relevant to practitioners advising corporate groups on transfer pricing and deductibility of guarantee commission.",
@@ -2270,6 +2280,16 @@
     "fetched_at": "2026-12-07T10:48:44.396448+00:00"
   },
   {
+    "id": "30a0b63ade98a50ba3c5",
+    "headline": "Supreme Court Dismisses Income Tax Appeal on Liquidation Expenses and Interest Income",
+    "summary": "The Supreme Court dismissed an income tax appeal concerning liquidation expenses. It held that the liquidator's activities did not amount to carrying on a business. The interest income earned during liquidation was therefore taxable as income from other sources under section 56 of the Income Tax Act. The ruling affects taxpayers and practitioners handling liquidation matters, especially how winding-up interest receipts are classified.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LV0JTbTRjSEhRUlQtWmdOYndhYi1ZOHZNNXNDWWIyVU5HNW1yV3g1V1BzRVhwcXpfNHhPS3FnRkRLREc2aDUtejNIWWhoaWloZTZ3ZEpoakx1VUZodEcwU2xJNFRxdw?oc=5",
+    "published_at": "2026-12-07T08:50:10+00:00",
+    "fetched_at": "2026-12-07T22:15:49.096181+00:00"
+  },
+  {
     "id": "982de1ebaedc87d2c731",
     "headline": "Delhi HC: No GST Interest on Amounts Already Deposited in Electronic Cash Ledger",
     "summary": "The Delhi High Court has held that GST interest cannot be charged on amounts already deposited in the electronic cash ledger. The ruling affects taxpayers who were issued interest demands on such sums. Practitioners facing similar demands can rely on this judgment when responding to notices or filing appeals.",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcENmNnMzSTBWakExZTNXemhtVFJ2N0ZuMkNCZEt1VW9FdE8wVlo5X2o3ay1tMEJQZGYwWjBJdHhlUURjLUpqcVVPYkJhcndMTk5BZ3h3VWtJNjdOdXM4WU9GSEUzdHNseHhxVU5lLU5OTl9idVBydjFxQ3pfUW1FM1daX2FkblpZc0p6ZVNJbFdLN2ZIejdlRlFmQ2JPTTBodmJv?oc=5",
     "published_at": "2026-12-06T14:54:03+00:00",
     "fetched_at": "2026-12-06T15:28:36.160181+00:00"
-  },
-  {
-    "id": "6786e515e9fe428dc197",
-    "headline": "Bombay HC Directs Revenue to Pay 6% Compensation on Delayed Income Tax Refund Interest",
-    "summary": "The Bombay High Court disposed of a writ petition and directed the Revenue Department to pay compensation at 6% on delayed interest for income tax refunds. The ruling affects taxpayers awaiting refunds where the department delayed payment of interest due on those refunds. Practitioners handling refund matters may rely on this order when seeking compensation for similar delays in the Bombay jurisdiction.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcDROVTZJZk1yU0FsOHYxX1RXdkE4aHNvSmx6UGdOcjhZQjByYWRfUnBoWHJLbmdjdWZqaXNXbGlTYzlyWEUwQVBjV1lKZUxnc0NpWkpBZjk5U3N5dG15eVJBRzJSYzNkRG5ESEFUOS10VHpGcWRXOHRweXdOZk5Nb3NmT0NtbkQyc01RT0VBejZzWkQ1VW9RdGR4cUE0MGc?oc=5",
-    "published_at": "2026-12-06T14:54:03+00:00",
-    "fetched_at": "2026-12-06T16:18:36.195806+00:00"
-  },
-  {
-    "id": "2ccee515c13230592ec5",
-    "headline": "Punjab and Haryana HC Dismisses PMLA Bail Plea Over Flight Risk",
-    "summary": "The Punjab and Haryana High Court has dismissed a bail petition filed under the Prevention of Money Laundering Act, citing the accused's flight risk and non-compliance with summons. The ruling signals that courts may deny bail where an accused fails to appear before investigating authorities. Advocates and corporate compliance teams handling PMLA matters should note that repeated summons non-compliance can weigh against bail applications.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUlhnS0FlbFFuTFBPOFMyMks1eERVM1J3aG9ETno5TjlJWnZXcl9nZUoxbVlEeTVqaFJTMEN5R0h4ZjFhMXUxcHFPOHh4NU91TENRZVpPZHpTZ19yREN5QTcybENabkYyVDlJbE9MTXY4SHoyM1pYdERZdFNfVVhpUFp4bmZPeVpmNmJsSXdabmt1SVV2MmNXQ1hqb3hzcWE1U29LQk4tTFNyU0E?oc=5",
-    "published_at": "2026-12-06T14:54:02+00:00",
-    "fetched_at": "2026-12-06T15:53:28.085517+00:00"
   }
 ]
