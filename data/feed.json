@@ -1,5 +1,15 @@
 [
   {
+    "id": "79de8efe58488645c5cb",
+    "headline": "Tamil Nadu taxpayers with no GST dues can now cancel registration online",
+    "summary": "Businesses in Tamil Nadu with no outstanding GST dues can now apply for cancellation of their GST registration through the online portal. The facility lets eligible taxpayers close registration without visiting a tax office. Businesses planning cancellation should first confirm that all returns are filed and dues are cleared, as pending liabilities could block the request.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa3YteFNLLXFKbXV1ck1JOEV2WWhNRFFVNU9ZQ2JmdVdJOXlDWVlvY285Vk1acVQ4ZzR0T05CRkkzcGFaa0FTWmQ1UzNRYVdGVTVTUk05dmRmZ1Vrc09EdzlJdnp4SlpuMmNtcWx2OU9RV2dmRm9UdkQ1c0FyWlhkNUZCcjQ1MUU4SjVRZ3RwT0VXNnVrU2NkLXdXUHY?oc=5",
+    "published_at": "2026-12-07T05:04:56+00:00",
+    "fetched_at": "2026-12-07T05:12:58.255571+00:00"
+  },
+  {
     "id": "2b13eaf8defaf40bb3ce",
     "headline": "CBDT to Share PAN and Income Tax Return Data for PPF and Sukanya Account Review",
     "summary": "The Central Board of Direct Taxes will share PAN and income tax return data with agencies reviewing Public Provident Fund and Sukanya Samriddhi accounts. The move aims to check whether these small savings accounts are operated in line with eligibility rules. Account holders, depositors, banks and post offices administering these schemes may be affected by the verification process.",
@@ -498,6 +508,16 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON295WGdiYWpmQWhHNDFlZ056S1dOdklKS1RtLTFkSERpN0d3S0FMNUJqREVfOUtMeW4xM2FzSnp4WEUybjZfbU90UW8xVmo2anlNY1VjTnl0d0xsTWlYZDNXbWo1bi1FTGYyWm1PdVRkRU0td1lLY1pGbjZNbWotLXpRMnIwR2dJd2RrMEo1QlE5cnVVcVNjQlBfaFhDNmFHczZWQ0hFTy1YZGhOS3c?oc=5",
     "published_at": "2026-12-06T13:47:56+00:00",
     "fetched_at": "2026-12-06T18:35:40.919218+00:00"
+  },
+  {
+    "id": "771fbb93ca53045a3eb0",
+    "headline": "Supreme Court Holds SFIO Investigation Under Section 212 Not Dependent on FIR",
+    "summary": "The Supreme Court has disposed of a special leave petition and held that an SFIO investigation under Section 212 of the Companies Act, 2013 does not depend on an FIR being registered. The ruling clarifies SFIO powers, affecting company directors, auditors and corporate finance teams facing SFIO probes.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUdObl9Ja1l2aVYzNERIZXZJb3VzZU1nV2lUay1xQklDMnljbTVvR1hIaHBpWkxsWjM1Mm9nMGtGZHdPWWFseHhZOUJubmRoQXNzMllUTjhaNExnUERiZnlyUnJfUk9uY2c0bXZsVmVjNTJJYXlYYTBHaXVGMl9TZVBwSDRKWmlrZ1ZnWkJhdVAwaGZZLWNjVmFtS2xyX3lGc1hPWTJJczUtZw?oc=5",
+    "published_at": "2026-12-06T13:42:59+00:00",
+    "fetched_at": "2026-12-07T05:12:59.553025+00:00"
   },
   {
     "id": "6ed824de1342837c22eb",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUjZxSW1QeEc0VVN2X0NPcWptNm5pTTBVcXYtZU4wQlB5YUZVa0ZaY0ZOOVNPV0NTSEp4UXR6aGJIVVNuRmRGdGlUcHo3Qmx0UkFnUzFzeHFldzQwY1BIMmFoY0RtcUEtZXB4ZDdsU0NTOFRncENIQkwyaHZjWDVZQlhvcjd4MlVUTXRCa3lXQThnWjdEZW5UQkE3MXoxU0tyNFBPam9zcw?oc=5",
     "published_at": "2026-12-05T14:52:04+00:00",
     "fetched_at": "2026-12-05T15:53:30.445978+00:00"
-  },
-  {
-    "id": "1b27a2c149c1822ca06d",
-    "headline": "ITAT Delhi Upholds Deletion of Section 68 Additions on Hallow Securities Loans",
-    "summary": "The Income Tax Appellate Tribunal, Delhi, dismissed seven Revenue appeals and upheld the deletion of Section 68 additions on unsecured loans received from Hallow Securities Pvt. Ltd. The ruling means assessees who established the identity, creditworthiness and genuineness of such loan transactions avoid these additions. Tax practitioners handling similar unsecured loan cases should review the decision for their pending matters.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUktQV1BZZnFiM253U1YwbU5lOHJieDU3ZHhqYTRxRTZUNVkybU5NX1dTbXFSTFZjbjQxNEdYMldmZk9HNFRPeHlJdVA2ZG5KMHNRNkN0b2VJYmRrX1ZSdWgtODAtSlgtN2E4MGptdnFEckgyMTBURDRqNEpJWlZLdWhoRS15bl9TTU5xZ0QyZDBqTndrX0FnaVYxM0FQeUZwSEJrczlR?oc=5",
-    "published_at": "2026-12-05T14:52:03+00:00",
-    "fetched_at": "2026-12-05T16:39:52.348025+00:00"
-  },
-  {
-    "id": "01cdc1f626a112ad49f9",
-    "headline": "Calcutta HC: AO Must Record Proper Satisfaction Before Rejecting Voluntary Section 14A Disallowance",
-    "summary": "The Calcutta High Court dismissed the Revenue's appeal and held that an Assessing Officer must record proper satisfaction before rejecting a taxpayer's voluntary Section 14A disallowance. The ruling affects companies that voluntarily disallow expenditure attributable to exempt income. Practitioners handling Section 14A disputes should review how the satisfaction requirement applies to their assessment orders and appeal strategy.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVkhzSFN5Vjk2eTVMeXNLY0RYRXBQNkNLU1VnSXQ2SFBBSW5TUVhPLUpRdVh6TEpYbEVrdTJlMFpKTGpTWkpzLWVoY3ZLSmZOSUtrQU9RbHdCOUNrTDRXUGRIQjZTT0RQbC1SNTlkRVBfd2N1akR0eXdZQkY0TGlqRmRYU254MURtX09EZGJjY0hhVEpyY1pia2txSkxGaVpjVWgxTC1B?oc=5",
-    "published_at": "2026-12-05T14:52:02+00:00",
-    "fetched_at": "2026-12-05T16:03:49.667458+00:00"
   }
 ]
