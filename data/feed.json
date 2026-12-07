@@ -1,5 +1,55 @@
 [
   {
+    "id": "876f085f984dfa6e247d",
+    "headline": "SEBI issues ex-parte interim order against Spice Islands Industries Limited",
+    "summary": "SEBI has issued an ex-parte interim order-cum-show cause notice in the matter of Spice Islands Industries Limited, published in its enforcement orders section. Listed companies, promoters, directors and market intermediaries should review the full order on SEBI's website to understand the directions issued and the next steps it sets out.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-cum-show-cause-notice-in-the-matter-of-spice-islands-industries-limited_106115.html",
+    "published_at": null,
+    "fetched_at": "2026-12-07T14:32:32.166780+00:00"
+  },
+  {
+    "id": "9328e07bb5978f4b34dc",
+    "headline": "SEBI issues recovery advice against Arvind Shukla over Moksh Ornaments manipulation",
+    "summary": "SEBI has issued a general remittance advice against Arvind Shukla, a defaulter, in a market manipulation case. The case involves alleged manipulation of Moksh Ornaments Limited's scrip using social media. The advice is issued under Recovery Certificate No. 9302 of 2026 to recover amounts owed. Enforcement trackers should note the defaulter's name and certificate number.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-arvind-shukla-defaulter-pan-iszps7481g-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-certificate-_106119.html",
+    "published_at": null,
+    "fetched_at": "2026-12-07T14:32:32.166677+00:00"
+  },
+  {
+    "id": "44022bd29f03263a1c53",
+    "headline": "SEBI releases recovery proceedings against First Overseas Capital in Veerkrupa Jewellers matter",
+    "summary": "SEBI has issued a release order dated December 7, 2026 under recovery certificate RC No. 9322 of 2026 against First Overseas Capital Limited (PAN AAACL4737A) in the matter of Veerkrupa Jewellers Limited. The order relates to recovery proceedings against the entity, so parties tracking its SEBI enforcement status should review their records.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-07-2026-issued-under-rc-no-9322-of-2026-drawn-against-first-overseas-capital-limited-pan-aaacl4737a-in-the-matter-of-veerkrupa-jewellers-limited-_106121.html",
+    "published_at": null,
+    "fetched_at": "2026-12-07T14:32:32.166603+00:00"
+  },
+  {
+    "id": "2c28711ebd84c6809d01",
+    "headline": "SEBI remittance advice against Alka Jain in front running recovery",
+    "summary": "SEBI has issued a general remittance advice against Alka Jain, a defaulter (PAN ASJPJ4155A), in a front running matter involving big client Sapphire Intrex Limited. The advice is issued under Recovery Certificate No. 8966 of 2025. It relates to recovery proceedings against the defaulter, who is named in SEBI's enforcement records for the front running case.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-alka-jain-defaulter-pan-asjpj4155a-in-the-matter-of-front-running-by-alka-jain-big-client-sapphire-intrex-limited-under-recovery-certificate-no-8966-of-2025-_106123.html",
+    "published_at": null,
+    "fetched_at": "2026-12-07T14:32:32.166499+00:00"
+  },
+  {
+    "id": "8671a3169f8c56097a03",
+    "headline": "SEBI issues recovery demand against VCK Share & Stock Broking",
+    "summary": "SEBI has issued Certificate No. RC9331 of 2026, a notice of demand against VCK Share & Stock Broking Services Ltd (PAN: AAACV8988P). The notice concerns the company's matter before the regulator and was listed in December 2026 under SEBI's recovery proceedings. Compliance teams and advisers should note the recovery demand and monitor further SEBI action.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-no-rc9331-of-2026-notice-of-demand-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106124.html",
+    "published_at": null,
+    "fetched_at": "2026-12-07T14:32:32.166278+00:00"
+  },
+  {
     "id": "26eb7370f337061cec20",
     "headline": "Telangana HC: Multiple GST Orders for Same Period Amenable to Rectification",
     "summary": "The Telangana High Court has held that multiple GST orders passed for the same tax period are amenable to rectification. Taxpayers facing duplicate or conflicting GST orders for a single period can seek correction through the rectification route. Practitioners handling such matters may review the orders and consider filing rectification applications accordingly.",
@@ -18,6 +68,16 @@
     "link": "https://taxguru.in/income-tax/telangana-hc-directs-nfac-dispose-income-tax-appeal-months.html",
     "published_at": "2026-12-07T14:24:30+00:00",
     "fetched_at": "2026-12-07T14:27:32.769651+00:00"
+  },
+  {
+    "id": "b07731bf8111371ff0b1",
+    "headline": "Telangana HC Directs NFAC to Decide Income Tax Appeal Within Four Months",
+    "summary": "The Telangana High Court has directed the National Faceless Appeal Centre (NFAC) to dispose of a pending income tax appeal within four months. The direction requires the appellate authority to complete proceedings and pass a decision within that timeline. Practitioners handling faceless income tax appeals before NFAC should track this four-month deadline for their pending matters.",
+    "category": "Judgments",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd0s5MEoybjlVZDhFTUQ2RllwTExyMEwyLUNQY29XaEdwd2xKbjAxRWVtdFdEMkZJSEZsMzRrdzZ2WmRmNFRKZ1dwNjgxU1lvSEUxVWJUb1hKQlNLNHl0UXpGeklfWnFLVmVIak94UXVXZ0VESWszQUNwX0VFTlhHb3NzZmxJdWRIZzFVNGEtazNsNlNmSDMwSg?oc=5",
+    "published_at": "2026-12-07T14:24:30+00:00",
+    "fetched_at": "2026-12-07T14:32:32.621253+00:00"
   },
   {
     "id": "10f5555ce8dcc501d0af",
@@ -2938,65 +2998,5 @@
     "link": "https://taxguru.in/income-tax/reliable-financial-data-support-comparable-year-itat-bangalore.html",
     "published_at": "2026-12-06T10:38:37+00:00",
     "fetched_at": "2026-12-06T10:43:03.744745+00:00"
-  },
-  {
-    "id": "841c6197a96ec145fb35",
-    "headline": "ITAT Bangalore: Reliable Financial Data Can Support Comparable With Different Year-End",
-    "summary": "The Income Tax Appellate Tribunal, Bangalore, held that a company can be treated as a comparable in transfer pricing analysis even when its financial year-end differs from the tested party's, provided its financial data is reliable. Year-end mismatch alone need not lead to rejection, which matters for practitioners selecting comparables for benchmarking studies and defending them before tax authorities.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWUFIN2xCVGJmdm9UakJteHZGdXpiN0VRc0VZLUJYVEt6UUdtWnhQNnQ0d2NNdnpjN3FGNE9BVnlqMmxwZDY4UFNrMVhVaHd4dFBGX0o2YVZlOTVza0wtVFZ0UHFjSkZsclN2Uk9KR3NkV1RKNmZOZ04wRXhad2d0bWM5MnV0RkNZdjB3YU9ER212MFdLNzZ4QTI4UTljdw?oc=5",
-    "published_at": "2026-12-06T10:38:37+00:00",
-    "fetched_at": "2026-12-06T15:18:45.132938+00:00"
-  },
-  {
-    "id": "3ee9b2436b1a27ce52cb",
-    "headline": "ITAT Chandigarh: Rejecting Funding Explanation Alone Cannot Sustain Section 69A Addition",
-    "summary": "The Chandigarh Bench of the Income Tax Appellate Tribunal held that an addition under Section 69A cannot be sustained merely because the explanation given for the source of funding was rejected. The ruling matters for assessees and practitioners defending unexplained investment or cash additions, since the Revenue must bring further material to support such an addition beyond rejecting the explanation offered by the taxpayer.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/rejection-funding-explanation-cannot-sustain-section-69a-addition-itat-chandigarh.html",
-    "published_at": "2026-12-06T10:37:41+00:00",
-    "fetched_at": "2026-12-06T10:38:01.905643+00:00"
-  },
-  {
-    "id": "3afa34a94a97a41e9493",
-    "headline": "Madras HC Quashes NRI Reassessment for Ignoring Reply and Omitting Draft Order",
-    "summary": "The Madras High Court has quashed a reassessment order passed against an NRI assessee. The court found the assessing officer ignored the assessee's reply and failed to issue the draft order before finalising the reassessment. The ruling is relevant to non-resident taxpayers facing reassessment proceedings and to practitioners handling similar cases where procedural safeguards were not followed by the tax department.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/madras-hc-quashes-nri-reassessment-ignoring-reply-omitting-draft-order.html",
-    "published_at": "2026-12-06T10:37:03+00:00",
-    "fetched_at": "2026-12-06T10:38:01.905883+00:00"
-  },
-  {
-    "id": "b46a325721dd21389733",
-    "headline": "ITAT Bangalore: Diageo's USL governance rights payment taxable under section 28(ii)(a)",
-    "summary": "The Income Tax Appellate Tribunal, Bangalore, has held that Diageo's payment for relinquishing governance rights in United Spirits Limited (USL) is taxable under section 28(ii)(a) of the Income Tax Act. The ruling matters for taxpayers and advisers handling compensation linked to giving up control rights in Indian companies. Practitioners should review similar arrangements carefully.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/diageo-payment-relinquishing-usl-governance-rights-taxable-28-ii-itat-bangalore.html",
-    "published_at": "2026-12-06T10:36:38+00:00",
-    "fetched_at": "2026-12-06T10:38:01.905927+00:00"
-  },
-  {
-    "id": "4248a03d38d4387075c0",
-    "headline": "ITAT Delhi: Creditor Write-Off Alone Cannot Establish Cessation of Liability",
-    "summary": "The ITAT Delhi has held that a creditor write-off alone cannot establish cessation of liability. The ruling affects taxpayers and practitioners who rely on such write-offs to reverse or claim income. Mere book entries are insufficient, so supporting evidence that the liability actually ended remains important when defending assessments and appeals.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/creditor-write-off-cannot-establish-cessation-liability-itat-delhi.html",
-    "published_at": "2026-12-06T10:36:09+00:00",
-    "fetched_at": "2026-12-06T10:38:01.905973+00:00"
-  },
-  {
-    "id": "b18eb09368c87fdde862",
-    "headline": "Creditor Write-Off Alone Cannot Establish Cessation of Liability: ITAT Delhi",
-    "summary": "The ITAT Delhi has held that merely writing off a creditor's balance in the books does not, by itself, prove that the liability has ceased. Such a write-off may therefore not be taxable as remission or cessation of liability under the Income-tax Act. Tax practitioners handling assessments with written-back creditors should check for independent evidence that the liability actually ended.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVHQ1OE8wdTNtdURZVWNiaFFidUhQQVNha2dNNHlIQ1JQYjJEem0yLW5qRlRWQnBlSGhCemZYNjBYNE55b0hENFFWWFVYZlZrTDh0TzMyOTlTdDhhVDJnUnNmUkVUMDI4U0t5UDhYdjh5TUJJZ3FUYWs3UE00SmFKN0JjMS1pRE9QWHhaWl8zMElVdml2UDZ5NHV0ZkVBckVjVmVj?oc=5",
-    "published_at": "2026-12-06T10:36:09+00:00",
-    "fetched_at": "2026-12-06T10:43:09.105288+00:00"
   }
 ]
