@@ -30,6 +30,16 @@
     "fetched_at": "2026-12-07T11:03:46.650967+00:00"
   },
   {
+    "id": "9289a1c74a7a297a41e2",
+    "headline": "Service Tax Penalty Waived Where RCM Tax and Interest Paid",
+    "summary": "Penalty on service tax has been waived where the RCM tax and interest were paid. Under the reverse charge mechanism, the service recipient, rather than the supplier, is liable to pay tax on specified services. Relief is granted to taxpayers who paid tax and interest on RCM liabilities, affecting service recipients and tax practitioners handling service tax compliance.",
+    "category": "GST/Indirect",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcVZYSVpOQ3VORjNYS3pDRWlEMWNDczdIM184Z21QRm5SeUFiMnRYNmdMTlplc2x5R1FUeEdjMEMydS1XNi1yYTFGeEpmUGFCbEVrb1pydEU3YlRHbXlZQ241Tm83T1dES25MU05QWFdKUmFwOWRlT1o1REZRSzdwb0FEeDVlSm1fNTR0UUhYVkl2RjJyRDI3SjYtZndBS2dGaloycVpYVnVPZEZqVF9xaHVGZWpwNHpHTjBPM1F6Y3NBaVU4X1BuMDNKU0hwajR2T3psRm9RMU5YYTczdDZWUzk2SXJVZTIyRnZ2NUdiaU9EZlIxY0JJMw?oc=5",
+    "published_at": "2026-12-07T10:59:00+00:00",
+    "fetched_at": "2026-12-07T11:08:47.177379+00:00"
+  },
+  {
     "id": "0b53e82aae3dc15569fb",
     "headline": "CESTAT Kolkata sets aside service tax demand raised beyond normal period without suppression evidence",
     "summary": "The CESTAT Kolkata has set aside a service tax demand issued beyond the normal limitation period because the department produced no evidence of suppression of facts by the assessee. The tribunal held the demand time-barred. The ruling matters to service tax assessees and practitioners facing show cause notices that invoke the extended period, as it confirms that extended limitation requires proof of suppression.",
@@ -188,6 +198,16 @@
     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNa1dqeThTWFBmZ2pqNV9pOXUxaTBuOXVoampQenhEN3daWVVvUGstQlUwNjVILURmVHlWeWI3OEhvYTYzWGwyVkE2dVBOX0tiUlRTR0NwT1B2QV9ja3ZlaWNxaURQdF8taXRLYmxFMm1tb0RjdnNXU2UyOXczSTV0c2FlX053cFN2S04zajZZaF9QbjBvOFJJbkNmZWFGc2s2SThwR3FkSmY3UHJXbkpzTElqdWZtOXRvV1IzV0M3YTBWb1hFWV9JSTJXTl9Md1o0VjRrWHVzcXZpMkppanZZak5mYWlxd1c4LVY5NlA2WHJNeTZKbTN3TmZCNHNHbm9iNTBuM1BYbHZIN09rU2tQRQ?oc=5",
     "published_at": "2026-12-07T10:40:00+00:00",
     "fetched_at": "2026-12-07T10:48:40.097081+00:00"
+  },
+  {
+    "id": "d41a0066b425ae3f4dbc",
+    "headline": "CIT(A) Must Consider Additional Evidence on Cash Deposits: ITAT Agra",
+    "summary": "The Agra bench of the Income Tax Appellate Tribunal has held that the CIT(A) must consider additional evidence relating to cash deposits. Taxpayers facing appeals on cash deposits can place supporting material before the first appellate authority, which must examine it. The decision is a useful reference for tax practitioners preparing appeal submissions on cash deposit additions.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/cit-additional-evidence-cash-deposits-itat-agra.html",
+    "published_at": "2026-12-07T10:30:56+00:00",
+    "fetched_at": "2026-12-07T11:08:46.691002+00:00"
   },
   {
     "id": "2c64235df10b02c8a494",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/rbi/ffmc-concurrent-audit-rbis-80-20-rule-audit-checklist-reporting-requirements.html",
     "published_at": "2026-12-05T18:56:56+00:00",
     "fetched_at": "2026-12-05T19:01:35.258821+00:00"
-  },
-  {
-    "id": "e92ed556a10286a1417e",
-    "headline": "RBI Raises Repo Rate to 6%, Announces Key Regulatory Measures",
-    "summary": "The Reserve Bank of India's December 2026 monetary policy raises the repo rate to 6%. The policy also announces regulatory reforms covering bank bonds, foreign debt investment, account aggregators and foreign direct investment. Banks, NBFCs, investors and compliance teams should review how these changes affect their lending, borrowing and reporting obligations under the revised framework.",
-    "category": "SEBI/RBI",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/chartered-accountant/rbi-monetary-policy-december-2026-repo-rate-raised-6-percent-key-regulatory-measures.html",
-    "published_at": "2026-12-05T18:53:07+00:00",
-    "fetched_at": "2026-12-05T18:56:41.908239+00:00"
-  },
-  {
-    "id": "9f070fa22447cce2cf3b",
-    "headline": "UK Audit Recognition for Indian CAs: Reading the FT Report",
-    "summary": "UK recognition of Indian chartered accountant qualifications is still under discussion, according to a Financial Times report that TaxGuru examines. The explainer reviews existing routes for Indian CAs to join ICAEW, audit rights, and the limits of UK audit exemptions.",
-    "category": "Audit/ICAI",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/chartered-accountant/uk-audit-recognition-indian-cas-reading-ft-report-without-hype.html",
-    "published_at": "2026-12-05T18:51:29+00:00",
-    "fetched_at": "2026-12-05T18:51:43.438884+00:00"
   }
 ]
