@@ -1,5 +1,15 @@
 [
   {
+    "id": "257b14cf841113843fa9",
+    "headline": "NRIs Holding Silver Bars in Canada: Indian and Canadian Tax Implications",
+    "summary": "NRIs holding silver bullion in Canada may face several tax obligations when returning to India. Canadian departure tax, Schedule FA reporting in Indian returns, and capital gains tax on the bullion may all apply. The article explains how these Indian and Canadian rules interact for silver bars held abroad, helping NRIs plan their reporting and tax position before and after relocating.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/finance/holding-silver-bars-canada-nri-indian-canadian-tax-rules-bullion.html",
+    "published_at": "2026-12-07T13:38:18+00:00",
+    "fetched_at": "2026-12-07T13:41:56.281280+00:00"
+  },
+  {
     "id": "ed2ff2f73a9ca978d34d",
     "headline": "CBIC Amends Special Warehouse Regulations to Streamline Licensing and Documentation",
     "summary": "The CBIC has amended the regulations governing manufacturing and other operations in special warehouses. The changes aim to streamline licensing and documentation requirements. The amendments take effect from January 1, 2027, and affect licensees and operators of special warehouses who carry on manufacturing and other operations there.",
@@ -28,6 +38,16 @@
     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNYzZLY3h4cUdDc25iYVVxQXBORG9ndk42eU1tSjVRc0JraUU4d0tCaXNrUWhkWFVodG1wTzNpNmhaSDV1RUJZamRXSG4xQ0pVakgxbFlBVXFlSjRUNldaSkI2WGlIV2JXQ2QtNWR4a3BHU1ZFUF93S1pJTHVURkx2WDVwMWdYTjNWcmYwM0d5NkREYWlnUnhuZFBCdXZkWGJueVdhLTlCdUpoRWlMOWdJS1M0SUdCMFQ2RFNqdkd4VFg3clFvYXVnWGpvejJkNWs5eWxCVUZNRWRzLUdCWTdkVnRUMVpDNklmdFRhYWxqVG9nZGtlMUk2NkpOWHJTZ29xUFhuZWl6V1NTQXdmZWE1dTNXejcwcDA?oc=5",
     "published_at": "2026-12-07T13:32:59+00:00",
     "fetched_at": "2026-12-07T13:36:28.310518+00:00"
+  },
+  {
+    "id": "cc1acd60a86895ebf1be",
+    "headline": "CBIC Amends MOOWR Regulations to Align Bonded Manufacturing with Unified Warehouse Licensing",
+    "summary": "The CBIC has amended the MOOWR Regulations so that bonded manufacturing operations align with the unified customs warehouse licensing framework. The changes take effect from January 1, 2027. Customs warehouse licence holders and bonded manufacturers operating under MOOWR should review their licensing and compliance processes before the effective date to ensure continued smooth operations under the revised framework.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYUVWOU8wTm8ySVhFa0tmQXdRazBHdE9vSV80TzJGUG1tbDlXSFlrMUc0bkpqbF9aX3Q5YUZ1czVzQjRkbTZLSm5kd2lnLTB1UFJTNTBaa05mQ2tlZ1FvYzVyLXduRG0yU0VyVEJZQkpsM0lveTRfZzdNbnhHQ3hOWlpPc3dRQld2S2UwS056VWVsVEdlOWlJSFpVdWpqYzIwVmo4c1c3NGFBZkRHYVFDVmtPTTNpSkhfeDh6dW9UN0ZhaTZwdHdMZUNCX3NzV2dxeV9mQ1NxRllsTDNySTNmSGd1RVg3N2hPdHJpUGt0X0JLVjR4Q0xFX0RKX1E?oc=5",
+    "published_at": "2026-12-07T13:32:59+00:00",
+    "fetched_at": "2026-12-07T13:42:00.867107+00:00"
   },
   {
     "id": "f8c85c7b4a1f1d2faa30",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/company-law/quashing-fir-not-bar-sfio-investigation-supreme-court.html",
     "published_at": "2026-12-06T10:26:24+00:00",
     "fetched_at": "2026-12-06T10:28:10.986177+00:00"
-  },
-  {
-    "id": "d42b4a8693a1b55a3cc8",
-    "headline": "Quashing of FIR Does Not Automatically Bar SFIO Investigation: Jharkhand HC",
-    "summary": "The Jharkhand High Court has held that quashing an FIR does not automatically stop the Serious Fraud Investigation Office from continuing its probe into a company. SFIO investigations under company law can proceed independently of criminal proceedings that have been set aside. Company directors and compliance teams facing SFIO inquiries should note that a quashed FIR alone may not end the investigation.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/company-law/quashing-fir-not-automatically-bar-sfio-investigation-jharkhand-hc.html",
-    "published_at": "2026-12-06T10:25:59+00:00",
-    "fetched_at": "2026-12-06T10:28:10.986388+00:00"
-  },
-  {
-    "id": "70cea836971206df39a4",
-    "headline": "NCLT Ahmedabad: Amalgamation Approval Does Not Restrict Income Tax Department's Powers",
-    "summary": "The NCLT Ahmedabad has ruled that an order approving an amalgamation does not restrict the Income Tax Department's statutory powers. The decision clarifies that merger sanction by the Tribunal does not shield merging companies from tax proceedings the department is empowered to pursue. Companies planning schemes of amalgamation should factor this position into their tax planning.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/company-law/amalgamation-approval-not-restrict-income-tax-departments-statutory-powers-nclt-ahmedabad.html",
-    "published_at": "2026-12-06T10:24:45+00:00",
-    "fetched_at": "2026-12-06T10:28:10.986433+00:00"
   }
 ]
