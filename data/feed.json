@@ -1,5 +1,15 @@
 [
   {
+    "id": "af549b15ba37ff7d04fc",
+    "headline": "Madras HC Holds Reassessment Beyond Four Years Invalid Without Fresh Tangible Material",
+    "summary": "The Madras High Court has held that a reassessment notice issued beyond four years is invalid where no fresh tangible material has been found. The ruling affects taxpayers facing belated reopening of assessments and the practitioners representing them. Practitioners should review older reassessment notices for this defect when responding to proceedings.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/reassessment-years-without-fresh-tangible-material-invalid-madras-hc.html",
+    "published_at": "2026-12-07T20:30:43+00:00",
+    "fetched_at": "2026-12-07T20:32:44.964234+00:00"
+  },
+  {
     "id": "07e213e8cba80360f634",
     "headline": "Form 26AS Mismatch Alone Cannot Justify Income Addition: ITAT Chennai",
     "summary": "The Chennai bench of the Income Tax Appellate Tribunal has held that a mismatch in Form 26AS cannot, by itself, justify adding income to an assessee's return. The ruling affects taxpayers facing additions based only on differences in TDS credit data. Assessing officers relying solely on 26AS variances face a higher bar in sustaining such additions.",
@@ -1670,6 +1680,16 @@
     "fetched_at": "2026-12-07T10:48:40.097081+00:00"
   },
   {
+    "id": "6e3cf3532f749af9cf01",
+    "headline": "Supreme Court Upholds Invalidity of Taxation Act Amendments, Rejects Prospective Overruling",
+    "summary": "The Supreme Court dismissed the State's appeal and confirmed that the challenged amendments to a taxation Act are invalid. It held that the High Court erred in applying prospective overruling, because provisions found invalid must be declared invalid without limitation. The ruling affects taxpayers and the State, and practitioners handling assessments or refunds linked to these amendments should review the judgment.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5cWhwcFpQekhpTWNhMHdPa0JxbERXSS1ERnN6YUNoUVdabU04emFydWdEa1FCTXFFdWVNdlFSUGpZMG16TU5UMWhZNVNKSDgtbXYxT0o1NkxhS1F2ZXktTTBUZUFpUQ?oc=5",
+    "published_at": "2026-12-07T10:33:56+00:00",
+    "fetched_at": "2026-12-07T20:32:50.250200+00:00"
+  },
+  {
     "id": "d41a0066b425ae3f4dbc",
     "headline": "CIT(A) Must Consider Additional Evidence on Cash Deposits: ITAT Agra",
     "summary": "The Agra bench of the Income Tax Appellate Tribunal has held that the CIT(A) must consider additional evidence relating to cash deposits. Taxpayers facing appeals on cash deposits can place supporting material before the first appellate authority, which must examine it. The decision is a useful reference for tax practitioners preparing appeal submissions on cash deposit additions.",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/mere-non-filing-itr-not-establish-income-misreporting-itat-mumbai.html",
     "published_at": "2026-12-06T14:31:14+00:00",
     "fetched_at": "2026-12-06T14:33:06.518655+00:00"
-  },
-  {
-    "id": "0228c832a99228cb9199",
-    "headline": "GSTAT Bengaluru Imposes Exemplary Costs for Ignoring Binding Circulars and Judgments",
-    "summary": "The GST Appellate Tribunal at Bengaluru has imposed exemplary costs for ignoring binding circulars and judgments. The order shows that GST authorities and litigants are expected to follow binding circulars and judicial precedents. Practitioners handling GST appeals should note that disregarding these binding instructions can invite costs, and should factor this into their arguments and litigation strategy.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gstat-bengaluru-imposes-exemplary-costs-ignoring-binding-circulars-judgments.html",
-    "published_at": "2026-12-06T14:30:54+00:00",
-    "fetched_at": "2026-12-06T14:33:06.519034+00:00"
-  },
-  {
-    "id": "f777f62fa228cc53af67",
-    "headline": "GSTAT Bengaluru Imposes Exemplary Costs for Ignoring Binding Circulars and Judgments",
-    "summary": "The GST Appellate Tribunal Bengaluru has imposed exemplary costs on a party for disregarding binding circulars and judgments. The ruling signals that authorities and litigants must follow binding precedents, and that ignoring them can attract financial penalties. Practitioners handling GST appeals should note the tribunal's stance on compliance with binding circulars and judgments when framing submissions and advising clients on contested matters.",
-    "category": "GST/Indirect",
-    "source": "CBIC / GST",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZmJ4Y1FYYi1SMlowTkFvejJmbGp6SUlCT3lWMTVKdWV1aDNDc2J4Z254Rkd4MC11OU9wWDI5TEU4a2ZVeWxIbHhVZ0VUU1F0TjJpSVV5NVM1Ry05WXhWaXBQSWtQanV2SllEMnJwamdERnAzSlBxTjItRjIyUjgyNVMxSloxX01ZV29kRTZpNzA0dTh4akJFN0ZQMzdwbVpsLXJ5N0h6U2s4c0VDUWRnTnZRWHJXUmJ5d1JielFsWQ?oc=5",
-    "published_at": "2026-12-06T14:30:54+00:00",
-    "fetched_at": "2026-12-06T14:38:11.717205+00:00"
   }
 ]
