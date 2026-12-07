@@ -12,7 +12,7 @@
   {
     "id": "3fddb1eda6179d00aab2",
     "headline": "RBI Issues Final Model Risk Management Guidance for Regulated Entities, 2026",
-    "summary": "The Reserve Bank of India has issued final Model Risk Management Guidance, 2026, for regulated entities. It covers model governance, validation, third-party models, safeguards for artificial intelligence use, and human oversight. Banks and other regulated entities relying on models for decisions will need to align their internal risk frameworks with these principles. Compliance teams should review the guidance to assess changes needed to existing model risk policies.",
+    "summary": "The Reserve Bank of India has issued final Model Risk Management Guidance for 2026, setting out expectations for regulated entities on governance, model validation, third-party models, artificial intelligence safeguards and human oversight. Banks and other entities relying on models for decisions should review their model governance, validation processes and vendor model arrangements against the final guidance.",
     "category": "SEBI/RBI",
     "source": "TaxGuru",
     "link": "https://taxguru.in/rbi/rbi-issues-final-guidance-regulatory-principles-model-risk-management-2026.html",
@@ -140,6 +140,16 @@
     "fetched_at": "2026-12-07T11:55:38.218001+00:00"
   },
   {
+    "id": "d23f7d634d213b1e0799",
+    "headline": "ITAT Delhi: Penalty Appeal Limitation Runs From Actual Service of Demand Notice",
+    "summary": "The Income Tax Appellate Tribunal Delhi has held that the limitation period for appealing against a penalty begins from the date of actual service of the demand notice. Penalty recipients and their representatives should check when the demand notice was actually served, since that date governs the time available to file an appeal.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/penalty-appeal-limitation-begins-actual-service-demand-notice-itat-delhi.html",
+    "published_at": "2026-12-07T11:47:03+00:00",
+    "fetched_at": "2026-12-07T12:20:51.334012+00:00"
+  },
+  {
     "id": "0177da823a2efde4dce2",
     "headline": "Customs Warehousing Rules Overhauled; Digital Records and Electronic Tracking Mandatory From January 2027",
     "summary": "The government has overhauled customs warehousing rules, making digital record-keeping and electronic tracking mandatory from January 2027. The changes will affect warehouse operators, importers and customs brokers who store goods in bonded warehouses. Compliance teams should review their current record-keeping systems and tracking processes ahead of the deadline so that stock movements, warehousing entries and related documentation can be maintained in the prescribed electronic format.",
@@ -168,6 +178,16 @@
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY0ctRVZoWHU4YzdnZ1pGUWRad0RQOHV0ajZfbUhKR3ZNOHBZUmpMbmdlMVdfZm92Zzh2ZWg3Z25LZnhoOXVtZDF1Z0JJUk5CckROanphRmhWYXprMEtZbkhwaEI0Zm42LVI0ejRrM0g2a0EtbTJNRHNCdlA1S1pSNWRlVG9MZGJzX2NXSzhDT1NUS3FrS2xFTkN2b296Q1laTExkWWlyeW5oYzl1azZEdzQxWkxYR1Z4NVh0LUxNWFNuMzl4Y2lfSXJhNHZ5d01hRXQtWmN6UUY?oc=5",
     "published_at": "2026-12-07T11:40:00+00:00",
     "fetched_at": "2026-12-07T11:45:25.799094+00:00"
+  },
+  {
+    "id": "b4268d90e08af3b33bf4",
+    "headline": "ITAT Jaipur: Section 153C Requires Independent Satisfaction on Seized Material",
+    "summary": "The Jaipur bench of the Income Tax Appellate Tribunal has ruled that assessing officers must reach an independent satisfaction on seized material before proceeding under Section 153C. The ruling matters for income tax practitioners handling search-related assessments of third parties, where the satisfaction recorded must be examined closely for compliance.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-153c-requires-independent-satisfaction-seized-material-itat-jaipur.html",
+    "published_at": "2026-12-07T11:39:10+00:00",
+    "fetched_at": "2026-12-07T12:20:51.334199+00:00"
   },
   {
     "id": "94d50a9e7bf02e087d40",
@@ -348,6 +368,16 @@
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUnBCeENsVFBCUWlwQVphMjF0UGhucXd6YlF1YVJ5bFFxMFJ1YjJYMWFaV1pLeko2bV90d3gxNnd3U2NMWEJ0aDNNNU1XaUt3VWRVOVFzcWhrUW94RFd2aFlSME5JWEdJM25XZWJyUVlKSGRkWnhYYnVlMlFUamJMc19vdXJNUk9zWENzQ3Q2NA?oc=5",
     "published_at": "2026-12-07T11:09:28+00:00",
     "fetched_at": "2026-12-07T11:19:32.927803+00:00"
+  },
+  {
+    "id": "ffdca0ecae590365e766",
+    "headline": "Section 80-IA Deduction Cannot Be Denied Based On Head Of Income",
+    "summary": "The Karnataka High Court has ruled that a deduction under Section 80-IA of the Income Tax Act cannot be denied merely because of the head of income under which the income is classified. The decision affects taxpayers claiming this deduction and their advisers, clarifying that head of income alone is not a valid ground for rejection.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQb0tobERMeWNJQUh0TU1WWUZyaFR4eEg5N3ltMVUzeVZWSFgxdDU3S3I5S2dzbElQU2dPaFo2U3RCenZMNGMxSmgwV3hzQ1JrYUlQeE1vM1BldG5HdmNSZlJPZm1uNm5fN0FjUjNpdVpMZDI3V2dndTBnbUpBdVJ4aU5USlZpZjZoMTZ0OE5QRnp5SnNPTmxOUDFUSUYxekEtRF84UUNmUVZlckJxQTcwMS14c2pZcVNhVGN3eERnaHNWbU4xdnl1MEQwaGwyQXdFQnZyZkxSckgzUkxTa0RDOWlteFlUNE1rM0kyaXhNTlByQUpSbXlvMjhZMHlGQ015V3kyTDlIRmlqNjEzT1BIM1hETXVTVXlvc3VnSFkxVWtIWEpFSGNHUzM3S1JweTRfUHVydDA2dTlSeUc4M0xRSEtR0gHCAkFVX3lxTFBvS2hsREx5Y0lBSHRNTVZZRnJoVHh4SDk3eW0xVTN5VlZIWDF0NTdLcjlLZ3NsSVBTZ09oWjZTdEJ6dkw0YzFKaDBXeHNDUmthSVB4TW8zUGV0bkd2Y1JmUk9mbW42bl83QWNSM2l1WkxkMjdXZ2d1MGdtSkF1UnhpTlRKVmlmNmgxNnQ4TlBGenlKc09ObE5QMVRJRjF6QS1EXzhRQ2ZRVmVyQnFBNzAxLXhzallxU2FUY3d4RGdoc1ZtTjF2eXUwRDBobDJBd0VCdnJmTFJySDNSTFNrREM5aW14WVQ0TWszSTJpeE1OUHJBSlJteW8yOFkweUZDTXlXeTJMOUhGaWo2MTNPUEgzWERNdVNVeW9zdWdIWTFVa0hYSkVIY0dTMzdLUnB5NF9QdXJ0MDZ1OVJ5RzgzTFFIS1E?oc=5",
+    "published_at": "2026-12-07T11:06:54+00:00",
+    "fetched_at": "2026-12-07T12:20:59.013066+00:00"
   },
   {
     "id": "e34d0edc9afec167b315",
@@ -2968,35 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX092ZkdzNlg2MFhpTUNxODN4TTBSdElLQjRMTE9ZdlJHNmVfcHFlTEs0MWJ5N1JFN0l2eDNJamtpSklwY1hzdlZJS2xZa1JPZ1g4UzJPeVdBdEROT2psWXEzZjg2a1AyR1M2dThMN2lNWmpycDBQaVU2MGlVY042SEFadmc0dk9VbGRXZzI2X1daS3ZETl9LMHJn?oc=5",
     "published_at": "2026-12-06T05:37:38+00:00",
     "fetched_at": "2026-12-06T07:48:06.049054+00:00"
-  },
-  {
-    "id": "3e76cfeffa4019c4e98a",
-    "headline": "CBDT Introduces Standardised Checklist for Foreign Investors Claiming Tax Treaty Benefits",
-    "summary": "The Central Board of Direct Taxes has introduced a standardised checklist for foreign investors seeking to claim benefits under tax treaties. The checklist sets out a uniform format for the claim process. Tax practitioners and corporate finance teams advising foreign investors should review the checklist and align their documentation with it.",
-    "category": "Direct Tax",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQm9WMXNVSjZoczFmZHJ6NnYtcDlkWV8xWEJyYkh2bkI4ODB5ZHdfTHdKc2dsNkN0QXdtYlZITE5IV3VWY1VZVU5mTmFkTnlDbFh1akxJN1JNMTNLWFFfOEVnQk5iVjVLcl96RmxtLWctWDVpRldEbmp1MEZLaXdEQ2JsX09PbWJlTVRjbnlUNWxqdEhZcGdNQmdIYXlaSUt1VEFIcEk4Mm5ZMFJRZnd2N3lRYkoyVWdCQmk5dzhJMA?oc=5",
-    "published_at": "2026-12-06T04:38:25+00:00",
-    "fetched_at": "2026-12-06T15:08:38.700266+00:00"
-  },
-  {
-    "id": "de7c97be360d97f83f37",
-    "headline": "ITAT Strikes Down Reassessment Over Invalid Section 151A Jurisdiction",
-    "summary": "The Income Tax Appellate Tribunal has struck down a reassessment after finding that jurisdiction under Section 151A was invalidly exercised. The decision affects taxpayers whose reassessment notices rest on the same jurisdictional approval. Practitioners should check whether the Section 151A approval behind reassessments was validly obtained. The ruling confirms that a reassessment lacking jurisdiction cannot stand.",
-    "category": "Judgments",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeHBZSTNqWGd5VWJWWlJPeDczZlhWMUh4eU9zTW05aEJHem9oSXJtOF8wOXJqLUk3bjNNR25BMm9ZUUk2YkNncHg4VDMzRFVxVTFzeGp3Qnh4aG50Rzh1dkpyRFY4dk51bTZxWDJfYXc5VHJQdFExSUVtb1k0cV9JOGxUREd3eTVhbXU2WVduQThkcWlnWTBNTDJXVXVlZEhLbE9oU2FHQ1d6MGgtUHNzWTgzbTV4Q0ZfN1ZTbQ?oc=5",
-    "published_at": "2026-12-06T04:32:30+00:00",
-    "fetched_at": "2026-12-06T15:08:37.275096+00:00"
-  },
-  {
-    "id": "7b0fba80fd2063e548d7",
-    "headline": "GST Collections Maintain Upward Trend, Says FM Sitharaman",
-    "summary": "Finance Minister Sitharaman said GST collections maintain an upward trend, and that India's growth momentum remains intact. The statement matters for GST practitioners, tax advisers and corporate finance teams tracking indirect tax revenue. Monthly collection data from official releases will show whether this trend continues. Such updates inform client GST discussions and planning.",
-    "category": "GST/Indirect",
-    "source": "CBIC / GST",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbDd6NTJlSVRYSlFNbTd0QWFTRXBHWk51RkhWeG5lVzRZT0xDM1d2eFl2cjVFcEtiV3RzY0FLNEU0WkNDamU2SnhNSHZfQ01XZHkzZE1GU3lEWWxESVRHOWdZaGlJU19ma1NTVE5kTnZKN2NlSmlEcEtuYjRIbXUxeHJWMHlMQXdrdmRpNGJNb2o0RGt0ZmN2MGVuZDBVSE0zNnpQenBPR20?oc=5",
-    "published_at": "2026-12-06T04:18:47+00:00",
-    "fetched_at": "2026-12-06T13:18:56.758839+00:00"
   }
 ]
