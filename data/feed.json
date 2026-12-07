@@ -1,5 +1,35 @@
 [
   {
+    "id": "2deef634754a5e780301",
+    "headline": "RBI Proposes 25% Tier 1 Capital Cap on Banks' General Purpose Bonds",
+    "summary": "The RBI has released draft rules proposing a 25% cap on Tier 1 capital that banks can raise through general purpose bonds. Commercial and small finance banks would be affected, while eligible long-term bonds would fall outside the cap. Comments on the draft are invited until 25 December 2026.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/rbi/rbi-proposes-25-percent-tier-1-capital-cap-banks-general-purpose-bonds.html",
+    "published_at": "2026-12-07T12:14:08+00:00",
+    "fetched_at": "2026-12-07T12:15:55.614412+00:00"
+  },
+  {
+    "id": "3fddb1eda6179d00aab2",
+    "headline": "RBI Issues Final Model Risk Management Guidance for Regulated Entities, 2026",
+    "summary": "The Reserve Bank of India has issued final Model Risk Management Guidance, 2026, for regulated entities. It covers model governance, validation, third-party models, safeguards for artificial intelligence use, and human oversight. Banks and other regulated entities relying on models for decisions will need to align their internal risk frameworks with these principles. Compliance teams should review the guidance to assess changes needed to existing model risk policies.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/rbi/rbi-issues-final-guidance-regulatory-principles-model-risk-management-2026.html",
+    "published_at": "2026-12-07T12:12:34+00:00",
+    "fetched_at": "2026-12-07T12:15:55.614676+00:00"
+  },
+  {
+    "id": "bf8591947bd764da87d1",
+    "headline": "RBI Proposes Raising Wilful Defaulter Threshold to ₹50 Lakh",
+    "summary": "RBI has released a draft of the Wilful Defaulters Directions, 2026, proposing to raise the wilful default classification threshold from ₹25 lakh to ₹50 lakh. If finalised, the change applies from April 1, 2027. Public comments on the draft are invited until December 28, 2026, giving lenders, borrowers and advisers time to submit their views before final directions are issued.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/rbi/rbi-draft-wilful-defaulters-directions-2026-classification-threshold-proposed-increase-rs-50-lakh.html",
+    "published_at": "2026-12-07T12:11:51+00:00",
+    "fetched_at": "2026-12-07T12:15:55.614774+00:00"
+  },
+  {
     "id": "e85d7581f4bf24380586",
     "headline": "RBI Seeks Comments on Draft NBFC and HFC Deposit Acceptance Amendments",
     "summary": "The RBI has released draft amendment directions on deposit acceptance for NBFCs and HFCs, inviting public comments by 24 December 2026. The proposals include sending 14-day alerts before deposit maturity and harmonising interest payable on premature deposit repayment. Compliance teams and finance heads of NBFCs and housing finance companies should review the draft and submit feedback within the deadline to shape the final directions.",
@@ -2968,35 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbDd6NTJlSVRYSlFNbTd0QWFTRXBHWk51RkhWeG5lVzRZT0xDM1d2eFl2cjVFcEtiV3RzY0FLNEU0WkNDamU2SnhNSHZfQ01XZHkzZE1GU3lEWWxESVRHOWdZaGlJU19ma1NTVE5kTnZKN2NlSmlEcEtuYjRIbXUxeHJWMHlMQXdrdmRpNGJNb2o0RGt0ZmN2MGVuZDBVSE0zNnpQenBPR20?oc=5",
     "published_at": "2026-12-06T04:18:47+00:00",
     "fetched_at": "2026-12-06T13:18:56.758839+00:00"
-  },
-  {
-    "id": "cb37e2343f1bf3cc911b",
-    "headline": "CBDT Allows Income-tax Data Sharing for PPF and Sukanya Samriddhi Account Reviews",
-    "summary": "The Central Board of Direct Taxes has enabled sharing of income-tax data to review Public Provident Fund and Sukanya Samriddhi Yojana accounts. The same data will also help identify beneficiaries eligible for welfare schemes. The move affects banks and post offices that operate these small savings accounts, and taxpayers holding them, as the government cross-checks records against income-tax information to verify account holdings and eligibility.",
-    "category": "Direct Tax",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNW1XZmx5YWhwYy1NNGVUa18wX2xNV0ZZOVJUQ3dPbllwd0w2Nko0OGVfM1JnbWpGLUdHX0FNSVVjM2tPZktZemRsR0NyNGhteFZiUFR3ZEg1NnFnN2xycVp2R1k5dmNFVlVhS3BEQUw5aVJyRVVBckxZYko4MGNOMmV2Rzg3dTZHLVkzYkdWbW11Tmg0M0tSRkRhakZoS3k2bDdPazN5dHNvbkVuNkZ3WUFWcV8wMVR0cF9qQ2txanJXTjVtQmZ3T2loMWN4Si03TGZUWHpuT25kQk1UNGFTRE9aajJDR0hwR2hteE1jM3FTZk1yX01hRnhWX2NPQQ?oc=5",
-    "published_at": "2026-12-06T04:18:34+00:00",
-    "fetched_at": "2026-12-06T04:25:42.840101+00:00"
-  },
-  {
-    "id": "42ad29844e90e6ba1751",
-    "headline": "CBIC digitises customs warehousing from January 1, easing trade facilitation",
-    "summary": "The Central Board of Indirect Taxes and Customs (CBIC) is digitising customs warehousing from January 1, a move expected to pave the way for major trade facilitation reform. Importers, exporters, customs brokers and warehouse operators handling bonded goods will be affected. Warehousing procedures are expected to move online, reducing manual paperwork for trade participants.",
-    "category": "GST/Indirect",
-    "source": "Customs",
-    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUTBPaVNoNEMweVlxRE80QXFNZGhtQzgzTy1Oa0FjTTNqdElNazV0akVsOGc5V0tpYlp2dWtBUklqcUc3ZURnVVIzMUNkVTJFUzcyMXpfVER6TUQyT09wTm12ZnA5c3FVaVk3aFQ0UTJnRUxKQVM2MDJJUk8yOXBSS0M0RWlaOXVia0RTeml3Q0IzYlBMXzZZb2NDc0Y2VXJEME83VF9LQk4zMHJlVnoxZDlLcGFZbkNUaWpVODRkcERZSzhoQUl0YXVabHJfbGVheFRucG1EbXNkT2ZqRFQ0X0NCeVhrWkRoNHFLbW5nSkdzOHhpdXVrZ3ltZS1yd1EydGlF0gGIAkFVX3lxTE55Um84NV9YWmxELThmXzV1Zk1KYndPZzJYUnpPSkxod1FkUGVpbzFpMHYzaV9ud1ZqU1pLRTlOTVF0dEtETGRXNnVLeXV2TmJqWVFtV3JJXzZnd0FWY0lJN1dNNGdFMXhHQVg5Y2dQN3hBcFhqOS1KOGJBWll1X1FoMDhDNEllc2d2NFlTRXhzSmNRQ0o0MDBBcjRoMmNYeTFpNXNWdUljQ1hGYWtaX2R4OTNBNXFrRl9hWFZ1UXdrRm9nTkg1TU1sTGdvQ0tiVGtsa0lNU1V0ZWFXNi1laWtkVWpFbGFlYl8wUzk4ZzJqTzdFTGJqQ2EwR19kTU5DZlQ0clNaeHNHLQ?oc=5",
-    "published_at": "2026-12-06T03:17:26+00:00",
-    "fetched_at": "2026-12-06T15:08:37.779296+00:00"
-  },
-  {
-    "id": "3bd2d2efe4a052898271",
-    "headline": "Karnataka HC Quashes GST Demand: Bona Fide Dispute Not Wilful Suppression",
-    "summary": "The Karnataka High Court quashed a GST demand notice issued by the DGGI, holding that a bona fide tax dispute cannot be treated as wilful suppression under Section 74. Taxpayers facing Section 74 demands may rely on this ruling. Practitioners arguing that the extended limitation period is unjustified should review the decision.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQU4yajJkQWNiS0hHRDJWMFFFVUJsWmNFU1cwUDNIaWFiSVpxV2o3bkxXMFFZeXJEbmo5WTQ1M0dsWWlIQkFOcHB5MHFNVmR5YjlBWHpqb2dobFFtaTdOSzJQS3R4SVNTU0V6RWZNY2xMRDRXbjRhY2lid2FDWEY0WmhR?oc=5",
-    "published_at": "2026-12-06T03:00:54+00:00",
-    "fetched_at": "2026-12-06T15:08:38.701169+00:00"
   }
 ]
