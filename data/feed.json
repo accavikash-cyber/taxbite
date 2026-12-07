@@ -1,5 +1,15 @@
 [
   {
+    "id": "8f452db58c58520de0ba",
+    "headline": "Delhi HC Quashes ITAT Order on Penny Stock LTCG Case Under Section 263",
+    "summary": "The Delhi High Court has quashed an ITAT order in a penny stock long-term capital gains case, holding that a 9,650% share price surge warranted a detailed inquiry under Section 263. The ruling affects taxpayers claiming LTCG on sharply rising small-cap shares and the practitioners advising them on such transactions.",
+    "category": "Judgments",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ2dmMUdBb1U5Z2NqdERveHlDNVp3Rm9vYkVoUElkd1pJWVhoRGE5RlZGV3ZWUEotbjNzSVQ1OU9jcE8tV0k4eTNxQ19kd2hkSGcwV0pzNkVUN2R6MWRCQmthbWl3RmxkZnd2UHgtRjZFNjd4WF9rdVFYZ21hYW91dkVxUEZaSjVDSFE?oc=5",
+    "published_at": "2026-12-07T06:45:46+00:00",
+    "fetched_at": "2026-12-07T06:53:18.528989+00:00"
+  },
+  {
     "id": "fe215877e4d1389d0b18",
     "headline": "CBIC Digitises Special Customs Warehouses, Mandatory Digital Compliance From 2027",
     "summary": "The Central Board of Indirect Taxes and Customs has digitised special customs warehouses and made digital compliance mandatory from 2027. Warehouse operators and trade entities handling bonded goods under these warehouses will need to move their compliance processes onto the digital platform. Affected businesses should begin preparing their systems and staff before the 2027 deadline to avoid disruption.",
@@ -21,8 +31,8 @@
   },
   {
     "id": "84cc11088508e0412b3c",
-    "headline": "ITAT Agra Condones Appeal Delay Due to Non-Receipt of Section 154 Order",
-    "summary": "The Agra bench of the Income Tax Appellate Tribunal condoned a delay in filing an appeal because the taxpayer never received the rectification order passed under Section 154. The ruling gives relief to assessees who miss appeal deadlines when rectification orders do not reach them. Practitioners should document the date of receipt and the circumstances of non-receipt, since such facts can justify condonation of delay under the Income Tax Act.",
+    "headline": "ITAT Agra Condones Appeal Delay Where Section 154 Order Was Not Received",
+    "summary": "The Income Tax Appellate Tribunal at Agra has condoned a delay in filing an appeal because the taxpayer did not receive the order passed under Section 154 of the Income Tax Act. The ruling treats non-receipt of a rectification order as sufficient cause, which may help taxpayers whose appeal timelines were missed due to missing service of orders.",
     "category": "Judgments",
     "source": "Judgments",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbWpRcVEyamw2ZHZuV3p3enpBTzltM29xZEltTjBXTTMzQVY0S3pYMHo2alYyNERYbzlzem9DS3VtcEFUQTRWX2RYSHlPbzhmVG1aQ2o3WXFGZlYydTZqRWNzZTBmaDVDb3B4ZDRjbGtXMFJGemlpUUY2SUJGSmJVTERWNGFnRVdnUFk1THRTT05QbUNQd1VfZ2U3TWZuYlhHN0loZmtaRk1SVDRZRlE?oc=5",
@@ -2988,15 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSHhvRVItRzh4LV9kbi1oM1lLRkM2RHNSVTJMOTVpNXFQNHo5NFBWYWg2TjkyNDhBemlSaE94MVA1S0dES3VRTjIzSkMtcTU3SHBsYTl4SGY3UmtUbF9hQWdrS0RBY3JkWENMcnhVN0JDY3RnOUpnXzV6aGNJMmF6c1lPWmxDOVd4R1RjblBwZXVseXNuTWlTazJxbWdPWVRUZGlDdnlCTkpYak0?oc=5",
     "published_at": "2026-12-05T14:52:09+00:00",
     "fetched_at": "2026-12-05T15:28:32.904653+00:00"
-  },
-  {
-    "id": "15f5ac8bf274181b3b83",
-    "headline": "Madras HC quashes 8K Miles share-pledge FIRs; ED cannot block quashing",
-    "summary": "The Madras High Court has quashed FIRs arising from a share-pledge dispute involving 8K Miles. The Enforcement Directorate was allowed to intervene, but it cannot block the quashing unless the police are informed of new offences under Section 66(2) of the PMLA. The ruling sets procedural limits on ED involvement for advocates and finance teams handling pledged shares.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLWlWcGdDTW0xa2lDY00zT0otUF9tUzd5YVdlQmVLWDIwSVJta3ZTUVBoTDU0RTQxUmZCQ09mRHgwNzR4Y1RaVTZ5Y243U3RWMUg3eEVNeDBUMWZnZEJNLVdUbGZOYWhtWkt4bjRvb1BPMkhGeTBiZ1Z1cU9qYi15eDJqR01ncXk2VkNNdHZRY1phVlZfYUt3bXZ3ZXNNMFdWTklpOXBROU5hYk0?oc=5",
-    "published_at": "2026-12-05T14:52:09+00:00",
-    "fetched_at": "2026-12-05T15:43:30.237886+00:00"
   }
 ]
