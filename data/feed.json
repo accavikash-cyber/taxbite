@@ -1,5 +1,15 @@
 [
   {
+    "id": "214741a9d64dd0c94775",
+    "headline": "GSTAT Rejects Rs 44.70 Lakh Refund; Refund Authority Cannot Reassess Supplier's Tax Liability",
+    "summary": "The GST Appellate Tribunal (GSTAT) has held that a refund authority cannot reassess the supplier's tax liability while deciding a recipient's refund claim. It rejected a Rs 44.70 lakh refund on this basis. Recipients claiming GST refunds should not expect officers to reopen their suppliers' tax positions, and practitioners handling such claims should note this limit on the refund authority's scope.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejc4YXlyVktfUzhKMUo5SzJxczBnYVlBaUlyTlljel9JWjRycHduWTNuNW10eEJkYWhSNXRLeFo1a1hFdHpnamFqMWNKZmlmT1BxMHByWXVFajFhOTB3U3VWcFRvLVdCcVBpbE1yOUpmRzU5Qm9rdHVrUGpxdlVBdExLcFdHbXlIMURuN0FB?oc=5",
+    "published_at": "2026-12-07T15:08:12+00:00",
+    "fetched_at": "2026-12-07T15:14:05.802111+00:00"
+  },
+  {
     "id": "d49b81bae4a53ff44c9c",
     "headline": "GSTR-9 FY 2025-26: Amendment Limits, Locked Fields, Additional Liability, DRC-03 Controls",
     "summary": "Guidance on GSTR-9 for FY 2025-26 covers amendment limits, locked fields, additional liability and DRC-03 payment controls. It is relevant to GST taxpayers and practitioners preparing the annual return. The points should be reviewed before filing, particularly where amendments, additional liability or DRC-03 payments are involved, to avoid errors in the return and its related payments.",
@@ -108,6 +118,16 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd0s5MEoybjlVZDhFTUQ2RllwTExyMEwyLUNQY29XaEdwd2xKbjAxRWVtdFdEMkZJSEZsMzRrdzZ2WmRmNFRKZ1dwNjgxU1lvSEUxVWJUb1hKQlNLNHl0UXpGeklfWnFLVmVIak94UXVXZ0VESWszQUNwX0VFTlhHb3NzZmxJdWRIZzFVNGEtazNsNlNmSDMwSg?oc=5",
     "published_at": "2026-12-07T14:24:30+00:00",
     "fetched_at": "2026-12-07T14:32:32.621253+00:00"
+  },
+  {
+    "id": "2a5e2e238a6fcb241cb0",
+    "headline": "December 2026 Compliance Calendar Lists 165 Legal Obligations Across Laws",
+    "summary": "TaxGuru has published a December 2026 compliance calendar listing 165 legal obligations and updates for Indian businesses and professionals. The calendar covers income tax, GST, FEMA, SEBI, MCA, labour, RERA and other regulatory requirements. Professionals can use it to plan monthly filings and deadlines across these laws.",
+    "category": "Due Dates",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/chartered-accountant/monthly-legal-obligations-india.html",
+    "published_at": "2026-12-07T14:19:42+00:00",
+    "fetched_at": "2026-12-07T15:14:01.954565+00:00"
   },
   {
     "id": "10f5555ce8dcc501d0af",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/goods-and-service-tax/gst-credit-reversal-cannot-establish-refund-entitlement-gstat-raipur.html",
     "published_at": "2026-12-06T10:54:32+00:00",
     "fetched_at": "2026-12-06T10:58:23.683514+00:00"
-  },
-  {
-    "id": "72d91f317a61a87d9cf1",
-    "headline": "Delhi HC Condones Delay Due to CA's Inadvertent Error Under Section 119(2)(b)",
-    "summary": "The Delhi High Court has held that a chartered accountant's inadvertent error can justify condonation of delay under Section 119(2)(b) of the Income Tax Act. The ruling offers relief to taxpayers whose belated filings resulted from professional mistakes. Practitioners handling late claims may now seek condonation on similar grounds, subject to the Board's discretion under the section.",
-    "category": "Judgments",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLWFfUkt3TGs3emkwWDdBTjE4bVdLMWd3ZlQzbnBjQklVS3BlMklxQjdDWUtweVNSWkdraWZwb1lJTm9Yc3VTdWVEbmR0cTRKMVBrTEpCUVdyYVZUQnJCZU50OFlUWVBISHNuRko4MzB4SnZ4eHpYNUFJZ3FMT0dkUHQ1RngwUnJnUEFtTWZEeHZnNTVncndNNURXeVBUQkItUlR5QlE4dFAzRVE?oc=5",
-    "published_at": "2026-12-06T10:50:10+00:00",
-    "fetched_at": "2026-12-06T10:53:03.587505+00:00"
-  },
-  {
-    "id": "4051697ae5c807c000ee",
-    "headline": "Delhi HC Allows Delay Condonation Where CA's Inadvertent Error Caused Filing Lapse",
-    "summary": "The Delhi High Court has held that a chartered accountant's inadvertent error can justify condoning a delay under Section 119(2)(b) of the Income Tax Act. The ruling offers relief to taxpayers whose filings were late because of their advisers' mistakes. Practitioners seeking CBDT-level condonation for missed income tax deadlines should note this decision.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/cas-inadvertent-error-justifies-delay-condonation-section-119-2-delhi-hc.html",
-    "published_at": "2026-12-06T10:50:10+00:00",
-    "fetched_at": "2026-12-06T10:58:23.683574+00:00"
   }
 ]
