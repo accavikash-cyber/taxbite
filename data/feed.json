@@ -1,5 +1,15 @@
 [
   {
+    "id": "a1e4b9e8b08f1b0546fc",
+    "headline": "ITAT Delhi: Bank Guarantee Rates Not Applicable to Corporate SBLC Benchmarking",
+    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal has held that bank guarantee commission rates cannot be used as the benchmark for corporate standby letter of credit (SBLC) transactions in transfer pricing analysis. The ruling affects companies with international related-party SBLC arrangements and their tax advisers, who must select comparables matching the actual nature of such transactions.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/bank-guarantee-rates-cannot-applied-corporate-sblc-benchmarking-itat-delhi.html",
+    "published_at": "2026-12-07T21:30:05+00:00",
+    "fetched_at": "2026-12-07T21:35:01.593978+00:00"
+  },
+  {
     "id": "7afc11813c005b370bdd",
     "headline": "ITAT Mumbai: ZCCB Redemption Premium Allowable as Revenue Expenditure on Accrual Basis",
     "summary": "The Income Tax Appellate Tribunal, Mumbai, has held that redemption premium on zero coupon convertible bonds (ZCCBs) is allowable as revenue expenditure on an accrual basis. Companies that issued ZCCBs can claim the premium in the year it accrues rather than when paid at redemption. Tax advisers handling assessments and appeals on similar issues should review the decision and its reasoning.",
@@ -8,6 +18,16 @@
     "link": "https://taxguru.in/income-tax/zccb-redemption-premium-allowable-revenue-expenditure-accrual-basis-itat-mumbai.html",
     "published_at": "2026-12-07T21:20:01+00:00",
     "fetched_at": "2026-12-07T21:23:31.991500+00:00"
+  },
+  {
+    "id": "cfa0664a8f9b195d1ff8",
+    "headline": "ITAT Mumbai: ZCCB Redemption Premium Allowable as Revenue Expenditure on Accrual Basis",
+    "summary": "The Income Tax Appellate Tribunal at Mumbai has held that redemption premium on zero coupon convertible bonds can be claimed as revenue expenditure on an accrual basis. This matters for companies that issued ZCCBs and for their tax advisers, who can treat the premium as deductible over the accrual period rather than only on redemption. Practitioners handling assessments or appeals involving similar bond premiums should review the reasoning before relying on it for their clients.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNUpXU21lZWZWSUc2aTFSYmdmaEd6QnJZcm9XeFQ4aWV5a0l3bnpvVDNteDR0akJKeHFCNWNCVGRrazF5WWFqVkRJM04waTVUS21uaUZWLUltVkVlck92OGg0d1pBRGt2c29PYTlqY2pBazl0eldKUTlGV3JSSTlNQWZMRFI3b29jUl9Gb3lRSWZwX3RfeEZhdzRGeHhsNUN3c09PWk05enNTV29kbWw1QmlwY20?oc=5",
+    "published_at": "2026-12-07T21:20:01+00:00",
+    "fetched_at": "2026-12-07T21:35:05.705224+00:00"
   },
   {
     "id": "8c60b8c8c68c1f5978f3",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWRCbk5EdHdfTXlXeHEyaG1URWZUd2FjS1VnMW5hTzRnU1ViT3Bxa0t5eXVDWVJZZkpZLUZGZm5KT3ZQZ0VNWkstNmpiOUtGWXZaeS01OWtVcnN6OUpOUUtpaGMxVTEtZ0lDN2wtNVpIM29PS2JqbTYwdV9ETnhKWTN6ZmxnTUlraGE3UHJkdzktbTJMOWNnZEJ4UjNpdGViLWpJZA?oc=5",
     "published_at": "2026-12-06T14:53:55+00:00",
     "fetched_at": "2026-12-06T15:33:39.974578+00:00"
-  },
-  {
-    "id": "dc04030abb4c6bbb4869",
-    "headline": "CBIC Notifies Warehouse Manufacture and Operations Amendment Regulations, 2026, Effective January 1, 2027",
-    "summary": "CBIC has notified the Manufacture and Other Operations in Warehouse (Amendment) Regulations, 2026, effective January 1, 2027. The changes affect warehouse licensees and bonded operators carrying out manufacturing or other operations inside bonded warehouses. Compliance teams should review their warehouse operating procedures and records before the effective date. Practitioners should consult the official notification for the exact provisions.",
-    "category": "GST/Indirect",
-    "source": "CBIC / GST",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUWczWDNrOXc0S2dXWnlUVlhZT0NleXB4eFp2SzRKWE5XNjlXbTByRC1XX0w1RkFtRWRaaWxXeGdRZ1BKMDZ0U2FwcVNQRGc2OV80X0RYakowbl9GQThSS1NKT3VTOU9HZnpNdW5UV0FzSlpqdHJVUnliRDVDUEtONFJDTlEwVXVXN1NoQ29Sc1ZZQkJ4bGZnUXB3TzhBRW9IVDVpZGlYQQ?oc=5",
-    "published_at": "2026-12-06T14:53:54+00:00",
-    "fetched_at": "2026-12-06T15:33:38.747700+00:00"
-  },
-  {
-    "id": "b2cba2f8c1d490d7d9aa",
-    "headline": "UK Audit Rights for Indian Chartered Accountants Under ICAEW Routes and CETA",
-    "summary": "A TaxCorp AI article explains how Indian chartered accountants may pursue audit rights in the United Kingdom through ICAEW routes. It covers the India-UK Comprehensive Economic and Trade Agreement (CETA) and the exemption thresholds that may apply. Practitioners planning cross-border audit engagements should review the ICAEW pathways and threshold conditions the piece covers.",
-    "category": "Audit/ICAI",
-    "source": "ICAI",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV2p3aXdqQjMzMm5WUVQ0MkxnVUY1S3o1dXlxd2JKYVExZTlEVjdLMDZ5UUdCbGZIM0dMbVYtTE1EdnBCcm9MTmRFdXhpLURKMU1ERENUZ2x5VlZWLUxYWHJUb0l1ZVVTeTZINjZESkNaTGNlRzlGZ01qYVNEaFBzbGQyMGw0ZTBsVEh4bjRWWDBWcEpSTWViTXNMTGszcHp6S0E?oc=5",
-    "published_at": "2026-12-06T14:53:54+00:00",
-    "fetched_at": "2026-12-06T15:53:27.636259+00:00"
   }
 ]
