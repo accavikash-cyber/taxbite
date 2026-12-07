@@ -1,5 +1,15 @@
 [
   {
+    "id": "d49b81bae4a53ff44c9c",
+    "headline": "GSTR-9 FY 2025-26: Amendment Limits, Locked Fields, Additional Liability, DRC-03 Controls",
+    "summary": "Guidance on GSTR-9 for FY 2025-26 covers amendment limits, locked fields, additional liability and DRC-03 payment controls. It is relevant to GST taxpayers and practitioners preparing the annual return. The points should be reviewed before filing, particularly where amendments, additional liability or DRC-03 payments are involved, to avoid errors in the return and its related payments.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gstr-9-fy-2025-26-amendment-limits-additional-liability-drc-03-payment-controls.html",
+    "published_at": "2026-12-07T14:44:40+00:00",
+    "fetched_at": "2026-12-07T14:47:32.080823+00:00"
+  },
+  {
     "id": "c4df1ea85d52de3dcec0",
     "headline": "BSE SME to Main Board migration eligibility criteria revised from 2 December 2026",
     "summary": "Revised criteria for migrating companies from the BSE SME platform to the BSE Main Board take effect from 2 December 2026. The changes cover capital, revenue, net worth, profitability, shareholder approval and compliance requirements. Listed SME companies planning migration, along with their merchant bankers and advisers, should review the updated eligibility conditions and checklist before starting the process.",
@@ -2070,6 +2080,16 @@
     "fetched_at": "2026-12-07T02:22:48.080506+00:00"
   },
   {
+    "id": "501f72223d5d441a09a6",
+    "headline": "Supreme Court Upholds Tax Rate Applicable on First Day of Assessment Year",
+    "summary": "The Supreme Court has upheld a tax assessment on previous year turnover and clarified how tax rate changes apply. The court held that an assessee is liable to be taxed at the rate in force on the first day of the assessment year. Later changes in tax rates do not alter that liability, affecting taxpayers and practitioners handling assessments where rates changed during the year.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96WDN3U0NuTjJNTy1xRlNIZS00WTFBcDRhaDlQbXFmcTh5MGdKVkt2TGppbER2LUdZV3BEQ0RPekc4bEc0YmFUY0NleW9qWWFBbTFKQmdibVRXSDJfT1BMWEQ1YVhjUQ?oc=5",
+    "published_at": "2026-12-06T15:21:10+00:00",
+    "fetched_at": "2026-12-07T14:47:36.823756+00:00"
+  },
+  {
     "id": "8d26eb077e781f754888",
     "headline": "Supreme Court Upholds Bihar Sales Tax Liability on Interstate Deliveries",
     "summary": "The Supreme Court dismissed appeals against a sales tax levy, affirming tax liability under the Bihar Sales Tax Act. The Board of Revenue's orders did not exempt all sales where goods were delivered outside the State for consumption in other States. Dealers making such interstate deliveries from Bihar should review their sales tax positions and documentation carefully before filing.",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/gross-sale-consideration-joint-property-cannot-determine-escaped-income-itat-mumbai.html",
     "published_at": "2026-12-06T10:46:17+00:00",
     "fetched_at": "2026-12-06T10:48:00.412082+00:00"
-  },
-  {
-    "id": "19a47afc4ed0b5f6a155",
-    "headline": "ITAT Mumbai Upholds 175% Deduction for ₹5 Lakh Herbicure Donation",
-    "summary": "The Income Tax Appellate Tribunal (ITAT) Mumbai upheld a 175% deduction for a ₹5 lakh donation to Herbicure for assessment year 2011-12. The ruling matters for taxpayers claiming similar donation deductions and for practitioners handling appeals for that year. Chartered accountants and advocates may want to review the tribunal's decision on the deduction claim.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/rs-5-lakh-herbicure-donation-itat-mumbai-upholds-175-percent-deduction-ay-2011-12.html",
-    "published_at": "2026-12-06T10:45:57+00:00",
-    "fetched_at": "2026-12-06T10:48:00.412127+00:00"
-  },
-  {
-    "id": "b1adde20b856dd0a5787",
-    "headline": "ITAT Mumbai: Withdrawal of Section 80GGC Deduction Does Not Establish Misreporting",
-    "summary": "The Income Tax Appellate Tribunal (ITAT) Mumbai has held that withdrawal of a deduction under Section 80GGC does not automatically establish misreporting by the taxpayer. Practitioners handling cases where an 80GGC deduction has been withdrawn can rely on this position that the withdrawal alone is not proof of inaccurate reporting.",
-    "category": "Direct Tax",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/withdrawal-section-80ggc-deduction-not-automatically-establish-misreporting-itat-mumbai.html",
-    "published_at": "2026-12-06T10:45:29+00:00",
-    "fetched_at": "2026-12-06T10:48:00.412163+00:00"
   }
 ]
