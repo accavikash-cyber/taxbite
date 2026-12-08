@@ -1,5 +1,25 @@
 [
   {
+    "id": "40f6700bc325dd75c0d0",
+    "headline": "Supreme Court: Stale Cheque Cannot Be Revived Without Drawer's Consent",
+    "summary": "The Supreme Court has ruled that a stale cheque cannot be revived without the consent of the drawer, the person who issued it. Holders of old cheques who seek to present them again must first obtain the drawer's agreement, since reviving one unilaterally is not permitted. The ruling matters for lenders, corporates and practitioners handling cheque-based recoveries.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/stale-cheque-cannot-revived-without-drawers-consent-sc.html",
+    "published_at": "2026-12-08T13:31:29+00:00",
+    "fetched_at": "2026-12-08T13:32:54.911535+00:00"
+  },
+  {
+    "id": "fa0aa4fd6873c153e1d5",
+    "headline": "CIT(A) must hear jurisdictional objections and decide additions afresh: ITAT Panaji",
+    "summary": "The ITAT Panaji has held that the CIT(A) must first hear the assessee's jurisdictional objections before deciding the matter. Where additions were made, the CIT(A) must redecide them afresh after giving the assessee adequate opportunity of being heard. The ruling matters for taxpayers and practitioners contesting jurisdictional defects and additions in income tax appeals.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/cit-hear-jurisdictional-objections-deposit-additions-afresh-adequate-opportunity-itat-panaji.html",
+    "published_at": "2026-12-08T13:30:55+00:00",
+    "fetched_at": "2026-12-08T13:32:54.911765+00:00"
+  },
+  {
     "id": "4828d7d9c890d0e4863a",
     "headline": "Karnataka HC: FAR-Based Comparable Exclusion Raises No Substantial Question",
     "summary": "The Karnataka High Court has held that excluding a comparable from a transfer pricing set based on functional, asset and risk (FAR) analysis raises no substantial question of law unless the exclusion is perverse. Affected taxpayers and revenue authorities should note that such comparable exclusions will rarely be disturbed in appeal, as courts defer to reasoned FAR-based findings.",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZDJ2TkR0R3VxZWhQcDRfQUpRbVAwckNLRS1KNUhSbG1iTm9kalNRU3FrNXVvYnIteXNjUHM4ejZOOHVqVGtqWVJBcnFuOWVNZDVLMEZDYVR4MWs2RHJmLXROblFZNVhIWDV3aVdnSEdKT1UtdGxGRGNSbE9hZG5SeXRGLXVNSDF4WjVTcUQ1WUpHQ1IwT0d5RGRybk1zbmtSU1E?oc=5",
     "published_at": "2026-12-07T12:57:43+00:00",
     "fetched_at": "2026-12-07T13:00:57.164763+00:00"
-  },
-  {
-    "id": "31cb21838bc481ae95c0",
-    "headline": "ITAT Jaipur Remands Section 68 Addition on Cash Deposits for Verification",
-    "summary": "The Income Tax Appellate Tribunal at Jaipur has remanded a Section 68 addition on cash deposits, directing the assessing officer to verify them against recorded sales and debtor recoveries. The addition is not final and must be re-examined using the taxpayer's books and supporting evidence. Practitioners handling cash deposit scrutiny and unexplained credit disputes should prepare documents linking deposits to sales and receivable collections.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQmVaQUNPQmdQV2dpTHdRelpsS0FFcnJNMnMtZEp5d3E0QUhZaUxpTUM1bG9zY1kwUE9hWHYzejAtRk1oVVNpRS1mXzlRc1pCalB3Q1c3YW9VT0lYVXllbmVGUTVtNXdnYkxfdmVVcmRfNzFvLVloMHZ5UnhURGJGNlpSVHYtOFp6Ti1ZZm5fTzNEWWd2aS1IQi00bjlSTGptUGhveGVn?oc=5",
-    "published_at": "2026-12-07T12:57:41+00:00",
-    "fetched_at": "2026-12-07T13:00:57.164423+00:00"
-  },
-  {
-    "id": "df73210fc784e84522dc",
-    "headline": "GSTAT Bengaluru annuls GST demand on subsidiary shareholding, awards costs against Department",
-    "summary": "The Bengaluru bench of the GST Appellate Tribunal (GSTAT) has annulled a GST demand arising from a taxpayer's shareholding in a subsidiary company. The tribunal allowed the appeal under the amnesty scheme and awarded costs against the Department. The ruling matters for taxpayers and advisers facing similar demands on investments in subsidiaries, and for those considering amnesty-based appeal routes under the GST framework.",
-    "category": "GST/Indirect",
-    "source": "CBIC / GST",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTmloanlHdU5OMWVvSmVjOWpma19NSkxyUFV2blhGekEteVRsWlM5S3hEdUJSU0ljRmVkbF9DM2FRcFRYWEVzNUFsZDVrOTlmQjZmUjcxbGE2ZDA0d3czV3VRMHRzVGpvdzMxQVd1TlZYNFlseC0xQkw0aHo5U2lmX2p2N0pralFKNUd2S21UeGJTODlhbnZZc0hrNzk0d0ttSFJPNnZ5RQ?oc=5",
-    "published_at": "2026-12-07T12:57:40+00:00",
-    "fetched_at": "2026-12-07T13:00:55.403465+00:00"
   }
 ]
