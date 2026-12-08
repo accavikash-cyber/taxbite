@@ -1,5 +1,15 @@
 [
   {
+    "id": "60ff6b2a5c969c64b07a",
+    "headline": "Practical guide to Ind AS 110 control assessment and consolidation evidence",
+    "summary": "A practical guide on Ind AS 110 explains how to identify relevant activities, test substantive and protective rights, assess de facto control, and document consolidation conclusions. It is useful for corporate finance teams and auditors who must determine whether an investee should be consolidated and need clear supporting evidence for that judgment under the standard.",
+    "category": "Audit/ICAI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/company-law/ind-110-control-assessment-substantive-rights-protective-rights-evidence.html",
+    "published_at": "2026-12-08T06:45:48+00:00",
+    "fetched_at": "2026-12-08T06:53:09.980145+00:00"
+  },
+  {
     "id": "aa126681545c36b9f326",
     "headline": "DBS Bank India Tax Saver Deposit: Rate, Lock-In, Tax and DICGC Guide",
     "summary": "A TaxGuru guide explains the DBS Bank India Tax Saver Deposit, which carries a 6.25% card rate over five years. It covers the lock-in period, the section 123 deduction available on the deposit, and how the interest is taxable, along with TDS and DICGC deposit insurance cover. Practitioners advising clients on tax-saver deposits should note these points.",
@@ -8,6 +18,16 @@
     "link": "https://taxguru.in/finance/dbs-bank-india-tax-saver-deposit-5-year-rate-lock-tax-dicgc-guide.html",
     "published_at": "2026-12-08T06:40:33+00:00",
     "fetched_at": "2026-12-08T06:48:08.402900+00:00"
+  },
+  {
+    "id": "7abe251647e7636aca1a",
+    "headline": "ICAI Clears CA Over Delayed UDIN Due to Serious Illness",
+    "summary": "ICAI has held that a chartered accountant who generated a UDIN late was not guilty of misconduct, because the delay arose from a serious illness and the financial statements concerned were identical. ICAI reiterated that UDIN compliance is mandatory and must be completed on time, so practitioners who sign attest work should continue generating UDINs promptly.",
+    "category": "Audit/ICAI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/chartered-accountant/udin-delay-due-illness-not-misconduct-icai.html",
+    "published_at": "2026-12-08T06:30:27+00:00",
+    "fetched_at": "2026-12-08T06:53:09.980431+00:00"
   },
   {
     "id": "7828c9efe8e9e5313d2d",
@@ -2930,6 +2950,16 @@
     "fetched_at": "2026-12-08T06:48:13.939000+00:00"
   },
   {
+    "id": "fdd5eefd5f7864df8dd7",
+    "headline": "CESTAT Allahabad Upholds Excise Refund in Recent Ruling",
+    "summary": "The CESTAT Allahabad bench has upheld an excise duty refund in a ruling reported by CAclubindia. The Customs, Excise and Service Tax Appellate Tribunal hears appeals against decisions of the adjudicating authorities under indirect tax laws. Practitioners handling excise refund claims should review the order's reasoning.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQlp6SW41ZVZOdGczWkV3NndueFNOOXZmR2FyTWFrVFRrOEo0Y19xSGwxMnFsVnVSaF9XbWtsVjdZZEVQcmVsQXRMLUNIV0lBcFBLWU5hbUk4UElJMk1YQ3ozUVpQYkpjQWpPcFJEaFJCTkJpUWVjckJXQVdJNmNJS0xYWERSMXlyMEZxd0dUSW80Qmp4UWZ0YjF0Q3pXT1AzZ1VzTEFmc0d4MG9aWjZLVUZJWnp1SU9DWDU4WEpkY2RsQjJLUmRmOURXNkVqYmd6OFN0THdieWg0bWxhbWtxVExMeTRXcE9xMTZ2ZVpnVGM0QmduejJGdTBsVkR0Y1RHZGZaTkdKMXM3dE0?oc=5",
+    "published_at": "2026-12-07T08:50:00+00:00",
+    "fetched_at": "2026-12-08T06:53:10.615432+00:00"
+  },
+  {
     "id": "982de1ebaedc87d2c731",
     "headline": "Delhi HC: No GST Interest on Amounts Already Deposited in Electronic Cash Ledger",
     "summary": "The Delhi High Court has held that GST interest cannot be charged on amounts already deposited in the electronic cash ledger. The ruling affects taxpayers who were issued interest demands on such sums. Practitioners facing similar demands can rely on this judgment when responding to notices or filing appeals.",
@@ -2968,35 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcS10VFNkSmR2Tm5meWtNblNGamdDUm1FWWpmaW9YaFBMODFJWF9haE9BUE10M3pNNzZ2ZldmVjVnOGRweHhmRnN5QjB3U2VfM3hFeXBUM0JYM1k5cnpILU5qWHl0QThMVTZfcWNzbV8tVmQySnJEQzdtcEQ5UWtSb09aQnpkYnVleVFpYk04VFdpVThmMEJmLUM4bnpwVFVoZUlzWW5OUTFiZmc?oc=5",
     "published_at": "2026-12-07T07:55:29+00:00",
     "fetched_at": "2026-12-07T10:18:45.563527+00:00"
-  },
-  {
-    "id": "fdf736b13fe4894a63d2",
-    "headline": "Customs Warehousing To Be Digitised From January 1 With Electronic Cargo Tracking",
-    "summary": "India is moving customs warehousing onto a digital platform from January 1, with electronic cargo tracking introduced alongside it. The change brings stricter compliance rules that will affect warehouse operators, importers and customs brokers handling bonded cargo. Users will need to adapt their record-keeping and cargo movement processes to meet the new requirements once the digital system goes live.",
-    "category": "GST/Indirect",
-    "source": "Customs",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSjJxSUJmc2ZNVTNHR2VMR3ZGRXRRSk5XREt2N25UQ0ZaQ0g1MHl6T1ZzNzlHVkcxYmg3ZWp3anN0R0o4anVBa01wTmxwbDdrRjZNY0JZRmZGOFFZazdCeUNaUFhxTG9rQTQ1VWc0YWl2cFBzUHM1WW9xT0czQklhSlNHRGw5c0psa01pVUdQbzU3TWlqR01uc3V3cEdWZVNPUDEyWGNnbDBDM2NRVjhUbUhuN0JLenU0V0dfMWVsb0RpRmdXTTJXOWJIcVRpbXhLdDdQeUJ2YU91S0ZTNENmV2Q3QVhtZw?oc=5",
-    "published_at": "2026-12-07T07:54:12+00:00",
-    "fetched_at": "2026-12-07T08:38:18.269723+00:00"
-  },
-  {
-    "id": "596b1551fd49b7f827fe",
-    "headline": "Bombay HC Allows Revenue Appeals on Section 14A Disallowance for Tax-Free Securities",
-    "summary": "The Bombay High Court allowed Revenue's appeals in income tax cases on disallowance of interest expenditure on tax-free securities. The court held that Section 14A of the Income Tax Act, 1961, read with Rule 8D of the Income Tax Rules, 1962, mandates such disallowance. Taxpayers earning exempt income from tax-free securities while claiming related interest as a deduction are affected by this ruling.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qZ1Z5Q1EtZ1A1Nlp2RWpTTXFvQjg1SWd0Ym9HdjctVGs4bW9wMG1VU2ZYZHhfUG8yRGpmUTdCVmk4YTF6THlTZ2RTYU00MDNwWC1ESlIxLXFKSzBtc0JRSWxZWXBRUQ?oc=5",
-    "published_at": "2026-12-07T07:48:06+00:00",
-    "fetched_at": "2026-12-07T16:06:16.370743+00:00"
-  },
-  {
-    "id": "959addbc118faee595d2",
-    "headline": "Madras HC: TDS credit cannot be restricted under Section 143(1)(a) without prior show cause notice",
-    "summary": "The Madras High Court has held that the tax department cannot restrict TDS credit claimed by a taxpayer while processing a return under Section 143(1)(a) unless a show cause notice is issued first. The ruling protects assessees from unilateral reduction of tax credits. Taxpayers and tax practitioners handling return processing should note the prior notice requirement before any TDS credit is denied or reduced.",
-    "category": "Judgments",
-    "source": "Taxscan",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSGZhajZZVzZIZVJhR0g0SXRjcTY3S1VnUDlBUVZZVUZacS1lMjZnOTJTOWIyc2E4TG11dWpsYW9yLUR1dlM4Q1dCcTdRWlp3c201b3g4WE1kbnY4bEdQTEtvM3FPRkFFd3lvSVlmOVBtRFM1NlktUTlJSUdRU3U5dlh6Z3lBSlU4ZlJhM2R5TDFXV2FPRUl3cDl3SkhQX1Q2YkdWOFpUNEtvYXJfcVk1UTVQOWFUelFudWp0eWlyRzhudWRIeHc?oc=5",
-    "published_at": "2026-12-07T07:47:00+00:00",
-    "fetched_at": "2026-12-07T07:53:29.685977+00:00"
   }
 ]
