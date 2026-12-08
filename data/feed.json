@@ -130,6 +130,16 @@
     "fetched_at": "2026-12-08T08:51:37.280986+00:00"
   },
   {
+    "id": "910e739349f6f475d7a0",
+    "headline": "CBIC orders release of seized Scotch whisky shipments",
+    "summary": "The Central Board of Indirect Taxes and Customs (CBIC) has ordered the release of seized Scotch whisky shipments, providing relief to importers of the spirit into India. The development affects importers bringing Scotch whisky into the country and their customs clearance of consignments held under seizure.",
+    "category": "GST/Indirect",
+    "source": "Customs",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlQwTnZPR01VZjdvX3B4SFJ5UGxkSldMSXVxMEh2bGVydlh1LVc3dGt6NVI3bE1qVFFaZENxWGI0QmozMHpaemFXUlFXRzFkVC15TTNHM2o5VDNqVWRHaVNHMkF1NFROOWt0UDdZaUVRUV9yVUUzam5TVnRxWE56MXl2bGNPaktBZWdfRm9oVDk4dTh6Yy1EOHVFQ1NBb0VRTmQ1ZGxCVlRpeVdLWWFLdUZB?oc=5",
+    "published_at": "2026-12-08T08:36:18+00:00",
+    "fetched_at": "2026-12-08T09:37:18.300591+00:00"
+  },
+  {
     "id": "e97db2503088b282607a",
     "headline": "CBIC Launches Special Drive to Clear Pending Customs Warehousing Cases",
     "summary": "CBIC has directed Customs Zones to run a special drive clearing pending warehousing matters. Zones must act on time-expired warehoused goods, close discharged bonds in EDI, and review inactive warehouses by 31 March 2027. The move affects customs officers, warehouse operators and importers holding goods in bonded warehouses, who should check whether their goods, bonds or licences fall under these reviews.",
@@ -538,6 +548,16 @@
     "link": "https://taxguru.in/rbi/omission-predicate-charge-sheet-not-bar-pmla-prosecution-calcutta-hc.html",
     "published_at": "2026-12-08T05:10:15+00:00",
     "fetched_at": "2026-12-08T05:52:18.721426+00:00"
+  },
+  {
+    "id": "4c6c8ead2af73545d8c5",
+    "headline": "Calcutta HC: Predicate Charge Sheet Omission Does Not Bar PMLA Prosecution",
+    "summary": "The Calcutta High Court has held that an omission from the predicate offence charge sheet does not bar prosecution under the Prevention of Money Laundering Act (PMLA). The ruling means PMLA proceedings can continue even where such an omission exists. Advocates and compliance teams handling money laundering matters should take note.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/omission-predicate-charge-sheet-not-bar-pmla-prosecution-calcutta-hc.html",
+    "published_at": "2026-12-08T05:10:15+00:00",
+    "fetched_at": "2026-12-08T09:37:15.727224+00:00"
   },
   {
     "id": "2715b2f03878eaaabf2b",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcWNGMXM0ZmJBUWhtVEtscmE1UGx1M0pQTkpuemNUNnlIcVJMRzdvZnlocnYxWmo2WXQ5eGJFZFU4WFQwS3daekpDRWc2SFFDWUtsa1VsbUl6NEJPTkpKS01LZDBYOHhqQUpvLXVFTW5RbXNQdFJGMy1Kam03eXlJNjhwMGdEV2JDRmF3VmFuaUlTaXR6ZFg1akxVVzJ3VlFobWRTWWFhaFZyWUZLckU2MjJMVmFHeVk?oc=5",
     "published_at": "2026-12-07T10:13:31+00:00",
     "fetched_at": "2026-12-07T10:28:49.429113+00:00"
-  },
-  {
-    "id": "4ef9bcc38a0d93478b55",
-    "headline": "Section 43B(h): Deductions for MSME Payments Depend on 45-Day Timelines",
-    "summary": "This TaxGuru explainer covers Section 43B(h) of the Income Tax Act, which governs deductions for payments made to micro and small enterprises. It addresses the MSME payment deadlines, the tax disallowance that applies when payments are late, and delayed payment interest. It also explains the reporting requirements in Form 3CD and the MSME-1 compliance obligations relevant to taxpayers and their advisers.",
-    "category": "Direct Tax",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-43b-deduction-payments-micro-small-enterprises-45-days.html",
-    "published_at": "2026-12-07T10:12:46+00:00",
-    "fetched_at": "2026-12-07T10:13:39.713674+00:00"
-  },
-  {
-    "id": "786d2c1f769ffe7c555c",
-    "headline": "PMLA Bank Account Freezing: Reasons to Believe and Legal Remedies Explained",
-    "summary": "Bank accounts can be frozen under Section 17(1A) of the PMLA, which requires reasons to believe before action is taken. The framework sets 30-day and 180-day limits, provides appellate remedies to affected account holders, and includes judicial safeguards. Chartered accountants, advocates and corporate finance teams advising clients facing such freezes should review these remedies carefully.",
-    "category": "Other",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/pmla-bank-account-freezing-reasons-legal-remedies.html",
-    "published_at": "2026-12-07T10:10:36+00:00",
-    "fetched_at": "2026-12-07T10:13:39.713907+00:00"
   }
 ]
