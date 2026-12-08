@@ -292,7 +292,7 @@
   {
     "id": "bf975e52f6e14afd55fc",
     "headline": "Karnataka HC: Inter-bank service charges not liable to TDS under Section 194H",
-    "summary": "The Karnataka High Court has held that service charges paid between banks are not liable to tax deduction at source under Section 194H of the Income Tax Act. The ruling affects banks and their tax teams who deduct TDS on commission or service charges, and gives them a basis to stop deducting on inter-bank payments. Advisers to banks may wish to review past deductions on such payments.",
+    "summary": "The Karnataka High Court has held that inter-bank service charges are not liable to TDS under Section 194H of the Income Tax Act. The ruling affects banks and other payers who deduct tax on such charges. Tax professionals advising banks may need to review past TDS treatment of these payments.",
     "category": "Judgments",
     "source": "CBDT / Income Tax",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVFdUSk9jN01McnFtYldQWE42SWdwS292X3ZMZXhCY2JPR3llWkNFMS1oZTh4RDVuZFlNLW5ETGZMYWUtN25uWFU5Nl9iNFowT2VvNUlmamxROTk5T3AyaWVNbUxURXMxdU41RTJLVHUxTDdQU1Y1SjltVlctSTV3ZThMVlFFU2ZnUEdXMzdmTTRDRDlwZ3BTc1JhNzJaYkRWRVppNA?oc=5",
@@ -1650,6 +1650,16 @@
     "fetched_at": "2026-12-08T18:01:22.623420+00:00"
   },
   {
+    "id": "35ef327f2b9f99199cdb",
+    "headline": "CESTAT: GTA transport charges not to be clubbed with C&F agent service",
+    "summary": "The CESTAT New Delhi has held that transportation charges under GTA service are not to be clubbed with C&F agent service for service tax purposes. The ruling affects GTA service providers, C&F agents and logistics firms that bill both services together. Practitioners advising on freight and clearing arrangements should note the decision.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaWJiakJ4THQyYmdHV0ViZ0F2UlJOc0M1ZUpyM1NLUHR0NGdHcXpnMEhBQVpGQTc2VzNNbjZvbGV6aUh1MVNObjlxMVVKZDZPc3ZSaG5CbVpzZlhsUFhHUW9NSk1RSWN6QkVsV21laVVJZ3U0cnJSMTByTjNPY05JX05DdUJ6M1kzQ0dvUnZKTTMxTUVoWUdDbWpoaFhlcy1lZHk5S3dIbmNUaHQ3YUN4S01BN3dKVEMtNUVjRFFOUVlFODBPTWZvb2djVUw3RHpWZHZTM3JQcGNHMmlXWVc1d1llYkNmaUlqTzFNQjQxWQ?oc=5",
+    "published_at": "2026-12-08T09:46:00+00:00",
+    "fetched_at": "2026-12-08T19:29:00.747419+00:00"
+  },
+  {
     "id": "0718adbcb3f858724929",
     "headline": "Customs duty relief for green energy inputs likely in Union Budget 2027-28",
     "summary": "Customs duty relief for green energy inputs is reported as likely in the Union Budget 2027-28, according to an A2Z Taxcorp LLP article. Any such concession would become operative only once announced in the Budget and notified under the Customs Act. Importers of green energy inputs should watch the Budget speech and subsequent notifications for exact scope.",
@@ -2988,15 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVTRBaTdOcXg2eG1ONU9JYmVWbndxSjZBQjUxQ2NDdXdJMUZJbXpISmNQUUc3STRGNjFwRC1DSFNoeDZkZ2lVTjBsbXFJN001M2hMdXRSQm5ud2V6dEE1OFd0R0M1aWtHVlppYmJKRW1WenFXLXlmMFVSZ0h4dTdaS2doMkNfVWd1ckMxSkowZVlsS1VjaW5NZmZaNnlHUU5oMUEzaDljNVdSRGw1dUJqYg?oc=5",
     "published_at": "2026-12-07T20:50:51+00:00",
     "fetched_at": "2026-12-07T21:18:30.087384+00:00"
-  },
-  {
-    "id": "6c881734abc13e7eb87a",
-    "headline": "ITAT Ahmedabad: ₹70 Crore for Relinquishing Right to Sue Not Taxable as Capital Gains or MAT",
-    "summary": "The Ahmedabad bench of the Income Tax Appellate Tribunal held that ₹70 crore received for relinquishing a right to sue is not taxable as capital gains or under Minimum Alternate Tax provisions. The ruling affects companies and taxpayers receiving settlement or litigation-linked payments, and practitioners advising on similar receipts can rely on it when defending returns.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/rs-70-crore-relinquishing-sue-not-taxable-capital-gains-mat-itat-ahmedabad.html",
-    "published_at": "2026-12-07T20:40:47+00:00",
-    "fetched_at": "2026-12-07T20:42:56.616838+00:00"
   }
 ]
