@@ -1,5 +1,45 @@
 [
   {
+    "id": "6fc5b586d93e7a0c85e8",
+    "headline": "ITAT Hyderabad: Foreign Currency Benchmark Needed for Notional Interest on AE Receivables",
+    "summary": "The Income Tax Appellate Tribunal, Hyderabad bench, has ruled that notional interest on receivables from associated enterprises (AEs) must be computed using a foreign currency benchmark. The decision matters for transfer pricing practitioners and companies with overseas group receivables, since it affects how arm's length interest is determined on such balances.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/foreign-currency-benchmark-required-notional-interest-ae-receivables-itat-hyderabad.html",
+    "published_at": "2026-12-08T15:10:30+00:00",
+    "fetched_at": "2026-12-08T15:11:16.285488+00:00"
+  },
+  {
+    "id": "7cbbefb7d2eca4e84a3c",
+    "headline": "Bombay High Court Holds FCCB Issue Expenses Are Revenue Expenditure",
+    "summary": "The Bombay High Court has held that expenses incurred on issuing Foreign Currency Convertible Bonds (FCCBs) are revenue expenditure rather than capital in nature. The ruling affects companies that raised FCCBs and their tax advisers, since it governs how such issue costs are treated in income tax computation. Practitioners should review the full judgment on TaxGuru to confirm the reasoning before applying it.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/fccb-issue-expenses-revenue-expenditure-bombay-high-court.html",
+    "published_at": "2026-12-08T15:07:38+00:00",
+    "fetched_at": "2026-12-08T15:11:16.285741+00:00"
+  },
+  {
+    "id": "bc9dccc68dcf53a75d50",
+    "headline": "ITAT Hyderabad Rejects LIBOR Benchmarking for Rupee-Denominated CCD Interest",
+    "summary": "The Income Tax Appellate Tribunal, Hyderabad, has rejected LIBOR as a benchmark for arm's length interest on rupee-denominated compulsorily convertible debentures. The ruling affects companies with CCD transactions with associated enterprises, and their transfer pricing advisers handling such appeals. The source provides only this headline outcome, so the reasoning and the replacement benchmark cannot be confirmed from it.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/libor-benchmarking-rupee-denominated-ccd-interest-rejected-itat-hyderabad.html",
+    "published_at": "2026-12-08T15:06:38+00:00",
+    "fetched_at": "2026-12-08T15:11:16.285789+00:00"
+  },
+  {
+    "id": "10bf578c9bdcf14094a2",
+    "headline": "Supreme Court: Stamp Duty Valuation Does Not Defeat Slump Sale Under Section 50B",
+    "summary": "The Supreme Court has held that stamp duty valuation does not defeat a slump sale under Section 50B of the Income Tax Act. The ruling matters for taxpayers and advisers structuring business transfers as slump sales. Practitioners handling such transactions should review how this judgment affects their assessments and documentation of asset values.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZcEEycTFkVTdNanlNc2NxUTR4QkpMU0liNkVMUlRkR2llWWJmbWQ4eU42NFFJeVNNbVhYa2Y1M2lwSlZSRTRqMDZpalN1X0FSS2hJcmlGVmdwWVIzeUFtbTZUc0FjOHVQTlE?oc=5",
+    "published_at": "2026-12-08T15:06:10+00:00",
+    "fetched_at": "2026-12-08T15:11:20.938632+00:00"
+  },
+  {
     "id": "8482541ac813f6a988f8",
     "headline": "Bombay HC Quashes Section 127 Transfer Over Vague Notice, No Hearing",
     "summary": "The Bombay High Court has quashed a Section 127 transfer order, holding that the notice was vague and the assessee was denied a hearing. Section 127 of the Income-tax Act allows tax authorities to transfer cases between assessing officers. The ruling underlines that transfer orders must rest on clear notice and a fair opportunity to be heard.",
@@ -1428,6 +1468,16 @@
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2dQajJyTWlnZ1FpR0dqZzBqdW5QRGZIdkYxWkRoRmFWeGpELXJoWWtGOEFYOXZzbXNqZGxCaXFrbVZxazVwc3FEa0l0R1FjUW10bDRWcFFTTGJ2M1ZMNUdnci1RSmVYTnEtWnlvWURHOXZfX21PaXRIVnJJRnQ2cmtoTloyMHIzM0RoX2hvMXI2WDB5Nlh0Z2tIVnZTc1JDdGJMZkVLeXpfLXNIblhxbjBxUDg?oc=5",
     "published_at": "2026-12-08T06:54:40+00:00",
     "fetched_at": "2026-12-08T07:14:22.416506+00:00"
+  },
+  {
+    "id": "47d70161054e8b69d76a",
+    "headline": "HP High Court Quashes GST Demand Orders Over Flawed SCN Service",
+    "summary": "The Himachal Pradesh High Court has quashed GST demand orders because the show cause notice was not served properly, a technical procedural flaw. The ruling affects taxpayers and practitioners handling GST assessments in Himachal Pradesh, since defective service of a notice can invalidate the demand that follows. Practitioners should check whether notices in pending GST matters were validly served.",
+    "category": "Judgments",
+    "source": "Taxscan",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdWM5dUtVRGhkV3VhMkt1aFJrUGhnVTNUTHhGT09IQVNURXJwcUxaNXd3N0ttYW45VXdCMEE0bXpFOEhEOGJnUlhFb2t0RngyM1ZySjRnc3FreGc3UFhDaldLbVV3bTVzVnl6QVZ1S2IzQzRxbGxDaktaX2ZZY1NXNnI3bzJHRUltZzRZYUJpelEzeUVCNFFmYlFwNWt1T2xfMy1oUmo1d1h0UQ?oc=5",
+    "published_at": "2026-12-08T06:52:00+00:00",
+    "fetched_at": "2026-12-08T15:11:16.550166+00:00"
   },
   {
     "id": "60ff6b2a5c969c64b07a",
@@ -2948,55 +2998,5 @@
     "link": "https://taxguru.in/income-tax/mere-pendency-writ-petition-cannot-extend-reassessment-limitation-period-ph-hc.html",
     "published_at": "2026-12-07T12:59:05+00:00",
     "fetched_at": "2026-12-07T13:00:49.667688+00:00"
-  },
-  {
-    "id": "1699175245f1892c091a",
-    "headline": "ITAT Delhi: Section 41(1) Requires Proof of Liability Cessation",
-    "summary": "The Delhi Income Tax Appellate Tribunal has held that Section 41(1) of the Income Tax Act applies only where proof exists that a liability has ceased. Practitioners handling reassessments or additions based on written-back liabilities should note this. Mere non-payment or passage of time does not by itself trigger taxation, so the department must establish cessation with evidence before making any addition.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-41-1-requires-proof-liability-cessation-itat-delhi.html",
-    "published_at": "2026-12-07T12:57:58+00:00",
-    "fetched_at": "2026-12-07T13:11:12.058379+00:00"
-  },
-  {
-    "id": "e3aaba3346b11eb876d6",
-    "headline": "ITAT Delhi Remands 200% Misreporting Penalty Under Section 270A to CIT(A)",
-    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal has remanded a 200% misreporting penalty under Section 270A back to the CIT(A) for fresh adjudication. The assessee facing the penalty gets another hearing before the first appellate authority. Tax practitioners handling misreporting penalty appeals under Section 270A should review the order and prepare fresh submissions before the CIT(A) accordingly.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONzNoVjFPT3ZaR3JuQUJmbG8wMjZQWEs2Y3B4ZzNWa3V3a3Jwb3ktaGEyTkRJVkx0bGEtcFBaYWdDNzJlN0JOZ2Vrb3B2dE9XZGw5cEY1TDlpdXNGQ1c0UHRwajFnb0JKZ2RQdU1HTlVkNGt6cjRmdlc0ekdTRlRRRXp1Smoya3hHUjBjSHpNd0tjSGdqWnowT2s0b25vZEpoME56OQ?oc=5",
-    "published_at": "2026-12-07T12:57:54+00:00",
-    "fetched_at": "2026-12-07T14:17:40.194975+00:00"
-  },
-  {
-    "id": "9f5505af39da4a3ccb0c",
-    "headline": "ITAT Agra Condones 625-Day Delay, Restores Rectification Challenge to CIT(A) for Merits Decision",
-    "summary": "The Agra bench of the Income Tax Appellate Tribunal condoned a 625-day delay in filing a first appeal in Amar Shoe and Leather Wears versus DCIT. The Tribunal directed the CIT(A) to decide the taxpayer's challenge to a rectification order on its merits. The appeal can now proceed rather than being dismissed on limitation grounds, which matters for taxpayers and practitioners.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVZWTzRfN1dqZk02WVRSSm84SWFOLVBpT3ZQRWc4SmtxR1ZWcl90M0Y5YXRzUWdGaTZvTndiN0RLbnBjNWZubkxjaFMwN1lZTHQ0cXlXcTdrQVl0WWFlekxvT0w1NFc1ck41YW81Nm9fM05WemxsdGZsMmIxR0NFTXAyaHNGMWx2R0gxRmJiWGdXdFJWY2tLNEM5NmtGLTJzVHFv?oc=5",
-    "published_at": "2026-12-07T12:57:53+00:00",
-    "fetched_at": "2026-12-07T14:58:11.546750+00:00"
-  },
-  {
-    "id": "d77c8556f051fb05eaa8",
-    "headline": "ITAT Ranchi annuls reassessment where Section 148A(b) notice gave no seven clear days",
-    "summary": "The ITAT Ranchi has annulled a reassessment and a Section 263 revision because the Section 148A(b) notice did not allow seven clear days for the assessee to respond. The ruling affects taxpayers facing reopening proceedings under Section 148 and revisionary orders under Section 263. Practitioners handling reopening notices should check the response timelines granted in such notices.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORks3Y0hoMVFhYjF0MDVxdUc5bUpGRFFHYnA3Qm1WUy16Vnp6cXBxS05GbkhSZXREMVU3bm5IalR1MUx2TTUxZXNsb0p2Mzg4QmlRNVZCVFY3eWNrZzhzblBsLVdRcEE0aE5GekNWcjJrZGppSGRoMWZSWVJJM0thRzB1Y2ZhVEJwV3NTdXltX09ZQ0RVNnYzZk5UT2lWMWhFd1pjV2M3Z2N6Zw?oc=5",
-    "published_at": "2026-12-07T12:57:53+00:00",
-    "fetched_at": "2026-12-07T14:58:11.547129+00:00"
-  },
-  {
-    "id": "4704b55bf674603de3dd",
-    "headline": "ITAT Jaipur Quashes Section 153C Assessment for Lack of Independent Satisfaction",
-    "summary": "The ITAT Jaipur bench quashed a Section 153C assessment because the receiving Assessing Officer did not record independent satisfaction before proceeding. The tribunal allowed the assessee's appeal. Practitioners handling search-related assessments on material seized from third parties should check whether the satisfaction note was properly recorded in such cases.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRzRyZGZzSklENmhmVXhHNDRQa0xMMk5TZnRrYW90M0pFMzJDem1pNnhDZExPY3hGV0JXVktVLTllRUlhTVpZY0ZLVVc3V2dJUGVSYU8xdU9vT01QTnNRNkhUdVRaVjhpTUZIZXlnVHhTMHVPOGptcFVKbTVMbjNwNzJLUmNWOS1oWXZQZ0NRSzFxRzlWQ09qZGZjX205dw?oc=5",
-    "published_at": "2026-12-07T12:57:52+00:00",
-    "fetched_at": "2026-12-07T14:58:11.546961+00:00"
   }
 ]
