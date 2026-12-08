@@ -1,5 +1,85 @@
 [
   {
+    "id": "32ee33c12f99179e99e9",
+    "headline": "Delhi HC Deletes Section 69C Addition Where Goods Receipt and Payments Undisputed",
+    "summary": "The Delhi High Court has held that an addition under Section 69C of the Income-tax Act is invalid where receipt of goods and banking payments are undisputed. The ruling affects assessees facing unexplained expenditure additions based on purchases actually received and paid through banking channels. Practitioners handling assessments and appeals may rely on this decision to challenge similar disallowances in their submissions.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/section-69c-addition-invalid-receipt-goods-banking-payments-undisputed-delhi-hc.html",
+    "published_at": "2026-12-08T15:16:08+00:00",
+    "fetched_at": "2026-12-08T15:16:47.503223+00:00"
+  },
+  {
+    "id": "09ef56aff6b63e3b8806",
+    "headline": "Gujarat HC Upholds Fresh Opportunity to Prove Lenders' Identity Under Section 68",
+    "summary": "The Gujarat High Court has held that the tax department was justified in giving the assessee a fresh opportunity to establish the identity of lenders in a Section 68 addition for unexplained credits. The ruling affects assessees and practitioners facing cash credit additions, since it confirms that reassessment-stage opportunities to furnish lender identity can be granted. Practitioners should prepare lender documentation carefully when responding to such notices.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/notional-stock-valuation-investors-cannot-justify-section-69b-addition-itat-delhi.html",
+    "published_at": "2026-12-08T15:15:44+00:00",
+    "fetched_at": "2026-12-08T15:16:47.503506+00:00"
+  },
+  {
+    "id": "cc2d35a9b337e5134ccc",
+    "headline": "SC Dismisses Revenue SLP Against Deletion of Unexplained Credits, Deemed Dividend",
+    "summary": "The Supreme Court has dismissed the Revenue's special leave petition challenging the deletion of additions relating to unexplained credits and deemed dividend. Dismissing the SLP leaves the earlier decision that deleted these additions in place. Practitioners handling similar unexplained credit or deemed dividend additions may find this order useful.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/sc-dismisses-revenue-slp-against-deletion-unexplained-credits-deemed-dividend.html",
+    "published_at": "2026-12-08T15:15:02+00:00",
+    "fetched_at": "2026-12-08T15:16:47.503598+00:00"
+  },
+  {
+    "id": "7bfbba301c5baf6246ab",
+    "headline": "Delhi HC Rules Loan Against Mortgaged Personal Property Not Deemed Dividend",
+    "summary": "The Delhi High Court has held that a loan taken against mortgage of personal property is not to be treated as deemed dividend under the Income Tax Act. The ruling offers relief to shareholders and companies receiving such loans, since deemed dividend would otherwise be taxable in the recipient's hands. Practitioners advising on shareholder loans should review the decision before applying it to clients.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/loan-against-mortgage-personal-property-not-deemed-dividend-delhi-high-court.html",
+    "published_at": "2026-12-08T15:14:26+00:00",
+    "fetched_at": "2026-12-08T15:16:47.503659+00:00"
+  },
+  {
+    "id": "9de01b2f73e0328851b0",
+    "headline": "ITAT Surat Upholds Rs 2.49 Crore Bogus LTCG Addition, Deletes Rs 12.14 Crore Loan Addition",
+    "summary": "The Income Tax Appellate Tribunal at Surat has decided an assessee's appeal in two parts. It upheld the addition of Rs 2.49 crore treated as bogus long-term capital gains, but deleted the Rs 12.14 crore addition relating to loans. The ruling matters for taxpayers and practitioners handling capital gains and unexplained credit disputes, showing how tribunals separate genuine transactions from bogus ones.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-surat-upholds-rs-2-49-crore-bogus-ltcg-addition-deletes-rs-12-14-crore-loan-addition.html",
+    "published_at": "2026-12-08T15:13:56+00:00",
+    "fetched_at": "2026-12-08T15:16:47.503732+00:00"
+  },
+  {
+    "id": "15fc21081f2eba6a695e",
+    "headline": "Gujarat HC Holds Excise Recovery Invalid After Section 3A Omission",
+    "summary": "The Gujarat High Court has held that excise duty recovery cannot continue after Section 3A was omitted without a saving clause. The ruling affects manufacturers and tax practitioners handling pending excise demands based on that provision. Because the omission removed the legal basis for the levy and no saving clause preserved it, recoveries under the section fail. Taxpayers facing such demands may have grounds to challenge them.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/excise-duty/excise-duty-recovery-invalid-omission-section-3a-without-saving-clause-gujarat-hc.html",
+    "published_at": "2026-12-08T15:13:12+00:00",
+    "fetched_at": "2026-12-08T15:16:47.503780+00:00"
+  },
+  {
+    "id": "cbe92d05b0c57933361d",
+    "headline": "ITAT Delhi Holds Section 263 Revision Invalid Without TPO Reference Post 92BA(i) Omission",
+    "summary": "The Delhi Income Tax Appellate Tribunal has held that a Section 263 revision order is invalid where the Assessing Officer did not refer the matter to the Transfer Pricing Officer after omission of Section 92BA(i). The ruling affects taxpayers facing revisionary proceedings on transfer pricing issues and the officers handling them.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-263-revision-invalid-non-reference-tpo-omission-section-92ba-itat-delhi.html",
+    "published_at": "2026-12-08T15:12:42+00:00",
+    "fetched_at": "2026-12-08T15:16:47.503827+00:00"
+  },
+  {
+    "id": "6b006a63eaeeca9fe33f",
+    "headline": "ITAT Hyderabad: Captive Software Providers Cannot Be Compared With Diversified IT Companies",
+    "summary": "The Income Tax Appellate Tribunal, Hyderabad bench, has held that captive software service providers cannot be compared with diversified IT companies. Tax practitioners handling IT services assessees, particularly those with captive or group-linked operations, should note this ruling on comparability. It may assist arguments on comparable selection in similar appeals before tribunals.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/captive-software-providers-cannot-compared-diversified-companies-itat-hyderabad.html",
+    "published_at": "2026-12-08T15:11:50+00:00",
+    "fetched_at": "2026-12-08T15:16:47.503897+00:00"
+  },
+  {
     "id": "6fc5b586d93e7a0c85e8",
     "headline": "ITAT Hyderabad: Foreign Currency Benchmark Needed for Notional Interest on AE Receivables",
     "summary": "The Income Tax Appellate Tribunal, Hyderabad bench, has ruled that notional interest on receivables from associated enterprises (AEs) must be computed using a foreign currency benchmark. The decision matters for transfer pricing practitioners and companies with overseas group receivables, since it affects how arm's length interest is determined on such balances.",
@@ -20,6 +100,16 @@
     "fetched_at": "2026-12-08T15:11:16.285741+00:00"
   },
   {
+    "id": "f9a204f7e64810a05027",
+    "headline": "Bombay High Court: FCCB issue expenses are revenue expenditure",
+    "summary": "The Bombay High Court has held that expenses incurred on issuing Foreign Currency Convertible Bonds (FCCBs) are revenue expenditure, not capital expenditure. The ruling affects companies that raised funds through FCCBs and the tax practitioners advising them on how these issue costs are classified. Those handling related assessments should read the full judgment for its reasoning.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPckJBdUQ2ajkyQzZQTGJlcE1rekI0Wi1OWFdEdGNUN3YwT0lleDVUWTJqRVpoNklvanhkb0JodWVQdU5wdGQ4Nk9vSFhxNHdrODQ4RUpEem5tVEdwT2VwaVZqdGpSOHdQb3lGZm1NM1J2OG5PdlQtVnJWMzVhdnVWakt1VHpsZ2dlSnVYS2VlNmhWeHdEVDFV?oc=5",
+    "published_at": "2026-12-08T15:07:38+00:00",
+    "fetched_at": "2026-12-08T15:16:55.112540+00:00"
+  },
+  {
     "id": "bc9dccc68dcf53a75d50",
     "headline": "ITAT Hyderabad Rejects LIBOR Benchmarking for Rupee-Denominated CCD Interest",
     "summary": "The Income Tax Appellate Tribunal, Hyderabad, has rejected LIBOR as a benchmark for arm's length interest on rupee-denominated compulsorily convertible debentures. The ruling affects companies with CCD transactions with associated enterprises, and their transfer pricing advisers handling such appeals. The source provides only this headline outcome, so the reasoning and the replacement benchmark cannot be confirmed from it.",
@@ -28,6 +118,16 @@
     "link": "https://taxguru.in/income-tax/libor-benchmarking-rupee-denominated-ccd-interest-rejected-itat-hyderabad.html",
     "published_at": "2026-12-08T15:06:38+00:00",
     "fetched_at": "2026-12-08T15:11:16.285789+00:00"
+  },
+  {
+    "id": "2ccb02b0452c321ee492",
+    "headline": "ITAT Hyderabad Rejects LIBOR Benchmarking for Rupee-Denominated CCD Interest",
+    "summary": "The Income Tax Appellate Tribunal, Hyderabad, rejected LIBOR as a benchmark for arm's length interest on rupee-denominated compulsorily convertible debentures. Taxpayers with related-party CCD transactions and transfer pricing practitioners are affected. Because the interest is rupee-denominated, the tribunal found LIBOR an inappropriate reference rate. Practitioners handling intercompany CCD financing should review their benchmarking studies and documentation in light of this decision.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa2NrS1RYY18wdGdfXzdBS3k1amZxMUNKa1Y2WXg1MjNuZGV4cnV2VlBTU0NPZ3lJNWhqN0tHYXdlQk15RTVXZWpUSHM1ZzVtd3o5Qnd5VjQ2enVBeUFwT1VtMTQ0bE1Jc1RlNEVXNmNQYmZVYXp2c1ppSVJkbm5yNnRXQy14RUNHbUxOWWZmLWNhRUtaVGJEX2VjRFJRTWE0SmpvZVg0VFQ2M3JK?oc=5",
+    "published_at": "2026-12-08T15:06:38+00:00",
+    "fetched_at": "2026-12-08T15:16:55.113020+00:00"
   },
   {
     "id": "10bf578c9bdcf14094a2",
@@ -2898,105 +2998,5 @@
     "link": "https://taxguru.in/finance/holding-silver-bars-canada-nri-indian-canadian-tax-rules-bullion.html",
     "published_at": "2026-12-07T13:38:18+00:00",
     "fetched_at": "2026-12-07T13:41:56.281280+00:00"
-  },
-  {
-    "id": "ed2ff2f73a9ca978d34d",
-    "headline": "CBIC Amends Special Warehouse Regulations to Streamline Licensing and Documentation",
-    "summary": "The CBIC has amended the regulations governing manufacturing and other operations in special warehouses. The changes aim to streamline licensing and documentation requirements. The amendments take effect from January 1, 2027, and affect licensees and operators of special warehouses who carry on manufacturing and other operations there.",
-    "category": "GST/Indirect",
-    "source": "CBIC / GST",
-    "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPS0hoQ2g5S0hPNzVmNzZFVGJCRFQzbktJQUYtYkdXcDZNS1l0cTJ5OWZtWnVlVkRiVDdoVHVYeDdrVVozSjd1YlVRZF9JaWZTeU1LTGlILWVubEdEaGRJNnlnRl9jVzFFWWZxaDNBUUlTM2ZNU2R4Qk5OSEJwZEhVbUFRRThfNXZTNFVscC1YSUxVU09pbHJBTjU3S0xPOTR0RkpncEp4VGtkWlFEUDNpMHFqNlZkRUtnS1VOSExsWE9zUlVSUzBCR3pDd2lvWlRqaURGTjhMMlhGRkdaa29CUnUzblE2RFNIMmZmdlpqV1ZUV2YxWWl2bFNaa0RBNi10cEhZX1AySjFyYUdFOVRQb3BxX0RCZEZocm9KZm9oOEFSOG5Fa0E?oc=5",
-    "published_at": "2026-12-07T13:33:05+00:00",
-    "fetched_at": "2026-12-07T13:36:28.310259+00:00"
-  },
-  {
-    "id": "bef9a9d3dd857f8ff427",
-    "headline": "New tax treaty rules aim to curb overreach on foreign investors",
-    "summary": "Finance Minister Nirmala Sitharaman has said new tax treaty rules are intended to prevent tax overreach on foreign investors. The announcement signals a policy aim of protecting overseas investors from excessive taxation under India's treaty framework. Direct tax professionals advising cross-border investors and multinational groups may need to track how these rules are notified and applied.",
-    "category": "Direct Tax",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNXhhTnBwdC1XWkZNbERDa2IzQjhEOFRxcnZvMm5ucVE1MENzWFV3cFRpOTQ1b1RCdzlhQzFickpmM3kyX09mQmkyUWo5Vy1US1daMjllS25SeFZEcDVHTGRXdXh2U1dJNnVrUXVNT09SV1g4VmNxS1k1a2h6TW04Q25aTHYtRnRYNkwzQXdYRF9TMFlTdkFiNWo0QzY3cVpBMzh6dnZiNFlHOHdG?oc=5",
-    "published_at": "2026-12-07T13:32:59+00:00",
-    "fetched_at": "2026-12-07T13:36:27.948817+00:00"
-  },
-  {
-    "id": "df5400ca83b191e8c9f0",
-    "headline": "CBIC Introduces Special Warehouse Regulations, 2026 for Customs Supervision",
-    "summary": "CBIC has introduced the Special Warehouse Regulations, 2026, to strengthen customs supervision over warehoused goods and enable digital monitoring. The regulations take effect from January 1, 2027. Importers, warehouse operators and customs-facing businesses storing goods in special warehouses will need to align their operations and record-keeping with the digital monitoring requirements once the rules apply.",
-    "category": "GST/Indirect",
-    "source": "CBIC / GST",
-    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNYzZLY3h4cUdDc25iYVVxQXBORG9ndk42eU1tSjVRc0JraUU4d0tCaXNrUWhkWFVodG1wTzNpNmhaSDV1RUJZamRXSG4xQ0pVakgxbFlBVXFlSjRUNldaSkI2WGlIV2JXQ2QtNWR4a3BHU1ZFUF93S1pJTHVURkx2WDVwMWdYTjNWcmYwM0d5NkREYWlnUnhuZFBCdXZkWGJueVdhLTlCdUpoRWlMOWdJS1M0SUdCMFQ2RFNqdkd4VFg3clFvYXVnWGpvejJkNWs5eWxCVUZNRWRzLUdCWTdkVnRUMVpDNklmdFRhYWxqVG9nZGtlMUk2NkpOWHJTZ29xUFhuZWl6V1NTQXdmZWE1dTNXejcwcDA?oc=5",
-    "published_at": "2026-12-07T13:32:59+00:00",
-    "fetched_at": "2026-12-07T13:36:28.310518+00:00"
-  },
-  {
-    "id": "cc1acd60a86895ebf1be",
-    "headline": "CBIC Amends MOOWR Regulations to Align Bonded Manufacturing with Unified Warehouse Licensing",
-    "summary": "The CBIC has amended the MOOWR Regulations so that bonded manufacturing operations align with the unified customs warehouse licensing framework. The changes take effect from January 1, 2027. Customs warehouse licence holders and bonded manufacturers operating under MOOWR should review their licensing and compliance processes before the effective date to ensure continued smooth operations under the revised framework.",
-    "category": "GST/Indirect",
-    "source": "CBIC / GST",
-    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYUVWOU8wTm8ySVhFa0tmQXdRazBHdE9vSV80TzJGUG1tbDlXSFlrMUc0bkpqbF9aX3Q5YUZ1czVzQjRkbTZLSm5kd2lnLTB1UFJTNTBaa05mQ2tlZ1FvYzVyLXduRG0yU0VyVEJZQkpsM0lveTRfZzdNbnhHQ3hOWlpPc3dRQld2S2UwS056VWVsVEdlOWlJSFpVdWpqYzIwVmo4c1c3NGFBZkRHYVFDVmtPTTNpSkhfeDh6dW9UN0ZhaTZwdHdMZUNCX3NzV2dxeV9mQ1NxRllsTDNySTNmSGd1RVg3N2hPdHJpUGt0X0JLVjR4Q0xFX0RKX1E?oc=5",
-    "published_at": "2026-12-07T13:32:59+00:00",
-    "fetched_at": "2026-12-07T13:42:00.867107+00:00"
-  },
-  {
-    "id": "f8c85c7b4a1f1d2faa30",
-    "headline": "ITAT Delhi: Employees' PF Paid Late Is Disallowable Business Expense",
-    "summary": "The Delhi Tribunal has held that employer contributions to employees' provident fund are disallowable as a business expense when deposited after the statutory due date. The ruling affects employers claiming deductions for late PF payments and their tax advisers preparing returns. Companies should review deduction claims and remittance timing before filing income tax returns for the relevant year.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/employees-pf-contributions-disallowable-paid-statutory-deadline-itat-delhi.html",
-    "published_at": "2026-12-07T13:32:00+00:00",
-    "fetched_at": "2026-12-07T13:36:22.728307+00:00"
-  },
-  {
-    "id": "419fb93cfe51fc44fb3c",
-    "headline": "ITAT Delhi: Employees' PF Contributions Paid Late Are Disallowable",
-    "summary": "The ITAT Delhi has held that employees' provident fund contributions paid after the statutory due date are disallowable as a deduction for the employer. The ruling affects employers who claim PF contributions as business expenditure in their income tax returns. Employers should deposit employee PF amounts by the prescribed deadline, since late payments may be denied as deductions.",
-    "category": "Judgments",
-    "source": "Due dates",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcVJ4cE5IWmRpZXg1OHEwNV9uUFNCcXotTk5BaWFSUFc2VEI0TTRZNE44OHFJMG9CR0YxYTZKeHlkT1dNVk1jTktHZzBIUXRSbzZNMzdwc2xpcS1RY1JRdkRkNGZ1TjAwSm95RkxvNjdZd21EcjhvMFBFWWJQcDI1SThKZ1pxWFBpRi1Nb1JidDlxNlhmbkhQQlhLaHN3RktmTVRNdi1ORF80N1I0LVE?oc=5",
-    "published_at": "2026-12-07T13:32:00+00:00",
-    "fetched_at": "2026-12-07T13:36:29.822346+00:00"
-  },
-  {
-    "id": "2dd9df1f29fb92addafa",
-    "headline": "ITAT Jaipur: Section 249(3) Delay Condonation Needs Evidence Explaining Entire Delay",
-    "summary": "The ITAT Jaipur has held that condonation of delay under Section 249(3) requires evidence explaining the entire period of delay, not just part of it. Taxpayers and representatives seeking late filing of appeals must document every stage of the delay. Partial explanations may not suffice, so practitioners should maintain complete chronological records supporting any condonation application.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-249-3-delay-condonation-requires-evidence-explaining-entire-delay-itat-jaipur.html",
-    "published_at": "2026-12-07T13:22:43+00:00",
-    "fetched_at": "2026-12-07T13:36:22.728590+00:00"
-  },
-  {
-    "id": "a5b3168d05d5d6909c5c",
-    "headline": "SEBI Sets March and June 2027 Roadmap for MII BCP-DR Compliance",
-    "summary": "SEBI has laid out an implementation roadmap requiring stock exchanges, clearing corporations and depositories to put business continuity and disaster recovery measures in place in phases. The measures stem from SEBI's 3 December 2026 circular and must be implemented by March 2027 and June 2027. Compliance teams and advisers serving these market infrastructure institutions should plan internal timelines and documentation to meet both deadlines.",
-    "category": "SEBI/RBI",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/sebi/sebi-mii-bcp-dr-circular-2026-march-june-2027-implementation-roadmap.html",
-    "published_at": "2026-12-07T13:21:44+00:00",
-    "fetched_at": "2026-12-07T13:25:50.643979+00:00"
-  },
-  {
-    "id": "a59e3ad9fb896e829103",
-    "headline": "ITAT Jaipur: Section 148 Notice Invalid for Breach of CBDT's Income-Based Jurisdiction",
-    "summary": "The Jaipur bench of the ITAT has held that a Section 148 notice is invalid for breaching the CBDT's income-based jurisdiction. The ruling matters for assessees who receive reassessment notices, and for practitioners who must check whether the jurisdictional limits were followed before responding to such notices.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-148-notice-invalid-breach-cbdts-income-based-jurisdiction-itat-jaipur.html",
-    "published_at": "2026-12-07T13:07:47+00:00",
-    "fetched_at": "2026-12-07T13:25:50.644170+00:00"
-  },
-  {
-    "id": "b7a3400a9da8d3fa45f0",
-    "headline": "Pendency of Writ Petition Does Not Extend Reassessment Limitation: P&H HC",
-    "summary": "The Punjab and Haryana High Court has held that merely pending a writ petition does not extend the limitation period for reassessment under the Income Tax Act. Taxpayers and assessing officers should note that the reassessment window keeps running despite a pending writ challenge, unless a court order specifically stays it. The ruling matters for practitioners handling reopened assessments and section 148 notices.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/mere-pendency-writ-petition-cannot-extend-reassessment-limitation-period-ph-hc.html",
-    "published_at": "2026-12-07T12:59:05+00:00",
-    "fetched_at": "2026-12-07T13:00:49.667688+00:00"
   }
 ]
