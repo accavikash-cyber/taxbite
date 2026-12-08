@@ -1,5 +1,45 @@
 [
   {
+    "id": "01a1cdfd4fefc22d87e6",
+    "headline": "SEBI Settlement Order in Trafiksol ITS Technologies Limited Matter",
+    "summary": "SEBI has issued a settlement order in the matter of Trafiksol ITS Technologies Limited, listed under its enforcement orders published in December 2026. The order concludes settlement proceedings against the company. Compliance teams, advisers and investors tracking SEBI enforcement actions should read the full order for its terms, obligations and any directions issued.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-trafiksol-its-technologies-limited_106138.html",
+    "published_at": null,
+    "fetched_at": "2026-12-08T12:31:17.942801+00:00"
+  },
+  {
+    "id": "47228537542213e40b52",
+    "headline": "SEBI issues recovery notice to Madhukar Dubey over Channel Nine IPO matter",
+    "summary": "SEBI has issued a Notice of Demand under Recovery Certificate No. 9333 of 2026, dated December 08, 2026, against Madhukar Dubey and his proprietorship firm, Alliance Traders N V Sales Corporation A One Furniture Magnum Industrial, listed as defaulter. The recovery arises from the IPO of Channel Nine Entertainment Ltd. Intermediaries tracking SEBI recovery actions should note this.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9333-of-2026-dated-december-08-2026-issued-to-madhukar-dubey-its-proprietorship-firm-viz-alliance-traders-n-v-sales-corporation-a-one-furniture-mag-_106143.html",
+    "published_at": null,
+    "fetched_at": "2026-12-08T12:31:17.942346+00:00"
+  },
+  {
+    "id": "5f16001bbdd6ddc307fa",
+    "headline": "Presumptive Taxation for Professionals: Section 44ADA vs Section 58",
+    "summary": "A TaxGuru explainer compares Section 44ADA with Section 58, the presumptive taxation provision for professionals under the Income-tax Act, 2025. It covers the ₹50 lakh and ₹75 lakh limits, income computation at 50 percent, and books of account and tax audit rules. Professionals can use these points to compare the two options.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-44ada-section-58-presumptive-taxation-professionals-income-tax-act-2025.html",
+    "published_at": "2026-12-08T12:30:34+00:00",
+    "fetched_at": "2026-12-08T12:31:16.148787+00:00"
+  },
+  {
+    "id": "39b155e89021f1a7f683",
+    "headline": "Faceless Assessment, NFAC Hearing Denials And Reassessment: Twelve Case-Law Tables",
+    "summary": "TaxGuru's article examines faceless income tax assessment under the NFAC framework, covering portal issues, denial of personal hearings, short notice periods, unexplained additions and reassessment disputes. It compiles twelve case-law tables on judicial remedies for these problems. Practitioners handling faceless assessments and reassessment notices can use these tables.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/hear-less-ear-less-faceless-income-tax-assessment-nfac-challenges-judicial-remedies.html",
+    "published_at": "2026-12-08T12:29:16+00:00",
+    "fetched_at": "2026-12-08T12:31:16.149062+00:00"
+  },
+  {
     "id": "7e244b1faba209cc0d6c",
     "headline": "Missed 31 December deadline? Know belated, revised and updated ITR options for AY 2026-27",
     "summary": "Taxpayers who missed the 31 December deadline for AY 2026-27 can still file a belated return, revise an existing return, or use the updated return route under ITR-U. The explainer covers Section 234-I fees, the additional tax payable for ITR-U filings, NUDGE messages from the tax department, and consequences of late filing. Tax professionals advising individuals and businesses on late compliance will find it useful.",
@@ -8,6 +48,16 @@
     "link": "https://taxguru.in/income-tax/missed-31-december-deadlines-belated-revised-updated-return-ay-2026-27.html",
     "published_at": "2026-12-08T12:25:37+00:00",
     "fetched_at": "2026-12-08T12:26:23.958988+00:00"
+  },
+  {
+    "id": "a4650f2195a58a7c8845",
+    "headline": "Missed 31 December deadlines? Options for belated and revised ITR for AY 2026-27",
+    "summary": "Taxpayers who missed the 31 December due date for filing income tax returns for AY 2026-27 still have options. A belated return can be filed under the Income Tax Act, and a revised return can correct errors in an already filed return. An updated return may also suit eligible taxpayers. Tax practitioners should review each client's position and advise on the correct route before time limits expire.",
+    "category": "Due Dates",
+    "source": "Due dates",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSmJ3QkFYTi16MmhLUnVoOWxfNmRWWlJPbjl5aWloYTJMWjJOMjVnLXdsSTBMYm5MaHVka0pYOGRkaG4zeExySUU5d0dMT3ZmTlRKR0wzOU9HQVZVQ2puc0ZHT0NWNzFIeFpVNl81M0U2VHdvN2p2RWJTRE9Pc1g4VGpBU0JJM0s2cTEtV2xPRU1SX2tqYWxjaGhQN1pwMTFDVUV1bmxGYWI?oc=5",
+    "published_at": "2026-12-08T12:25:37+00:00",
+    "fetched_at": "2026-12-08T12:31:21.380757+00:00"
   },
   {
     "id": "974b79eb0e55c2bae39d",
@@ -1118,6 +1168,16 @@
     "link": "https://economictimes.indiatimes.com/wealth/tax/wife-sells-marriage-gold-and-shares-to-buy-rs-7-5-crore-bungalow-gets-income-tax-notice-but-wins-the-case-in-itat-for-this-reason/articleshow/136528204.cms",
     "published_at": "2026-12-08T01:30:00+00:00",
     "fetched_at": "2026-12-08T01:33:52.728910+00:00"
+  },
+  {
+    "id": "02910a8d82be0890c22a",
+    "headline": "Mold-Tek Packaging Clarifies Timeline for Rs 18.02 Lakh Tax Demand Disclosure",
+    "summary": "Mold-Tek Packaging has clarified the timeline for disclosing a tax demand of Rs. 18.02 lakh. The clarification sets out when the company will report the demand, which matters to listed companies, investors and corporate finance teams tracking disclosure obligations. Stakeholders should note the company's stated timing for making the disclosure.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWG16eVpxWVVacS1wVVg1Yk5UaENrZ3BiYWNKU041TWU4eHlSNzhHOG1Ud2NUclVKRkExcnFicVF3YXpkTktzNTNzSEhOZV9aYjFCOVM4a2hqVWo1cHVzQ0RqSnZrejhCUGxPVGlkbmo5RmtfcG56SG82S3VCUFMwUHY0Z3JLbF9vNVhQdkV0RHE1UHlTSGhaWXRqUXlPNVFxZWNGTl83LUF0S0x0UXU4R25zQkFyX29yai1jVG81NnZxLVVxZkJGRmp3T3J1Qm9CRU9SZ2J2N0xuNXg1?oc=5",
+    "published_at": "2026-12-08T01:19:29+00:00",
+    "fetched_at": "2026-12-08T12:31:19.474887+00:00"
   },
   {
     "id": "1474c40c89ba89a1c18b",
@@ -2938,65 +2998,5 @@
     "link": "https://taxguru.in/income-tax/no-section-68-addition-recorded-sales-debtor-recoveries-itat-jaipur.html",
     "published_at": "2026-12-07T10:57:34+00:00",
     "fetched_at": "2026-12-07T11:24:29.558728+00:00"
-  },
-  {
-    "id": "0b53e82aae3dc15569fb",
-    "headline": "CESTAT Kolkata sets aside service tax demand raised beyond normal period without suppression evidence",
-    "summary": "The CESTAT Kolkata has set aside a service tax demand issued beyond the normal limitation period because the department produced no evidence of suppression of facts by the assessee. The tribunal held the demand time-barred. The ruling matters to service tax assessees and practitioners facing show cause notices that invoke the extended period, as it confirms that extended limitation requires proof of suppression.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbmlaNzJVRVNkeGF4UWhfVHhjM1FPOGZFRjlxcEFqUS1BQnF1S3ItTzNKaHJGemZ2aXJITWhDdGMzSWx6RTNlZDVaWi1Rc3c4ektRSnlhYTZPbGdxUnZxM1FhOVFBX2lUZm9UVVU3X3hmaUNBc2FDOWE2RkVENnI2aDREZklwTU1qcVBseGEyMkxjcGRidjZncmFjaDRHYTBTSmdMaVl5blpVNTlvOERnWDZ0dzlOcDFOMWZXS0xBQ3RxSHZ4N2tITjNxVi1EaV9PQ01fSnZOdTRMTlg2angzNzJ3X2lCeEtUSU1MTVFLSnEyajNybW44aQ?oc=5",
-    "published_at": "2026-12-07T10:55:00+00:00",
-    "fetched_at": "2026-12-07T10:58:43.413100+00:00"
-  },
-  {
-    "id": "3050f0f33c999eefa19f",
-    "headline": "CESTAT Kolkata: Clear float glass with absorbent non-reflecting layer falls under CTH 70051090",
-    "summary": "The Kolkata bench of CESTAT has held that clear float glass carrying an absorbent non-reflecting layer is classifiable under customs tariff heading 70051090. The ruling matters for importers and customs consultants because the heading decides the applicable duty rate. Practitioners handling coated float glass consignments should review their classification and check whether the reasoning applies to past bills of entry.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaTJ4OWRJeVM2WkJrdUxoYkdWc2QwYUs1dmJHckpETV9GODdWWFpUNHNXdVdPWEplUkhMajRLRWVuaWwwSTR2akZ1bWlPTGxTMzRtcVF2bGJYQ09VN0FodUhrbmR1bG5TTUZmUTI0VzBqSnI4cnJJdVVKbjFJcTNEblg3bVF1a0o2TVAxdUhqeUV4RVVCeGp3TzJOMGtRRDFHY0hUa0VVRnZteG10cG5rejZlYXlQWXNGNUVQdXRLR2FvZkFDaUFacVVTLTVpTU5QWHRrRk9OTGNISlpnY2FkdndOM084SjgtdlIyeg?oc=5",
-    "published_at": "2026-12-07T10:55:00+00:00",
-    "fetched_at": "2026-12-07T10:58:43.413468+00:00"
-  },
-  {
-    "id": "a98e4b0cfce2032f1536",
-    "headline": "CESTAT Kolkata sets aside customs demand for loading freight and insurance on FOB value",
-    "summary": "CESTAT Kolkata has set aside a customs demand seeking loading freight and insurance charges added to the declared FOB value, holding the demand was barred by limitation. The ruling benefits importers who faced such add-ons on goods cleared at declared FOB values. Practitioners handling customs valuation disputes should note that a time-barred demand cannot be sustained on this ground in similar appeals.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNb0NVdHZ3YWdqSmt4bk5LX3NnZkxsc0RXdGRuUG5IWjJQSExGY1NMbG13TE1fMnJqQTkxcGJTbFFFclpUTXVtMmVFMHVtZzRUWGdJN1NxU1c1Q0k5dUpJSzdiaU5mZFY0MnQ5ZUt0ZFdBT3dLY2JGbzVjc2tJalVnaXIwcFFWM3hrTG5IZnJWWkdqc1RNSWlOUEpGZ2RLT2FYMVRSOW5LUmV6SXJpOTRoZXA3V2s2MlJuV2J6b2RuRXhTMzgxTGxDRDhrb1d1N1BnOFZOY0hqWlNfLXY0VkpsYzBaaGNtT1NhMGZhcjVR?oc=5",
-    "published_at": "2026-12-07T10:55:00+00:00",
-    "fetched_at": "2026-12-07T10:58:43.413600+00:00"
-  },
-  {
-    "id": "25fdf4a5889bf37783c7",
-    "headline": "CESTAT Kolkata: Customs transaction value cannot be enhanced using NIDB data without first rejecting declared value",
-    "summary": "CESTAT Kolkata has held that Customs authorities cannot enhance the transaction value of imported goods based on NIDB data without first sequentially rejecting the declared value. The ruling sets aside an enhancement made without that required process. Importers and customs litigants handling valuation disputes should note that the declared value must be formally rejected before any alternative value can be adopted.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZEtsMVc1enRCZU8wRkVVaXlfZUlXaXdWWWVmVWY1S3BCaDRCdU9VXzlOY19Ra2pXS1JtWHdqYV9weElNSjlqWUV6YWJ5V05XZ0tWQmViRXJleTQ2bVh3dDlLUTV0czdJNzNQbS1MRDVmdDRkb3IycXk5a3JPaWFLQm1RMXVkaDBadGE5bGZfM0E2bURJREM1Q2pmNV9oYXVJMmtEVXhnLWpTREtORWlWaEhaSS01dFhMeEo2UGdTVDZqeW82dm1mdHg0V3FxUldTYkxZeExHT0t6S2RHR1hxRDVhZFNlWmxVUVJNY2MwLXVSNUpTSU9ZUjctc0llVDhvWWtEbzY0VnJCQQ?oc=5",
-    "published_at": "2026-12-07T10:55:00+00:00",
-    "fetched_at": "2026-12-07T10:58:43.413794+00:00"
-  },
-  {
-    "id": "3943c9379f1ebe39da06",
-    "headline": "CESTAT Kolkata: Extended limitation period unavailable where import documents disclose valuation facts",
-    "summary": "The CESTAT Kolkata held that the extended customs limitation period cannot be invoked where valuation facts were disclosed in import documents. Since the disclosure removes any suppression or misstatement, the department cannot rely on the longer period to demand duty in such cases. Importers and customs practitioners handling valuation disputes and limitation defences should review the ruling.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdUluNTFOTGktOW1ISkV1THVvVGgycGphdmRZbnhyZHZPQVZuQjQ3WlBCSEFUckpRZWFaRHVlYXBDSHdaREtwaEtPVk5aOHcwWUJlVkk5eUtvUGpsWF96ODNrVnU1d2lDb19sMWxfQkhnXzUtUE1xRXhseG5HOWdtMjVtdUtsWHI4RVpKcGlLZkhYZThaTlk1SEZQNkRRQ3RUbFp4OE9EaFBpTFVpRzdEWTZGSjlUVXhpQUxLWVU0QTdyNllSb2JqeWRIUXRCNHZ4Z0p4cTYzZDgwdFJTT1JFajBVVllSOXpwSUlzbV90R0g?oc=5",
-    "published_at": "2026-12-07T10:55:00+00:00",
-    "fetched_at": "2026-12-07T11:03:46.650841+00:00"
-  },
-  {
-    "id": "b886992e2e995aa9d416",
-    "headline": "GST Appeal Limitation: Is Portal Upload Sufficient Communication?",
-    "summary": "It examines whether uploading a GST order on the portal counts as valid communication for starting the appeal limitation period under Sections 107 and 169. It covers validity of portal service, conflicting High Court rulings on the issue, and a Supreme Court interim stay. Practitioners should track the unsettled position on when limitation begins.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gst-appeal-limitation-mere-portal-upload-sufficient-communication.html",
-    "published_at": "2026-12-07T10:50:55+00:00",
-    "fetched_at": "2026-12-07T10:53:42.044117+00:00"
   }
 ]
