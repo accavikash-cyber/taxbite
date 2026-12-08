@@ -1,5 +1,15 @@
 [
   {
+    "id": "b463b72554a75404e6ef",
+    "headline": "GST Section 130 Cannot Be Invoked Automatically For Missing Delivery Challan",
+    "summary": "A TaxGuru analysis explains that confiscation under GST Section 130 cannot be invoked automatically when a delivery challan is missing. It covers the interplay of Sections 129 and 130, detention of goods, judicial safeguards against overreach, applicable penalties, and the appellate remedies available to taxpayers facing such action. The piece is useful for GST practitioners handling detention and confiscation proceedings in transit cases.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-section-130-cannot-invoked-automatically-missing-delivery-challan.html",
+    "published_at": "2026-12-08T17:18:47+00:00",
+    "fetched_at": "2026-12-08T17:19:43.024889+00:00"
+  },
+  {
     "id": "f71ae31ac2b7a1b96b59",
     "headline": "GST Update December 2026: RCM Self-Invoice IRN and 14-Digit E-Way Bill Changes",
     "summary": "GST changes for December 2026 make an IRN mandatory for reverse charge mechanism self-invoices, and introduce 14-digit e-way bill numbers. Taxpayers will also need ERP systems compliant with these requirements from January 2027. Metro Rail transport is covered in the same update. Registered businesses, logistics operators and finance teams handling reverse charge purchases should review their invoicing and e-way bill processes now to avoid non-compliance.",
@@ -2988,15 +2998,5 @@
     "link": "https://taxguru.in/income-tax/no-section-68-addition-identity-creditworthiness-genuineness-established-punjab-haryana-hc.html",
     "published_at": "2026-12-07T18:44:59+00:00",
     "fetched_at": "2026-12-07T18:47:06.723265+00:00"
-  },
-  {
-    "id": "c72f879df5ed2d0fbcd2",
-    "headline": "CESTAT Delhi Excludes Lithograde Aluminium Coils Above 1150 mm From Anti-Dumping Duty",
-    "summary": "The Customs, Excise and Service Tax Appellate Tribunal (CESTAT) Delhi has excluded lithograde aluminium coils above 1150 mm from anti-dumping duty. The ruling covers importers of such wider coils. Practitioners handling customs disputes on aluminium imports should review the order for its reasoning and scope.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/custom-duty/anti-dumping-duty-lithograde-aluminium-coils-1150-mm-excluded-cestat-delhi.html",
-    "published_at": "2026-12-07T17:59:51+00:00",
-    "fetched_at": "2026-12-07T18:05:04.137654+00:00"
   }
 ]
