@@ -1,5 +1,35 @@
 [
   {
+    "id": "8482541ac813f6a988f8",
+    "headline": "Bombay HC Quashes Section 127 Transfer Over Vague Notice, No Hearing",
+    "summary": "The Bombay High Court has quashed a Section 127 transfer order, holding that the notice was vague and the assessee was denied a hearing. Section 127 of the Income-tax Act allows tax authorities to transfer cases between assessing officers. The ruling underlines that transfer orders must rest on clear notice and a fair opportunity to be heard.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/bombay-hc-quashes-section-127-transfer-vague-notice-denial-hearing.html",
+    "published_at": "2026-12-08T15:05:24+00:00",
+    "fetched_at": "2026-12-08T15:06:15.745990+00:00"
+  },
+  {
+    "id": "17c35d3c7547de13be18",
+    "headline": "ITAT Ranchi Deletes Cash Credit Addition Based on Ledger Accounts",
+    "summary": "The Income Tax Appellate Tribunal, Ranchi, has deleted a cash credit addition after ledger accounts were found to establish that the amount was a loan repayment. The ruling is relevant to assessees facing section 68 cash credit additions and to their advisers, who can rely on well-maintained ledger accounts to rebut such additions when defending assessments before the tribunal.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/ledger-accounts-establish-loan-repayment-itat-ranchi-deletes-cash-credit-addition.html",
+    "published_at": "2026-12-08T15:03:15+00:00",
+    "fetched_at": "2026-12-08T15:06:15.746238+00:00"
+  },
+  {
+    "id": "56445baedabaf9a019cc",
+    "headline": "ITAT Ranchi Deletes Unsecured Loan Addition as Repayment Was Undisputed by Revenue",
+    "summary": "The Income Tax Appellate Tribunal (ITAT) Ranchi has deleted an addition made on account of an unsecured loan. The tribunal relied on the fact that the Revenue did not dispute the repayment of the loan. The ruling is relevant to taxpayers and practitioners facing similar additions on unsecured loans where repayment is not contested by the assessing officer.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-ranchi-deletes-unsecured-loan-addition-repayment-undisputed-revenue.html",
+    "published_at": "2026-12-08T15:02:00+00:00",
+    "fetched_at": "2026-12-08T15:06:15.746299+00:00"
+  },
+  {
     "id": "a3778dff33198819f9a5",
     "headline": "Delhi HC Upholds Deletion of ₹40 Crore Addition With No Expense Claim",
     "summary": "The Delhi High Court has upheld the deletion of a ₹40 crore addition made under the Income Tax Act, where the taxpayer had not claimed any expense. The ruling concerns an addition linked to the absence of any expense claim. Practitioners handling similar cases should review how the court treated the missing expense claim.",
@@ -768,6 +798,16 @@
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWFg5anZZYTkyWkxCNVo3S1d1SzNGaDhmNE55dHBtNzRjWDhlQmtZdDBPYjhZeUhCY1dTRF9OUjYzVnBUOW5YZ3dHTmxweGJ0bDViNDRzODFMMjJXTVB0NjBwekFJcWJ2Nzk3V1o4VHY5VHhBb2NMX3JuZGljWFJBYVczSV9RbnYzV0JkZmdkNC1kdm9fSEJhblVTbnBSSkJWZFd0c1hvU3JsWTF0V2tHRHZaemxzZmIzbDNhVWROcXM0aTFrMTdwb1pWUTdKYkhQUEV0ZHlTbzRCZGkwSHpIeE5vV1VxdTliYXBONXBRdDVpM1ZVNEE?oc=5",
     "published_at": "2026-12-08T11:56:00+00:00",
     "fetched_at": "2026-12-08T13:48:41.133439+00:00"
+  },
+  {
+    "id": "9522c186fd22b2035e20",
+    "headline": "CESTAT Chennai: Demo vehicle discounts to dealers includible in assessable value",
+    "summary": "The CESTAT Chennai has held that discounts on demo vehicles sold to dealers must be included in assessable value for central excise purposes. Assessable value is the base on which excise duty is computed. Automobile companies and their tax advisers should review how demo vehicle discounts are treated.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNLXg0Q0M1NERySmFZSmtRWkZlMmdkMHBEN2Y5aXFUUzZoV0tqZUFqdEdwQkZ6X3hPX2pvMnNmLUl4b21YSjFtVE5RYVd4bDIwbnlzaHRKSTZYS2FSdmVJOHpSVzdJN1p5ZVgwNW8xN2J4T2Zka2ZMMjFFSDd5cTdiRzYtV1ZGaF9nQlNNRUczSXNiWnhJd3NOV3BYN2MtbUl3S1FobXNPRV9UNEZ5cFBJeUZEcHhVRUN6S2FJRjVSR0xRekk5ZUh4cGRhMXN5R1lGSWZDckE2aDRuZ0xmWUVNZTVwc1I?oc=5",
+    "published_at": "2026-12-08T11:56:00+00:00",
+    "fetched_at": "2026-12-08T15:06:16.375932+00:00"
   },
   {
     "id": "0b1da7b3e7b15cffd341",
@@ -2958,45 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRzRyZGZzSklENmhmVXhHNDRQa0xMMk5TZnRrYW90M0pFMzJDem1pNnhDZExPY3hGV0JXVktVLTllRUlhTVpZY0ZLVVc3V2dJUGVSYU8xdU9vT01QTnNRNkhUdVRaVjhpTUZIZXlnVHhTMHVPOGptcFVKbTVMbjNwNzJLUmNWOS1oWXZQZ0NRSzFxRzlWQ09qZGZjX205dw?oc=5",
     "published_at": "2026-12-07T12:57:52+00:00",
     "fetched_at": "2026-12-07T14:58:11.546961+00:00"
-  },
-  {
-    "id": "04ba2aa294e3a1ce8995",
-    "headline": "ITAT Agra remands cash deposit addition to CIT(A) for fresh speaking order",
-    "summary": "The ITAT Agra bench has remanded an addition on account of cash deposits back to the CIT(A) with a direction to pass a fresh speaking order. The tribunal also rejected the Revenue's appeal on the ground of low tax effect. Assessees facing cash deposit additions should note the matter has been sent back for reasoned reconsideration.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa05QWnFHSGE5bm1JSVlrMXBDSThIYXpSNEZoTy0wLXN6UHpUTkVyNk5OQlVJZGNGaEZFMGdYRHVsallUOTMyN0NTX2dZQ2pOdF9XQ2hLNGw1b1RkN0ozWi04cWFQOUhTelVSMzNUVnNNRDVpZnRaMEhsSVdmNTFFQ0M4Yk11Q2FFZnpLSGJMRlpacUtaQi1kVnZ2dE9LbFhlNFBYa3U1OA?oc=5",
-    "published_at": "2026-12-07T12:57:51+00:00",
-    "fetched_at": "2026-12-07T13:00:57.164586+00:00"
-  },
-  {
-    "id": "e7c9bd14ef27f48a998c",
-    "headline": "ITAT Jaipur Grants Full Leave Encashment Exemption to LIC Retiree for AY 2020-21",
-    "summary": "The Jaipur bench of the Income Tax Appellate Tribunal allowed a retired LIC employee to claim full exemption on leave encashment received at retirement, applying the Rs 25 lakh statutory ceiling. The ruling covers assessment year 2020-21. Retirees receiving large leave encashment amounts, and practitioners handling similar claims for government-linked employees, may find it useful when computing exempt portions and defending exemption claims in assessments.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSU5yU2V2TUlDMDRfVmR6WlJ2b1pfamY3R0labmxySTFuUF84em9mVkg4a1h2WjMzOVR4eXo1THNSTlNXNzBFcVBQeUMyck9uSmdETU52UzZ3WEVtUVZtV3VObnZPWXpaNUJDRjN5dDljTVZXeFMyaDNKTkRhVjNIWm51RjN6TG1PeU5hS0hfc1hfS1hRV1o5ZDdQSDNYQXhkZzlzRU9feWFmLVU?oc=5",
-    "published_at": "2026-12-07T12:57:51+00:00",
-    "fetched_at": "2026-12-07T13:00:57.164726+00:00"
-  },
-  {
-    "id": "1736bc4fcec2e4d71855",
-    "headline": "ITAT Restores Penalty Appeal to CIT(A) for Fresh Limitation and Merits Review",
-    "summary": "The Income Tax Appellate Tribunal has restored a penalty appeal to the CIT(A) for fresh determination of both limitation and merits. The appellate authority must first reconsider whether the appeal was time-barred, then decide the substantive penalty dispute afresh. Taxpayers facing income tax penalty proceedings, especially those whose appeals were dismissed on limitation grounds, may find this ruling relevant.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU2Etd0xhZUlza3ZVWXpOdXh3U0dZRC1pcjgxUWl3N3ViMXYxM0dFdzhacEpGTTRDVHpNTUlVYlY5dHhfalI3Nlh5Ml83TkE5RmgtdUdvZWFmdml3QWN1N2VMWWsxQkxqVEo1WlFsZ3FxdkpUMXNqTVI0MERHVm92clJIZFE2WWtEX0NsVVBXRUpSRDVXMjBLSUFhbk5EcTQ1eFJxREI4UERPbDJt?oc=5",
-    "published_at": "2026-12-07T12:57:50+00:00",
-    "fetched_at": "2026-12-07T13:00:57.164660+00:00"
-  },
-  {
-    "id": "9a0a8cafeccff445c7b3",
-    "headline": "ITAT Agra Quashes Section 148 Reassessment Based Only on Pre-01.04.2021 Search Material",
-    "summary": "The Income Tax Appellate Tribunal at Agra held that a reassessment under Section 148 was invalid where the only basis was search material relating to the period before 01.04.2021 and Section 153C had not been invoked. Taxpayers facing reopened assessments built on seized material from earlier search proceedings can use this ruling to challenge notices that skip the prescribed statutory route.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWlBBZnRqV0FEVjFsdmNTcVR1VjJOVHUwNWZtY3h0Tk5NdVBvMWRGMGYwZF9CNERHckVsOGx4OUl3dmNUY2VqXzFxMVVGX2pzNWpRQkRnd08wVHBsUTBWd3RtNWlzaEJRdnNrQ3VHd2JmUkREcVVrMEJkcFpGUklMdWN6UzdqblVLa2p4X3d0ZTFPTWduNV9RLWZyYWNoRlFVY3ZlVDVkRzZGbk9aZUE?oc=5",
-    "published_at": "2026-12-07T12:57:48+00:00",
-    "fetched_at": "2026-12-07T13:00:57.164146+00:00"
   }
 ]
