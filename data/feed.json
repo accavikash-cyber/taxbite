@@ -1,5 +1,25 @@
 [
   {
+    "id": "4ff42818125343daceac",
+    "headline": "SEBI engages CSR heads to boost Social Stock Exchange participation",
+    "summary": "SEBI has held an interaction with Corporate Social Responsibility heads of companies to encourage their participation in the Social Stock Exchange (SSE) framework. The outreach focuses on CSR leaders, whose companies can engage with social enterprises listed under the SSE route. Chartered accountants and corporate finance teams advising clients on CSR planning should take note of this outreach.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
+    "published_at": null,
+    "fetched_at": "2026-12-08T16:33:34.100301+00:00"
+  },
+  {
+    "id": "cac87747e8137d441a75",
+    "headline": "SEBI and WhatsApp strengthen collaboration on investment scam awareness",
+    "summary": "SEBI and WhatsApp have strengthened their collaboration on awareness of investment scams, as announced in a SEBI press release dated December 2026. WhatsApp has also launched Scam Alert as part of this effort. The announcement is relevant for practitioners who advise retail investors, since it concerns public awareness of investment scams.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html",
+    "published_at": null,
+    "fetched_at": "2026-12-08T16:33:34.100031+00:00"
+  },
+  {
     "id": "90618848e5e6228623d5",
     "headline": "No Service Tax on Car Manufacturer Discounts to Dealers: CESTAT Delhi",
     "summary": "The Delhi bench of CESTAT has held that discounts reimbursed by car manufacturers to dealers are not liable to service tax. The ruling matters for automobile dealers and advisers reviewing service tax exposure on manufacturer-funded discounts. Practitioners handling pending disputes on such reimbursements should review the full order.",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdFNENlFlRFFIYXh0RTNhY1dMQmRPWnNjamZ6U1ptcFhvMnQyMUZ0OFdkX3hyaVRTelJiXy1DSkZDWmJHb1ZHZjNGNUhCMGdpV3dKa09FbXN3OVM1ZGR0al84cXlIeDNjbzVtM0U2SjFJLWZjdDZnNG5HRGlrNkx2QkoycVVuaHZPSjVJZHpXNWpRMXJ0VEdZdkZ5em55aF8tZUZ3Z3FKVkRTNXgzc2hpTkgtZy1STXM?oc=5",
     "published_at": "2026-12-07T16:59:27+00:00",
     "fetched_at": "2026-12-07T17:07:10.781992+00:00"
-  },
-  {
-    "id": "f94aad37aaf061fa40df",
-    "headline": "ITAT sets aside ₹34 lakh tax demand over deductions disallowed beyond the notice",
-    "summary": "The Income Tax Appellate Tribunal has set aside a ₹34 lakh tax demand after examining whether an assessing officer can disallow deductions not raised in the scrutiny notice. The ruling affects taxpayers facing scrutiny assessments, as it questions whether additions made outside the issues specified in the notice are valid. Practitioners handling scrutiny proceedings and demand disputes should review the order for similar challenges.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNallONDdSVzZrYWt1N3RuVmYxNEZRUjlyaGRtaUFKbmotSURrMzRwWFFXbWtVZ3ZUWDI1S0RtSFhuM012UVJmeVVKbXJpekpnb1hobDI3VXJqcXRBZ0lMdENrd0taSFRPMUJtTlgxUF8wMlEyWEs5SFBzNGF0ZEZyZ3A2NktiTmFnbElYZmU4ODVwaS1MQmk3YThXVEJsajE3R3VmX0I4YzkwQnJLdHFvZC1Hc2tKM3d0bHIzZVFUZVYxY1FiZFhJY0F4X056TkFhR1ZpVTEzUG4zTVJlTWNiQjlEYmxrcUtOOFVPMmJWM0s1Tm9UcHVxaWg0VDVKaEs4cnZiVHBB0gGLAkFVX3lxTE9MYkxSRjJzVlpORDNMQWdPYTRJbExWVV9Rd2pJR01zNkdwaHU3QWxYRHV5TjBEVmRpSU5TNE1Xb0podWFBaFBObTZlVWkyQ04yU3Fhcy1BRFpZOF81SHh1U2NSM1Z6ak1rNGZhNFBrUVhpUWhLTnNseHZqdDVyeXlCYUNDU1VTMnpYVk9GS2kyLWlUQU5xbXlNUjFtZTBIRzMyZmVvbHlEX2RwN3REYkROTG5NVGV1R1BVcTBKYWlmTUlEZmxfMldiYndXX1YzYlBjdXBCQ2tkYzFMQm9HWUk4VGtVWDJKMXdjXzBaZ2ZXVmJQbTlneGxjTlZCR2NCN2VqQTZHaUVHY19FRQ?oc=5",
-    "published_at": "2026-12-07T16:59:19+00:00",
-    "fetched_at": "2026-12-07T17:07:10.780946+00:00"
-  },
-  {
-    "id": "a378071f332566116c60",
-    "headline": "ITAT Surat Allows Co-operative Bank's Bad Debt Provisions and Centenary Expenses",
-    "summary": "The Surat bench of the Income Tax Appellate Tribunal has allowed a co-operative bank's claims for bad debt provisions and centenary celebration expenses. The decision matters for co-operative banks and their tax advisers dealing with similar deductions. Because it confirms both items as allowable in this case, practitioners should review the full order before relying on it.",
-    "category": "Direct Tax",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/operative-banks-bad-debt-provisions-centenary-celebration-expenses-allowed-itat-surat.html",
-    "published_at": "2026-12-07T16:44:24+00:00",
-    "fetched_at": "2026-12-07T16:47:14.082685+00:00"
   }
 ]
