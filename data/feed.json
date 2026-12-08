@@ -290,6 +290,16 @@
     "fetched_at": "2026-12-08T15:47:21.895527+00:00"
   },
   {
+    "id": "bf975e52f6e14afd55fc",
+    "headline": "Karnataka HC: Inter-bank service charges not liable to TDS under Section 194H",
+    "summary": "The Karnataka High Court has held that service charges paid between banks are not liable to tax deduction at source under Section 194H of the Income Tax Act. The ruling affects banks and their tax teams who deduct TDS on commission or service charges, and gives them a basis to stop deducting on inter-bank payments. Advisers to banks may wish to review past deductions on such payments.",
+    "category": "Judgments",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVFdUSk9jN01McnFtYldQWE42SWdwS292X3ZMZXhCY2JPR3llWkNFMS1oZTh4RDVuZFlNLW5ETGZMYWUtN25uWFU5Nl9iNFowT2VvNUlmamxROTk5T3AyaWVNbUxURXMxdU41RTJLVHUxTDdQU1Y1SjltVlctSTV3ZThMVlFFU2ZnUEdXMzdmTTRDRDlwZ3BTc1JhNzJaYkRWRVppNA?oc=5",
+    "published_at": "2026-12-08T15:42:52+00:00",
+    "fetched_at": "2026-12-08T19:23:25.615470+00:00"
+  },
+  {
     "id": "e22d5029cbb20f5319b5",
     "headline": "Madras HC Treats Non-Compete Fee as Capital Receipt, Allows 60% UPS Depreciation",
     "summary": "The Madras High Court has held that a non-compete fee is a capital receipt rather than revenue income for tax purposes. The ruling also allowed depreciation at 60 per cent on the relevant assets. Taxpayers who have received or paid such fees, along with their advisers, should review how these amounts were treated in returns and assessments.",
@@ -2988,15 +2998,5 @@
     "link": "https://taxguru.in/income-tax/rs-70-crore-relinquishing-sue-not-taxable-capital-gains-mat-itat-ahmedabad.html",
     "published_at": "2026-12-07T20:40:47+00:00",
     "fetched_at": "2026-12-07T20:42:56.616838+00:00"
-  },
-  {
-    "id": "af549b15ba37ff7d04fc",
-    "headline": "Madras HC Holds Reassessment Beyond Four Years Invalid Without Fresh Tangible Material",
-    "summary": "The Madras High Court has held that a reassessment notice issued beyond four years is invalid where no fresh tangible material has been found. The ruling affects taxpayers facing belated reopening of assessments and the practitioners representing them. Practitioners should review older reassessment notices for this defect when responding to proceedings.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/reassessment-years-without-fresh-tangible-material-invalid-madras-hc.html",
-    "published_at": "2026-12-07T20:30:43+00:00",
-    "fetched_at": "2026-12-07T20:32:44.964234+00:00"
   }
 ]
