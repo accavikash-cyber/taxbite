@@ -1380,6 +1380,16 @@
     "fetched_at": "2026-12-08T16:03:08.573666+00:00"
   },
   {
+    "id": "8e50ad213d538735e59d",
+    "headline": "CESTAT Chennai: INR export proceeds via Vostro account meet convertible foreign exchange rule",
+    "summary": "The CESTAT Chennai has held that export proceeds received in Indian rupees through a foreign bank's Vostro account can satisfy the convertible foreign exchange requirement under the service tax export rules. Exporters of services receiving payments through such arrangements, and their tax advisers, may rely on this decision when defending export claims.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVDh5OUVkODFmM19QdVRMWkJwNjNNT0FiSUl3ZndGdUk4dzZhQk13WXpwNS1YSXpVZ0p6YWMtRW14dE9HR3hqVUxzcEp6MDZwYVhLY2U0aWtYUTl1cko5cVFoaDY0RTAzSjlkai1BWHBBTmR1c00weWZueC1yRUN2clVzVXlSV200TjBvRW5zWmJsYWxYQ3ZHUFlydzdqZ3l1RmFmTW9vWktFUV92Vjl6TXJfNkwydVl3UmF6aURxeVlCN1NLNml1V2hIR2J1ZFpkQ0pwS0hpMUdyM1RZeXBJeFVRNlBJUGpMRnRZalF6T2pqLXRnOW44TUpCOUpYb0h6eWVMWTZONm01MUR1?oc=5",
+    "published_at": "2026-12-08T11:54:00+00:00",
+    "fetched_at": "2026-12-08T18:06:28.780806+00:00"
+  },
+  {
     "id": "0b1da7b3e7b15cffd341",
     "headline": "CESTAT Rules Customs Duty Cannot Be Demanded Jointly From Two Assessees",
     "summary": "The Customs, Excise and Service Tax Appellate Tribunal (CESTAT) has held that customs duty cannot be demanded jointly from two separate assessees. The ruling clarifies that liability must be fixed on each importer or assessee individually rather than collectively. Customs practitioners and importers facing joint demands in show-cause or adjudication orders can rely on this view when contesting such demands before appellate authorities.",
@@ -1591,8 +1601,8 @@
   },
   {
     "id": "64b55ac4b221be6bfa56",
-    "headline": "CESTAT New Delhi sets aside penalty on director after related confiscation appeal succeeds",
-    "summary": "The CESTAT New Delhi has set aside a penalty imposed on a director under customs law after the confiscation order in a related appeal was itself set aside. Because the penalty depended on the confiscation, its reversal shows how outcomes in connected appeals can flow through to individuals. Customs practitioners and corporate officers facing similar director-level penalty proceedings should review the linked confiscation outcome in their cases.",
+    "headline": "CESTAT New Delhi sets aside director's penalty after related confiscation appeal succeeds",
+    "summary": "The CESTAT New Delhi has set aside a penalty imposed on a company director under customs law. The tribunal took this step because the confiscation order in a related appeal had already been set aside. Directors facing customs penalties linked to an overturned confiscation may seek similar relief. Customs practitioners and corporate teams handling show-cause matters should review how the linked appeal outcome affects personal penalty proceedings against directors.",
     "category": "Judgments",
     "source": "CAclubindia",
     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORFVDcnZ2WjRRalpXNlljZldyQTdOcE1RaDA3S2Z3MkU1cGxxTWxKTUx4VzJFNmZEQkdKeHVMY0IySjFETjVjemNPZ0R6a3FneHZMVWxxYkpBRjhGY0ZWZXNQbU4tb1hVM3psaW9rSmdFVVhFRldEbTZwcUVzTWtiYi1LSEtxZUZRM1FPSXU5R3Z4cElnd3Exa1R1RDlwcUNwWXNVVkNDS1c3WmJ0WEFUV09kTU56ZlhWWWxEQ1FzUVl0c3lDTF9pNmVwWnF2UC1GSkdaN2FRZ3NvSGppWVVKcWNrT1hjUUdqQ21qQXJlQWxYZw?oc=5",
@@ -2988,15 +2998,5 @@
     "link": "https://taxguru.in/income-tax/delayed-ae-receivables-require-separate-benchmarking-debt-free-companies-itat-chennai.html",
     "published_at": "2026-12-07T20:10:36+00:00",
     "fetched_at": "2026-12-07T20:17:06.293648+00:00"
-  },
-  {
-    "id": "acfa7e31d156a44402b6",
-    "headline": "ITAT Chennai: Delayed AE Receivables Need Separate Benchmarking Even for Debt-Free Companies",
-    "summary": "The Income Tax Appellate Tribunal in Chennai has held that delayed receivables from associated enterprises must be benchmarked separately for transfer pricing, even where the company is debt-free. The ruling affects companies with international related-party transactions and their transfer pricing advisers. Taxpayers should treat delayed AE payments as a distinct transaction requiring its own arm's length analysis.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaFhhdmtpeXUtYXJqRTR6YnV0anBYSHdlUERzVkFXYlREZXFvOUxzOU1tRDRVVFMwbUpNcm83cDNLVzR0SkdRSkFiUjhyRlJTaUNFWEhHV2pFeC1GWmQ3ZnZmZmdlWDRCNDNQc2I0N01xZ0Nsb01UNmx4VEZ1M1V2SEJuVkV2cVlLSm1jUExEcXYxcVp2dlpGRXlVRFowLUF6YTBPMVVldkYtZGJnWHNwOGJJUDBiR1V5YzhuVA?oc=5",
-    "published_at": "2026-12-07T20:10:36+00:00",
-    "fetched_at": "2026-12-07T20:17:13.107026+00:00"
   }
 ]
