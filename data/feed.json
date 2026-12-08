@@ -1,5 +1,15 @@
 [
   {
+    "id": "cf8d3ecf9325031c7bd6",
+    "headline": "Money2World guide explains LRS limits, forex GST and TCS under section 394",
+    "summary": "TaxGuru's explainer on ICICI Bank's Money2World service covers international money transfer fees, GST on forex, the USD 2.5 lakh LRS limit and the USD 1 lakh per-transaction cap. It also explains 2% and 20% TCS under section 394, with worked examples. The guide is relevant for advisers handling client outward remittances and forex payments.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/rbi/icici-bank-money2world-international-money-transfers-forex-charges-lrs-limits-tcs-explained.html",
+    "published_at": "2026-12-08T05:30:20+00:00",
+    "fetched_at": "2026-12-08T05:32:29.040576+00:00"
+  },
+  {
     "id": "e80ca154832927a4834c",
     "headline": "Govt eases customs clearance for UK Scotch whisky imports under CETA",
     "summary": "The government has eased customs clearance for Scotch whisky imported from the United Kingdom under the India-UK Comprehensive Economic Partnership Agreement, known as CETA. The change affects importers and trade teams handling UK Scotch whisky shipments into India. Clearance for these shipments is now eased under the CETA framework.",
@@ -2700,6 +2710,16 @@
     "fetched_at": "2026-12-08T05:27:36.732870+00:00"
   },
   {
+    "id": "25751dc9b7cafed4016d",
+    "headline": "CESTAT Delhi: Customs duty demand for delayed re-export under exemption held time-barred",
+    "summary": "The CESTAT New Delhi held that a customs duty demand arising from delay in re-exporting goods imported under an exemption was barred by limitation. The ruling affects importers who availed conditional customs duty exemptions and faced later demands for delayed re-export. Practitioners defending customs demands raised after the limitation period may rely on this decision. The report offers no further case particulars beyond the headline.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRWhIbTloRUx4NHg5WlBlZWFOMklvTDVLZVdiREUyWG94dlhEVERqcGdMMTNTanVWWWQtdEpfWlZ4cGxOMjczV2F2d25jeThzNGN6VjM3aGp4c3k5TDhQTTdKNkZWN0s4N1BsZDN2aVBCb3EwVGdhOGlUT3lMMm9wQkRLSGVERWU4RGZQbktSRC03dnl6NEtxVDdRdkVHQlRpYU9BLUNweUNNTGFra0hOdGZwd2VDSkE2Sms0YXM3OEUwbjNlTlFjN1V4ZW9idUs0dk1RdElBUmRyMWZVUXd2M0FOQkpTaFFhekoxOQ?oc=5",
+    "published_at": "2026-12-07T09:17:00+00:00",
+    "fetched_at": "2026-12-08T05:32:29.623237+00:00"
+  },
+  {
     "id": "f971a6653046ca7ba51f",
     "headline": "ITAT Jaipur: Trustee Rent Not Fund Siphoning Without Market Rent Comparison",
     "summary": "The Jaipur bench of the Income Tax Appellate Tribunal has held that rent paid to a trustee cannot be treated as siphoning of trust funds merely because it was not compared with prevailing market rent. The ruling matters for charitable and religious trusts, their trustees and tax practitioners handling assessments where such payments are questioned.",
@@ -2738,6 +2758,16 @@
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xVC01TmNSYjVNWTcwTnRCSU5wcE84YWstaFowc0NTdTZqZnZzVUp0dzlqSnoxcU1hc2YtQXFYN0NGTTlEOUcyZjJOcVVDMHBTYWl2aS1QN0dRakxqNW1HOWZDRExkdFY3VTQxQi1mYWhmNy1KajhqRDEwOE4zZw?oc=5",
     "published_at": "2026-12-07T08:43:37+00:00",
     "fetched_at": "2026-12-07T08:48:03.773065+00:00"
+  },
+  {
+    "id": "fd01a8dd3a5173f10ecb",
+    "headline": "CESTAT Bangalore sustains customs valuation enhancement only where parallel invoices support imports",
+    "summary": "CESTAT Bangalore held that customs valuation enhancement can be sustained only for imports backed by parallel invoices. The ruling matters for importers and customs practitioners facing enhancement where transaction value is questioned. Where parallel invoices do not support the enhanced value, the enhancement cannot be upheld. Practitioners should review import documentation, including parallel invoices, when responding to department enhancements and preparing Tribunal appeals.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdDBVeFZGbC1OQnFMb2k3LVhDZnRBSF9LWGRSbVAwanJ2ckp2QU83Wm5aeTRwUmctMm1KWFV3Z085WWJHM2N5Nm5vOW5udkNCZm9IZXAyWXRFdThnY2hkQk41RTdrcUMyNW50SnlxVHlqS1Jzb05GWGRTb0RWU2p0bFYzOWE4ZHFNRTZETjY0eTBOY21WRmt4OVlMTl9LdHlBZExJcDhiRHlNSDRtTk9iMjhGTlBlWFJ4Z1R0dXNud1JpSDgwNWcyVjl2R1FjYXdGRjZSaUY1Mjd1b3JuUmxJSUl2ZjdMNVk?oc=5",
+    "published_at": "2026-12-07T08:25:00+00:00",
+    "fetched_at": "2026-12-08T05:32:29.624120+00:00"
   },
   {
     "id": "0d14edcfec34641c62b3",
@@ -2968,35 +2998,5 @@
     "link": "https://taxguru.in/income-tax/non-receipt-section-154-order-justifies-appeal-delay-condonation-itat-agra.html",
     "published_at": "2026-12-07T06:11:36+00:00",
     "fetched_at": "2026-12-07T06:48:20.332808+00:00"
-  },
-  {
-    "id": "84cc11088508e0412b3c",
-    "headline": "ITAT Agra Condones Appeal Delay Where Section 154 Order Was Not Received",
-    "summary": "The Income Tax Appellate Tribunal at Agra has condoned a delay in filing an appeal because the taxpayer did not receive the order passed under Section 154 of the Income Tax Act. The ruling treats non-receipt of a rectification order as sufficient cause, which may help taxpayers whose appeal timelines were missed due to missing service of orders.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbWpRcVEyamw2ZHZuV3p3enpBTzltM29xZEltTjBXTTMzQVY0S3pYMHo2alYyNERYbzlzem9DS3VtcEFUQTRWX2RYSHlPbzhmVG1aQ2o3WXFGZlYydTZqRWNzZTBmaDVDb3B4ZDRjbGtXMFJGemlpUUY2SUJGSmJVTERWNGFnRVdnUFk1THRTT05QbUNQd1VfZ2U3TWZuYlhHN0loZmtaRk1SVDRZRlE?oc=5",
-    "published_at": "2026-12-07T06:11:36+00:00",
-    "fetched_at": "2026-12-07T06:48:25.574203+00:00"
-  },
-  {
-    "id": "106d447a108aa600fc0a",
-    "headline": "ITAT Jaipur Stresses Proof of Expenses Under Sections 69C and 40A(3)",
-    "summary": "The Income Tax Appellate Tribunal at Jaipur has stressed the need for proper evidence when claiming expenses and deductions under Sections 69C and 40A(3) of the Income Tax Act. Taxpayers must substantiate expenditure with adequate documentation, as unexplained expenses may be disallowed. Practitioners handling such claims should review supporting records before filing returns or responding to assessment queries.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/sections-69c-40a-3-proof-expense-deduction-claim-essential-itat-jaipur.html",
-    "published_at": "2026-12-07T06:02:35+00:00",
-    "fetched_at": "2026-12-07T06:37:52.868077+00:00"
-  },
-  {
-    "id": "7669b87ae72b7bb2dc3e",
-    "headline": "Supreme Court Upholds No Taxable Profit on Insurer's Replacement Option",
-    "summary": "The Supreme Court dismissed the revenue's appeal in an income tax case concerning insurance proceeds. It upheld the High Court's ruling that the insurance contract's nature changed once the insurer exercised its replacement option. Because of this change, no profit arising from the transaction was assessable to tax. The decision matters for taxpayers and practitioners dealing with insurance replacement settlements.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aQmV3WFU3Zml6RGFuZjB3b3hWbnFxZG12dmVlaXJtNnQ2N1p1RDk3b1dBU0JtUkZ6OEhOQVNBbnBraWV1VjR1aGNkeFhvZnQxczhNNVdJQU1qc0RleHFXajBfZV9DZw?oc=5",
-    "published_at": "2026-12-07T05:52:53+00:00",
-    "fetched_at": "2026-12-08T03:36:22.369141+00:00"
   }
 ]
