@@ -1,5 +1,25 @@
 [
   {
+    "id": "1ada202917d7463abe42",
+    "headline": "RBI Proposes Enhanced Loan Interest Rate Disclosures for Commercial Banks",
+    "summary": "The RBI has released a draft sixth amendment proposing standardised disclosure of loan interest rates, annual percentage rate (APR), benchmarks and microfinance terms by commercial banks. If finalised, the requirements take effect from 1 April 2027, affecting banks and their borrowers, including microfinance customers. Banks and lenders should review the draft and prepare systems for the new disclosure formats.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/rbi/rbi-draft-sixth-amendment-2026-enhanced-loan-interest-rate-disclosure-requirements.html",
+    "published_at": "2026-12-08T17:23:44+00:00",
+    "fetched_at": "2026-12-08T17:24:43.404862+00:00"
+  },
+  {
+    "id": "3dec04ea1210e5f762d6",
+    "headline": "Breach of Warranty and MAE as Grounds to Refuse Closing",
+    "summary": "TaxGuru explains how breaches of warranties and material adverse effect (MAE) clauses can serve as grounds for a buyer refusing to close an acquisition under Indian law. The piece covers buyer termination rights, indemnification and materiality thresholds in mergers and acquisitions. Relevant for corporate finance teams and advocates reviewing deal documentation.",
+    "category": "MCA/Company Law",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/company-law/breach-warranty-material-adverse-effect-grounds-refusing-close.html",
+    "published_at": "2026-12-08T17:22:15+00:00",
+    "fetched_at": "2026-12-08T17:24:43.405113+00:00"
+  },
+  {
     "id": "b463b72554a75404e6ef",
     "headline": "GST Section 130 Cannot Be Invoked Automatically For Missing Delivery Challan",
     "summary": "A TaxGuru analysis explains that confiscation under GST Section 130 cannot be invoked automatically when a delivery challan is missing. It covers the interplay of Sections 129 and 130, detention of goods, judicial safeguards against overreach, applicable penalties, and the appellate remedies available to taxpayers facing such action. The piece is useful for GST practitioners handling detention and confiscation proceedings in transit cases.",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/itat-delhi-upholds-deletion-rs-4-88-crore-share-capital-addition-section-68.html",
     "published_at": "2026-12-07T18:59:24+00:00",
     "fetched_at": "2026-12-07T19:02:35.044370+00:00"
-  },
-  {
-    "id": "dde81b1ce46674469c60",
-    "headline": "SpiceJet auditor resigns citing insufficient audit evidence",
-    "summary": "SpiceJet's auditor has resigned, citing an inability to obtain sufficient audit evidence for the airline's accounts. The resignation matters to audit committees, auditors and compliance teams tracking SpiceJet's financial reporting and governance. Audit evidence gaps can affect whether financial statements give a true and fair view, so practitioners advising listed companies should examine the reasons cited and the company's response.",
-    "category": "Audit/ICAI",
-    "source": "ICAI",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcEtTRHp1XzBZeF8tVnVlYVZBQ2lLRDJsd3R2WGVBaDhybE1vVFFKd2xQUTB1djhjYmtBWHB2cWs4YTFNQ2ROZWI5Z0hiTVBZYko4dGFYdmt6ZWVteDE1c2ZwQnMzYngzTjdlSGV0b0JOMXZoOHd1bmlsZzliUW51NVFzVWdRSGpvVVUyUm5qbDZjcTNDY2RQVG4zbC1IcFREeUdURERjdlIyQWNxdzZoX2FGbkc4U0FMcWtHZy1ldHVua1lNTGRoU0hUNHVlbUVtamxLaEZKdWRNaFNrODVXR1RxYlk5Nnls0gHuAUFVX3lxTE1NVVJWSE5pTWdvekZ1dXh3ZWNWU0JHSlFVNExNdEQzd2FkZzRnbDU3ZkFrQk5lY0JUU3F1TVVyX3BHWVBBa0l3b0pZakJZQVlPZkd3UkNoVUFCcVN3ODVEZ1V1aDFfYWktUVdjZDdYRjlENnlDQ2RyY1RFelllQ0RaTUFOUUJNYnA3MksyYlZZeW80QlVvX3ZyUUJXdFFZOXpKRUEtVUlYSk9UQkFBZFRsNF92R2lpMEFaQUJaRzNRN3E3RkFKUWc4WXZFbzFWSlFzdW1zWTY3RnlVMEwteEk4WVpLdUtlMUlKR1lGblE?oc=5",
-    "published_at": "2026-12-07T18:58:59+00:00",
-    "fetched_at": "2026-12-08T11:30:32.857576+00:00"
-  },
-  {
-    "id": "4fab5c0e2b4624c9a95c",
-    "headline": "No Section 68 Addition Once Identity, Creditworthiness, Genuineness Proven: P&H HC",
-    "summary": "The Punjab and Haryana High Court held that no addition under Section 68 of the Income Tax Act can be made where the identity of the creditor, its creditworthiness and the genuineness of the transaction are established. Section 68 deals with unexplained cash credits. Tax practitioners handling assessments involving credits should note this ruling.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/no-section-68-addition-identity-creditworthiness-genuineness-established-punjab-haryana-hc.html",
-    "published_at": "2026-12-07T18:44:59+00:00",
-    "fetched_at": "2026-12-07T18:47:06.723265+00:00"
   }
 ]
