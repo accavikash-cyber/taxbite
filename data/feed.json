@@ -1,5 +1,15 @@
 [
   {
+    "id": "ce42233de9da16f7c844",
+    "headline": "GSTR-9 Table 8A Mismatch: ITC Reconciliation Guide for FY 2025–26",
+    "summary": "A TaxGuru guide explains how to resolve GSTR-9 Table 8A mismatches for FY 2025-26 through invoice-level ITC reconciliation. It covers Table 8D checks, reclaiming credits, blocked credit treatment and frequently asked questions. Relevant to taxpayers and practitioners filing GST annual returns for FY 2025-26 and matching ITC figures.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gstr-9-table-8a-mismatch-itc-reconciliation-guide-fy-2025-26.html",
+    "published_at": "2026-12-08T12:34:34+00:00",
+    "fetched_at": "2026-12-08T12:36:15.929800+00:00"
+  },
+  {
     "id": "01a1cdfd4fefc22d87e6",
     "headline": "SEBI Settlement Order in Trafiksol ITS Technologies Limited Matter",
     "summary": "SEBI has issued a settlement order in the matter of Trafiksol ITS Technologies Limited, listed under its enforcement orders published in December 2026. The order concludes settlement proceedings against the company. Compliance teams, advisers and investors tracking SEBI enforcement actions should read the full order for its terms, obligations and any directions issued.",
@@ -51,8 +61,8 @@
   },
   {
     "id": "a4650f2195a58a7c8845",
-    "headline": "Missed 31 December deadlines? Options for belated and revised ITR for AY 2026-27",
-    "summary": "Taxpayers who missed the 31 December due date for filing income tax returns for AY 2026-27 still have options. A belated return can be filed under the Income Tax Act, and a revised return can correct errors in an already filed return. An updated return may also suit eligible taxpayers. Tax practitioners should review each client's position and advise on the correct route before time limits expire.",
+    "headline": "Missed 31 December deadlines? Options for belated and revised returns for AY 2026-27",
+    "summary": "Taxpayers who missed the 31 December due date for filing income tax returns for AY 2026-27 still have options. TaxGuru explains how belated, revised and updated returns can be filed, and the conditions that apply to each. The guidance is relevant to individuals, businesses and professionals who need to complete or correct earlier filings.",
     "category": "Due Dates",
     "source": "Due dates",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSmJ3QkFYTi16MmhLUnVoOWxfNmRWWlJPbjl5aWloYTJMWjJOMjVnLXdsSTBMYm5MaHVka0pYOGRkaG4zeExySUU5d0dMT3ZmTlRKR0wzOU9HQVZVQ2puc0ZHT0NWNzFIeFpVNl81M0U2VHdvN2p2RWJTRE9Pc1g4VGpBU0JJM0s2cTEtV2xPRU1SX2tqYWxjaGhQN1pwMTFDVUV1bmxGYWI?oc=5",
@@ -2988,15 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcVZYSVpOQ3VORjNYS3pDRWlEMWNDczdIM184Z21QRm5SeUFiMnRYNmdMTlplc2x5R1FUeEdjMEMydS1XNi1yYTFGeEpmUGFCbEVrb1pydEU3YlRHbXlZQ241Tm83T1dES25MU05QWFdKUmFwOWRlT1o1REZRSzdwb0FEeDVlSm1fNTR0UUhYVkl2RjJyRDI3SjYtZndBS2dGaloycVpYVnVPZEZqVF9xaHVGZWpwNHpHTjBPM1F6Y3NBaVU4X1BuMDNKU0hwajR2T3psRm9RMU5YYTczdDZWUzk2SXJVZTIyRnZ2NUdiaU9EZlIxY0JJMw?oc=5",
     "published_at": "2026-12-07T10:59:00+00:00",
     "fetched_at": "2026-12-07T11:08:47.177379+00:00"
-  },
-  {
-    "id": "bab823cd9e592d1cd7d7",
-    "headline": "No Section 68 Addition for Recorded Sales or Debtor Recoveries: ITAT Jaipur",
-    "summary": "The Income Tax Appellate Tribunal, Jaipur, held that no addition under Section 68 can be made for amounts that correspond to recorded sales or recoveries from debtors. The ruling is relevant for assessees and tax practitioners facing unexplained cash credit additions where sales records or debtor receipts support the credits. Practitioners handling similar disputes may find this decision useful.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/no-section-68-addition-recorded-sales-debtor-recoveries-itat-jaipur.html",
-    "published_at": "2026-12-07T10:57:34+00:00",
-    "fetched_at": "2026-12-07T11:24:29.558728+00:00"
   }
 ]
