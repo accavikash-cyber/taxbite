@@ -720,6 +720,16 @@
     "fetched_at": "2026-12-08T21:04:42.138014+00:00"
   },
   {
+    "id": "5badcac84159662a8cac",
+    "headline": "CESTAT Chandigarh: Commissioner cannot appropriate pre-deposited duty and interest after dropping SCN proceedings",
+    "summary": "The CESTAT Chandigarh has held that a Commissioner cannot appropriate duty and interest pre-deposited by an assessee once show cause notice proceedings are dropped. The ruling affects central excise assessees and their advisers who made pre-deposits during adjudication. Where the demand no longer survives, the amounts already paid cannot be adjusted against other dues. Practitioners should review pending pre-deposit positions in similar matters.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQcXdDOUl1NDR0UTFWTC01OEx3d1dfRFNSMzhDMlctVDBxV3BHOWhzTUxIQl90bEhXNUI3ZG5jNlRCMmJ6YkJOUlo1NkVjTTFMck10c2RqbU9jR1NtMVdtMU1uQVNMcXpNUlNDMVNzYjRuQzA5NmFWUGt2RWdYdXpMM2xqZEpYNFQ3Uk1Md2ZENVNWeXB3bHZNbGdvRWdmUXN5enhpLVQ3YzZmaUJrMXU1clhwcFpfV0NEb0swc2diMHVhemE4b2luYno4SVlxUHRrMTNIMmNkbW5JQ0pmelRMZjE1am9zZ1RGWk4xMy1FVGt4S2FRM1A0WkFfV094M0xleWhtc013?oc=5",
+    "published_at": "2026-12-08T13:27:00+00:00",
+    "fetched_at": "2026-12-08T21:09:42.687289+00:00"
+  },
+  {
     "id": "4828d7d9c890d0e4863a",
     "headline": "Karnataka HC: FAR-Based Comparable Exclusion Raises No Substantial Question",
     "summary": "The Karnataka High Court has held that excluding a comparable from a transfer pricing set based on functional, asset and risk (FAR) analysis raises no substantial question of law unless the exclusion is perverse. Affected taxpayers and revenue authorities should note that such comparable exclusions will rarely be disturbed in appeal, as courts defer to reasoned FAR-based findings.",
@@ -1871,8 +1881,8 @@
   },
   {
     "id": "6b54974bb2795ac69170",
-    "headline": "CESTAT Allahabad: Form 26AS-based service tax demand unsustainable without establishing taxability",
-    "summary": "The CESTAT Allahabad has held that a service tax demand based solely on Form 26AS data is unsustainable where taxability has not been established. Tax authorities cannot rely merely on amounts reflected in a taxpayer's 26AS statement to raise a demand. They must first show the amounts are actually taxable services. The decision affects businesses and practitioners facing service tax notices built on mismatched 26AS figures.",
+    "headline": "CESTAT Allahabad: Form 26AS-based service tax demand fails without establishing taxability",
+    "summary": "CESTAT Allahabad has held that a service tax demand based solely on Form 26AS data is unsustainable where taxability has not been established. The ruling means revenue authorities cannot rely only on receipts reflected in 26AS to raise demands. Service providers and their advisers should examine and document the taxability of each receipt before responding to similar show cause notices.",
     "category": "Judgments",
     "source": "CAclubindia",
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNlRhc2hoaEhnSnhDRTM4NmxaeU5rSkJyVFM1TzlLcmxaTWZKUzdBeGplemFjcjR3NFp5a2c4VWdvb2V4NHQyZFJ6MU5PcjNwMUdqV3NvUnBkY0lYOHE0TzgwTWpIaFAzSUlnSmpHakg4bHVETEZDZjZrREU1U1l4MXlVU3FKWTBmSUttb2pZcGhSbXJtMWxIanpQd0Zja2NRS0s4ek1VTWdZTnJpTnppcEJkUGxVMFlxLUswZjh3QUlOV2hBOGJESVYxeVNkT2lPM1B4OW5hWVhZUGNNMDRpM3gtdFR2RjA1VU5sdXktaGZJWEZPRHc?oc=5",
@@ -2988,15 +2998,5 @@
     "link": "https://taxguru.in/income-tax/itat-gross-deduction-section-35-2ab-restricts-corporate-guarantee-commission-0-5-percent.html",
     "published_at": "2026-12-07T22:10:31+00:00",
     "fetched_at": "2026-12-07T22:15:43.911112+00:00"
-  },
-  {
-    "id": "35761499435fd8f20fe8",
-    "headline": "ITAT Kolkata Restricts Corporate Guarantee Commission to 0.35% for Actual Period",
-    "summary": "The Income Tax Appellate Tribunal, Kolkata, has restricted the commission paid for a corporate guarantee to 0.35 per cent, calculated only for the actual period the guarantee remained in force. The ruling is relevant to practitioners advising corporate groups on transfer pricing and deductibility of guarantee commission.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/corporate-guarantee-commission-restricted-0-35-percent-actual-guarantee-period-itat-kolkata.html",
-    "published_at": "2026-12-07T22:00:28+00:00",
-    "fetched_at": "2026-12-07T22:05:45.140408+00:00"
   }
 ]
