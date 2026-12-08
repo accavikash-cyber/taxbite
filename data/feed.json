@@ -1,5 +1,35 @@
 [
   {
+    "id": "f21070073cee9b89ffbe",
+    "headline": "CESTAT Delhi: No Service Tax on Automobile Dealer Incentives and Trade Discounts",
+    "summary": "The Delhi bench of CESTAT has held that service tax is not leviable on incentives and trade discounts paid to automobile dealers. The decision affects automobile manufacturers and dealers dealing with service tax demands on such payments. Those with pending disputes over dealer incentives can rely on this ruling in appeals and related proceedings before tax authorities.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/service-tax/no-service-tax-automobile-dealer-incentives-trade-discounts-cestat-delhi.html",
+    "published_at": "2026-12-08T16:40:11+00:00",
+    "fetched_at": "2026-12-08T16:44:04.839314+00:00"
+  },
+  {
+    "id": "5eb95b838e30f590740d",
+    "headline": "ITAT Delhi Restricts Corporate Guarantee Commission to 0.5% Instead of 1.3%",
+    "summary": "The Income Tax Appellate Tribunal, Delhi Bench, has restricted the commission charged on a corporate guarantee to 0.5 percent instead of the 1.3 percent adopted earlier. The ruling affects companies giving guarantees for group entities and transfer pricing practitioners who benchmark such arrangements. Tax teams handling related-party guarantee fees should review pricing and documentation in light of this decision.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-delhi-restricts-corporate-guarantee-commission-0-5-percent-1-3-percent.html",
+    "published_at": "2026-12-08T16:39:39+00:00",
+    "fetched_at": "2026-12-08T16:44:04.839516+00:00"
+  },
+  {
+    "id": "7080c2d8d8e3e340922c",
+    "headline": "Delhi HC Directs IT Department to Examine ₹1.25 Crore Cash Property Deal",
+    "summary": "The Delhi High Court has directed the Income Tax Department to examine a ₹1.25 crore cash property transaction. The direction is relevant for tax practitioners advising clients on property deals involving cash payments. Practitioners should review how such transactions are documented and reported, as the department must now examine this deal under the court's direction.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/delhi-hc-directs-income-tax-department-examine-rs-1-25-crore-cash-property-transaction.html",
+    "published_at": "2026-12-08T16:38:50+00:00",
+    "fetched_at": "2026-12-08T16:44:04.839628+00:00"
+  },
+  {
     "id": "a528fe7fbd754b9ca6a2",
     "headline": "P&H HC Quashes Section 148 Notice That Ignored Disclosed Commission and Reply",
     "summary": "The Punjab and Haryana High Court has quashed a notice issued under Section 148 of the Income Tax Act for reassessment. The court found the assessing officer ignored the commission income the taxpayer had already disclosed, along with the taxpayer's reply. The ruling matters for taxpayers and practitioners facing reopening notices where disclosed income was overlooked.",
@@ -1208,6 +1238,16 @@
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHZoMDRfQzgwbENWdTAwVlozMER5US15eDUzaExzOGJRbTFSdjZKOXhmQUhYZTZzbmFRYzVGejFtcGFGRm9McGtmN3lZZDVDNDZlVjJGYXJ1SDZ5eXJMSjJoZzQzakswNkMwSVJ3TkhWM1NrM1lQTWpmUE9kcUdsTzNEd1lJc25pVS1ablA3RW01RVh6MXFxajVnNE1NZ1g0Q1ZwX2V1RG5MOHJrS19v?oc=5",
     "published_at": "2026-12-08T12:03:53+00:00",
     "fetched_at": "2026-12-08T12:05:31.693981+00:00"
+  },
+  {
+    "id": "578048eb6565e87bd28e",
+    "headline": "Supreme Court Bars Adding Unpaid Excise Duty on Bonded Sugar Stock to Income",
+    "summary": "The Supreme Court has held that unpaid excise duty on sugar stock kept in bond cannot be added to a sugar manufacturer's taxable income. The ruling clarifies that such duty liability does not form part of the taxable income computation. Tax practitioners and companies holding bonded sugar inventories should note the decision when assessing income tax additions linked to unpaid excise duty.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ydGlKeFZXYUh0WE5kLUlOWWhhOXN5VWRjVllkbk1DTGhqVVNVUXIxY0tTcVB6SVlxNGZreHFLaDlOdzg1MndtcWxsTmNHS0VuM0JtMVdDWlBVQ0wxVm5JaFRHaHU?oc=5",
+    "published_at": "2026-12-08T11:58:45+00:00",
+    "fetched_at": "2026-12-08T16:44:12.385105+00:00"
   },
   {
     "id": "a24089f794934285cf49",
@@ -2958,45 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdVJPWExqU01mVXB5NWVOQ3ZwU244VGRrcXAtVGZBUUlkbkZFVnZycWRKeWEzSm5EcG83NDFwR1JfWG1yMmtIeHlFRUkyRGJHZUFidHFncHlUWE5wRU9OdW1ZX1Q0SFViVjQ1Y0tXQjlFbXo5ZXVsVi10eE5RaFhzQWNsdERBc3VxRnJ6RExTRVE?oc=5",
     "published_at": "2026-12-07T17:44:45+00:00",
     "fetched_at": "2026-12-07T17:53:03.507475+00:00"
-  },
-  {
-    "id": "6424ecb41297e2e4c6b8",
-    "headline": "Calcutta HC: Delay in dissenting arbitrator's opinion does not invalidate majority award",
-    "summary": "The Calcutta High Court has held that a delay in a dissenting arbitrator's opinion does not render a majority arbitral award invalid. The ruling clarifies the position for parties and practitioners involved in arbitration proceedings where one arbitrator dissents. It means a majority award is not open to challenge merely because the minority opinion was filed late.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/delay-dissenting-arbitrators-opinion-not-invalidate-majority-arbitral-award-calcutta-hc.html",
-    "published_at": "2026-12-07T17:39:32+00:00",
-    "fetched_at": "2026-12-07T17:42:51.598978+00:00"
-  },
-  {
-    "id": "7658bd232f3de25f81d0",
-    "headline": "Allahabad HC: PMLA cannot retain seized cash merely for tax evasion inquiry",
-    "summary": "The Allahabad High Court has held that PMLA authorities cannot keep seized cash merely because an inquiry into tax evasion is pending. The ruling matters for taxpayers and advocates handling cases where cash is seized under the Prevention of Money Laundering Act, as it limits retention on the tax evasion ground alone.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/pmla-authorities-cannot-retain-seized-cash-tax-evasion-inquiry-allahabad-hc.html",
-    "published_at": "2026-12-07T17:38:58+00:00",
-    "fetched_at": "2026-12-07T17:42:51.599186+00:00"
-  },
-  {
-    "id": "5e19c8aeaaf893181b99",
-    "headline": "ITAT Pune Quashes Section 270A Penalty for Failing to Specify Misreporting Limb",
-    "summary": "The Income Tax Appellate Tribunal, Pune, quashed a penalty under Section 270A of the Income Tax Act because the assessing officer did not specify which misreporting limb was being invoked. The ruling matters for taxpayers facing under-reporting or misreporting penalties, and for assessing officers who must clearly identify the specific limb of Section 270A(9) relied upon in the penalty order before levying any penalty.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-270a-penalty-quashed-non-specification-misreporting-limb-itat-pune.html",
-    "published_at": "2026-12-07T17:29:05+00:00",
-    "fetched_at": "2026-12-07T17:32:59.774421+00:00"
-  },
-  {
-    "id": "692983aa4bb13feb8d4f",
-    "headline": "ITAT Pune Quashes Section 270A Penalty for Failure to Specify Misreporting Limb",
-    "summary": "The Income Tax Appellate Tribunal, Pune, has quashed a penalty under Section 270A of the Income Tax Act because the assessing officer did not specify which misreporting limb was being invoked. Taxpayers facing under-reporting or misreporting penalties should note that a notice or order lacking clear specification of the applicable limb may be vulnerable to challenge before the tribunal.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZUxyaTlZeUZ5T1Z0OUU5WG9CS0NzVktRQm16SlpleDhITHRQNTRnNnlTcWZBSzNiOWU5c2pZbFpXclc4SEVKRnFNbjlfS2ZFMlpLVDRoZlNQYldqTDZKcHprT0wyT01Lekt2cUNvSVhwNkVKZU5GaXEzOGdMVHV5akdKd0dJbHhRamJNM2hTNnpTYkw4dFVUcmpkTUhtTFZSM2p6cVh5NWVFTUdiSHc?oc=5",
-    "published_at": "2026-12-07T17:29:05+00:00",
-    "fetched_at": "2026-12-07T17:38:00.515046+00:00"
   }
 ]
