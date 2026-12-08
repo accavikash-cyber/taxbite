@@ -1,5 +1,25 @@
 [
   {
+    "id": "20c16b2b5fc3797eae5f",
+    "headline": "CBIC allows bulk Scotch imports from UK without bank guarantees",
+    "summary": "The Central Board of Indirect Taxes and Customs (CBIC) has allowed bulk imports of Scotch from the UK without bank guarantees amid a customs classification dispute. The relaxation affects importers bringing bulk Scotch consignments from the United Kingdom into India. Customs classification determines the duty applicable to imported goods.",
+    "category": "GST/Indirect",
+    "source": "Customs",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYTlBSXZONnVUX0NVRnhXNUUyZWxlNkVmdmRaRkJ6c1BXLVAyQWo1bHhDZUhsZm1jZjBfUEVXNkpmNnk0X2NfYjlOOW5OLWdiQ3lsVnpPN0pJdFZVMTZXUFpYdk8wN0pwYmpfNVpEakZWeUw1aEl6eTJUbGVSTWxIUGJrUnhvVEpVWUpsLUNYOE1OdUwxV21tb25sOEg4ZFRfRmZ6VC1aRjNac21nanRHUHNvOWlCaDRUX3VUTW54YWJ6ZldPSEczMUhCb2o3d1RfWVh6SW9lbEMyeUpZWEJFaUVMM1U?oc=5",
+    "published_at": "2026-12-08T04:50:00+00:00",
+    "fetched_at": "2026-12-08T04:52:45.922926+00:00"
+  },
+  {
+    "id": "325d1d8460bccec94107",
+    "headline": "Supreme Court stays HC ruling that struck down Section 147A of Income Tax Act",
+    "summary": "The Supreme Court has stayed a High Court ruling that declared Section 147A of the Income Tax Act unconstitutional. Because the stay is in place, the High Court's decision does not operate for now. Assessing officers and taxpayers affected by this reassessment provision should track further hearings before the Supreme Court takes a final view on the matter.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVzR4V3FUZF9HSDE2TU1VakgxZTZ1b0lCYXhwZ1ctNC1ZbEkzY3dQRk5IM21qLWcxX1BGbzh1ZG45SFc1ZlhhMUZ2eWhnYkNiV2lvVEVYWlk3a01Mb2FkVGRCRXZLVzZzTy1jNHdRZ3VjMHQ3cDRBLVAtYlJwZ1pJRg?oc=5",
+    "published_at": "2026-12-08T04:44:55+00:00",
+    "fetched_at": "2026-12-08T04:52:46.890294+00:00"
+  },
+  {
     "id": "e6a4431316f6452f58f0",
     "headline": "Madras HC: CPC Cannot Restrict TDS Credit Without Prior Section 143(1)(a) Notice",
     "summary": "The Madras High Court has held that the CPC cannot restrict TDS credit during ITR processing without prior notice under Section 143(1)(a). The ruling affects taxpayers whose TDS credits are restricted while their returns are being processed, and practitioners handling such filings. Tax professionals dealing with CPC intimations should note the limit on such restrictions.",
@@ -21,8 +41,8 @@
   },
   {
     "id": "efd16a8f2008a45ae926",
-    "headline": "ITAT Hyderabad Rules for Homebuyer on Cash Refund from Flat Booking Cancellation",
-    "summary": "The Hyderabad ITAT ruled in favour of a taxpayer who received a Rs 17 lakh cash refund from a real estate developer after cancelling a flat booking. The Income Tax Department had treated the deposit as unexplained money. The tribunal stressed proper documentation and accepted the taxpayer's explanation, granting tax relief. Tax practitioners handling similar cash refund assessments can note the documentation that helped rebut the addition.",
+    "headline": "ITAT Hyderabad Rules for Homebuyer on Cash Refund From Cancelled Flat Booking",
+    "summary": "The Hyderabad ITAT has ruled in favour of a taxpayer who received Rs 17 lakh in cash from a real estate developer after cancelling a flat booking. The Income Tax Department had questioned the cash deposit as unexplained money. The tribunal stressed proper documentation and accepted the taxpayer's explanation, granting tax relief. The ruling offers a useful reference for practitioners handling cash refunds from property cancellations.",
     "category": "Judgments",
     "source": "ET Wealth Tax",
     "link": "https://economictimes.indiatimes.com/wealth/tax/homebuyer-cancels-flat-booking-gets-17-lakh-refund-in-cash-but-it-dept-questions-deposit-why-he-wins-at-itat-hyderabad/articleshow/136547893.cms",
@@ -148,6 +168,16 @@
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNmxGbTc5WGt1UllzaWFWV21TbldIZWhHMFczNjZaLXlvNDBVM2dLUWNPMkFlTVNkZDlGWmo5eTUycnRQTmpKZXRMTld2TTJLRG9JanBlQWc1bzFOd2hIM2tLbV9xVWE4dkJZX2RGMDZYcFRjTExpVHY3VzZ5Q3BzYzhpa0FvRlRMRWJ2UnBxYWJCUHIzOFk1ZE1reG9rNm5vc3BEanJQdkNWRzQ1TUdDRkhmNWh6WGJmcVRRcjJINmd2OEFjc216dDZ2TElyZ0N5Z2dpTGN3?oc=5",
     "published_at": "2026-12-08T03:27:00+00:00",
     "fetched_at": "2026-12-08T03:36:18.746106+00:00"
+  },
+  {
+    "id": "2c13fb076d84e9c37e16",
+    "headline": "TaxGuru lists 165 legal compliances and updates for December 2026",
+    "summary": "TaxGuru has published a list of 165 legal compliances and legal updates for December 2026 in India. The compilation serves chartered accountants, tax practitioners and corporate finance teams as a single reference for planning December filings and deadlines. Consult the original list for individual due dates and provisions.",
+    "category": "Due Dates",
+    "source": "Due dates",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdjc1VEU0cmF4bHpYbkhfdU1yTE0wOXV5aWRuYWExMXRpM20xV1I3RkotLVBRNGpVdFRCb2pxZk5PQ2tpZjU1UTZGWmZXdjhTUmlwR3JtX2JKTkpNbGlvTFIzZkFqY21QZVZDZzdsSUZsQ3RmZHBnd1locndRWU5pSTFn?oc=5",
+    "published_at": "2026-12-08T03:26:54+00:00",
+    "fetched_at": "2026-12-08T04:52:47.133589+00:00"
   },
   {
     "id": "c5e808d5719bf00f59a2",
@@ -2968,35 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU2M3cHJ6VDVUa181MHdhY3NzRUhfOFozOGVrbmFLd201M0NnS3NvLXQ5TzBqV3I5ZkFuaVdGd0twdGRBbGY5V0RpTDNlcFZTMC13eWh2Z3BaU1V3dzZKdlYwSjJidWxNNjRRRzkxS3ZycFpQUmJmLWpnV01Nc0VVd1VMZmhrUkFSdjJyRlV3TmJoMjdWUjY4MlZ2YXlKMDhkbWlJdTBYd2xzVWhzMkt2OXZXa0lHQVZUbjhUN3JYZ19GYlJoVjhNZFJBeWNSaTFnVUdFdEtR?oc=5",
     "published_at": "2026-12-07T03:35:00+00:00",
     "fetched_at": "2026-12-07T03:41:44.975626+00:00"
-  },
-  {
-    "id": "88085112404888d38160",
-    "headline": "SEZ, EOU or DTA for a New Factory: Post-Budget Tax Comparison",
-    "summary": "A CAclubindia article compares tax and customs treatment for a new factory in 2026-27 across three options: a Special Economic Zone, an Export Oriented Unit and the Domestic Tariff Area. It examines the position after the Budget, covering direct tax and customs duty considerations for each set-up. Finance teams planning manufacturing capacity in India will find it relevant.",
-    "category": "Other",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWXBxWWQxRXJQVHdxeU9XRlhFa29kNkpsRDJwdG11UEtfejEtc1oyLWRlSS1GZ1lSRFd4LWdpc3g1V3kySTdfVFMzaU9aSUl6RHpzenNqY3JoZTJUTU5SOTRNc3hTR0JFcUVQY0tpZFZiTlVjMmNwOHR2cU9UbGNycHRqRTdrY05IUjVFU05Ec2tQS0dtcjZ6X0l1UXJuSjF4aG5PeGE1anpDckxNTUhNaWcwSGdOaGJYLW5WSExVRTRxMXY2MVM4YXVaMnMtYWc?oc=5",
-    "published_at": "2026-12-07T03:35:00+00:00",
-    "fetched_at": "2026-12-07T03:41:44.975883+00:00"
-  },
-  {
-    "id": "efefca8fbdbfc76fd71e",
-    "headline": "RBI Raises Rates by 50 bps: Costlier EMIs, Better FDs",
-    "summary": "The Reserve Bank of India has raised its policy rate by 50 basis points, a move that makes loan EMIs costlier for borrowers while offering better returns on fixed deposits. Borrowers, depositors and corporate finance teams will feel the effect in loan servicing and treasury planning. Advisors should review client borrowing costs and cash-flow projections.",
-    "category": "SEBI/RBI",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPampTbm9VNzVQVEtKeVN0NFo0Q0M3X3FTSGk2Sjh2YlpGNTA3UnpPTzRZazdBcTdweWdpMDlaQk13c0hXdlJhTmxHbUg1bGZ2SDZycnk5NXJuM1RDcnFlaEFKWFUxaTRhMFpxX3ppYzRZYVhBQmZTNGlQd3g1NGpRLVFfX1RYN0ZCWlhtRU1BRlRPQXBkWVJKUnNSQUgtT2tiVjNN?oc=5",
-    "published_at": "2026-12-07T03:35:00+00:00",
-    "fetched_at": "2026-12-07T03:41:44.975968+00:00"
-  },
-  {
-    "id": "3e2b13c4a4514b76e7f7",
-    "headline": "Supreme Court Upholds State Tax Provisions Against Transport Association Challenge",
-    "summary": "The Supreme Court has upheld the validity of certain state tax provisions that a transport association had challenged, affirming the taxation rules. The ruling means the contested state tax framework remains in force, which matters for transport businesses and their advisers. Practitioners handling transport operators' state tax matters should note the challenge was rejected.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UUXNBUU9wQkltRkF1NjJneVJXNHA1NzV3WlJWdHd1cjhjZXhkcWVOTEw2ZTA2RHVUbzZSeDBOdUNsUDQ2bEU2cm9Bb0ZJT1d3dHJzaGY2Tl9BMDZ6dVNjNWZtX1lXUQ?oc=5",
-    "published_at": "2026-12-07T02:12:29+00:00",
-    "fetched_at": "2026-12-07T15:19:08.777941+00:00"
   }
 ]
