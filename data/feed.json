@@ -710,6 +710,16 @@
     "fetched_at": "2026-12-08T19:39:14.948388+00:00"
   },
   {
+    "id": "44e12eebd8afc1f249e8",
+    "headline": "Co-noticee Rule 15 penalties fall once main noticee settles under SVLDRS, says CESTAT Chandigarh",
+    "summary": "The CESTAT Chandigarh has held that penalties imposed on co-noticees under Rule 15 of the Central Excise Rules cannot survive once the main noticee has settled dues under the Sabka Vishwas (Legacy Dispute Resolution Scheme), SVLDRS. The ruling gives relief to co-noticees penalised alongside a principal noticee that completed settlement under the scheme.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNd29QcUF0MG12WFdKa3hVeG1OWnF2WXpIX2VTNzROUVIzeXVLdzNfeWhkWVFtQ3ZRb3dUdS1qb2ZpNndkSmcxNEI4eUdoQ3FlemJ6elM2cjBSSVBSOXFSd09QZ3hqYzVTNWU2c0gyTkNxUVJWSXlFczVjMnFRMW4tam43VVA2QWN5bEthUVRXWEJOSHU1a2FVNmFFclh0NmI5N0xEQVc4WXdpeEJ2SXNYa3ZSV0dKS0tMMjhadVA5dk80dmtVQUd2S3E3dG9ZMU1aN09kZjVIZFhlbFJOQ0Q3dWRCM1ZfUnFJTXgyNzN1WmRqd2xZWkszLXo3bFQ0QQ?oc=5",
+    "published_at": "2026-12-08T13:27:00+00:00",
+    "fetched_at": "2026-12-08T21:04:42.138014+00:00"
+  },
+  {
     "id": "4828d7d9c890d0e4863a",
     "headline": "Karnataka HC: FAR-Based Comparable Exclusion Raises No Substantial Question",
     "summary": "The Karnataka High Court has held that excluding a comparable from a transfer pricing set based on functional, asset and risk (FAR) analysis raises no substantial question of law unless the exclusion is perverse. Affected taxpayers and revenue authorities should note that such comparable exclusions will rarely be disturbed in appeal, as courts defer to reasoned FAR-based findings.",
@@ -1861,8 +1871,8 @@
   },
   {
     "id": "6b54974bb2795ac69170",
-    "headline": "CESTAT Allahabad: Service tax demand based solely on Form 26AS data is unsustainable",
-    "summary": "The CESTAT Allahabad has held that a service tax demand founded only on Form 26AS data is unsustainable where taxability has not been established. Revenue authorities must show that amounts reflected in Form 26AS are actually taxable under service tax provisions before raising a demand. The ruling is relevant to tax practitioners and corporate finance teams handling service tax show-cause notices based on income-tax reporting data. Assessees facing similar mismatch-based demands can rely on this decision in their defence.",
+    "headline": "CESTAT Allahabad: Form 26AS-based service tax demand unsustainable without establishing taxability",
+    "summary": "The CESTAT Allahabad has held that a service tax demand based solely on Form 26AS data is unsustainable where taxability has not been established. Tax authorities cannot rely merely on amounts reflected in a taxpayer's 26AS statement to raise a demand. They must first show the amounts are actually taxable services. The decision affects businesses and practitioners facing service tax notices built on mismatched 26AS figures.",
     "category": "Judgments",
     "source": "CAclubindia",
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNlRhc2hoaEhnSnhDRTM4NmxaeU5rSkJyVFM1TzlLcmxaTWZKUzdBeGplemFjcjR3NFp5a2c4VWdvb2V4NHQyZFJ6MU5PcjNwMUdqV3NvUnBkY0lYOHE0TzgwTWpIaFAzSUlnSmpHakg4bHVETEZDZjZrREU1U1l4MXlVU3FKWTBmSUttb2pZcGhSbXJtMWxIanpQd0Zja2NRS0s4ek1VTWdZTnJpTnppcEJkUGxVMFlxLUswZjh3QUlOV2hBOGJESVYxeVNkT2lPM1B4OW5hWVhZUGNNMDRpM3gtdFR2RjA1VU5sdXktaGZJWEZPRHc?oc=5",
@@ -2988,15 +2998,5 @@
     "link": "https://taxguru.in/income-tax/corporate-guarantee-commission-restricted-0-35-percent-actual-guarantee-period-itat-kolkata.html",
     "published_at": "2026-12-07T22:00:28+00:00",
     "fetched_at": "2026-12-07T22:05:45.140408+00:00"
-  },
-  {
-    "id": "e1878d2311905ccf3468",
-    "headline": "ITAT Kolkata Restricts Corporate Guarantee Commission to 0.35% for Actual Guarantee Period",
-    "summary": "The ITAT Kolkata has restricted the commission chargeable on a corporate guarantee to 0.35%, applied only for the period the guarantee was actually in force. The ruling affects companies and tax practitioners dealing with group guarantee arrangements and related commission claims. Practitioners reviewing such arrangements should read the full order for its reasoning.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUFBqeUZsN29vWkdmeFd6czROZTRNU2dPdzZPblhselhiYUplYXI0Z2J3Vm11Z0pLaGhDRmhNRkhLaWFOZENzNzduQVJTZWptZ2tLaGJibU9MZU1TYlcwelAtdk5pNmZoeHkyMm1obXFlWXhuSDltd19RSVdhR0NUOWJxUlFrTTE4ZnNfVnZPVjNkMUpCaXBieDd5Y2d0R2F2bHl2OTB6QnhLZ0pVcnlCR1RtX2VfV0w0cFlodnk3bk9CM3dV?oc=5",
-    "published_at": "2026-12-07T22:00:28+00:00",
-    "fetched_at": "2026-12-07T22:10:48.317698+00:00"
   }
 ]
