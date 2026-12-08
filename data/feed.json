@@ -1,5 +1,15 @@
 [
   {
+    "id": "8abf472ed5f1714a68f6",
+    "headline": "Finance Ministry eases terms for release of bulk Scotch stuck at ports",
+    "summary": "The Finance Ministry has eased conditions for releasing bulk Scotch whisky that has been stuck at Indian ports, linked to the India-UK Free Trade Agreement. Importers of the consignments are the parties affected by the revised terms. The relief has been described as temporary, so the eased terms may not continue for long.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVk5QTWV1NUNvMU1IaHpTWXZvQmtfNGVxaHFDZ2FEVDFmTGc3R3ZsT3lyanM4RmY5S2xXUFJ6WG45T0dvdm9iYW1QUlJsbEdRdi10YThBN25QZVo3dFY5VkZ3dDI1cG4tMkx5YzZaOXdqSHd3cURqMjE0SGdJU3NaQ3VudmExSmE4U1hfaDVqWE5CRzhGVThTVXF2RkwyOU9zN0Y3S3h6MFAzN1840gGzAUFVX3lxTE1wb3VLTnNxX2pJQnd4MWdlT2V2MHVoWFVtWjhZbFBUZVJUVkpsUGRlRWJGb2J3eVIzcTZvVXR5M25JeG5WZDJiTVpmcHI4V1BtcFVscGlSVnF3bE9haHd4T1JNb1RtTXVVYjVocThjWGRnWUlDdmY2dzgtN3Q3ME1DWnJOajNRSXQ5Z2xwcnY2dVd6WTlpZFJOU1BSVmlVM2xfNWxzcDNTYTlCblhvZ0FndExn?oc=5",
+    "published_at": "2026-12-08T06:23:17+00:00",
+    "fetched_at": "2026-12-08T06:28:13.524112+00:00"
+  },
+  {
     "id": "0853d6b5b1f0357b57d2",
     "headline": "CBIC allows UK Scotch whisky imports without bank guarantees amid duty dispute",
     "summary": "The Central Board of Indirect Taxes and Customs has permitted imports of UK Scotch whisky without furnishing bank guarantees, while a duty dispute between the two countries remains unresolved. Importers of Scotch whisky are the main group affected by this relaxation. It eases the working capital burden on importers who would otherwise have had to arrange bank guarantees for customs clearance during the dispute period.",
@@ -2341,8 +2351,8 @@
   },
   {
     "id": "cf486ba111e16bce4948",
-    "headline": "CESTAT Chennai: Notification 108/95-CE exemption cannot be denied solely for missing Nodal Ministry certificate",
-    "summary": "The CESTAT Chennai has held that an exemption under Notification No. 108/95-CE cannot be denied merely because the assessee did not produce a certificate from the Nodal Ministry. Central excise authorities must examine the claim on its merits rather than rejecting it on this procedural ground alone. The decision matters to manufacturers claiming this exemption and to departmental officers handling similar central excise matters before the tribunal.",
+    "headline": "CESTAT Chennai: Notification 108/95-CE exemption cannot be denied solely for lack of Nodal Ministry certificate",
+    "summary": "The CESTAT Chennai has held that the exemption under Notification No. 108/95-CE cannot be denied merely because the assessee failed to produce a certificate from the Nodal Ministry. The ruling affects central excise assessees claiming this exemption, since non-production of the nodal certificate alone is not sufficient ground for rejection. Practitioners handling excise disputes under this notification should note the tribunal's position on documentary requirements.",
     "category": "Judgments",
     "source": "CAclubindia",
     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPQzMtYks3elNncUoyR2JMZWxYQVRQOGJRM19JaGRwOGR0NU9nQTkzcDNDZnBWbmZRZGR5VnV5aXJ0QmJTR3JqSkhnZi1sWXFmNF8zc0RhSVhCU2NUOHZhOG51ejJPX29iTTFlM0dmQURMNmZKclNqZV9WUWxQQXdnMkdNREx5T3k3YnB1TGRTSDhIOWhGZHE0VUxSLXdjdnFxZ1lpUUlfUFhSMjVnWjFwX1NVNWtWcC15bnpYaklIdXdIZFdiQzBBaVRRbllLVjRaZTBCcWJRd1lnRFN6ZEZzMVZORTBMdzM3S1gzdGNWdkpQT3FtME5sLUhDYk9WemVZdEJmV2dPNHpwdk1VUWpYNXVzaE9NWDBaUkpRVw?oc=5",
@@ -2988,15 +2998,5 @@
     "link": "https://taxguru.in/income-tax/non-receipt-assessment-order-justify-delay-condonation-appeals-itat-agra.html",
     "published_at": "2026-12-07T07:43:47+00:00",
     "fetched_at": "2026-12-07T08:28:17.804619+00:00"
-  },
-  {
-    "id": "ddd23243982010e04a54",
-    "headline": "ITAT Ranchi: Seven Clear Days Mandatory Under Section 148A(b) for Valid Reassessment",
-    "summary": "The ITAT Ranchi has held that seven clear days are mandatory under Section 148A(b) for a valid reassessment or revision. Reassessment orders passed without giving this minimum period may be invalid. Assessing officers and taxpayers handling reopened assessments under the Income Tax Act should ensure this timeline is strictly followed before any order is passed.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-148a-clear-days-mandatory-valid-reassessment-revision-itat-ranchi.html",
-    "published_at": "2026-12-07T07:18:05+00:00",
-    "fetched_at": "2026-12-07T07:48:25.285778+00:00"
   }
 ]
