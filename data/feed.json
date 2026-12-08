@@ -10,6 +10,16 @@
     "fetched_at": "2026-12-08T06:02:57.844395+00:00"
   },
   {
+    "id": "a71fa3974f6049c73b71",
+    "headline": "ITAT Delhi: Untested Third-Party Statement Cannot Override Purchase Evidence",
+    "summary": "The Income Tax Appellate Tribunal Delhi has held that an untested third-party statement cannot override documentary evidence of purchases. The ruling matters for assessees and tax practitioners defending additions where a disputed purchase is backed by documentary proof rather than an unverified statement from another party. It serves as a reference when responding to purchase-related assessment queries.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/untested-party-statement-cannot-override-documentary-purchase-evidence-itat-delhi.html",
+    "published_at": "2026-12-08T05:50:32+00:00",
+    "fetched_at": "2026-12-08T06:23:05.109217+00:00"
+  },
+  {
     "id": "92339c323deb9c09485d",
     "headline": "ITAT Delhi Sets Aside Ex Parte CIT(A) Order Over Disputed Email Notice",
     "summary": "The ITAT Delhi has set aside an ex parte order passed by the CIT(A) where the assessee disputed receipt of a notice sent by email. The decision turns on whether the notice was properly served before the appeal was decided without the assessee's participation. Practitioners handling appeals with electronic notices should note this service-related ruling.",
@@ -2330,6 +2340,16 @@
     "fetched_at": "2026-12-08T04:12:59.199368+00:00"
   },
   {
+    "id": "cf486ba111e16bce4948",
+    "headline": "CESTAT Chennai: Notification 108/95-CE exemption cannot be denied solely for missing Nodal Ministry certificate",
+    "summary": "The CESTAT Chennai has held that an exemption under Notification No. 108/95-CE cannot be denied merely because the assessee did not produce a certificate from the Nodal Ministry. Central excise authorities must examine the claim on its merits rather than rejecting it on this procedural ground alone. The decision matters to manufacturers claiming this exemption and to departmental officers handling similar central excise matters before the tribunal.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPQzMtYks3elNncUoyR2JMZWxYQVRQOGJRM19JaGRwOGR0NU9nQTkzcDNDZnBWbmZRZGR5VnV5aXJ0QmJTR3JqSkhnZi1sWXFmNF8zc0RhSVhCU2NUOHZhOG51ejJPX29iTTFlM0dmQURMNmZKclNqZV9WUWxQQXdnMkdNREx5T3k3YnB1TGRTSDhIOWhGZHE0VUxSLXdjdnFxZ1lpUUlfUFhSMjVnWjFwX1NVNWtWcC15bnpYaklIdXdIZFdiQzBBaVRRbllLVjRaZTBCcWJRd1lnRFN6ZEZzMVZORTBMdzM3S1gzdGNWdkpQT3FtME5sLUhDYk9WemVZdEJmV2dPNHpwdk1VUWpYNXVzaE9NWDBaUkpRVw?oc=5",
+    "published_at": "2026-12-07T10:41:00+00:00",
+    "fetched_at": "2026-12-08T06:23:05.728999+00:00"
+  },
+  {
     "id": "6e308719fc1ec2f12a48",
     "headline": "CESTAT Chennai: Developer's composite construction not taxable as service before 01.07.2010",
     "summary": "The CESTAT Chennai has held that a developer's composite construction activity was not liable to service tax for the period before 01.07.2010. The ruling helps builders and developers facing service tax demands for pre-July 2010 projects, supporting their position that such composite works fell outside the service tax net. Tax practitioners handling pending real estate disputes should review case files against this decision.",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/section-148a-clear-days-mandatory-valid-reassessment-revision-itat-ranchi.html",
     "published_at": "2026-12-07T07:18:05+00:00",
     "fetched_at": "2026-12-07T07:48:25.285778+00:00"
-  },
-  {
-    "id": "30e3ddbec216bfd52750",
-    "headline": "ITAT Ranchi: Seven Clear Days Mandatory Under Section 148A(b) for Valid Reassessment",
-    "summary": "The ITAT Ranchi has held that the mandatory seven clear days' notice under Section 148A(b) must be given before passing an order for reassessment or revision. Assessing officers must observe this minimum notice period. Taxpayers may challenge reassessment orders where it is not followed, so practitioners handling Section 148 notices should review timelines carefully before responding.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc0lhWDRSbS04N1pXTllWekY2UXRoWWc4ZGVGNGNHLWZURnlucDU2c1FDVXNRUXc3YUYxMjljNm9WOWRDUzhOSVVROFdkMGtZd29ZQ1Z4VFNpYUUzZjlhS2E2MFdlZ2FuYVdZc0hYdFJRLTBuMlJVVFBtMUNBeFFQd0hYQlJHZXNuSXRHSWxaU3FlZHhOaklzcndDOENPd2pXZ3VvNmJDZWF1THZn?oc=5",
-    "published_at": "2026-12-07T07:18:05+00:00",
-    "fetched_at": "2026-12-07T10:58:49.350219+00:00"
-  },
-  {
-    "id": "924aafe2953d67a3c02d",
-    "headline": "ICAI to Release BRSR Reporting Guide",
-    "summary": "The Institute of Chartered Accountants of India (ICAI) is set to release a reporting guide on Business Responsibility and Sustainability Reporting (BRSR). BRSR is the ESG disclosure framework that SEBI requires of listed companies in India. Audit firms and finance teams handling sustainability reporting should track the guide's release.",
-    "category": "Audit/ICAI",
-    "source": "ICAI",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONEZNR0FGWGFpU1VCZzZGMGMtamRWLTdSdUpUYnFmcWU0ckcweHV5d3d5ZURsaGwxaWJlOVZQRnhONHd6WHFvbVFCbDMyRjA5ZlF1RGh3Z0pLblFETHpDUmpVTkltcnY3Tjdpck10SHA4cnZmZzBKRXNybWd1dFJIMkltQ3RxbzhOanRhUDl3?oc=5",
-    "published_at": "2026-12-07T07:15:39+00:00",
-    "fetched_at": "2026-12-07T07:23:28.698545+00:00"
   }
 ]
