@@ -1,5 +1,35 @@
 [
   {
+    "id": "7f85338a2535c150a73d",
+    "headline": "Bombay HC Revives PMLA Twin Bail Conditions Following 2018 Amendment",
+    "summary": "The Bombay High Court has revived the twin bail conditions under the Prevention of Money Laundering Act, following the 2018 amendment. The ruling affects accused persons seeking bail in PMLA cases, so advocates handling such matters should account for these conditions when preparing bail applications and arguments before the court.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/pmla-twin-bail-conditions-revived-2018-amendment-bombay-hc.html",
+    "published_at": "2026-12-08T12:58:54+00:00",
+    "fetched_at": "2026-12-08T13:01:34.004438+00:00"
+  },
+  {
+    "id": "799298926b0afc42c2f5",
+    "headline": "ITAT Ranchi Quashes Reassessment Against Bar Council Over Defective Section 148A Notice",
+    "summary": "The Income Tax Appellate Tribunal at Ranchi has quashed a reassessment against a Bar Council after finding the Section 148A notice defective. The ruling matters for tax practitioners handling reassessment matters, as it confirms that a defective notice can invalidate the reopening. Assessing officers must ensure notices under this provision meet statutory requirements before proceeding with reassessment against any assessee.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-quashes-reassessment-against-bar-council-defective-section-148a-notice-itat-ranchi.html",
+    "published_at": "2026-12-08T12:57:16+00:00",
+    "fetched_at": "2026-12-08T13:01:34.004639+00:00"
+  },
+  {
+    "id": "4a00b0baa185bea9a052",
+    "headline": "ITAT Ranchi Quashes Reassessment Notice Giving Only Two Days for Compliance",
+    "summary": "The Income Tax Appellate Tribunal at Ranchi has quashed a reassessment notice that allowed only two days for the taxpayer to comply. The ruling affects assessees facing reassessment proceedings, since it shows that a very short compliance window can render the notice invalid. Practitioners handling reassessment matters may rely on this decision when challenging notices that do not give reasonable time to respond to them.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-quashes-reassessment-notice-granting-days-compliance-itat-ranchi.html",
+    "published_at": "2026-12-08T12:56:49+00:00",
+    "fetched_at": "2026-12-08T13:01:34.004730+00:00"
+  },
+  {
     "id": "86e69b29af6efadf7b07",
     "headline": "ITAT Ranchi Quashes Reassessment for Not Giving Seven Clear Days' Notice",
     "summary": "The Income Tax Appellate Tribunal at Ranchi has quashed a reassessment order because the assessee was not given seven clear days' notice before the proceedings. The ruling affects taxpayers and practitioners handling reassessment matters, as it confirms that the statutory minimum notice period must be respected. Practitioners should check notice timelines in pending reopening cases where similar defects may exist.",
@@ -32,7 +62,7 @@
   {
     "id": "0e5342632d7bfb675b4c",
     "headline": "ITAT Ranchi: Invalid Reassessment Order Cannot Support Section 263 Revision",
-    "summary": "The Ranchi Bench of the Income Tax Appellate Tribunal has held that a reassessment order found invalid cannot serve as the basis for a Section 263 revision. The ruling affects taxpayers facing Principal Commissioner revision proceedings built on an earlier reassessment. Where the underlying reassessment is defective, the revision may not survive. Practitioners handling similar matters should check the reassessment's validity before responding to a revision notice.",
+    "summary": "The Ranchi bench of the Income Tax Appellate Tribunal has held that a revision order under Section 263 cannot rest on a reassessment order that is itself invalid. The ruling affects taxpayers and practitioners facing revisionary proceedings, since a defective reassessment cannot serve as the foundation for revising an assessment. Assessing officers should verify the validity of the underlying reassessment before relying on it.",
     "category": "Judgments",
     "source": "TaxGuru",
     "link": "https://taxguru.in/income-tax/invalid-reassessment-order-cannot-form-basis-section-263-revision-itat-ranchi.html",
@@ -258,6 +288,16 @@
     "link": "https://taxguru.in/income-tax/hear-less-ear-less-faceless-income-tax-assessment-nfac-challenges-judicial-remedies.html",
     "published_at": "2026-12-08T12:29:16+00:00",
     "fetched_at": "2026-12-08T12:31:16.149062+00:00"
+  },
+  {
+    "id": "3d89b937d71e9bd04f36",
+    "headline": "Rhetan TMT accepts resignation of CS Tanuj Jain",
+    "summary": "Rhetan TMT has accepted the resignation of Tanuj Jain as Company Secretary and Compliance Officer. Listed companies must have a whole-time company secretary under Section 203 of the Companies Act, 2013, and vacancies must be filled within six months. Compliance officer roles also support SEBI listing obligations.",
+    "category": "MCA/Company Law",
+    "source": "MCA",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1dmOFdJVTV1VlNLLUdkOW45b25JVU1VYWxtTVJ6NXRrV1gtWG0wZ29IV3VHd0QwZmVUZGZtdVJSNDZoMERzN1FRZXNpNFdwaDBlRjZPZTBVOWFnSUlFbE5oT00xMjNoREtuOXU4YUJOQi1pX3ZxcTZNVThFZmpRUzBBemtwenM3OEVKX0hrcjZnVm9NVXVsUm1pY0d0OWNaUmMwZE9zbnA2YUloUXBFVnpTX1V4TEJMTnlNaQ?oc=5",
+    "published_at": "2026-12-08T12:29:02+00:00",
+    "fetched_at": "2026-12-08T13:01:39.926943+00:00"
   },
   {
     "id": "7e244b1faba209cc0d6c",
@@ -2958,45 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY0ctRVZoWHU4YzdnZ1pGUWRad0RQOHV0ajZfbUhKR3ZNOHBZUmpMbmdlMVdfZm92Zzh2ZWg3Z25LZnhoOXVtZDF1Z0JJUk5CckROanphRmhWYXprMEtZbkhwaEI0Zm42LVI0ejRrM0g2a0EtbTJNRHNCdlA1S1pSNWRlVG9MZGJzX2NXSzhDT1NUS3FrS2xFTkN2b296Q1laTExkWWlyeW5oYzl1azZEdzQxWkxYR1Z4NVh0LUxNWFNuMzl4Y2lfSXJhNHZ5d01hRXQtWmN6UUY?oc=5",
     "published_at": "2026-12-07T11:40:00+00:00",
     "fetched_at": "2026-12-07T11:45:25.799094+00:00"
-  },
-  {
-    "id": "be60ed3c1a3baf1d7655",
-    "headline": "CESTAT Bangalore: No CENVAT reversal under Rule 3(5B) for writing down inventory",
-    "summary": "The CESTAT Bangalore held that reversal of CENVAT credit under Rule 3(5B) is not required merely for writing down inventory value. Manufacturers and their advisers dealing with CENVAT credit on stock should note this ruling on inventory write-downs. It may assist assessees facing demands arising from such write-downs in their defence.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcjkwZGRSS2tvLUJqcFl4VG96YzEyaFlKd0l5UlpERE9PcDYyMUFfd3RxRW5ad3EyMzZGbkwzQ0NCTTdyZkp5dTBLeDlLMGRZT1ZWQjVvSDF5SG5IODRCMkU2clNqQ0MtSkd2ci1VcGUyZWM0X3FjWmtwZVgyTTluSDRXTFVSN0JzUkRzLVI0di1fQWlvaUxiLXU4VDA0TDJicGE4MEg5WkEzZWsyZy1XdktDcDhwdTBnc2J1LTYtVzVQVFB6MjZ5My1qXzJEQ1RYTjV4dlVyQ3N3OEZhZllDbjZqUnJwTkc1ZElsUjk4cmFCU1NDeDJUY3RDRQ?oc=5",
-    "published_at": "2026-12-07T11:40:00+00:00",
-    "fetched_at": "2026-12-07T17:48:09.153593+00:00"
-  },
-  {
-    "id": "b4268d90e08af3b33bf4",
-    "headline": "ITAT Jaipur: Section 153C Requires Independent Satisfaction on Seized Material",
-    "summary": "The Jaipur bench of the Income Tax Appellate Tribunal has ruled that assessing officers must reach an independent satisfaction on seized material before proceeding under Section 153C. The ruling matters for income tax practitioners handling search-related assessments of third parties, where the satisfaction recorded must be examined closely for compliance.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-153c-requires-independent-satisfaction-seized-material-itat-jaipur.html",
-    "published_at": "2026-12-07T11:39:10+00:00",
-    "fetched_at": "2026-12-07T12:20:51.334199+00:00"
-  },
-  {
-    "id": "934b0cbbc2cef22e9700",
-    "headline": "GSTAT Rules GST Demand Cannot Be Confirmed If Show Cause Notice Proposes Only Interest and Penalty",
-    "summary": "The Goods and Services Tax Appellate Tribunal has held that a GST demand cannot be confirmed where the show cause notice proposes only interest and penalty without any tax liability. The ruling clarifies that a demand for tax must be specifically proposed in the notice before confirmation. Taxpayers and advisers handling GST assessments should check whether notices contain a tax proposal before responding.",
-    "category": "GST/Indirect",
-    "source": "Taxscan",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2xNcjBmUzlVRDR0TVRnWV93WHl2cXZvMWFuRDBfOFQ1WUpaZEh2MmlwOGpPMC1FQW1TbFg1OW9LZ0txaHNORXJDdEZlLWluRG9fM2pENVd4NTJCX0ljTE9qZmFpZVhuRDRONEU1eGdWUjlPU240UHByMWZGSFI1WTFoalZESDFsOUwxbFhHZ3N1bFh4RHVZLTRROWpGdGVCMmoxVl9kMG04b3J1aFYwc3RB?oc=5",
-    "published_at": "2026-12-07T11:39:00+00:00",
-    "fetched_at": "2026-12-07T20:22:09.433538+00:00"
-  },
-  {
-    "id": "94d50a9e7bf02e087d40",
-    "headline": "ITAT Jaipur: Cultivation Records Can Support Agricultural Income Without Sale Bills",
-    "summary": "The ITAT Jaipur has held that cultivation records can be accepted as support for claimed agricultural income even where the assessee cannot produce sale bills. This ruling matters for taxpayers claiming agricultural income exemption and for practitioners handling such assessments. It recognises alternative evidence of cultivation activity, so practitioners should review how cultivation records are maintained and presented during assessment proceedings.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/cultivation-records-support-agricultural-income-without-sale-bills-itat-jaipur.html",
-    "published_at": "2026-12-07T11:28:11+00:00",
-    "fetched_at": "2026-12-07T12:05:58.342361+00:00"
   }
 ]
