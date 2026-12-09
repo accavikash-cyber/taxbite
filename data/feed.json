@@ -80,6 +80,16 @@
     "fetched_at": "2026-12-09T10:56:21.178956+00:00"
   },
   {
+    "id": "4f20228aa632eab59b21",
+    "headline": "KPI Green Energy Publishes Notice for January 4 EOGM",
+    "summary": "KPI Green Energy has published a notice for an extraordinary general meeting, or EOGM, scheduled on January 4. Shareholders are the group most affected, since they receive the notice and vote on the business it sets out. Compliance teams tracking listed company meetings should review the full notice for the agenda, voting arrangements and proposed resolutions.",
+    "category": "MCA/Company Law",
+    "source": "MCA",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZU1lMDVQMHF3TGc0ZllSVHZOTUNqbE9zenZJRDYzOEEtanJLaFdDbXFNRms2WXJBQmRoMTE2QXF2RUNTS2lTY0RQVmdXLXhNeDFXdk80NDhVWjFaX0dqOHB5NTAzamU0bmYtcjBIZEZ3RXhfR1dDTHdGLWFUMldBR3gwVUxkZHdTRXNzclI1YTJZV2s4WUprNU5JclpjbTN3SElLbGZmMA?oc=5",
+    "published_at": "2026-12-09T10:37:03+00:00",
+    "fetched_at": "2026-12-09T11:47:24.094107+00:00"
+  },
+  {
     "id": "9de93e080c6c44ca95ab",
     "headline": "ITAT Delhi: Land Acquisition Interest Exempt Under Section 10(37)",
     "summary": "The ITAT Delhi has held that land acquisition interest under Section 28 is exempt under Section 10(37) of the Income Tax Act. Taxpayers who received such interest, and their advisers, should check whether the ruling applies to their facts before filing returns. Practitioners handling land acquisition matters should review the full order before advising clients.",
@@ -238,6 +248,16 @@
     "link": "https://taxguru.in/service-tax/insurance-commission-attracts-service-tax-reverse-charge-cestat-allahabad.html",
     "published_at": "2026-12-09T10:12:21+00:00",
     "fetched_at": "2026-12-09T10:15:04.774860+00:00"
+  },
+  {
+    "id": "ca5b10c96a48d7d618f0",
+    "headline": "CESTAT Allahabad Holds Insurance Commission Liable to Service Tax Under Reverse Charge",
+    "summary": "The CESTAT Allahabad has held that commission paid on insurance policies attracts service tax under the reverse charge mechanism. The ruling matters for insurance agents, insurers and service recipients who must determine whether they are liable to pay tax on commission payments. Taxpayers handling commission arrangements in the insurance sector should review their reverse charge compliance and assess exposure arising from this decision.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVHJrandpa0M3eVhzQ3hNeHVfMW5oNU90TUg2R2JjYVBxdGtCVVRRT3RXMmxGTXZ1ZXBWWnVUaTZlcGxuUjhqT0t1OC1VUzVOTkdaLW1ZT3lQbEZhT0piNXJ0eUtrTWhBNmxPMDVJYTdaR2hBUkg4cE1qNmd4VEo4LWZ1aTV0WWhCWkxuN3N3UG5neUZGQnptbkNnci1OamdqT3VMQk9EQWRzVmlGZ0E?oc=5",
+    "published_at": "2026-12-09T10:12:21+00:00",
+    "fetched_at": "2026-12-09T11:47:24.704130+00:00"
   },
   {
     "id": "9df5d6b63cb0d4554b69",
@@ -2782,7 +2802,7 @@
   {
     "id": "3e1b2511644319bb0758",
     "headline": "CESTAT Kolkata sets aside Section 114AA penalty on CHA after importer's classification succeeds",
-    "summary": "CESTAT Kolkata has set aside a penalty under Section 114AA of the Customs Act imposed on a Customs House Agent after the importer's tariff classification was upheld in appeal. The ruling gives relief to CHAs and importers facing false declaration penalties where the classification dispute is resolved in the importer's favour. Practitioners handling customs clearance and CHA licensing matters should review pending penalty proceedings linked to similar classification challenges.",
+    "summary": "CESTAT Kolkata has set aside a penalty under Section 114AA of the Customs Act imposed on a customs house agent. The tribunal acted after the importer's goods classification claim succeeded, removing the penalty linked to that classification. The ruling matters for customs house agents and importers, since Section 114AA penalties for false declarations can depend on how the underlying classification dispute is resolved.",
     "category": "Judgments",
     "source": "CAclubindia",
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLWx1UjQ0ZmZJbFJMeF9GS2hFTDA2a3VEdzBMUEtXUkxfc181UkJqN2t6UEdHdzJDQ2lJd3VOd0YtVHlUQ3oyZjNDRUJEcFJScFJtaXMtLUpJUUVNNFI5UjBza2xLbUFSdWNFNXk1N0Y0ZTA1Y1pTRGtRUHpPVXI0SlJBVXVzNEloc0s3clhDRlh5X2ZtcHlHS18xTUk3aTNPMkJkTkNqemMxSHBibXdTNnR1cWdfaVllR0drYTNoWGdsNFZaN0c5a1d2WHNFWlQwOTE1R3B2SHlIeFdCRHpaUE5icUo?oc=5",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/missed-31-december-deadlines-belated-revised-updated-return-ay-2026-27.html",
     "published_at": "2026-12-08T12:25:37+00:00",
     "fetched_at": "2026-12-08T12:26:23.958988+00:00"
-  },
-  {
-    "id": "a4650f2195a58a7c8845",
-    "headline": "Missed 31 December deadlines? Options for belated and revised returns for AY 2026-27",
-    "summary": "Taxpayers who missed the 31 December due date for filing income tax returns for AY 2026-27 still have options. TaxGuru explains how belated, revised and updated returns can be filed, and the conditions that apply to each. The guidance is relevant to individuals, businesses and professionals who need to complete or correct earlier filings.",
-    "category": "Due Dates",
-    "source": "Due dates",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSmJ3QkFYTi16MmhLUnVoOWxfNmRWWlJPbjl5aWloYTJMWjJOMjVnLXdsSTBMYm5MaHVka0pYOGRkaG4zeExySUU5d0dMT3ZmTlRKR0wzOU9HQVZVQ2puc0ZHT0NWNzFIeFpVNl81M0U2VHdvN2p2RWJTRE9Pc1g4VGpBU0JJM0s2cTEtV2xPRU1SX2tqYWxjaGhQN1pwMTFDVUV1bmxGYWI?oc=5",
-    "published_at": "2026-12-08T12:25:37+00:00",
-    "fetched_at": "2026-12-08T12:31:21.380757+00:00"
-  },
-  {
-    "id": "974b79eb0e55c2bae39d",
-    "headline": "CESTAT Allows Service Tax Exemption on Railway Siding for NTPC, Quashes ₹1.01 Crore Demand",
-    "summary": "The Customs, Excise and Service Tax Appellate Tribunal (CESTAT) has allowed a service tax exemption for a railway siding constructed for NTPC and set aside a demand of ₹1.01 crore. The ruling affects taxpayers and advisers facing service tax demands on similar railway siding work for power sector clients. Practitioners with pending appeals on such contracts may find the decision useful when arguing exemption eligibility.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcEI1ZzQ0bmpoQ0pLSXhSeU9meUFndlh6QXp0ZFk3cHE2UkN3SGNxamIwNDB4V1NBWVBlc3hnTWgyNzdlZm5BSHp6WUYxX1JLcFJLbi00TnQ5czZnTS1FaHh1Ynd5NmtRUlgtNlEzX1ZJbmRVYUcyblBqa1c5eGQ1VG1zQ0RJRS03Q1oyLXlrY1Nuc0hWd0cw?oc=5",
-    "published_at": "2026-12-08T12:10:24+00:00",
-    "fetched_at": "2026-12-08T12:15:55.752090+00:00"
   }
 ]
