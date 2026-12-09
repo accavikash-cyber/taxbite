@@ -1,5 +1,25 @@
 [
   {
+    "id": "f920056269a919785b74",
+    "headline": "ITAT Panaji: Temple and Panchayat Contributions Deductible Under Section 37(1)",
+    "summary": "The ITAT Panaji has held that temple and panchayat contributions made for smooth business operations are deductible under Section 37(1) of the Income Tax Act. The ruling concerns such payments claimed as business expenditure. Practitioners advising corporate and non-corporate clients on allowability of local contributions may find it relevant when examining similar claims in assessments.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/temple-panchayat-contributions-smooth-business-operations-deductible-37-1-itat-panaji.html",
+    "published_at": "2026-12-09T10:22:02+00:00",
+    "fetched_at": "2026-12-09T10:25:41.088788+00:00"
+  },
+  {
+    "id": "b787dd28af7cf90fae97",
+    "headline": "ITAT Mumbai: Independent DCF Valuation Cannot Be Arbitrarily Replaced With NAV",
+    "summary": "The Income Tax Appellate Tribunal in Mumbai has held that an independent discounted cash flow valuation cannot be set aside and replaced with net asset value without proper justification. The ruling affects taxpayers and assessing officers handling share valuation disputes, where the valuation method directly affects computed consideration and tax liability. Practitioners facing valuation-based assessments should review the ruling, especially where a DCF report has been rejected in favour of NAV.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/independent-dcf-valuation-cannot-replaced-arbitrarily-nav-itat-mumbai.html",
+    "published_at": "2026-12-09T10:20:36+00:00",
+    "fetched_at": "2026-12-09T10:25:41.089038+00:00"
+  },
+  {
     "id": "4c914bc755b8971da0d4",
     "headline": "ITAT Mumbai: AO Cannot Replace DCF Valuation With NAV Under Section 56(2)(viib)",
     "summary": "The Mumbai Bench of the Income Tax Appellate Tribunal has held that an Assessing Officer cannot substitute the DCF valuation adopted for share issue with the NAV method under Section 56(2)(viib). The ruling matters for companies issuing shares at premium and for their advisers defending fair market value computations during assessment and appeal proceedings.",
@@ -12,7 +32,7 @@
   {
     "id": "5192a0f73c583d0a49c6",
     "headline": "Delhi HC: AE Receivables Adjustment Needs Evidence of Profit-Shifting Pattern",
-    "summary": "The Delhi High Court has held that a transfer pricing adjustment on receivables from associated enterprises needs evidence of a profit-shifting pattern. The ruling affects multinational groups and their Indian subsidiaries facing transfer pricing assessments on outstanding AE receivables. Tax officers cannot make such adjustments without establishing that profits were actually shifted out of India. Practitioners should build transfer pricing submissions and documentation around this evidentiary requirement.",
+    "summary": "The Delhi High Court has held that a transfer pricing adjustment on receivables from associated enterprises requires evidence of a profit-shifting pattern before it can be made. The ruling affects companies with international related-party transactions and the tax officers assessing them. Practitioners handling AE receivables adjustments should review the full judgment via the TaxGuru link.",
     "category": "Judgments",
     "source": "TaxGuru",
     "link": "https://taxguru.in/income-tax/ae-receivables-adjustment-requires-evidence-profit-shifting-pattern-delhi-hc.html",
@@ -98,6 +118,26 @@
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQQzFhbFFHVUs5TVl1SC1QLUpMOHNkNWl5cU1sNjRTSGFiRDJkMWFabnV0anh5YVhzQmYzdEQ4empwekYyb2s2OURlazlpeVlfRWlYQUMzTXl2aDBFRUtDc2pOcUdaVGVuTUw0S00wMA?oc=5",
     "published_at": "2026-12-09T09:48:57+00:00",
     "fetched_at": "2026-12-09T09:59:38.001340+00:00"
+  },
+  {
+    "id": "745ba52ac73323f2d8c4",
+    "headline": "ITAT Rajkot: Section 115BBE Not Applicable Where Deposit Source Is Established",
+    "summary": "The ITAT Rajkot has held that the special tax rate under Section 115BBE does not apply where the assessee establishes the source of the cash deposits. The ruling limits the higher rate on additions for unexplained deposits, which matters for taxpayers and practitioners handling income tax appeals involving unexplained cash credits.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-115bbe-inapplicable-deposit-source-established-itat-rajkot.html",
+    "published_at": "2026-12-09T09:46:29+00:00",
+    "fetched_at": "2026-12-09T10:25:41.089435+00:00"
+  },
+  {
+    "id": "3a333321120c0613d513",
+    "headline": "ITAT Raipur: Section 292B Cannot Cure Shortened Section 148 Notice Period",
+    "summary": "The ITAT Raipur has held that Section 292B cannot cure a Section 148 notice issued with a shortened response period. Section 292B generally treats certain notice defects as curable, but this ruling confirms the Section 148 timeline must still be met. Assessees and practitioners handling reassessment proceedings should check notice timelines carefully before responding.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-292b-cannot-cure-shortened-section-148-notice-period-itat-raipur.html",
+    "published_at": "2026-12-09T09:33:59+00:00",
+    "fetched_at": "2026-12-09T10:25:41.089479+00:00"
   },
   {
     "id": "c9f181eed06c389a5799",
@@ -2340,6 +2380,16 @@
     "fetched_at": "2026-12-08T12:51:39.322445+00:00"
   },
   {
+    "id": "34e80885d2fc3b4334d7",
+    "headline": "Rajasthan HC: DRC-03 Payment Not Presumed Coercive Without Evidence",
+    "summary": "The Rajasthan High Court has held that a DRC-03 payment under GST cannot be presumed coerced without supporting evidence. Taxpayers who want to challenge such payments as involuntary must place proof before the court. Practitioners advising clients who paid under pressure during GST proceedings should note that bare assertions of coercion are insufficient to succeed.",
+    "category": "Judgments",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UNGFkbXg1Y0d4U0w5SmJqY1dxNkVkbERmanRMdGZ3Zmo1TnV3TTQ5ZXlZNzZ5U1A3V29ybVpZRUtHSjZKOWpuakk3QTQ0U1ltQ0kzVEVzeFZrWFpUbXNMQ0VLUlhiZ1pmN1hLdDFPeUZyRVUya0VjaXJR?oc=5",
+    "published_at": "2026-12-08T12:48:03+00:00",
+    "fetched_at": "2026-12-09T10:25:45.934387+00:00"
+  },
+  {
     "id": "46f1faf0b3882e4ea778",
     "headline": "Ballarpur Industries seeks approval for ₹400 crore NCD issue via postal ballot",
     "summary": "Ballarpur Industries has sought shareholder approval for issuing non-convertible debentures worth ₹400 crore, using a postal ballot. Companies raising NCDs through private placement generally need a special resolution under Section 42 of the Companies Act, 2013, and postal ballot is a permitted route. Finance teams tracking this issuance should review the notice and resolution terms.",
@@ -2948,55 +2998,5 @@
     "link": "https://taxguru.in/goods-and-service-tax/gst-section-74-cannot-invoked-facts-fully-disclosed-karnataka-hc.html",
     "published_at": "2026-12-08T10:09:27+00:00",
     "fetched_at": "2026-12-08T10:12:54.486162+00:00"
-  },
-  {
-    "id": "a3f02f392bb817962047",
-    "headline": "India offers Scotch whisky importers relief as dispute remains",
-    "summary": "India has offered relief to importers of Scotch whisky, though the dispute over the issue remains unresolved. The development matters for importers bringing Scotch into India and for compliance teams advising them. The report gives no detailed terms, so affected parties should watch for official customs notifications before acting on the relief.",
-    "category": "GST/Indirect",
-    "source": "Customs",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQm95UGQxM2pZdWVIdFgyejZYdjBGOVo2SkZ4VmREZDFwOUlmOElwZ0E2cFpZRkRTSkowNXE1ci1sMmpiZE1NejBHNVpqQU1RY1lQd2dfbHdxamEtUm9wclB2TEtELXFzak1Rd1FKSi1zYkRQSTRPREh4QXdPdUJ2bG1sWHRSeV9wb3BEUkRFWl9ldzNJT1dxRFE0UjRKVHhIUlVLSFdjOGF0X3B1S0J3M2ZlOEZDcFU?oc=5",
-    "published_at": "2026-12-08T10:05:10+00:00",
-    "fetched_at": "2026-12-08T10:12:57.863478+00:00"
-  },
-  {
-    "id": "cf80d9bc7ee312df495e",
-    "headline": "CESTAT Mumbai: Quicklime below 98% CaO classifiable under CTI 2522 1000",
-    "summary": "The CESTAT Mumbai has held that quicklime with CaO purity below 98% is classifiable under CTI 2522 1000 and not under CTI 2825 9090. The ruling affects importers and customs practitioners handling lime products, since the tariff heading determines applicable duty treatment. Practitioners should review past classifications declared under CTI 2825 9090 for quicklime below 98% purity.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd01Nc19kLXR2ZFJhajRCa2pKQ3lqbC0wVmFpN0lOVzVVejQ2TEZBbE4yc1BoNU40S21ZUFI2RUpScUtjVVBWM3A5Zy1ETm8yMGY3ck91QXg4SUxHVHZ1V01NVk9HZVpGRUlLVDNHVzdLRkdvZG02VnN6R1hiSlRpU2taOWgzOGdRTk1NVG5jelM5UHdVbzY0eXBlbHIwYUJyWU9nLU1KLUZoWlpLNkEtSHNnaVR4NjI3Mnd6UDdIOHEzVjRva0FrRnBraUczSXhoNHNOQlBfaF9QUHZ0X1JmUGt2YlV3SHhuUTZ3?oc=5",
-    "published_at": "2026-12-08T10:03:00+00:00",
-    "fetched_at": "2026-12-08T10:12:55.117694+00:00"
-  },
-  {
-    "id": "ffb9e30786c0cdcf7e7c",
-    "headline": "CESTAT Mumbai: Extended limitation under Section 73(1) proviso unavailable absent intent to evade",
-    "summary": "The CESTAT Mumbai has held that the extended limitation period under the proviso to Section 73(1) of the Finance Act, 1994 cannot be invoked where the assessee's records and credit entries show no intent to evade service tax. Service tax assessees facing demands beyond the normal period gain a limitation defence where there is no suppression, wilful misstatement or fraud.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNZG9hS3ZJX2oxQXJXQjU2cTJ3NTFVTmt5WGVDS3R3VFFHaWdnNnFxNGZVTDNhZjN0bjhKaHB1WWlLZUZJNWRJcFdnM25na2tXcER0bFJiVWo5S3NYRXh2VkNpUU5NdmlSQ2U1OENXemlDZ1VhbllRS0F1cUw2UkEzZWlGMlEwQ0p2VmYtYks5U2NCZnp0dzN1ZGhTQmRYTDBWNEZmUHFMYlh0VFRsaWFDZXlSOU9tajZ1MG5mRl8tVE5oNUduREV4ajZIbWJ1MUZoS2pPN0Vva056NWwzNi00SnVWVUtzOHNBelRVMHV0QVFmSHN0aWRLSDdkd1FUQ0pveFBGXzZwdGpnM29jOGh1OQ?oc=5",
-    "published_at": "2026-12-08T10:03:00+00:00",
-    "fetched_at": "2026-12-08T10:12:55.118516+00:00"
-  },
-  {
-    "id": "cfac37e86bfd9bc528c2",
-    "headline": "CESTAT Mumbai: No show cause notice maintainable after duty, interest and 25% penalty paid",
-    "summary": "The CESTAT Mumbai has held that a show cause notice cannot be sustained where the assessee has already paid central excise duty, interest and 25% penalty. The ruling affects manufacturers and their advisers facing excise demands, since full payment with the statutory penalty can close the matter at the notice stage.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb0J5bktITDlkbVpCMkNaZ29fQjVUTTR3Q2FuTUs0N0NwVUhQOGNKeTZXbXV2amk3VnlzdmJSQmpuWGgwR0RwUXhqdEx5M3h2T3dKVmV2cGNZdFRocnFkX0xQTlpIMzR0RDU3cG9tLUt6VExuTDlfZ1IxMW03UTVmNkdXWWtLSXlRb1BqeC1pNEVKTUk0REozTVlmQURSZGt2WlVKaWxPdmtxTkVDRUxfWjBEaDJKR3g3S3lieHluWlBzMHh6dmtCTlFBY3FfYkVNMmdSYTJ5aUlrTGFJejR1TGtwcXZtRnFYSV91dg?oc=5",
-    "published_at": "2026-12-08T10:03:00+00:00",
-    "fetched_at": "2026-12-08T11:18:56.346382+00:00"
-  },
-  {
-    "id": "f5ae734eeebe117c5d25",
-    "headline": "CESTAT sets aside penalty on vehicle owner without knowledge of smuggling",
-    "summary": "The Customs, Excise and Service Tax Appellate Tribunal (CESTAT), New Delhi, set aside a penalty imposed on a vehicle owner under customs law. The tribunal held that the owner had no knowledge that the vehicle was being used for smuggling, so the penalty could not stand. Practitioners handling similar customs penalty appeals may find this reasoning useful.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd0o2UFZ4NG9McFlmQTVVLXVIc0pKdmZTSlBpNHUzNHhnb3BlR1BCaV8xdmRqaXZyRFM4UHNRWElYZTdBYm8zT01RbmFiLXhscElTenFWc2k4VGQwY1JKcnlDQW14Mmh5TUY0blktY0lWVTRWVnBZU0VENzBDZTdfU1kxbXp6NllIU1pfM0hNNjJQVjBUeHhOeVhwbDFTbVZrM2wwSFBUWExia0pzR3lKTHZTNnJvczdkZ1B1VEdOb1N3SEtyXzNjdzF2UkJGcjFjYzV0bmpVS2hFUWFO?oc=5",
-    "published_at": "2026-12-08T10:02:00+00:00",
-    "fetched_at": "2026-12-08T21:40:20.996342+00:00"
   }
 ]
