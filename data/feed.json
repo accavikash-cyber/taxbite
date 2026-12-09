@@ -1,5 +1,25 @@
 [
   {
+    "id": "b2656fa984b3889d9e28",
+    "headline": "FAST-DS 2026 Scheme Offers Foreign Asset Disclosure With Immunity for Eligible Taxpayers",
+    "summary": "The FAST-DS 2026 scheme lets eligible taxpayers voluntarily disclose undeclared foreign assets and income. Covered persons may pay a Rs.1 lakh disclosure fee and tax at 60 percent of the asset valuation. The scheme offers immunity, subject to payment timelines and restrictions. Tax professionals should review eligibility, valuation rules and deadlines before advising clients with overseas holdings.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/fast-ds-scheme-2026-voluntary-disclosure-foreign-assets-income-small-taxpayers.html",
+    "published_at": "2026-12-09T08:32:34+00:00",
+    "fetched_at": "2026-12-09T08:33:16.791898+00:00"
+  },
+  {
+    "id": "8dfd5cfb3b3d0f99570b",
+    "headline": "Can Debtor's Email or WhatsApp Message Revive Time-Barred Claim?",
+    "summary": "TaxGuru explains when a debtor's email or WhatsApp message can extend the limitation period under Section 18 of the Limitation Act, 1963, reviving a time-barred claim. The article reviews relevant case laws and the electronic evidence requirements for such messages. Useful for advocates and finance teams handling recovery of old dues.",
+    "category": "Other",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/debtors-email-whatsapp-message-revive-time-barred-claim.html",
+    "published_at": "2026-12-09T08:31:53+00:00",
+    "fetched_at": "2026-12-09T08:33:16.792173+00:00"
+  },
+  {
     "id": "11f95180b3289e7df5db",
     "headline": "GST Arrest Powers Under Sections 69 and 132: Bail and Safeguards",
     "summary": "A TaxGuru explainer examines GST arrest powers under Sections 69 and 132 of the CGST Act, covering anticipatory bail, summons, compounding and procedural safeguards. It draws on the Radhika Agarwal and Sunil Biyani rulings. Taxpayers facing arrest or prosecution, and practitioners handling GST evasion matters, can use it as a reference for bail strategy and available protections.",
@@ -2250,6 +2270,16 @@
     "fetched_at": "2026-12-08T16:03:08.573666+00:00"
   },
   {
+    "id": "7486fb5d74d7d536574d",
+    "headline": "CESTAT Chennai: Output-linked factory job work not manpower supply under reverse charge",
+    "summary": "The CESTAT Chennai bench has held that job work linked to output, performed inside a factory, does not qualify as manpower supply and so is not liable to service tax under reverse charge. For factory operators and contractors using such arrangements, this means reverse charge liability should not be triggered merely because labour is engaged for production-linked work.",
+    "category": "Judgments",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZWV5RVRuSlBEX2hTaHVEZ1JmaUlScm14TW1ISm1qRWR6OEk4bm84di0yTWs2elN3dWcwSUx6QTV0SGh0Vzk2aTBBM1pZdXdJdlotbXRUMDFXVnhBQnU3ODg4ZmlxT0hzWGhwTmNLbTRIYmZVZDJiNXVuZV92eTlLU3drYkkybE9SWFhqbHBMbEZRUjBJdDdudWdqV2lRaUIxazczWml2d0tKZERNMk1VSklJTHptV1dObDJtaHF3Z2NyakRpZHpDQWg5YlZUMzA4RzJZaGJFVHl4d09oLVJnV2NyQUV6WHhv?oc=5",
+    "published_at": "2026-12-08T11:55:00+00:00",
+    "fetched_at": "2026-12-09T08:33:21.765424+00:00"
+  },
+  {
     "id": "8e50ad213d538735e59d",
     "headline": "CESTAT Chennai: INR export proceeds via Vostro account meet convertible foreign exchange rule",
     "summary": "The CESTAT Chennai has held that export proceeds received in Indian rupees through a foreign bank's Vostro account can satisfy the convertible foreign exchange requirement under the service tax export rules. Exporters of services receiving payments through such arrangements, and their tax advisers, may rely on this decision when defending export claims.",
@@ -2968,35 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVFBOUnZicHpnd1E0OHk0MFE3UzNkYVRSblFrM3M4UV8tVzdnNGhEMEp0U01xNW5tRU9hcmFEa3c1V2lfd3Q5T2RSbmw1VTJCWjFVcGRPSk9iSkFMRTlfWGo3M29ScUEzbGx6UGtKUDUxWC1ITEN4Y2F6YjdoWUFsZlFGMUN3V01nZmY0Y1cxYnk0Ny11UElnclAyTGQ3LVVndzV0Y3FFd3UwWm94LTRwY2c4VWM4OUhuRkEzQU5qT09leW1Zc01LWXBpbFdGWHEtZXB0YWYwekFMZ1hvMklueDBva1Q5SVZsMGp6R0NNWQ?oc=5",
     "published_at": "2026-12-08T08:41:00+00:00",
     "fetched_at": "2026-12-09T02:30:14.352120+00:00"
-  },
-  {
-    "id": "8e8b0b87b6805fb3c36a",
-    "headline": "CESTAT Hyderabad sets aside CENVAT credit denial on raw materials cleared as such",
-    "summary": "The CESTAT Hyderabad has set aside a Central Excise demand that denied CENVAT credit on raw materials cleared as such. The ruling affects manufacturers who sold inputs in the same form they procured them and faced credit reversal on that basis. Practitioners arguing similar excise credit denials before tribunals may find the decision useful for their disputes.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZHE0SURGV0M4YVNNcU45cU1RTF9ybDJaTmVzVEFMQ1lPblFxN3p5NHoyN0E4YWJoei1EQW1zc2IwYnJGWWVMOTNkWl9ENXc4M2hjMnRnNWF2UGFST2hQRDJxRGlFdUREeXVlUGdCNGtYN09BSFg0UDhOODBaOVFKWHFGUjg5MVFMMGxlWDlzYm84dm1WZi1DNjl1d2Z0MkhvNW5XMjVLOHNXQWgyaXpiV1lobTdldWJLQVphVTJLRHB2NjJiaExKU2IzRExRbWhWM0h2Q2NSQWNsTGM?oc=5",
-    "published_at": "2026-12-08T08:41:00+00:00",
-    "fetched_at": "2026-12-09T04:11:14.100648+00:00"
-  },
-  {
-    "id": "910e739349f6f475d7a0",
-    "headline": "CBIC orders release of seized Scotch whisky shipments",
-    "summary": "The Central Board of Indirect Taxes and Customs (CBIC) has ordered the release of seized Scotch whisky shipments, providing relief to importers of the spirit into India. The development affects importers bringing Scotch whisky into the country and their customs clearance of consignments held under seizure.",
-    "category": "GST/Indirect",
-    "source": "Customs",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlQwTnZPR01VZjdvX3B4SFJ5UGxkSldMSXVxMEh2bGVydlh1LVc3dGt6NVI3bE1qVFFaZENxWGI0QmozMHpaemFXUlFXRzFkVC15TTNHM2o5VDNqVWRHaVNHMkF1NFROOWt0UDdZaUVRUV9yVUUzam5TVnRxWE56MXl2bGNPaktBZWdfRm9oVDk4dTh6Yy1EOHVFQ1NBb0VRTmQ1ZGxCVlRpeVdLWWFLdUZB?oc=5",
-    "published_at": "2026-12-08T08:36:18+00:00",
-    "fetched_at": "2026-12-08T09:37:18.300591+00:00"
-  },
-  {
-    "id": "e97db2503088b282607a",
-    "headline": "CBIC Launches Special Drive to Clear Pending Customs Warehousing Cases",
-    "summary": "CBIC has directed Customs Zones to run a special drive clearing pending warehousing matters. Zones must act on time-expired warehoused goods, close discharged bonds in EDI, and review inactive warehouses by 31 March 2027. The move affects customs officers, warehouse operators and importers holding goods in bonded warehouses, who should check whether their goods, bonds or licences fall under these reviews.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/custom-duty/cbic-launches-special-drive-clear-pending-customs-warehousing-cases.html",
-    "published_at": "2026-12-08T08:27:51+00:00",
-    "fetched_at": "2026-12-08T08:30:52.202576+00:00"
   }
 ]
