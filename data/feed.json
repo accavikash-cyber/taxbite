@@ -1,5 +1,35 @@
 [
   {
+    "id": "fc81b72ecb7188418de6",
+    "headline": "ITAT Cochin Quashes AY 2015-16 Reassessment Over Expired Section 148 Limitation",
+    "summary": "ITAT Cochin has quashed the reassessment for assessment year 2015-16 because the Section 148 notice was issued after the six-year limitation period had expired. The tribunal applied the Supreme Court ruling in Rajeev Bansal in reaching its decision. The ruling is relevant for taxpayers facing reopened assessments and for practitioners checking the limitation timelines of reassessment notices before responding.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-148-notice-year-limitation-invalid-itat-cochin.html",
+    "published_at": "2026-12-09T10:04:58+00:00",
+    "fetched_at": "2026-12-09T10:05:05.941573+00:00"
+  },
+  {
+    "id": "b86c0a78807f6eeb438d",
+    "headline": "ITAT Cochin Holds Section 148 Notice for AY 2015-16 Invalid as Time-Barred",
+    "summary": "The ITAT Cochin Bench has held that a Section 148 reassessment notice issued for assessment year 2015-16 after the six-year limitation period was invalid. Taxpayers facing reopening notices beyond the statutory window can challenge them on limitation grounds. Practitioners handling reassessment matters for AY 2015-16 should check notice dates against the limitation period and raise this objection in response.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-148-notice-issued-year-limitation-ay-2015-16-invalid-itat-cochin.html",
+    "published_at": "2026-12-09T10:03:45+00:00",
+    "fetched_at": "2026-12-09T10:05:05.941767+00:00"
+  },
+  {
+    "id": "3e76f99b5b133199094b",
+    "headline": "ITAT Quashes S.153C Assessments for Three Years over Eight-Month Satisfaction Delay",
+    "summary": "The Income Tax Appellate Tribunal has quashed S.153C assessments for three years after finding that recording of satisfaction was delayed by eight months. The tribunal held this delay violated the Calcutta Knitwears guidelines. The ruling matters for taxpayers facing search-linked assessments under the Income Tax Act, confirming that satisfaction under Section 153C must be recorded within prescribed timelines.",
+    "category": "Judgments",
+    "source": "Taxscan",
+    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPR011Rk51NUV4d2g4TGFldXhiMFJGNzZ6MDZpLVYzVWpMNkU5b19aN1FpbjJRNzA4dGRKZk1nR3JvMF9ENFRieUJmU1hiVlRNT0hWM1JER195R1laMUlKekJBTWpGSkRPZGxWWkFFSllTQnJ1VVFkMVFNMzFBdW9yVmJ4aXZwd0NZT0VTVUtCQ2MtZXZpMGRiY1RUbnJ1Yk96aW5NNlAxVjk4cEpGaUwtdjNneEFEeHlJbkVRaUtzVkdQUXRrUHFDd2kzbnVFVnVXZXRDODRGM0t1WlhSZVFCdy04dkE4Yzh5RDBfWGhxZFBzOVk2MEVMUG0weEdNeXpGbGVxNlBaV25MZUNOYXNOY1FB?oc=5",
+    "published_at": "2026-12-09T09:56:00+00:00",
+    "fetched_at": "2026-12-09T10:05:06.141117+00:00"
+  },
+  {
     "id": "3b9efe298d144fe99952",
     "headline": "Supreme Court Says Courts Can Compensate Long Delay in Income Tax Refund Interest",
     "summary": "The Supreme Court has held that courts may award compensation where an income tax refund has been unduly delayed. The ruling concerns refund interest and recognises courts' power to compensate taxpayers for long delays in payment. Tax practitioners and taxpayers with pending refund claims may find this relevant when seeking interest or relief for prolonged delays in refund processing by the department.",
@@ -28,6 +58,16 @@
     "link": "https://taxguru.in/income-tax/section-69c-inapplicable-expenditure-source-explained-itat-delhi.html",
     "published_at": "2026-12-09T09:25:57+00:00",
     "fetched_at": "2026-12-09T09:54:30.367573+00:00"
+  },
+  {
+    "id": "e85c5bf4ade754bb6ec3",
+    "headline": "ITAT Delhi: Section 69C Not Applicable Where Source of Expenditure Is Explained",
+    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal has held that Section 69C, which deals with unexplained expenditure, cannot be invoked where the assessee has satisfactorily explained the source of the expenditure. The ruling matters to taxpayers facing additions under this section and to practitioners handling assessments before the tribunal.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcE5TZWxqNmRZUDNibWF5cTdZMUhkbnBIVjdSN3pObFB3Vk5fVVkwM3oyTFJYTGdHUkQzLWpPSkNZajlXVjMwMjhqaHdGTUtPSl9oWTlVX25yb2pCbEdZV1VUYl9YeV8yczZKenpDQnhVaThFeXF1VWRMa20wcGJpd0EwZHlmQVJaSmlKMzlBMk5RT21lMlh2SzRyd2FoWklJ?oc=5",
+    "published_at": "2026-12-09T09:25:57+00:00",
+    "fetched_at": "2026-12-09T10:05:10.506210+00:00"
   },
   {
     "id": "f2a4fc18e689546acd38",
@@ -2958,45 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdkg5SVExMGJ5UHZSRXRJbFNxczY3US1Kc2NqWDlYMk9YLVFrSFlRTlZDYkllb2hOMTBRaThRNXVZS0Vlb2ZyY0ptTWZJVHMzalNzM3NZT09nV19RLXRVaE1sQzNvYjdSN1VVWkpQUHZDTDlyalo5UDVqbmRYZEZzY0lHRUc4ejFOMHkyOFhDOGtldTczakVZS2FYTUQ3QWJqZ1RRUHE0ODhfTkwtUS10YU02d3Y1Qk1pNF9KOFlUZ2I3SEtBUm1wd056dnFaTTZMai1ScDBmbk43V0hLY1BTUXduRW9ZRkZyT2lMNTFOSWg0QQ?oc=5",
     "published_at": "2026-12-08T09:46:00+00:00",
     "fetched_at": "2026-12-08T18:01:22.623420+00:00"
-  },
-  {
-    "id": "35ef327f2b9f99199cdb",
-    "headline": "CESTAT: GTA transport charges not to be clubbed with C&F agent service",
-    "summary": "The CESTAT New Delhi has held that transportation charges under GTA service are not to be clubbed with C&F agent service for service tax purposes. The ruling affects GTA service providers, C&F agents and logistics firms that bill both services together. Practitioners advising on freight and clearing arrangements should note the decision.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaWJiakJ4THQyYmdHV0ViZ0F2UlJOc0M1ZUpyM1NLUHR0NGdHcXpnMEhBQVpGQTc2VzNNbjZvbGV6aUh1MVNObjlxMVVKZDZPc3ZSaG5CbVpzZlhsUFhHUW9NSk1RSWN6QkVsV21laVVJZ3U0cnJSMTByTjNPY05JX05DdUJ6M1kzQ0dvUnZKTTMxTUVoWUdDbWpoaFhlcy1lZHk5S3dIbmNUaHQ3YUN4S01BN3dKVEMtNUVjRFFOUVlFODBPTWZvb2djVUw3RHpWZHZTM3JQcGNHMmlXWVc1d1llYkNmaUlqTzFNQjQxWQ?oc=5",
-    "published_at": "2026-12-08T09:46:00+00:00",
-    "fetched_at": "2026-12-08T19:29:00.747419+00:00"
-  },
-  {
-    "id": "ac84af6e5e4d6524868c",
-    "headline": "CESTAT New Delhi sets aside section 112 customs penalty after related confiscation is quashed",
-    "summary": "The CESTAT New Delhi has set aside a penalty under section 112 of the Customs Act after the confiscation in a related appeal was set aside. The penalty fell with the confiscation order. Importers, customs litigants and advisers handling linked appeals can use this ruling when arguing that a penalty tied to a set-aside confiscation cannot stand on its own.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNGVDNWhrdzBxSUZCMDI1MEx1Mk9vUUZ4NU1lcmo5TWIyaHhnVURSckJyWGlGajRDOEZqLXFNRlJhX1RZOV9xb1c2Rmo2aU1GTzZYeFhxZUJHZ2lEY0JKYVV6ZHlGM2huWVZrc0w4OTZzeGJVRTEyLTR1czZXRTRCc0JDQ1hHOTBKZS1xT2pvWXkwOFZGcXJtR2pfTU1ObzBna2l2WHgtQUh4akJNZy1mLWY3V002a0dsTGdMX2J4NVFiYjFoeU1Jemp5MlNHWkpKY3FwZXVucFgyUktwTTk1MU5PVVkyand5NVNKNkR4UGNrUGlpU25JXzVR?oc=5",
-    "published_at": "2026-12-08T09:46:00+00:00",
-    "fetched_at": "2026-12-08T20:24:31.100471+00:00"
-  },
-  {
-    "id": "5329a3f8378d94d7cecf",
-    "headline": "CESTAT upholds EPCG vehicle imports where tour operator services earned forex",
-    "summary": "The CESTAT New Delhi upheld imports of vehicles under the EPCG scheme where tour operator services earned the required foreign exchange. The ruling matters for customs practitioners and tour operators relying on EPCG authorisations. It supports the importer against the customs challenge, showing that tour operator export earnings can meet EPCG obligations. Advisors should review the full order before relying on it in similar matters.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPOVJ3T1R2RzZSSVNuV2xHWTl1X2NYUHFjeHRFY0JmR1NoX3ZVeERMakVjaEM1S3lXMmNnZzdoQ1MtcE11dDRZdkdqWXBpM244b1lLZWtPeWFnZTliMGZWVUItcm1pYlNST2tMZy1STmJxQTcwV1VvdTBDSWhuR0g0cTlwaEhfU1Zhb1dpUFVHSTliaGlwb1NUbThoNDdQc2V2cXlOX0JaY0pRYWpzS29QaEg3aGVZWTJMRjhOY0VuYzhBdUdzekl3MWNUU0lwSzFlREQ1dXd2ZlcxY3FIQ2wtQ0lDQzJzY0RBc0c3aUgtTzJjVnpSVG1jRUk3ajdfODVjcEE?oc=5",
-    "published_at": "2026-12-08T09:46:00+00:00",
-    "fetched_at": "2026-12-08T21:19:49.668084+00:00"
-  },
-  {
-    "id": "0718adbcb3f858724929",
-    "headline": "Customs duty relief for green energy inputs likely in Union Budget 2027-28",
-    "summary": "Customs duty relief for green energy inputs is reported as likely in the Union Budget 2027-28, according to an A2Z Taxcorp LLP article. Any such concession would become operative only once announced in the Budget and notified under the Customs Act. Importers of green energy inputs should watch the Budget speech and subsequent notifications for exact scope.",
-    "category": "GST/Indirect",
-    "source": "Customs",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVTRzdTNGWGpkbnZwd1R2Rzd3c3NyNkZNamxWUWJJT3VjaDRQXzFIdnpMbEU5a1prVUtzcWtwWTZXekJuX19kdmRpUXJyZWJJbGw4Wkg4TVcxSHlMVU85TjQxTzlYZXhvcW5DWl9oLUNXUGlXNVNteFNYd0tJa21MbTVPVi1lLVBYQTlEOEpORmlfcGU5bkZva0hIdw?oc=5",
-    "published_at": "2026-12-08T09:43:44+00:00",
-    "fetched_at": "2026-12-08T10:07:30.866575+00:00"
   }
 ]
