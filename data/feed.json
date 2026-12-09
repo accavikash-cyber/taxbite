@@ -1,5 +1,15 @@
 [
   {
+    "id": "ac5126f4c30b4698bace",
+    "headline": "GSTAT Pune: DRC-07 Cannot Substitute a Reasoned Adjudication Order",
+    "summary": "The Goods and Services Tax Appellate Tribunal, Pune, has held that a DRC-07 summary of demand cannot replace a reasoned adjudication order. GST officers issuing demands must pass a proper reasoned order. Taxpayers facing demands recorded only through DRC-07 may have grounds to challenge them. Practitioners handling GST appeals should check whether their clients' demands rest on a valid adjudication order.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-drc-07-cannot-substitute-reasoned-adjudication-order-gstat-pune.html",
+    "published_at": "2026-12-09T05:00:26+00:00",
+    "fetched_at": "2026-12-09T05:01:16.404470+00:00"
+  },
+  {
     "id": "640bc0cfc54f3028a4ec",
     "headline": "GSTAT Pune: Section 160 Cannot Cure Substantive Defects in GST Demand Notices",
     "summary": "GSTAT Pune has ruled that Section 160 of the CGST Act cannot cure substantive defects in GST demand notices. Procedural fixes cannot validate a notice that is legally flawed in substance. Taxpayers and practitioners challenging such demands should examine the substance of the notice before approaching the tribunal.",
@@ -1800,6 +1810,16 @@
     "fetched_at": "2026-12-08T11:50:26.232537+00:00"
   },
   {
+    "id": "f93f95a2b87f69d96c57",
+    "headline": "CBIC Directs Release of Seized Scotch Whisky Consignments Without Financial Security",
+    "summary": "The CBIC has directed customs authorities to release seized Scotch whisky consignments without requiring financial security, in line with the India-UK Trade Agreement. The move affects importers whose shipments were held by customs. It removes the need to furnish a bond or security deposit before goods are cleared. Tax practitioners advising UK-origin liquor importers should note the change in customs enforcement practice for these seized consignments.",
+    "category": "GST/Indirect",
+    "source": "Customs",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUGc4NTVQaklrM2FDbFNSTWpLbTdfVEtxMUR3QmtPRnJkMTFsZkI5OEhrdG1LSndmU2huYzZiVzAtanV5RU5INExyeDBaNzZmandrTnRpdkYtN2dBdlhQbnBuN2lBNGJvMnViVWdBaE9UbmdwOU5iYzlER3RBeG16S3ZlQkVZeVdmeGpNV2V0TjQ2Zw?oc=5",
+    "published_at": "2026-12-08T11:36:53+00:00",
+    "fetched_at": "2026-12-09T05:01:19.506047+00:00"
+  },
+  {
     "id": "c9f7e63dbb5eac0526ba",
     "headline": "CESTAT Chennai: Excise refund cannot be denied for procedural omission when substantive compliance is recorded",
     "summary": "The CESTAT Chennai has held that a central excise refund cannot be rejected merely because of a procedural lapse where substantive conditions have been complied with and recorded. The ruling offers relief to assessees whose refund claims were denied on technical grounds despite evidence of actual compliance. Practitioners handling rejected excise refund claims may rely on this position in representations and appeals.",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xTzdnNFFyeXBmNTZZMnFCRW4wY2N5a2pNUnQyeU5vSTNzVVM5bzdoZlVJa1RyZWI0SlJYRGpSTDJ5WmdlWS1URnVUTThVc21rTi0zbFB6ZnFMMl95RU8zcUl1MnpocWY2b1VfSGk2LXI?oc=5",
     "published_at": "2026-12-08T05:08:26+00:00",
     "fetched_at": "2026-12-08T09:27:26.547317+00:00"
-  },
-  {
-    "id": "e80ca154832927a4834c",
-    "headline": "Govt eases customs clearance for UK Scotch whisky imports under CETA",
-    "summary": "The government has eased customs clearance for Scotch whisky imported from the United Kingdom under the India-UK Comprehensive Economic Partnership Agreement, known as CETA. The change affects importers and trade teams handling UK Scotch whisky shipments into India. Clearance for these shipments is now eased under the CETA framework.",
-    "category": "GST/Indirect",
-    "source": "CBIC / GST",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc2xlTmdUZC1iSnZyaUxxVWd6OVo2RmdmeEtRQW5ENDloNUpJdThSMnROLVUtQkQzLTg2V1lPZVVxTEJrMENuWmRDUm9XWDFYbWRBc3lRY2ZvYWFsQV9PVkl2REdLeThLMHVYS2ZqTnVJX182VnkydkJuMVFKU0NSZVJobEVXbVBESmQ2QjM3YWRBaGlwWUVMQnNFTmdFak1wY3VoNXFZWQ?oc=5",
-    "published_at": "2026-12-08T05:05:00+00:00",
-    "fetched_at": "2026-12-08T05:07:31.213982+00:00"
-  },
-  {
-    "id": "36e2307568cccf7afaf5",
-    "headline": "CIT(A) Must Decide Appeals on Merits Despite Non-Appearance, ITAT Jaipur Rules",
-    "summary": "The ITAT Jaipur has held that the Commissioner (Appeals), or CIT(A), must decide an appeal on its merits even when the appellant does not appear for the hearing. Taxpayers and representatives with pending first appeals should note that non-attendance alone cannot justify disposing of the appeal without examining the grounds raised.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/cit-decide-appeal-merits-non-appearance-itat-jaipur.html",
-    "published_at": "2026-12-08T05:02:31+00:00",
-    "fetched_at": "2026-12-08T05:42:20.857043+00:00"
   }
 ]
