@@ -10,6 +10,16 @@
     "fetched_at": "2026-12-09T06:02:00.312159+00:00"
   },
   {
+    "id": "f0ec0d8d27fb1629a12a",
+    "headline": "GSTR-2A Mismatch Alone Cannot Justify Section 74 Proceedings, GSTAT Pune Rules",
+    "summary": "The Goods and Services Tax Appellate Tribunal, Pune, has held that a mismatch between GSTR-2A and GSTR-3B returns alone cannot justify proceedings under Section 74 of the CGST Act. Section 74 involves allegations of fraud, wilful misstatement or suppression of facts. Taxpayers facing demands based only on GSTR-2A variances may rely on this ruling to challenge show cause notices and orders.",
+    "category": "GST/Indirect",
+    "source": "Due dates",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONlZQLWJhUldrMWVzc1YtV2kzVWNSTmFSQ1JuQTBkcG04anpNaUs4RDBTYVlCMWNzbmlSa1EzUmRDMGdUQm1uVVFrUG9hLU8zSWNSY0FMN1kxcEZuNzZid3lsaVNMTEI5d2hnVTJPQ2RFWlpfcFlacXFmN3dmeHVrTDBfa2piNDZQMTZkemp2MEw5dndXZ1ExeEF1c3M0Q1B0aTViRmdQTmZyVzYzY2RBZ0lERldwdw?oc=5",
+    "published_at": "2026-12-09T06:00:41+00:00",
+    "fetched_at": "2026-12-09T06:07:06.139502+00:00"
+  },
+  {
     "id": "cae289fae4985f75d9a4",
     "headline": "CESTAT Allahabad: Service Tax Already Paid by Recipient Cannot Be Demanded Again",
     "summary": "The Allahabad bench of CESTAT has held that service tax already paid by a recipient cannot be demanded again from them. The ruling addresses duplicate demands for service tax already discharged, which matters to service recipients and their advisers handling disputed demands. Practitioners reviewing such notices should check payment records.",
@@ -58,6 +68,16 @@
     "link": "https://taxguru.in/income-tax/cit-cannot-dismiss-appeal-without-examining-merits-written-submissions-itat-pune.html",
     "published_at": "2026-12-09T05:20:31+00:00",
     "fetched_at": "2026-12-09T05:21:27.946977+00:00"
+  },
+  {
+    "id": "f6e845aa83f67f2e39df",
+    "headline": "Madras HC: PMLA judgment must await scheduled offence verdict",
+    "summary": "The Madras High Court has held that a judgment under the Prevention of Money Laundering Act must await the verdict in the underlying scheduled offence. Money laundering proceedings under PMLA depend on a scheduled offence, so practitioners handling PMLA matters and related prosecutions should track how this ruling is applied. The ruling was reported by TaxGuru.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/rbi/pmla-judgment-await-scheduled-offence-verdict-madras-hc.html",
+    "published_at": "2026-12-09T05:19:28+00:00",
+    "fetched_at": "2026-12-09T06:07:00.354202+00:00"
   },
   {
     "id": "8f1cb7bb01f6f75d20aa",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLVZJVXFOc0dGOHJLam9wNkZkaFN0U1JqYUNWRm5NUmV6SzJqUTd6Z2x4Q3h0OXN2ZS1ZMEY0eFJuclFqbC1qOTgxaFBVX29kY1JxQ1hLTjFYQ042aV9uYmliZ0doRFp2MGRQZFZHT2JoWlZ0X3F5RzRoOHpfVnRkbGRqOE05TGwwRjZzMzVSUEN4QUtKMk1BTTJHYWhDSXlBUkdneW02Yw?oc=5",
     "published_at": "2026-12-08T06:01:04+00:00",
     "fetched_at": "2026-12-08T06:02:57.844395+00:00"
-  },
-  {
-    "id": "a71fa3974f6049c73b71",
-    "headline": "ITAT Delhi: Untested Third-Party Statement Cannot Override Purchase Evidence",
-    "summary": "The Income Tax Appellate Tribunal Delhi has held that an untested third-party statement cannot override documentary evidence of purchases. The ruling matters for assessees and tax practitioners defending additions where a disputed purchase is backed by documentary proof rather than an unverified statement from another party. It serves as a reference when responding to purchase-related assessment queries.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/untested-party-statement-cannot-override-documentary-purchase-evidence-itat-delhi.html",
-    "published_at": "2026-12-08T05:50:32+00:00",
-    "fetched_at": "2026-12-08T06:23:05.109217+00:00"
-  },
-  {
-    "id": "92339c323deb9c09485d",
-    "headline": "ITAT Delhi Sets Aside Ex Parte CIT(A) Order Over Disputed Email Notice",
-    "summary": "The ITAT Delhi has set aside an ex parte order passed by the CIT(A) where the assessee disputed receipt of a notice sent by email. The decision turns on whether the notice was properly served before the appeal was decided without the assessee's participation. Practitioners handling appeals with electronic notices should note this service-related ruling.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/parte-cit-order-set-disputed-email-notice-itat-delhi.html",
-    "published_at": "2026-12-08T05:42:33+00:00",
-    "fetched_at": "2026-12-08T06:12:58.046059+00:00"
   }
 ]
