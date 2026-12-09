@@ -1,5 +1,15 @@
 [
   {
+    "id": "cbd3d6a02bd91b1b4ab6",
+    "headline": "SC Dismisses Revenue's SLPs: Final Assessment Without Draft Order Under Section 144C Invalid",
+    "summary": "The Supreme Court has dismissed the Revenue's special leave petitions, leaving intact rulings that a final assessment passed without first issuing a draft assessment order under Section 144C is invalid. The decision affects assessing officers handling assessments of eligible foreign or specified persons, as well as taxpayers who can challenge assessments that skipped the mandatory draft order stage before the Dispute Resolution Panel process.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/final-assessment-without-draft-order-section-144c-invalid-sc-dismisses-revenues-slps.html",
+    "published_at": "2026-12-09T03:30:53+00:00",
+    "fetched_at": "2026-12-09T03:35:26.346166+00:00"
+  },
+  {
     "id": "cd0b21e6082bb3d8289d",
     "headline": "ITAT Mumbai: Client Location Alone Cannot Narrow Non-DMA Brokerage Comparables",
     "summary": "The Income Tax Appellate Tribunal in Mumbai has held that client location alone cannot be used to narrow down comparable companies in transfer pricing analysis of non-DMA brokerage entities. The ruling matters for transfer pricing practitioners and broking companies benchmarking related-party transactions. Assessees and officers must consider the wider functional profile of each comparable before finalising the arm's length price.",
@@ -12,7 +22,7 @@
   {
     "id": "292f5f5629d3fb036652",
     "headline": "ITAT Mumbai: Client Location Alone Cannot Narrow Non-DMA Brokerage Comparables",
-    "summary": "The Income Tax Appellate Tribunal in Mumbai has ruled that client location alone cannot be used to narrow the comparables for non-DMA brokerage transactions under transfer pricing analysis. The decision affects taxpayers and practitioners handling transfer pricing assessments of brokerage entities, especially where authorities restrict comparable companies based on client geography. Other functional and economic factors must be considered when selecting comparables for benchmarking these brokerage services.",
+    "summary": "The Income Tax Appellate Tribunal, Mumbai, has held that client location alone cannot be used to narrow down comparables for non-DMA brokerage transactions in transfer pricing analysis. The ruling affects taxpayers and advisers in the broking sector who select comparable companies for brokerage benchmarking. Geographic client base alone is not enough to filter comparables.",
     "category": "Judgments",
     "source": "CBDT / Income Tax",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU3VRNGlxWlItN0NXVjFrOTlpZUwwODdMcDlwUElQSlNTTExSa2dWRDlJY0ZyZGlSa284UnZ2U0ZzelRJc29CSFQyeUNXRW95UUNNRUtaZXJIX0NybjVhemxLeWFHeU5FQ0NjTEVjWnJZWEpWdV9kLVVqdHFNeFlRM0ZUVVZfYkI2MWZJZ2RBdGg2Vk5CclFscnlNMmFEWXgwVmVhNW5FSEV2dw?oc=5",
@@ -2988,15 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR040NW96ekk3NDNSNTNSM180a0NrMGtTRXVFZTNpNjh3RTdnN2V4TTFIN2otWEJjVzFlM2xVRDc2WEpTS0ZTN016dUlLR2xzV2NQY0c3OUllRTRBa0xvbDBZWHdLR01YTkFkNkl6NDlKdzNlRlQ2bkQ5eWNhS3BUSGRETVY2emxLRWtYTGpDVFNhNmFBNmpjYWotQWxkMnBpSWNRM0lzSXNTNVpjMW4zMGdlSFFkT1BtUEFZZEd3?oc=5",
     "published_at": "2026-12-08T03:40:40+00:00",
     "fetched_at": "2026-12-08T03:41:30.334292+00:00"
-  },
-  {
-    "id": "8bcaf4d9e0a78ab43a6f",
-    "headline": "EEFC Accounts Help Exporters and Service Providers Retain Foreign Currency",
-    "summary": "CAclubindia has published an article explaining how Indian exporters and service providers can retain foreign currency through EEFC accounts. The piece covers how Indian companies can hold export earnings in foreign currency rather than immediately converting them to rupees. Its audience includes exporters, service providers and advisers handling foreign exchange compliance and planning.",
-    "category": "SEBI/RBI",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcm16dG5CVFRkUmtaTUxMWVBELUc1VDR1ellmblJkNUdQVExZSU5BUmUtMVY4alJVd0lORjQ1SnVPQ0xISDY5QnFqbXVTTXBuZ2l4UXR2WUVVVkliZXZCVEk0RHB1VHpmYzBKcUNIWnlPajJkbXlIOFp6RTNheExXaHRYTzhIZG5oZzJCUkRidGhSYjAwdUx1VmxpT0E2eHpwMG1kZnkySjZPNkdTdWJYelhaaHR0MGx4NVUwcnlnZmtmTXAwR1pOOEd6bUc0cnJBOGFGSWMwdE1VRE9hTkE?oc=5",
-    "published_at": "2026-12-08T03:37:41+00:00",
-    "fetched_at": "2026-12-08T03:41:24.333186+00:00"
   }
 ]
