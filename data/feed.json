@@ -1,5 +1,15 @@
 [
   {
+    "id": "774af6ab69d3cc611f98",
+    "headline": "ITAT Pune: CIT(A) Cannot Dismiss Appeal Without Examining Merits, Written Submissions",
+    "summary": "The Pune bench of the Income Tax Appellate Tribunal has held that a Commissioner of Income Tax (Appeals) cannot dismiss an appeal without examining its merits and the taxpayer's written submissions. The ruling reminds first appellate authorities to consider the substance of each case before disposing of it. Taxpayers and practitioners appearing before CIT(A) should ensure written submissions are placed on record.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/cit-cannot-dismiss-appeal-without-examining-merits-written-submissions-itat-pune.html",
+    "published_at": "2026-12-09T05:20:31+00:00",
+    "fetched_at": "2026-12-09T05:21:27.946977+00:00"
+  },
+  {
     "id": "8f1cb7bb01f6f75d20aa",
     "headline": "Telangana HC Upholds Local AO Jurisdiction in Partly Set-Aside Faceless Assessment",
     "summary": "The Telangana High Court has upheld the jurisdiction of a local Assessing Officer over a faceless assessment that was partly set aside. The ruling indicates that after a partial set-aside, the case can return to the jurisdictional AO for fresh proceedings. Tax practitioners and assessees handling faceless remands in Telangana should note how the decision clarifies which officer conducts the reassessment.",
@@ -28,6 +38,16 @@
     "link": "https://taxguru.in/goods-and-service-tax/gst-drc-07-cannot-substitute-reasoned-adjudication-order-gstat-pune.html",
     "published_at": "2026-12-09T05:00:26+00:00",
     "fetched_at": "2026-12-09T05:01:16.404470+00:00"
+  },
+  {
+    "id": "130de85ecd42a37a93ce",
+    "headline": "Karnataka HC: Reassessment Invalid If Section 148A Reply Ignored for Mere Verification",
+    "summary": "The Karnataka High Court has held that a reassessment cannot be opened merely for verification when the assessing officer ignored the assessee's reply under Section 148A. The ruling helps taxpayers facing reopening notices and their advisers challenge reassessment proceedings where the reply was not considered. Practitioners should review the original judgment on TaxGuru before relying on its reasoning in specific matters.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/reassessment-cannot-opened-mere-verification-ignoring-section-148a-reply-karnataka-hc.html",
+    "published_at": "2026-12-09T04:54:59+00:00",
+    "fetched_at": "2026-12-09T05:21:27.947280+00:00"
   },
   {
     "id": "640bc0cfc54f3028a4ec",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/contradictory-delay-condonation-order-249-3-set-itat-jaipur.html",
     "published_at": "2026-12-08T05:19:06+00:00",
     "fetched_at": "2026-12-08T05:52:18.721192+00:00"
-  },
-  {
-    "id": "95303c205b5c0e03e5c5",
-    "headline": "ITAT Jaipur Sets Aside Contradictory Delay Condonation Order Under Section 249(3)",
-    "summary": "The Income Tax Appellate Tribunal at Jaipur has set aside a delay condonation order passed under Section 249(3) of the Income Tax Act because it was internally contradictory. The ruling matters for taxpayers and practitioners who file appeals late and seek condonation of delay before the first appellate authority. The tribunal has sent the matter back for fresh consideration of the delay.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRHJWeHRSeFFBRV83X1UyY08xREpYOUNTYTRtOHFiRHQxUFdUQXZZTDd5X1IzM1BRa3ZjWmdsVXUwM3lGMGY1ek1mVHpfSWpWQkZNZi1rTE00WkJCTW1DMkw4RnF3eEpUQ3VYVHNFVVZxMWN4WDBEQVFUWlhuZ3hxY2NVT24tWjU1cnBMdEdMSlN3UVJQQjBxNFRB?oc=5",
-    "published_at": "2026-12-08T05:19:06+00:00",
-    "fetched_at": "2026-12-08T05:57:22.191481+00:00"
-  },
-  {
-    "id": "3e54e1f6543362ddb98d",
-    "headline": "Calcutta HC: Omitting Predicate Offence From Chargesheet Does Not Bar PMLA Prosecution",
-    "summary": "The Calcutta High Court has held that leaving a predicate offence out of the chargesheet does not bar prosecution under the Prevention of Money Laundering Act, 2002. The ruling is relevant to investigators, defence counsel and compliance teams handling PMLA matters. Practitioners should note that the omission alone does not defeat PMLA proceedings.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/rbi/omission-predicate-charge-sheet-not-bar-pmla-prosecution-calcutta-hc.html",
-    "published_at": "2026-12-08T05:10:15+00:00",
-    "fetched_at": "2026-12-08T05:52:18.721426+00:00"
   }
 ]
