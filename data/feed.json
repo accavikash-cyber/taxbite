@@ -1,13 +1,23 @@
 [
   {
     "id": "a96ab52fa9fd8a0f5a44",
-    "headline": "CBIC prescribes provisional assessment and guarantee for CPVC imports from specified Malaysia, Japan, Thailand exporters",
-    "summary": "CBIC has prescribed provisional assessment and a guarantee requirement for imports of CPVC from specified exporters in Malaysia, Japan and Thailand. The measure is linked to an ongoing anti-circumvention investigation. Importers bringing CPVC from the named exporters must follow the provisional assessment route and furnish the prescribed guarantee. Customs and trade compliance teams should check supplier lists and import documents against these exporters to avoid clearance delays.",
+    "headline": "CBIC prescribes provisional assessment and guarantee for CPVC imports from specified Malaysian, Japanese and Thai exporters",
+    "summary": "CBIC has prescribed provisional assessment and a guarantee requirement for imports of CPVC from specified exporters in Malaysia, Japan and Thailand. The measure applies while an anti-circumvention investigation is underway. Importers bringing CPVC from these named exporters will need to follow the provisional assessment route and furnish the prescribed guarantee. The source material provides limited further detail on the specific exporters, procedures or timelines involved.",
     "category": "GST/Indirect",
     "source": "CBIC / GST",
     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNSEdRa3hyeTdNa0h3QTRySVVUbThCc2ZhejFwRW1LS2dTOS1qTzhyYkhqZy13WHNDV241VlVLRVliUnI5V3FqMmdtVlg4Vlp4UjZJRTA0REpKTkpuUXJ4dHFZNUdETmFKOE5xTlNzbE5PcVUwVlpFOXAybzFyRlp0MDlGU3R5WjhmU0hZYno0Nmp4eHNNYVgycEFwX1dLM29hazlpV05ZSVZQN0xmZ0xBdUdyZTR2Z1ZqY2ZyMVNtU0FVTElLZUNjRDVhRDQxb1NVYnVkVkJGQ0M2N0JzUWgxN0RxdkVSTE5HYkNuZlAyVjQzNVIxeWRFcmRpV2hGbFFrX2FGV3FWUmZWV3FNZGZSN283ZFI?oc=5",
     "published_at": "2026-12-09T07:01:21+00:00",
     "fetched_at": "2026-12-09T07:08:42.202599+00:00"
+  },
+  {
+    "id": "eb5a96616d726c6b9f07",
+    "headline": "ITAT Rajkot Restricts Section 69 On-Money Addition to 10% at Normal Rates",
+    "summary": "The Income Tax Appellate Tribunal, Rajkot Bench, restricted an addition under Section 69 relating to on-money to 10 per cent, taxed at normal rates. Section 69 deals with unexplained investments, and on-money is the extra cash often paid over the registered value in property transactions. The ruling matters for practitioners handling similar on-money additions in assessments.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-69-money-addition-restricted-10-percent-normal-rates-itat-rajkot.html",
+    "published_at": "2026-12-09T06:52:39+00:00",
+    "fetched_at": "2026-12-09T07:13:36.764144+00:00"
   },
   {
     "id": "4859907c02bc5fbdeb6a",
@@ -1960,6 +1970,16 @@
     "fetched_at": "2026-12-08T22:05:58.808509+00:00"
   },
   {
+    "id": "2f42d64da0ae5ca472c5",
+    "headline": "CESTAT Chennai: Pre-loaded software value includible in hardware for customs, but extended limitation and penalty set aside",
+    "summary": "The CESTAT Chennai held that the value of pre-loaded software is includible in the assessable value of hardware for customs purposes. However, the tribunal set aside the extended limitation period invoked and the penalty imposed. Importers of computer hardware with bundled software, and their customs advisers, should note that the valuation principle applies while the demand based on extended limitation and penalty did not survive.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRXJYeHNDMWx2bDZ6SjFldC1ZdUwyV1oxZjd5cnh6ZTVrbGV6YU1BeWltZlJrekVpblpjUzY5Zmpkb0hyS0JBVTQ0d2V2YzlrcGFxUzR3ZF9UeEZnSXZ0NzZkZGszcHRka1pkbmgtVmg3RnFZQi1Ob0hObmpUdmotaTR3ckxyc3lRd3h5UTVENGlxRTZqZTBzQ0lNU0p6UkdWdkEwVE42TkxGczVheEJ6SXZRY1N6WHBfZnZtam15WkQ3Z09SYTA3NS1Cdm1GeUk5QkhkSHY0VmpQdUxUQWxEcDJsRlNTWElma2hGMlRLWk9zNXJKUnIwR3puQnYyTmZO?oc=5",
+    "published_at": "2026-12-08T12:34:00+00:00",
+    "fetched_at": "2026-12-09T07:13:37.361097+00:00"
+  },
+  {
     "id": "01a1cdfd4fefc22d87e6",
     "headline": "SEBI Settlement Order in Trafiksol ITS Technologies Limited Matter",
     "summary": "SEBI has issued a settlement order in the matter of Trafiksol ITS Technologies Limited, listed under its enforcement orders published in December 2026. The order concludes settlement proceedings against the company. Compliance teams, advisers and investors tracking SEBI enforcement actions should read the full order for its terms, obligations and any directions issued.",
@@ -2258,6 +2278,16 @@
     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNVM1UkZ2TEhjYzBWYkQxYjlLODl0dnlDMGdYOTJUSXhwN3hsbGRzT2NpTUM4R2lZSVNOM1dtemhqR0RFNGZEYmRsdFMyOHktOW1EMmhEdld0MHpUQWlNTS0wRm16d1JSQlRGV1dxcmJxR3Zrd21Sc2xvRTFJSTQyVDZTa1I5LW9UYUJsOXEwSU9DczZfS2tDYl9ubW1WZmhJdkY4LTdzY244NW1Kc3ZWT2FQTDh6amU4eFFSa1ZUS3pBa1hvLXNSVkRvQ282bERTenZEclZaNlRTUVdwQngzNG10bUUySkxhUGE5dmpiM3M4WHF3UjNrNm1PeTVrdTBjd0ZEVmItVQ?oc=5",
     "published_at": "2026-12-08T10:22:00+00:00",
     "fetched_at": "2026-12-08T10:33:35.651560+00:00"
+  },
+  {
+    "id": "4b09b0ba822b93ea97cf",
+    "headline": "CESTAT Mumbai allows refund of CENVAT credit paid under VCES scheme",
+    "summary": "The CESTAT Mumbai has allowed a refund of CENVAT credit where the tax was paid under the Voluntary Compliance Encouragement Scheme for service tax. Assessees who paid service tax under VCES and sought refund of the related CENVAT credit may be affected. Tax practitioners and corporate finance teams handling legacy service tax refund claims should review the decision for their pending matters.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQkJVVnBXUE8yUXVpZDVOVXRmRWFMQW1zTFA1cWhTUWRVb2NtMjFZVUZXcGNPaTM3b0lzUmsyVWxaMzUtVGFubHhMRk5vaFlMWGZuaGVsUERTWGp2TEhUMGdXeFZfMzNnVVEtQm1GcXBmQUpIWDdZMU03TWVDWklqTlJ1UEEzMnkzSzZuNC01QzN4Yll0a2doSExNQVVQSDVBRndnNG5LQnRubWswV01MSG50Z1BKaklmLVItZFhFYjJ3Z3lZbnRPSkhURlZIVUVx?oc=5",
+    "published_at": "2026-12-08T10:22:00+00:00",
+    "fetched_at": "2026-12-09T07:13:37.361433+00:00"
   },
   {
     "id": "75ccd617187941aa8546",
@@ -2968,35 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOODFPSldwd0dpaGdxQXdERDRScy1yVlRsZkpsTkJnOUhBTXlzMzhpcGtfb010SFptYU9ISGdUUDJpM1N4ZHpnQkU0RTVPV29KN3RiZk5PNW1xXzNvYXJQYlAtTGV3YmtnVUdoNk1BRlp0VnlzeDhyaHRDUW92a0dVM3dObWtNbGdPckJ1amE3NUdJMkdDVklGNTFZSnNBNTFCSVJVY25ZR3ROZHNpV2tPWWk4NGVIUW4zVW9aQmhoS1NpQThjVkNVMkd3V1g?oc=5",
     "published_at": "2026-12-08T07:47:00+00:00",
     "fetched_at": "2026-12-08T08:25:53.866257+00:00"
-  },
-  {
-    "id": "8bf6954667dbd0fba8a9",
-    "headline": "SC: Liquidator must return leased land with unregistered assignment",
-    "summary": "The Supreme Court has held that a liquidator must return leased land where the assignment of the lease was not registered. The ruling concerns a company under liquidation and its leasehold property. Liquidators, insolvency professionals and advocates handling winding-up matters should note how unregistered assignments of leased land are treated.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/liquidator-return-leased-land-assignment-unregistered-sc.html",
-    "published_at": "2026-12-08T07:43:03+00:00",
-    "fetched_at": "2026-12-08T08:01:13.003000+00:00"
-  },
-  {
-    "id": "5c7798f608dbe1f17b00",
-    "headline": "GSTAT Closes Savita Homemakers Profiteering Case After ITC and Interest Payments",
-    "summary": "The Goods and Services Tax Appellate Tribunal (GSTAT) has closed the profiteering case against Savita Homemakers. The closure follows verification that the builder passed on the benefit of input tax credit and paid interest to the homebuyers concerned. Real estate developers and their advisers should note that GSTAT accepted the remedial payments as the basis for dropping the proceedings against the company.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gstat-closes-profiteering-case-against-savita-homemakers-verified-itc-interest-payments-homebuyers.html",
-    "published_at": "2026-12-08T07:42:58+00:00",
-    "fetched_at": "2026-12-08T07:46:01.072382+00:00"
-  },
-  {
-    "id": "6369744bc2100911ecde",
-    "headline": "ITAT rejects property dealer's ITR disclosure despite ₹1.08 crore income claim",
-    "summary": "The Income Tax Appellate Tribunal rejected a property dealer's return disclosure despite his ₹1.08 crore income claim, after ₹45 lakh cash was found in his cousin's car. The case turns on how the declared income was assessed against the cash discovered. Tax practitioners advising property dealers and their relatives may find the ruling relevant.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPbDRybXBoWkxTdjZCeDJicHNBOFRhRlRMM2g0M0lWS0drdGl0ODBBVzhhQmUya0xTb3FZUHE3SXV5TERPN2t4UG9YMFR2eXZBdnJwOHlKanNfV2JJS3dOR3BsSDFTc3VMNllON2o0YXZxT2p6ckttX18zcWFVNldvOVB0WmhRQk45dnBmaTFZcXlEY2ZNZDRCZ2ZGNnBoNGFjWTdxRjRLU0pqTjRfRnZwSkdCVE1YRldfZk9JVWN3NVkyRmlkbDE1cXY2dnllT3pZSlZKS3pIR0dIWXVtV0lLcjN0SjZJczlESFU5d0JKQmRHUVc3ZnZkdFBQU0I5MHVVTWdsSFRHaFg2TmtveUlrQjdHSdIBmAJBVV95cUxQTDE1WDV4MGdWSV9WRmZFcW1ma0NuS2hJd0pnWU9jYzBkUHVjRmRhSXZKLTEtNFc1czQ5UFdpMl9FeE1kSjB6U1AyajBuOUw1a3Z5VUZDWERlWGZkRFVpOWFraUd0d2tRVUxLeUZuVko0Unc3M2QtSkxYcGpPUXFiNkdmaXdQZWV6TmgxSjk0VUcySVkzYmktTVpyOW8zeVNva05RYkNZRGNlSXhmSmt3bmp6ZUtkRGJ1ajRZUm5FeWg0U01BSGpnMFFRSlBoRHl1T2FrVklIX2duUFhFTmwxS1dLaTRUYU5ZMHRUMWhRem44Z3o2QmxLWWNXZkZJa2R6Wm5OMTBrRUpIa3RJRUJjWlBialhfVk9B?oc=5",
-    "published_at": "2026-12-08T07:42:19+00:00",
-    "fetched_at": "2026-12-08T07:51:15.319553+00:00"
   }
 ]
