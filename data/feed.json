@@ -1,5 +1,15 @@
 [
   {
+    "id": "c2f9ddd2824fe19bbb15",
+    "headline": "CBDT Rescinds 2009 India-Montenegro DTAA Notification; Effective December 2026",
+    "summary": "The CBDT has rescinded its 2009 notification that had notified the India-Montenegro double taxation avoidance agreement, according to a StudyCafe report. The rescission takes effect from December 2026. Tax practitioners and corporate finance teams with Montenegro-linked income, payments or cross-border structures should review how the treaty position will change for those transactions from that date and plan accordingly.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcnNmNmJDNHVHS3BmQlV1dkRSeFlrd1RLOXotTlpvem90QTdzT2JwYVhrM3VNenoxN0xLSGZkTjR1YUxieHZFQlZORDBNNGVOSUM2X2x2YmIwZHEtSXM4emNkYzVrS0xaTFVsd1ROdTZVc1dMTHlNbnNiMHkyNXNjREdVU3BGQVo0SUlranBJWnpJbVFSVFZqUTNLSFl6c2RRZU52ZTlwcVZvWGhDNlk4ekRHWHFybG5xclZDbQ?oc=5",
+    "published_at": "2026-12-09T10:30:21+00:00",
+    "fetched_at": "2026-12-09T10:31:14.364559+00:00"
+  },
+  {
     "id": "f920056269a919785b74",
     "headline": "ITAT Panaji: Temple and Panchayat Contributions Deductible Under Section 37(1)",
     "summary": "The ITAT Panaji has held that temple and panchayat contributions made for smooth business operations are deductible under Section 37(1) of the Income Tax Act. The ruling concerns such payments claimed as business expenditure. Practitioners advising corporate and non-corporate clients on allowability of local contributions may find it relevant when examining similar claims in assessments.",
@@ -12,7 +22,7 @@
   {
     "id": "b787dd28af7cf90fae97",
     "headline": "ITAT Mumbai: Independent DCF Valuation Cannot Be Arbitrarily Replaced With NAV",
-    "summary": "The Income Tax Appellate Tribunal in Mumbai has held that an independent discounted cash flow valuation cannot be set aside and replaced with net asset value without proper justification. The ruling affects taxpayers and assessing officers handling share valuation disputes, where the valuation method directly affects computed consideration and tax liability. Practitioners facing valuation-based assessments should review the ruling, especially where a DCF report has been rejected in favour of NAV.",
+    "summary": "The Mumbai Bench of the Income Tax Appellate Tribunal has held that an independent discounted cash flow valuation cannot be set aside and replaced with net asset value without proper reasons. The ruling matters for taxpayers and assessing officers handling share valuation disputes, where the choice of valuation method directly affects the taxable amount. Practitioners should note that arbitrary substitution of an independent valuation report is not sustainable.",
     "category": "Judgments",
     "source": "TaxGuru",
     "link": "https://taxguru.in/income-tax/independent-dcf-valuation-cannot-replaced-arbitrarily-nav-itat-mumbai.html",
@@ -128,6 +138,26 @@
     "link": "https://taxguru.in/income-tax/section-115bbe-inapplicable-deposit-source-established-itat-rajkot.html",
     "published_at": "2026-12-09T09:46:29+00:00",
     "fetched_at": "2026-12-09T10:25:41.089435+00:00"
+  },
+  {
+    "id": "2c8325b3152a8ff65279",
+    "headline": "CBDT names authority to share aggregate tax data for DEA-supplied PANs",
+    "summary": "The Central Board of Direct Taxes has named an authority to share aggregate tax data for PANs supplied by the Department of Economic Affairs. The move concerns PPF and Sukanya Samriddhi accounts, which are linked to these PANs. Tax professionals advising clients on these small savings schemes should note the change and watch for any resulting compliance steps.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSERwNEFkcUdpNGpXNVFEZ1BobVlzSlI0Q3liMkJKWnRqMVAyaDU4LXBTSTlHQ21hQXdpdXMzY1ZfLUpYZllsQ0lKSV9GcGRxV2o4WDJfbEJxNlFqNTlKc1pHZmpvQ2xFSnk4aVZueGI5cFZ2TlZNc09ILXA4YktMdEw5UlVURC04bTBCZjdBV21QcXNsMVRmejFCZExJcWVrUndsRnlQLWkxUkFIcVdPOEJTVkpKcExhbWhTUmZVOWNzdFVEbkVhVVpteWRFT3pwVkRWQjFvUHlNQmZhWGFDWXBxb0dxVjlrMDRCTXJmX1h3SjhZdGl6MHF3OVg?oc=5",
+    "published_at": "2026-12-09T09:46:09+00:00",
+    "fetched_at": "2026-12-09T10:31:14.364100+00:00"
+  },
+  {
+    "id": "98714ceffc68e667aa75",
+    "headline": "RBI revises penal interest on CRR, SLR shortfalls after Bank Rate hike",
+    "summary": "The Reserve Bank of India has issued Notification No. RBI/2026-27/324, revising the penal interest charged on shortfalls in banks' Cash Reserve Ratio and Statutory Liquidity Ratio. The revision follows a hike in the Bank Rate. Banks that fall short of mandated CRR or SLR holdings are affected, and their compliance teams should review the revised rates.",
+    "category": "SEBI/RBI",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdWRuelJQdWtVM3NGU0pzdkNHOXItYXc5dTdBakY4bUN3ckJsZUZfWkJ1LWVUa19ad2oyVkRLemczOEZ4YVRxTEwwd25fbFh2NURIQ0lOWUc0M3E1bDdRWUIyUkM3QkJtbzc5bjExNHdiRFhYMG1OZW81ZWhNQm5SRG9YeDUzMTZxTVlZUmxocUhDRlFnM0xYYXpNcGpJdndoY243Y25KaFZueDdOZ1l4OTJaN1VRSWgxVXNGQ0pLZHJVUTVvTjFoMmU4dmhXWncxcjFrcmx1Tkt1NVV5WVR4aHJ2Y3JWSkhHenNoZUxwSmE?oc=5",
+    "published_at": "2026-12-09T09:44:12+00:00",
+    "fetched_at": "2026-12-09T10:31:11.440013+00:00"
   },
   {
     "id": "3a333321120c0613d513",
@@ -2968,35 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNVZWZXFjcWdwb3lLZm5zSVZNbW1yTW8tZU1mZGtFYlU4aDlYX0F3MXp4WTlmb1dWNkFpRG8ydnBhd2pvTWx4VFEydEs2QjIydXdoQXVINENRZzhLVEVKOFYwTkFZUUdpakFmVlFyb3h4b0RmRGhoS29tOFRSc0hFVWlHdXpQMVBySHN6Yi1HMXF5Wjg4TFdUOHpMblRqOVB2UEotSGR6alVybFNHNF9mRVBHYjJTX3l2Z2Y5dkVVSzVWc0liNFh3OVVmb0F3NTlVdVJYdDZLSG9KdzVOSGFqNF9B?oc=5",
     "published_at": "2026-12-08T10:20:00+00:00",
     "fetched_at": "2026-12-09T02:46:01.756345+00:00"
-  },
-  {
-    "id": "e6b72110b5003055383a",
-    "headline": "Centre plans to halve number of company filing forms to ease compliance",
-    "summary": "The Centre plans to cut the number of company filing forms by roughly half, aiming to reduce the compliance burden on businesses. The move is intended to simplify regulatory filings with the Ministry of Corporate Affairs. Companies, directors and compliance professionals who file returns regularly would be the main beneficiaries if the plan goes ahead.",
-    "category": "MCA/Company Law",
-    "source": "MCA",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRWNvQzhGa1RzZHZLc0EzdEJSdkRWVVJrN05tc04zbWx4bmZlTTRISl9iYjJBVmszdzNCVXFBLUtJSkJRaXE2Q3VQWHJWcVpwalYxMWwwNjhHQ2lsUDdnd2NndEYyQU82eDh6S08wbXhsWFQtVGV3Q0VkdEdVaHFObDdCOFl2YXJPaU4yRnN4Z3pRcGJTalVKSTRQcVZ4cFBTZjdJU0hTcUxkR3VQeDM2TDdSQVdMSmZ0VmFyclYzdWE0Rkp5aHhpVnRCU3BJLVhYVm9v0gHYAUFVX3lxTE05bXBDcWFtSVIwSzc1MDBZNDhSWl9QYkdKM05IVW1uR3E4dVVIN0FtdHlVeVF1WXYwN09PMW5SRTZQNkNsR21NVHBnaVdEM3JOc0t2eG5NLWhUTFNQYnhvemI2NlNGVEdMcTVYaXgwNHBzeXlQYTloaUtOb0Y0ME4yNHVDNTRWU2JBOVViSklFSHp1NUw1Z3NVMk9QQ19BRkhVVF9HRXowYXFldmtzYmJwa2Zrd2JZeGlrLW81blZMYmtHd1VNd1Q5TnRQNUVBRHM5RGpzdUx2ZA?oc=5",
-    "published_at": "2026-12-08T10:19:45+00:00",
-    "fetched_at": "2026-12-08T10:38:31.668711+00:00"
-  },
-  {
-    "id": "a9cc655ebca396b519b5",
-    "headline": "Supreme Court Voids Kerala Sales Tax on Tea Auction Sales",
-    "summary": "The Supreme Court allowed appeals against sales tax imposed by the State of Kerala on tea sold through auctions. The Court held that such sales are completed at the fall of the hammer. Because the sale was complete at that moment, the state's levy on these auction transactions was invalidated. The ruling affects tea auction sellers and buyers subject to the Kerala levy.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsZEFybXdVZ1VKTldYVENqWHZBdGloMVZrX0xIWHpQRDhnOUxmZ0JEbGEwWHN2X1MzVjRHX0FBWWdGOWhTMUZrbFVTZklLOURQMjV5bA?oc=5",
-    "published_at": "2026-12-08T10:11:05+00:00",
-    "fetched_at": "2026-12-09T00:45:31.407276+00:00"
-  },
-  {
-    "id": "32a7764c6d4162c913ab",
-    "headline": "Karnataka HC: GST Section 74 Not Invokable Where Facts Fully Disclosed",
-    "summary": "The Karnataka High Court has held that GST Section 74, the provision for demands involving fraud or wilful misstatement, cannot be invoked where the facts were fully disclosed. Practitioners handling Section 74 show-cause notices and demands should review the ruling for their clients' matters, since it limits use of the extended-period provision where no suppression of facts existed.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gst-section-74-cannot-invoked-facts-fully-disclosed-karnataka-hc.html",
-    "published_at": "2026-12-08T10:09:27+00:00",
-    "fetched_at": "2026-12-08T10:12:54.486162+00:00"
   }
 ]
