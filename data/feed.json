@@ -1,5 +1,15 @@
 [
   {
+    "id": "11f95180b3289e7df5db",
+    "headline": "GST Arrest Powers Under Sections 69 and 132: Bail and Safeguards",
+    "summary": "A TaxGuru explainer examines GST arrest powers under Sections 69 and 132 of the CGST Act, covering anticipatory bail, summons, compounding and procedural safeguards. It draws on the Radhika Agarwal and Sunil Biyani rulings. Taxpayers facing arrest or prosecution, and practitioners handling GST evasion matters, can use it as a reference for bail strategy and available protections.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-arrest-sections-69-132-bail-safeguards-radhika-agarwal-ruling.html",
+    "published_at": "2026-12-09T08:18:39+00:00",
+    "fetched_at": "2026-12-09T08:23:19.914626+00:00"
+  },
+  {
     "id": "d3f64f2ca00723381211",
     "headline": "Bombay HC Quashes 37-Year-Old Customs Prosecution After Exoneration on Merits",
     "summary": "The Bombay High Court has quashed a customs prosecution pending for 37 years, after the accused was already exonerated on merits. The ruling holds that continuing a criminal case once the underlying adjudication has ended in favour of the person charged is not justified. Customs litigants and practitioners handling long-pending prosecutions should note the decision, which links adjudication outcomes to criminal proceedings.",
@@ -2988,15 +2998,5 @@
     "link": "https://taxguru.in/custom-duty/cbic-launches-special-drive-clear-pending-customs-warehousing-cases.html",
     "published_at": "2026-12-08T08:27:51+00:00",
     "fetched_at": "2026-12-08T08:30:52.202576+00:00"
-  },
-  {
-    "id": "c20bb80123d69c99d929",
-    "headline": "CBIC Mandates Digital Compliance for Special Customs Warehouses From 1 January 2027",
-    "summary": "From 1 January 2027, CBIC requires operators of special customs warehouses to use electronic seals for inter-warehouse transfers of goods. They must also file monthly SW-1 and SW-2 returns by the tenth of each month. The rules affect warehouse licensees and logistics firms handling bonded goods, who will need electronic sealing systems and timely monthly filing to stay compliant.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/custom-duty/cbic-introduces-digital-compliance-special-customs-warehouses-1-january-2027.html",
-    "published_at": "2026-12-08T08:26:47+00:00",
-    "fetched_at": "2026-12-08T08:30:52.202846+00:00"
   }
 ]
