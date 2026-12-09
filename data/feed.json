@@ -10,6 +10,16 @@
     "fetched_at": "2026-12-09T11:52:18.815440+00:00"
   },
   {
+    "id": "48d51d6bd21f9b80680f",
+    "headline": "ITAT Rajkot: 10% Profit on Unaccounted Sales Taxable at Normal Rates",
+    "summary": "The Income Tax Appellate Tribunal, Rajkot, has held that a 10% profit estimate on unaccounted sales is taxable at normal rates rather than a special rate. The ruling affects assessees whose books omit certain sales and whose income the tax department estimates. Practitioners handling such assessments and appeals should note that the estimated profit is treated as ordinary business income.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWXEwRDd2TlFYenIzYjRKRk1XMU9VOXRsV2dUdC15MGRhaWZ4WktneFpOR21kWUJpeUxpRzJiNDBDQ3k1djlwN3c3S3l4Ukt2VFBzeWxrODBfUFNIRnlRbHAwWWROVkIyWE5uMHdvRjRJX3p4QjBobjhLZHpwc3Y5bTZhSFlRV0JLMU5sMi1rcE1BQnBEYmRSYUZqVVptZno2aEdsTFhR?oc=5",
+    "published_at": "2026-12-09T11:12:04+00:00",
+    "fetched_at": "2026-12-09T11:57:19.335757+00:00"
+  },
+  {
     "id": "758846ebb37ef0a746e3",
     "headline": "Shricon Industries appoints Nikita Ahuja as Company Secretary",
     "summary": "Shricon Industries has appointed Nikita Ahuja as its Company Secretary, a change that companies and compliance teams tracking board-level appointments under company law should note. The announcement, reported by scanx.trade, is brief and gives no further detail on the effective date, her qualifications, or the terms of appointment, so the company's filings with the Ministry of Corporate Affairs should be checked for the official record.",
@@ -978,6 +988,16 @@
     "link": "https://taxguru.in/service-tax/service-tax-paid-recipient-cannot-demanded-cestat-allahabad.html",
     "published_at": "2026-12-09T05:50:39+00:00",
     "fetched_at": "2026-12-09T05:52:09.875076+00:00"
+  },
+  {
+    "id": "796bc002d6b1d017f55b",
+    "headline": "CESTAT Allahabad: Service Tax Already Paid by Recipient Cannot Be Demanded Again",
+    "summary": "The CESTAT Allahabad has held that service tax already paid by a service recipient cannot be demanded again from them. The ruling protects recipients from duplicate demands for the same liability. Tax practitioners and corporate finance teams handling service tax disputes or show-cause notices should note this position when defending past payments and reviewing demands.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTUZkbG56Q0pZa08tQjRtTEdCcG8tVnFOVkcwd0FwVFc4ZnF3U1B1SnVGd1d2S20xdmxfUkNRWUlOanBGTi1qeTI3V2dvMEl3OUNnUmdwSGlVSjJpTUh0VXMxRTJSYjhtcW9URnVRVi1VM05XdGpJZTJtXzNCQjlIempkcDd6dVA0clRidW9zYnFDU285SmFCSkdOVQ?oc=5",
+    "published_at": "2026-12-09T05:50:39+00:00",
+    "fetched_at": "2026-12-09T11:57:19.336182+00:00"
   },
   {
     "id": "b67c1fea519b2126c7cc",
@@ -2978,25 +2998,5 @@
     "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9333-of-2026-dated-december-08-2026-issued-to-madhukar-dubey-its-proprietorship-firm-viz-alliance-traders-n-v-sales-corporation-a-one-furniture-mag-_106143.html",
     "published_at": null,
     "fetched_at": "2026-12-08T12:31:17.942346+00:00"
-  },
-  {
-    "id": "5f16001bbdd6ddc307fa",
-    "headline": "Presumptive Taxation for Professionals: Section 44ADA vs Section 58",
-    "summary": "A TaxGuru explainer compares Section 44ADA with Section 58, the presumptive taxation provision for professionals under the Income-tax Act, 2025. It covers the ₹50 lakh and ₹75 lakh limits, income computation at 50 percent, and books of account and tax audit rules. Professionals can use these points to compare the two options.",
-    "category": "Direct Tax",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-44ada-section-58-presumptive-taxation-professionals-income-tax-act-2025.html",
-    "published_at": "2026-12-08T12:30:34+00:00",
-    "fetched_at": "2026-12-08T12:31:16.148787+00:00"
-  },
-  {
-    "id": "39b155e89021f1a7f683",
-    "headline": "Faceless Assessment, NFAC Hearing Denials And Reassessment: Twelve Case-Law Tables",
-    "summary": "TaxGuru's article examines faceless income tax assessment under the NFAC framework, covering portal issues, denial of personal hearings, short notice periods, unexplained additions and reassessment disputes. It compiles twelve case-law tables on judicial remedies for these problems. Practitioners handling faceless assessments and reassessment notices can use these tables.",
-    "category": "Direct Tax",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/hear-less-ear-less-faceless-income-tax-assessment-nfac-challenges-judicial-remedies.html",
-    "published_at": "2026-12-08T12:29:16+00:00",
-    "fetched_at": "2026-12-08T12:31:16.149062+00:00"
   }
 ]
