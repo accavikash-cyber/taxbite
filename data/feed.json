@@ -1,5 +1,15 @@
 [
   {
+    "id": "232dd4154e4e68dcd691",
+    "headline": "NCLT Bengaluru: Director Removal Cannot Be Granted Mechanically at Interim Stage",
+    "summary": "NCLT Bengaluru has held that a director cannot be removed mechanically at the interim stage of proceedings. Such relief requires proper examination of the material before the tribunal. The ruling matters for company law practitioners, promoters and shareholders involved in board composition disputes, as interim removal applications will face closer scrutiny before any directions are issued against a director.",
+    "category": "MCA/Company Law",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/company-law/director-removal-cannot-granted-mechanically-interim-stage-nclt-bengaluru.html",
+    "published_at": "2026-12-09T06:30:54+00:00",
+    "fetched_at": "2026-12-09T06:32:48.389292+00:00"
+  },
+  {
     "id": "f5dadc7fe39134dcde03",
     "headline": "GSTAT Bhopal: HDPE-Based Warp Knit Fabrics Classifiable Under Chapter 60",
     "summary": "The GST Appellate Tribunal (GSTAT) Bhopal has held that warp knit fabrics based on HDPE are classifiable under Chapter 60 of the tariff. Manufacturers, traders and advisers dealing with HDPE-based knitted fabrics should note this classification position when determining GST rates and invoicing for such goods, since the classification directly affects the applicable rate.",
@@ -18,6 +28,16 @@
     "link": "https://taxguru.in/goods-and-service-tax/gst-refund-authority-cannot-reassess-suppliers-tax-liability-gstat-pune.html",
     "published_at": "2026-12-09T06:10:44+00:00",
     "fetched_at": "2026-12-09T06:12:03.654189+00:00"
+  },
+  {
+    "id": "df13a7926f86bc27c593",
+    "headline": "ITAT Rajkot: Unsigned Section 151 Approval Invalidates Section 148 Notice",
+    "summary": "The ITAT Rajkot has held that a Section 148 notice is invalid where the Section 151 approval was unsigned. The ruling matters to assessing officers issuing reopening notices and taxpayers facing reassessment on such sanctions. Practitioners should check whether the sanction is signed, as an unsigned approval can ground a challenge.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/unsigned-section-151-approval-invalidates-section-148-notice-itat-rajkot.html",
+    "published_at": "2026-12-09T06:01:33+00:00",
+    "fetched_at": "2026-12-09T06:32:48.389731+00:00"
   },
   {
     "id": "319c7fc25791171ce03f",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/section-263-appeal-infructuous-fresh-assessment-limitation-expires-hc.html",
     "published_at": "2026-12-08T06:40:56+00:00",
     "fetched_at": "2026-12-08T07:13:38.103965+00:00"
-  },
-  {
-    "id": "aa126681545c36b9f326",
-    "headline": "DBS Bank India Tax Saver Deposit: Rate, Lock-In, Tax and DICGC Guide",
-    "summary": "A TaxGuru guide explains the DBS Bank India Tax Saver Deposit, which carries a 6.25% card rate over five years. It covers the lock-in period, the section 123 deduction available on the deposit, and how the interest is taxable, along with TDS and DICGC deposit insurance cover. Practitioners advising clients on tax-saver deposits should note these points.",
-    "category": "Direct Tax",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/finance/dbs-bank-india-tax-saver-deposit-5-year-rate-lock-tax-dicgc-guide.html",
-    "published_at": "2026-12-08T06:40:33+00:00",
-    "fetched_at": "2026-12-08T06:48:08.402900+00:00"
-  },
-  {
-    "id": "7abe251647e7636aca1a",
-    "headline": "ICAI Clears CA Over Delayed UDIN Due to Serious Illness",
-    "summary": "ICAI has held that a chartered accountant who generated a UDIN late was not guilty of misconduct, because the delay arose from a serious illness and the financial statements concerned were identical. ICAI reiterated that UDIN compliance is mandatory and must be completed on time, so practitioners who sign attest work should continue generating UDINs promptly.",
-    "category": "Audit/ICAI",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/chartered-accountant/udin-delay-due-illness-not-misconduct-icai.html",
-    "published_at": "2026-12-08T06:30:27+00:00",
-    "fetched_at": "2026-12-08T06:53:09.980431+00:00"
   }
 ]
