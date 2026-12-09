@@ -1,5 +1,15 @@
 [
   {
+    "id": "319c7fc25791171ce03f",
+    "headline": "GSTR-2A Mismatch Alone Cannot Justify Section 74 Proceedings, Says GSTAT Pune",
+    "summary": "The GST Appellate Tribunal in Pune has held that a mismatch between GSTR-2A and GSTR-3B returns by itself cannot justify proceedings under Section 74 of the CGST Act. Tax officers must establish suppression or fraud before invoking the extended limitation period. The ruling affects taxpayers facing demand notices based solely on return mismatches, and practitioners handling GST appeals before the tribunal.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gstr-2a-mismatch-cannot-justify-gst-section-74-proceedings-gstat-pune.html",
+    "published_at": "2026-12-09T06:00:41+00:00",
+    "fetched_at": "2026-12-09T06:02:00.312159+00:00"
+  },
+  {
     "id": "cae289fae4985f75d9a4",
     "headline": "CESTAT Allahabad: Service Tax Already Paid by Recipient Cannot Be Demanded Again",
     "summary": "The Allahabad bench of CESTAT has held that service tax already paid by a recipient cannot be demanded again from them. The ruling addresses duplicate demands for service tax already discharged, which matters to service recipients and their advisers handling disputed demands. Practitioners reviewing such notices should check payment records.",
@@ -2988,15 +2998,5 @@
     "link": "https://taxguru.in/income-tax/parte-cit-order-set-disputed-email-notice-itat-delhi.html",
     "published_at": "2026-12-08T05:42:33+00:00",
     "fetched_at": "2026-12-08T06:12:58.046059+00:00"
-  },
-  {
-    "id": "e8b672700df430f6df38",
-    "headline": "ITAT Delhi Sets Aside Ex Parte CIT(A) Order Over Disputed Email Notice",
-    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal set aside an ex parte CIT(A) order after the taxpayer disputed receiving the email notice. The matter has been sent back for fresh consideration, giving the assessee an opportunity to be heard. Practitioners handling appeals where notices were served only by email should verify service before proceedings are closed ex parte.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUkxMblMzeW1lWk0tcTJqbG83QlJhaDVaRExnQ0lUel9WVlhaMUs5R2VEbUFHU054aGVXWV92X1BROGFQYzVtcFlhdU9IXzFxY0xZamNSMlp5cmM3aE9IX2puWkctMEVqMmc3Q3ZPUEVNZnBSUWRGUEppdnpTQ0VMdklLWFlkOTNjaGlPVG5idHI?oc=5",
-    "published_at": "2026-12-08T05:42:33+00:00",
-    "fetched_at": "2026-12-08T13:07:17.889803+00:00"
   }
 ]
