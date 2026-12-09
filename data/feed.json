@@ -1,5 +1,15 @@
 [
   {
+    "id": "97c197f69cda28153082",
+    "headline": "ITAT Delhi Holds Section 148 Notice Giving 90 Days Instead of Three Months Invalid",
+    "summary": "The Delhi bench of the Income Tax Appellate Tribunal has held that a notice under Section 148 giving the assessee 90 days to respond, instead of the three months the law requires, is invalid. Taxpayers and practitioners handling reassessment proceedings should check the response window stated in any Section 148 notice received, since a defective notice may be challenged on this ground.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-148-notice-granting-90-days-months-invalid-itat-delhi.html",
+    "published_at": "2026-12-09T07:34:30+00:00",
+    "fetched_at": "2026-12-09T07:48:26.861490+00:00"
+  },
+  {
     "id": "5e00d23da811f4a1ebf7",
     "headline": "ICAI Issues Guidance Note on Tax Audit under Section 63 of Income Tax Act 2025",
     "summary": "The Institute of Chartered Accountants of India has released a guidance note on tax audit under Section 63 of the Income Tax Act, 2025. It is aimed at chartered accountants who conduct tax audits and helps them understand the new audit requirements. Practitioners handling tax audit assignments should review the note to align their audit procedures and reporting with the updated provisions.",
@@ -2270,6 +2280,16 @@
     "fetched_at": "2026-12-08T11:40:45.822883+00:00"
   },
   {
+    "id": "4ab06718a061ccda47ae",
+    "headline": "CESTAT sets aside central excise demand as show cause notice was time-barred",
+    "summary": "The CESTAT New Delhi has set aside a central excise demand because the show cause notice was served beyond the five-year limitation period. The ruling affects excise assessees facing older demands, confirming that notices issued after the statutory window cannot sustain the duty demand. Practitioners handling legacy excise matters should compare notice dates against the limitation period when reviewing similar demands.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSHJiZ1lyWElyMDQyNWo4ZGdDeWs1UThDdV8xMl9Yd2lLUERUNnFpNGVSWW55dmVQR1hZNU8wOVRTQjQwWEZTNXZIanZWMUhiMnBaQ0NBaHJsZUhWSGlfZjhYOEFvUHA3bjNWaXBLdDlCZ0ptdnZNeDhJN2V5TjItazdwWHZPTzZhZGhDRHJ4enVRYkhMcWZxakdieEZpbjZQR2lhbFdWQ2RGWVF4NVNKcHNwRU5QSS1FSkR4T21zMGwzSmVHQmppR0hLVjd3STFrelhjRlpaZy1jaXV2bWpwaHp6WU5sYlIwWDNhOHBFSmpfRlJWdEE?oc=5",
+    "published_at": "2026-12-08T11:13:00+00:00",
+    "fetched_at": "2026-12-09T07:48:27.362376+00:00"
+  },
+  {
     "id": "841373d024218043b367",
     "headline": "ITAT Condones 1,237-Day Delay Citing COVID Limitation Exclusion, TDS Demand Communication",
     "summary": "The Income Tax Appellate Tribunal condoned a 1,237-day delay in filing under the Income Tax Act, citing the COVID-19 limitation exclusion and the lack of communication of TDS demands. The ruling matters for taxpayers and practitioners contesting TDS demands that were not communicated on time and for appeals filed after long delays.",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/custom-duty/cbic-introduces-unified-customs-warehouse-licensing-1-january-2027.html",
     "published_at": "2026-12-08T08:25:44+00:00",
     "fetched_at": "2026-12-08T08:25:53.227233+00:00"
-  },
-  {
-    "id": "2b05f003b6840580f977",
-    "headline": "CBIC Introduces Unified Customs Warehouse Licensing From 1 January 2027",
-    "summary": "The Central Board of Indirect Taxes and Customs (CBIC) has introduced a unified licensing framework for customs warehouses, effective 1 January 2027. The change affects operators of customs warehouses and the importers who use them. Licence holders and compliance teams should plan their applications and processes ahead of the effective date to avoid disruption to warehousing operations.",
-    "category": "GST/Indirect",
-    "source": "CBIC / GST",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUG5scEFHeDhvekZkYjVWcjdGU0ppWHVrcnc1dHk5TnJjcXpuanRqeU9UM3pjMW9TbzJPalNsMTdiU3FnNzlMSHZETlFKdjRXdk5HMHhsU3d3UkFWMUxBbjd2ZmRLWUJoRU9Ud3FWd1hCeE5nQ2RDekFJdEg3T0QzeW1rQkJxVjJqcGVCd0VoQWdfMXRmaVJ6Z3hjc0dFVkJLSzVwRQ?oc=5",
-    "published_at": "2026-12-08T08:25:44+00:00",
-    "fetched_at": "2026-12-08T08:30:58.622423+00:00"
-  },
-  {
-    "id": "47d5e2ab12d7a07cc4e3",
-    "headline": "RBI Allows Unlimited Repatriable Debt Investments by Non-Resident Individuals",
-    "summary": "RBI has amended the FEMA debt instrument rules to permit non-resident individuals to make unlimited eligible repatriable investments in debt instruments. The amendment also revises the rules governing payment for these investments and the handling of their proceeds. Non-resident individuals investing in Indian debt instruments, along with authorised dealer banks processing such transactions, will be affected by the revised framework.",
-    "category": "SEBI/RBI",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/rbi/rbi-permits-unlimited-eligible-repatriable-debt-investments-non-resident-individuals.html",
-    "published_at": "2026-12-08T08:23:54+00:00",
-    "fetched_at": "2026-12-08T08:25:53.227512+00:00"
   }
 ]
