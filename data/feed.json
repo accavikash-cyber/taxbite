@@ -1,5 +1,15 @@
 [
   {
+    "id": "748eb2d4eba7b7a3ed78",
+    "headline": "ITAT Rajkot Limits Unaccounted Sales Addition to 10% Profit, Normal Rates",
+    "summary": "ITAT Rajkot restricted additions made on alleged unaccounted sales to an estimated 10% profit margin. The tribunal held that this profit component is taxable at normal rates, without applying the higher rate under Section 115BBE. The ruling matters for taxpayers and practitioners facing best-judgment additions on suspected unrecorded turnover, since it limits the taxable amount and the applicable rate in such assessments.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/10-percent-profit-unaccounted-sales-taxable-normal-rates-itat-rajkot.html",
+    "published_at": "2026-12-09T11:12:04+00:00",
+    "fetched_at": "2026-12-09T11:52:18.815440+00:00"
+  },
+  {
     "id": "758846ebb37ef0a746e3",
     "headline": "Shricon Industries appoints Nikita Ahuja as Company Secretary",
     "summary": "Shricon Industries has appointed Nikita Ahuja as its Company Secretary, a change that companies and compliance teams tracking board-level appointments under company law should note. The announcement, reported by scanx.trade, is brief and gives no further detail on the effective date, her qualifications, or the terms of appointment, so the company's filings with the Ministry of Corporate Affairs should be checked for the official record.",
@@ -1348,6 +1358,16 @@
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05VHlCTXhTeTlNdlVtYzRNN0hOWHo3NE5Rb29hOUhKTVFYaUs0bEh3emk4bUk2a0VpdDF4ZGhMNEdqdW5zcllORHFaZjlOYkZtUTYwZUpoMmJOaF84el9aUUZfMUJETW5OQVJ3WGg2R2o5djBNQmhYbjVSOF8?oc=5",
     "published_at": "2026-12-09T03:11:22+00:00",
     "fetched_at": "2026-12-09T03:20:24.872465+00:00"
+  },
+  {
+    "id": "12e0464ae35854e73d06",
+    "headline": "Bombay HC: Employees' PF/ESI contribution deductible only if paid before due date",
+    "summary": "The Bombay High Court allowed the Revenue's appeal on the deduction of employees' contribution to PF, ESI and pension fund in an income tax case. The court held that such contributions are deductible under Section 36(1)(va) only if paid before the due date, and not under Section 43B. Employers and tax practitioners should check payment timing of employee contributions when claiming these deductions.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGVDNndENudE5tYk9kVjcyVUwxbTdzUHdVX2ZiVE9UcUd4RndRUk1XRXRBd0FyN3pHQ2dhRklKSzhsX3hrYWNqeVdoMkZqRGQ0WkxFMGlVNmpJSzRBblo4Q2N6Uk83UQ?oc=5",
+    "published_at": "2026-12-08T23:54:31+00:00",
+    "fetched_at": "2026-12-09T11:52:24.807836+00:00"
   },
   {
     "id": "6a1a73599e6a9747baea",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/hear-less-ear-less-faceless-income-tax-assessment-nfac-challenges-judicial-remedies.html",
     "published_at": "2026-12-08T12:29:16+00:00",
     "fetched_at": "2026-12-08T12:31:16.149062+00:00"
-  },
-  {
-    "id": "3d89b937d71e9bd04f36",
-    "headline": "Rhetan TMT accepts resignation of CS Tanuj Jain",
-    "summary": "Rhetan TMT has accepted the resignation of Tanuj Jain as Company Secretary and Compliance Officer. Listed companies must have a whole-time company secretary under Section 203 of the Companies Act, 2013, and vacancies must be filled within six months. Compliance officer roles also support SEBI listing obligations.",
-    "category": "MCA/Company Law",
-    "source": "MCA",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1dmOFdJVTV1VlNLLUdkOW45b25JVU1VYWxtTVJ6NXRrV1gtWG0wZ29IV3VHd0QwZmVUZGZtdVJSNDZoMERzN1FRZXNpNFdwaDBlRjZPZTBVOWFnSUlFbE5oT00xMjNoREtuOXU4YUJOQi1pX3ZxcTZNVThFZmpRUzBBemtwenM3OEVKX0hrcjZnVm9NVXVsUm1pY0d0OWNaUmMwZE9zbnA2YUloUXBFVnpTX1V4TEJMTnlNaQ?oc=5",
-    "published_at": "2026-12-08T12:29:02+00:00",
-    "fetched_at": "2026-12-08T13:01:39.926943+00:00"
-  },
-  {
-    "id": "7e244b1faba209cc0d6c",
-    "headline": "Missed 31 December deadline? Know belated, revised and updated ITR options for AY 2026-27",
-    "summary": "Taxpayers who missed the 31 December deadline for AY 2026-27 can still file a belated return, revise an existing return, or use the updated return route under ITR-U. The explainer covers Section 234-I fees, the additional tax payable for ITR-U filings, NUDGE messages from the tax department, and consequences of late filing. Tax professionals advising individuals and businesses on late compliance will find it useful.",
-    "category": "Due Dates",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/missed-31-december-deadlines-belated-revised-updated-return-ay-2026-27.html",
-    "published_at": "2026-12-08T12:25:37+00:00",
-    "fetched_at": "2026-12-08T12:26:23.958988+00:00"
   }
 ]
