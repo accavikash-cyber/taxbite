@@ -1,5 +1,15 @@
 [
   {
+    "id": "1ae988292b08ee35be11",
+    "headline": "ITAT Mumbai Allows IPL Franchise Fees and Hospitality Expenses as Business Expenditure",
+    "summary": "The Income Tax Appellate Tribunal (ITAT) Mumbai has held that IPL franchise fees and hospitality expenses are allowable as business expenditure. The ruling, reported by TaxGuru, addresses deductibility of these outgoings as business expenses. Practitioners handling similar claims may wish to review the full order for the facts relied upon.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/ipl-franchise-fees-hospitality-expenses-allowable-business-expenditure-itat-mumbai.html",
+    "published_at": "2026-12-10T06:30:49+00:00",
+    "fetched_at": "2026-12-10T06:35:18.835841+00:00"
+  },
+  {
     "id": "cfbfdf195a756b908a67",
     "headline": "Delhi HC: VAT Refund Officers Cannot Withhold Refunds Beyond Jurisdiction",
     "summary": "The Delhi High Court held that VAT refund officers cannot reopen assessments without jurisdiction to withhold refunds. The court directed payment of the refunds along with statutory interest. The ruling affects taxpayers facing delayed or withheld VAT refunds. Practitioners may cite this decision when seeking release of pending refunds.",
@@ -68,6 +78,16 @@
     "link": "https://taxguru.in/income-tax/finance-lease-interest-allowable-revenue-expenditure-principal-eligible-depreciation-itat-bangalore.html",
     "published_at": "2026-12-10T06:00:50+00:00",
     "fetched_at": "2026-12-10T06:03:28.408590+00:00"
+  },
+  {
+    "id": "ff06c5d760579282233e",
+    "headline": "ITAT Mumbai: Section 153C additions in unabated assessments need incriminating material",
+    "summary": "The Income Tax Appellate Tribunal in Mumbai has held that additions under Section 153C in unabated assessment years require incriminating material found during search. Taxpayers whose earlier years were not reopened can challenge additions made without such material. Tax advisers should check whether seized documents contain incriminating evidence for each year before responding to notices.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-153c-additions-require-incriminating-material-unabated-assessments-itat-mumbai.html",
+    "published_at": "2026-12-10T05:57:27+00:00",
+    "fetched_at": "2026-12-10T06:35:18.836247+00:00"
   },
   {
     "id": "7c4dfda0b0dccecc9d8d",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVFdUSk9jN01McnFtYldQWE42SWdwS292X3ZMZXhCY2JPR3llWkNFMS1oZTh4RDVuZFlNLW5ETGZMYWUtN25uWFU5Nl9iNFowT2VvNUlmamxROTk5T3AyaWVNbUxURXMxdU41RTJLVHUxTDdQU1Y1SjltVlctSTV3ZThMVlFFU2ZnUEdXMzdmTTRDRDlwZ3BTc1JhNzJaYkRWRVppNA?oc=5",
     "published_at": "2026-12-08T15:42:52+00:00",
     "fetched_at": "2026-12-08T19:23:25.615470+00:00"
-  },
-  {
-    "id": "e22d5029cbb20f5319b5",
-    "headline": "Madras HC Treats Non-Compete Fee as Capital Receipt, Allows 60% UPS Depreciation",
-    "summary": "The Madras High Court has held that a non-compete fee is a capital receipt rather than revenue income for tax purposes. The ruling also allowed depreciation at 60 per cent on the relevant assets. Taxpayers who have received or paid such fees, along with their advisers, should review how these amounts were treated in returns and assessments.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbW51QjBxR1FDcVFXektoZ0dkdzRPSWUyQXFMUnpIR04yRVNIc1RsbWI0Zzh6anNsZnROMUl5aUFuLVJNOFRpQjh5MEhHaGdNdFZTOGwwbWVscVRVVk5tS2g4dGhqcmZyZ1hFdHkyR1ZzUC1kc2JQYWdEdExDRDdfNXdSMXlqVm51V3ZiT2sxVFZWT0Y0SDJmMFkyeUxiVnVUVkQtaHJmWQ?oc=5",
-    "published_at": "2026-12-08T15:42:33+00:00",
-    "fetched_at": "2026-12-08T15:53:03.959079+00:00"
-  },
-  {
-    "id": "2cac76099fbb135a637b",
-    "headline": "Karnataka HC Holds Pre-Amendment MAT Inapplicable to Banks",
-    "summary": "The Karnataka High Court has held that pre-amendment Minimum Alternate Tax provisions under the Income Tax Act do not apply to banks. The ruling affects banking companies assessed for earlier years and their tax advisers, who may need to revisit MAT computations and pending disputes. Practitioners should review the full judgment before relying on the holding in specific assessments.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/pre-amendment-mat-inapplicable-banks-karnataka-hc.html",
-    "published_at": "2026-12-08T15:39:34+00:00",
-    "fetched_at": "2026-12-08T15:42:20.236330+00:00"
   }
 ]
