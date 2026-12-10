@@ -11,8 +11,8 @@
   },
   {
     "id": "8582d258bf59711aff87",
-    "headline": "Delhi HC: No Customs interest on delayed refund where three-month period order is unchallenged",
-    "summary": "The Delhi High Court held that no interest is payable on a delayed Customs refund where the order fixing the three-month refund period was left unchallenged. Importers and their advisors should note that accepting such an order without appeal can bar a later claim for interest on refunds processed after the prescribed timeline. Refund orders should therefore be reviewed promptly to decide whether the period fixed should be challenged.",
+    "headline": "Delhi HC: No Customs interest on delayed refund where three-month period order unchallenged",
+    "summary": "The Delhi High Court has held that interest on a delayed customs refund is not payable where the order fixing the three-month refund period was left unchallenged. Importers and customs litigators should note that accepting such an order without appeal can bar later claims for interest. The ruling turns on the timing of refund sanction under customs law, so adverse refund-period orders should be challenged within time if interest is to be pursued.",
     "category": "Judgments",
     "source": "CAclubindia",
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbWExT3lLVVhkRkMzT05TNXRpNUdWaGZDMC0xTzNtejNhRlpidVpJM0VId0JibDF1R1ZDUjVjd1FUMEF5dndZWHRqYlJ4ZVpNMlhfN1JPN2JqNWpnUXpnWlR6QWcwRGhISEw3Z1dNOWoyOF90RFpsQ19oS2hkLTJBM2VHZXZ3Zk5aUGdDODZEcHZvRzlwci01NC1nUVJham41XzdvOGJrZDJzeTNKN1NNWTBlVlBiYXV4Qmc4dGRScTE4RVlMb29EbXZZYk90U2YyWnFob1ZQWklUMDQ4Y0pfbVFRUU5IYWhBaC1ZMEpsUnMwaVE?oc=5",
@@ -58,6 +58,16 @@
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYnB3OUk4VTQ2YTBBQ2FUMDJXV1M4T3c2NzFSekdYZmpiSmZYemRDMEViRU1WRktLWE5Sd3BvYXNIX2FtcUdYMGdqUm5IY2VfWEoxR3JUd0E2b25XNTZuTi1NVWJBbERmNFVnbWRSWDBVSmxJU0hkdERsQ08zeU9hMjRJMEw0aXAtcWJGWXhDN2RTSmQ4cUN3MHVCZnZ0djJwMVNPdXRMTE1QUnJRMUtJeTBLMURTenlQaHkzYnZaNFl4SndURFhvZlVoaldhUHByX2JWTGFaQQ?oc=5",
     "published_at": "2026-12-10T06:50:44+00:00",
     "fetched_at": "2026-12-10T07:00:40.422320+00:00"
+  },
+  {
+    "id": "66c6b036ed5aad0a4f83",
+    "headline": "Govt weighs tax breaks on corporate debt to attract foreign investors",
+    "summary": "The government is considering tax breaks on corporate debt with the aim of attracting foreign investors, according to a report. Tax professionals with cross-border clients or debt-raising companies should track the proposal as it develops. Details such as specific instruments, rates and timelines are yet to be finalised, so no compliance change applies yet.",
+    "category": "Direct Tax",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWpxX1NqZmk5ZnhHMU81Rm5BVHprcFo3YlpjbnhrVFBMTVVKcE1kNWJNTFdWV0hlVmlxRTk5aEtyXzc5WEh6RnpZYVF0QmJhZnNfdzY4QVF4MW0xNEk3WlVlSGhmUDRCVnFkWi1VM05abExDQmVMUkRrdXlHVTZaaHJIZGhZUEQ3RmN6STNIYmhSZkZ5VXpfeg?oc=5",
+    "published_at": "2026-12-10T06:50:43+00:00",
+    "fetched_at": "2026-12-10T07:05:39.601115+00:00"
   },
   {
     "id": "b6915f7e99cac70c3ec2",
@@ -168,6 +178,16 @@
     "link": "https://taxguru.in/income-tax/ipl-franchise-fees-hospitality-expenses-allowable-business-expenditure-itat-mumbai.html",
     "published_at": "2026-12-10T06:30:49+00:00",
     "fetched_at": "2026-12-10T06:35:18.835841+00:00"
+  },
+  {
+    "id": "6deb04f219df6637a611",
+    "headline": "ITAT Delhi: Unverified Excel Entries Cannot Justify Section 69A Addition",
+    "summary": "The Delhi Income Tax Appellate Tribunal has held that unverified Excel entries cannot justify an addition under Section 69A of the Income Tax Act. The decision affects assessees facing unexplained-money additions built on spreadsheet records that lack verification. Tax practitioners handling Section 69A disputes can use this ruling when framing appeals against such additions.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/unverified-excel-entries-cannot-justify-section-69a-addition-itat-delhi.html",
+    "published_at": "2026-12-10T06:28:16+00:00",
+    "fetched_at": "2026-12-10T07:05:34.357478+00:00"
   },
   {
     "id": "cfbfdf195a756b908a67",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPalJXRDVBQkNyaGRfWXd3UVpqWV9vRlRma0lXQUpzUmh6MnFENXFOcklUZWxWdE45SlhRRXBFVHYtdmVNOWJrQk5IU2NvM0xEaXBNV1k3Sy1RRi13RThZT2dUc0FEMDhtd09nOGhrVmVyWjc1U0poeldITVdmNXNfeGJXVzVQLXY1bXA4V3hEbWxxUXFRWW9LOXl2VGc2M1pWQWNkQy1CdzFGcHNybURkX0dfa2JETUMzWDhBazVR?oc=5",
     "published_at": "2026-12-08T16:43:30+00:00",
     "fetched_at": "2026-12-08T20:09:09.307546+00:00"
-  },
-  {
-    "id": "f21070073cee9b89ffbe",
-    "headline": "CESTAT Delhi: No Service Tax on Automobile Dealer Incentives and Trade Discounts",
-    "summary": "The Delhi bench of CESTAT has held that service tax is not leviable on incentives and trade discounts paid to automobile dealers. The decision affects automobile manufacturers and dealers dealing with service tax demands on such payments. Those with pending disputes over dealer incentives can rely on this ruling in appeals and related proceedings before tax authorities.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/service-tax/no-service-tax-automobile-dealer-incentives-trade-discounts-cestat-delhi.html",
-    "published_at": "2026-12-08T16:40:11+00:00",
-    "fetched_at": "2026-12-08T16:44:04.839314+00:00"
-  },
-  {
-    "id": "2bda6323ada56bcea8fc",
-    "headline": "CESTAT Delhi: No Service Tax on Automobile Dealer Incentives and Trade Discounts",
-    "summary": "The CESTAT Delhi has held that incentives and trade discounts received by automobile dealers are not liable to service tax. The ruling gives relief to dealers facing service tax demands on such amounts. Tax practitioners advising dealers and manufacturers should review pending demands and appeals involving similar incentive structures.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcU9FZlhkX092SWYyNkc1RGJ1ckk0bENyallSd1ZyeVZHcVlBSno3MDhKUmp2NzZlYUViR0ZsVXcxcHY4VkllMDVDbFluWm4zOTIxOHRoRWppaGw3cENGWU9DdWNPcE9VUW1HeXhNM0V4VmVHSVRPWGZpRFBra1doYV9KRlJfTDZrSjkyMDlaUkw5SElxZzdwZWJ6bENsWWozMGhEZ3VBdEdVVmhI?oc=5",
-    "published_at": "2026-12-08T16:40:11+00:00",
-    "fetched_at": "2026-12-08T17:35:21.210157+00:00"
   }
 ]
