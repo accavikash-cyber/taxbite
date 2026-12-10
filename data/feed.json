@@ -1,5 +1,15 @@
 [
   {
+    "id": "a3d891bda61359af8f97",
+    "headline": "Andhra Pradesh HC Says Mechanical 20% Tax Demand Deposit Insistence Unsustainable",
+    "summary": "The Andhra Pradesh High Court has held that insisting mechanically on a 20% deposit of disputed income tax demand is unsustainable. The ruling means taxpayers facing such demands cannot be required to pay this proportion as a routine condition without considering the facts of their case. Tax officers and appellate authorities should assess each such request on its merits.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/mechanical-insistence-20-percent-tax-demand-deposit-unsustainable-andhra-pradesh-hc.html",
+    "published_at": "2026-12-10T10:29:01+00:00",
+    "fetched_at": "2026-12-10T10:33:43.739912+00:00"
+  },
+  {
     "id": "d07fea9d90f1a53a56ce",
     "headline": "CBDT amends Serial No. 9 of Form No. 180A for Schedule VII exemption",
     "summary": "The Central Board of Direct Taxes has amended Serial No. 9 of Form No. 180A, the form used to claim income tax exemption under Schedule VII. The change affects trusts and institutions relying on Schedule VII exemptions. Practitioners assisting such entities should review the revised form entry and update their filing checklists before making the next filing under the amended format.",
@@ -68,6 +78,16 @@
     "link": "https://taxguru.in/income-tax/premature-section-143-2-notice-invalidates-reassessment-itat-mumbai.html",
     "published_at": "2026-12-10T09:17:31+00:00",
     "fetched_at": "2026-12-10T10:28:43.318860+00:00"
+  },
+  {
+    "id": "1beafc5c493c989750b2",
+    "headline": "CESTAT Allahabad sets aside service tax demand based solely on third-party income tax data",
+    "summary": "The CESTAT Allahabad set aside a service tax demand raised solely on third-party income tax data without examining the assessee's books of accounts. The ruling matters to service tax authorities and taxpayers facing demands built only on data from other sources. Practitioners handling similar show cause notices or Tribunal appeals may rely on this view that such demands cannot stand without reviewing the underlying books.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMXc2V24wOEg1QmNIcmU1MGlKektfbkJRekEwNzhUM25UR3NPMDlUMVdtWUk4WjBnUjB1MkYwR1BReHRHaTU2YlFJN195QnVURkxobG5wR0oxZHJxR3Jjck82MURhX09NYW0zQnFSMXVEN2RrY3MzWmhFMUlEeEJkaHJNS1VLQzMxLTl0WU9MNE5meW1JbjBQdDhjQzRQdFRKN3IzYzVCd2N6UHEtb3VSRUhXZ2xTbHVxblFjTFVXTnNaY3hjMkQtdW5GMkdoRm9jcllNQTRBUW1YeXFNejVMblVPMGxYWUhlbWxRRmtRbFF6MFQ2R2FyTU0yVVMwQmQ2WHRXSA?oc=5",
+    "published_at": "2026-12-10T09:09:00+00:00",
+    "fetched_at": "2026-12-10T10:33:44.289321+00:00"
   },
   {
     "id": "12d78ec98851a19856f0",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/uncorroborated-excel-entries-cannot-justify-money-addition-itat-rajkot.html",
     "published_at": "2026-12-09T07:12:02+00:00",
     "fetched_at": "2026-12-09T07:28:27.292623+00:00"
-  },
-  {
-    "id": "582db1f93e854777ecce",
-    "headline": "ITAT Rajkot: Uncorroborated Excel Entries Cannot Justify On-Money Addition",
-    "summary": "The ITAT Rajkot has held that loose Excel entries without independent corroboration cannot by themselves justify an addition for on-money received. The ruling helps assessees facing additions based on digital sheets or seized spreadsheets, since the tribunal required evidence linking those entries to actual receipts. Tax practitioners handling similar cases can rely on this view when challenging such additions before the tribunal.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbDJMMkVDTF9FSGNYYUYxbEx5aDZ4VWpQYlItNWg1Zjd2aXpiUHNQVTV0U2p2S2ViVkJ2cFp6UFk4RHNXUTIzaEVxRV9IX2tWREFUMTJmVXp6RmgwTThTWnRJMmJPX0dNVEVIN0V0c2NaUjg0T2x4VGZHeUxCS25ncjdrYjJHNlkwZHZCT3RRVnhwVnFVWnZzQWRBY1dlak1YUmNXOE1STnc?oc=5",
-    "published_at": "2026-12-09T07:12:02+00:00",
-    "fetched_at": "2026-12-09T07:33:32.581222+00:00"
-  },
-  {
-    "id": "1b57752d8173f9a7545e",
-    "headline": "CIT(A) Must Pass Speaking Order on Merits Even Without Assessee Submissions",
-    "summary": "The ITAT Raipur has held that the CIT(A) must pass a speaking order under Section 250 deciding the appeal on merits, even where the assessee has made no submissions. The ruling affects income tax assessees whose appeals are pending before the CIT(A). Practitioners should note that silence by the taxpayer does not allow disposal without merits consideration.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/cit-pass-speaking-order-250-merits-without-assessees-submissions-itat-raipur.html",
-    "published_at": "2026-12-09T07:03:56+00:00",
-    "fetched_at": "2026-12-09T07:18:36.870742+00:00"
   }
 ]
