@@ -1,5 +1,25 @@
 [
   {
+    "id": "dc085a15a2e84ca464ac",
+    "headline": "ITAT Hyderabad: Captive Software Service Providers Not Comparable With Diversified Companies",
+    "summary": "The ITAT Hyderabad has held that captive software service providers cannot be compared with diversified companies for transfer pricing benchmarking. Captive providers mainly serve an associated enterprise, so their functional profile differs from diversified firms. Taxpayers and transfer pricing officers should consider this while selecting comparable companies in arm's length analysis of software service entities.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/captive-software-service-providers-cannot-compared-diversified-companies-itat-hyderabad.html",
+    "published_at": "2026-12-10T05:48:17+00:00",
+    "fetched_at": "2026-12-10T05:48:23.637694+00:00"
+  },
+  {
+    "id": "94e9341663e42432af4f",
+    "headline": "ITAT Delhi Holds Domestic Transfer Pricing Adjustment Invalid After Section 92BA(i) Omission",
+    "summary": "The Delhi Income Tax Appellate Tribunal has held that a domestic transfer pricing adjustment is invalid following the omission of Section 92BA(i) of the Income Tax Act. The ruling affects taxpayers who faced domestic transfer pricing adjustments and their advisers handling related appeals. The source text available here is limited to the headline and a link, so the reasoning and case details are not described.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/domestic-transfer-pricing-adjustment-invalid-omission-section-92ba-itat-delhi.html",
+    "published_at": "2026-12-10T05:46:20+00:00",
+    "fetched_at": "2026-12-10T05:48:23.637939+00:00"
+  },
+  {
     "id": "0c38deff0cf4081c4aec",
     "headline": "Karnataka HC Upholds Bad Debt Deduction Claimed by Vijaya Bank",
     "summary": "The Karnataka High Court has upheld a bad debt deduction claimed by Vijaya Bank in an income tax matter. The ruling affects banks and tax practitioners handling bad debt claims, as it confirms the bank's entitlement to the deduction. Practitioners facing similar disputes may find the decision useful when preparing submissions and assessing litigation risk on comparable claims.",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/itat-surat-upholds-rs-2-49-crore-bogus-ltcg-addition-deletes-rs-12-14-crore-loan-addition.html",
     "published_at": "2026-12-08T15:13:56+00:00",
     "fetched_at": "2026-12-08T15:16:47.503732+00:00"
-  },
-  {
-    "id": "ed47b3d08e79391b7841",
-    "headline": "ITAT Surat Upholds Rs 2.49 Crore Bogus LTCG Addition, Deletes Rs 12.14 Crore Loan Addition",
-    "summary": "The Income Tax Appellate Tribunal at Surat upheld a Rs 2.49 crore addition treated as bogus long-term capital gains, rejecting the assessee's challenge to that part. However, it deleted a Rs 12.14 crore addition relating to loans. The split decision affects the taxpayer in question and offers practitioners a reference point for similar bogus LTCG and loan additions.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLW9JMXlOZ1pMYVFCZW5xTlR6V1JiQUF4dVVjLWxOT1NUM0duMlNIaXhPZHFaX2dfUURQdmlJZUJ6VGIzMDRNM0RnWTJLT0FFX3dmWC1GOElIdTVZUE1OUVZWaDhITnp1LTJiRm1aVUtRN09TQUUyX1YtY0lsV0o4ZzRzUExqZDFFV3l2RDd0VlZJTUswUHd3cGwxZnZqbnRlQ2NPTENZMzB6U3pmZ1RTNlNiaGdsY3VkaGJSekZQLWFFUQ?oc=5",
-    "published_at": "2026-12-08T15:13:56+00:00",
-    "fetched_at": "2026-12-09T01:54:50.987235+00:00"
-  },
-  {
-    "id": "15fc21081f2eba6a695e",
-    "headline": "Gujarat HC Voids Excise Recovery After Section 3A Omission",
-    "summary": "The Gujarat High Court held that excise duty recovery is invalid after Section 3A was omitted without a saving clause. Taxpayers facing recovery under the omitted provision may rely on this ruling. Omitting a provision without a saving clause generally removes its statutory basis, so pending recovery under it cannot continue. Practitioners handling legacy excise matters should review outstanding recovery notices.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/excise-duty/excise-duty-recovery-invalid-omission-section-3a-without-saving-clause-gujarat-hc.html",
-    "published_at": "2026-12-08T15:13:12+00:00",
-    "fetched_at": "2026-12-08T15:16:47.503780+00:00"
   }
 ]
