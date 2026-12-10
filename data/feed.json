@@ -1,8 +1,38 @@
 [
   {
+    "id": "649b7fff0a0040a0598b",
+    "headline": "Vectras Enprocon names Jani company secretary, Sumit Patel & Co auditor",
+    "summary": "Vectras Enprocon has appointed Jani as its company secretary and Sumit Patel & Co as its auditor. The change affects compliance and finance teams tracking audit and secretarial appointments for the company. Practitioners may need to update records of the company's auditor and company secretary, including responsibilities for filings and board-level compliance under company law.",
+    "category": "Audit/ICAI",
+    "source": "ICAI",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWZkb20wZDhwS1ZCRXVVeXdrbHFvcnVBVUpBVk1ydUFSUHphSE4wSFdhY2dPSmVpalpBQ1MydnBKSlBDUXBtOXF3VldFU3d5OXJrc1NtN3pLWEx5NHE2Tnc5TVo2T0pnelRESk5yNTlKT0NqQk9wN05fa0tyVTFMVFpFclpuZzFKOHZhOU8wM080U0Y1b0hSN3EyWmt1WGotRmxVVjVnMWE2czlPSUFpcEZzVQ?oc=5",
+    "published_at": "2026-12-10T11:04:46+00:00",
+    "fetched_at": "2026-12-10T11:09:51.791183+00:00"
+  },
+  {
+    "id": "a114e6532e2d30572c96",
+    "headline": "Assam Notifies GST Refund Dashboard With Daily Updates",
+    "summary": "The Assam Government has notified a GST refund dashboard with daily updates, aimed at improving transparency and efficiency. It affects GST registered taxpayers in Assam who file refund claims, along with practitioners and finance teams handling those claims. The dashboard offers a state-level view of refund processing for those tracking pending claims.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX1g4eFRvMEV0U1BqdktwNUdUengydEQ3NkQtX0QzVXJLZUlNNFkyX1hNalJTaWp4Uy02dlRjaVlkSTdLRFRpczFyYnZpNlgyeVpRRWdkVFY1VkQ2cDE0czZRYkxfZHE1SFhfd1NQZHIzUVRIVmF6eHNubzhGMkdvb2pPT1JTVUdVbGIyeXdyZkdtTTFLb3habHVMQ3A1RVRGSGFEa1lQRDJZbGdIcldJLTYtdDEyWF9MaHJKTzFiYXZYYTNDeGhJ?oc=5",
+    "published_at": "2026-12-10T11:03:17+00:00",
+    "fetched_at": "2026-12-10T11:09:50.949609+00:00"
+  },
+  {
+    "id": "8c616b2595c4a6d2c656",
+    "headline": "ITAT denies deduction on political donations lacking bank payment proof",
+    "summary": "The Income Tax Appellate Tribunal denied a deduction claimed on political donations because the taxpayer could not produce bank payment proof. The ruling shows that such claims need documentary evidence that payments were made through banking channels. Practitioners claiming similar deductions should keep bank records ready for every contribution.",
+    "category": "Judgments",
+    "source": "Customs",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJvTEMwTmF0NkJMdFp5SnF1WXQ4QS05VGwwQklxeDN5NHdmZVlFZlFYZjBNblk0MDROaUtLTjRhTDljSzZSeFI0T1hndUJGeWpNQ3V3aWZrNjJfVmVXalgwWk5qSEpSM0tMdVpTb3JMRTdkX2FoN2tJWlJkNXNzZGFTaVZ6VUUzWE9kMldteHhGOV92Qm5UaEVvMVlLOXVzMFh1MEl4dHVxdmxQREE?oc=5",
+    "published_at": "2026-12-10T11:03:07+00:00",
+    "fetched_at": "2026-12-10T11:09:51.207607+00:00"
+  },
+  {
     "id": "f93a5d0c462802a6028e",
     "headline": "Delhi HC: GST notices sent to designated email remain valid after registration cancellation",
-    "summary": "The Delhi High Court has held that GST notices served on a taxpayer's designated email address remain valid even after registration is cancelled. The ruling affects taxpayers and advisors who may have stopped monitoring email after cancellation, since such notices can still be treated as duly served. Practitioners should check how notices are received for clients whose registrations were cancelled and act quickly on pending proceedings.",
+    "summary": "The Delhi High Court has held that GST notices served on the taxpayer's designated email address remain valid even after GST registration is cancelled. The ruling affects taxpayers and advisers who may have stopped monitoring email after cancellation, since notices sent to the registered designated email can still be treated as duly served. Practitioners should keep designated email inboxes under regular review.",
     "category": "Judgments",
     "source": "TaxGuru",
     "link": "https://taxguru.in/goods-and-service-tax/gst-notices-served-designated-email-valid-registration-cancellation-delhi-hc.html",
@@ -38,6 +68,16 @@
     "link": "https://taxguru.in/goods-and-service-tax/gst-appellate-authority-examine-validity-retrospective-registration-cancellation-telangana-hc.html",
     "published_at": "2026-12-10T10:39:04+00:00",
     "fetched_at": "2026-12-10T10:43:52.369199+00:00"
+  },
+  {
+    "id": "85bb04453f3e4ad73708",
+    "headline": "ITAT Delhi: Trustee Salary Must Be Tested for Excessiveness Under Section 13(2)(c)",
+    "summary": "The Income Tax Appellate Tribunal, Delhi, has held that salary paid to a trustee must be examined for excessiveness under Section 13(2)(c) of the Income Tax Act. The ruling matters for charitable and religious trusts claiming exemption, since payments to trustees or persons with substantial interest may jeopardise that exemption if found excessive. Practitioners advising such trusts should review trustee remuneration arrangements.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/trustee-salary-tested-excessiveness-13-2-itat-delhi.html",
+    "published_at": "2026-12-10T10:35:35+00:00",
+    "fetched_at": "2026-12-10T11:09:46.731710+00:00"
   },
   {
     "id": "a3d891bda61359af8f97",
@@ -1358,6 +1398,16 @@
     "link": "https://taxguru.in/income-tax/partners-unanimous-resolution-authorise-revised-remuneration-40-itat-delhi.html",
     "published_at": "2026-12-10T05:09:16+00:00",
     "fetched_at": "2026-12-10T05:38:19.437236+00:00"
+  },
+  {
+    "id": "04da8aaef2de15d63d42",
+    "headline": "ITAT Delhi: Unanimous Partners' Resolution Can Authorise Revised Remuneration Under Section 40(b)",
+    "summary": "The Delhi Income Tax Appellate Tribunal has held that a unanimous resolution of partners can authorise revised remuneration to partners under Section 40(b) of the Income Tax Act. Partnership firms can therefore document changes to working partner remuneration through such resolutions for deduction purposes. Tax practitioners advising firms should review partners' resolutions and deed provisions when revising remuneration.",
+    "category": "Judgments",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2xuVDJ3cUgtT2Y3SmZiNEw3ZkFvY1JKaWQxYUJUZTZjSGZLTVltYnFFcjM3ZzcwTGxHNmoxM0k5T2ZiUzFGc205MG8wYS12RHkyUTN5WVMtOG1KRWE3VjJQWGNOT2hKOXIzZHpISGZHc05IX29KT1A2UXNWUHc3MzRGdG9XY3IxV3JEY1JRMFVsbVRjT09lN3l2c3A5Y1F3ckZuMVF0bnRsUV9EQ0E?oc=5",
+    "published_at": "2026-12-10T05:09:16+00:00",
+    "fetched_at": "2026-12-10T11:09:50.637237+00:00"
   },
   {
     "id": "2465c9d3305dff2a29be",
@@ -2948,55 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUEdpVHBMZHdudTZTZDNtVGJDeDBZR3R1ZXZodGtOdTJqdmxGNVg3OUs1X0lfSkZ6T0NEMDhiZGV6U2phblBMM2dPTTRwQjNVQXYxQlVQNWgzZGxMZFlZTWNXME9CZUgwYmUycklYQldXUnhuelhZdHFaZTNJYk9yQ0R4emI?oc=5",
     "published_at": "2026-12-09T08:28:39+00:00",
     "fetched_at": "2026-12-09T09:18:59.076061+00:00"
-  },
-  {
-    "id": "7e226cf1b1821eb2e51c",
-    "headline": "ITAT Delhi: Section 292BB Cannot Cure Pecuniary Jurisdiction Defect",
-    "summary": "The Income Tax Appellate Tribunal, Delhi bench, has held that Section 292BB cannot cure a defect in pecuniary jurisdiction. The ruling means that an assessment made by an officer lacking pecuniary jurisdiction cannot be saved by invoking this section. Assessees and tax practitioners contesting such assessments should note this position while raising jurisdictional objections before the tribunal.",
-    "category": "Direct Tax",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-292bb-cannot-cure-pecuniary-jurisdiction-defect-itat-delhi.html",
-    "published_at": "2026-12-09T08:19:51+00:00",
-    "fetched_at": "2026-12-09T08:58:39.347386+00:00"
-  },
-  {
-    "id": "aaddb52705123805a2d7",
-    "headline": "ITAT Delhi: Section 292BB Cannot Cure Pecuniary Jurisdiction Defect",
-    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal held that Section 292BB cannot cure a defect in pecuniary jurisdiction. That section deems certain notice defects waived where the assessee appeared without objection. The ruling matters for assessing officers and taxpayers, because an assessment made by an officer lacking pecuniary jurisdiction remains invalid even where the assessee participated in the proceedings.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1VHbGdxREt2R0dKQXNEQ3FpRUJDVlptc0pMY0pwMEY2dnZaQzNaRTFiMFd4Q0h3V1ZrNGtDNmtQLVk4RXNzRmF5aWxCdmw0b0lVUUpGOU5xTVFERzRraGp1NDVMX29sSk5MWWRCWFJuNzhBejZKSUlEZEFiUVl2cWJWcmNCX2lQemRiRFZZRFFORTBNTFM1X3FrVXhHYzRoMVc0?oc=5",
-    "published_at": "2026-12-09T08:19:51+00:00",
-    "fetched_at": "2026-12-09T13:33:14.511446+00:00"
-  },
-  {
-    "id": "11f95180b3289e7df5db",
-    "headline": "GST Arrest Powers Under Sections 69 and 132: Bail and Safeguards",
-    "summary": "A TaxGuru explainer examines GST arrest powers under Sections 69 and 132 of the CGST Act, covering anticipatory bail, summons, compounding and procedural safeguards. It draws on the Radhika Agarwal and Sunil Biyani rulings. Taxpayers facing arrest or prosecution, and practitioners handling GST evasion matters, can use it as a reference for bail strategy and available protections.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gst-arrest-sections-69-132-bail-safeguards-radhika-agarwal-ruling.html",
-    "published_at": "2026-12-09T08:18:39+00:00",
-    "fetched_at": "2026-12-09T08:23:19.914626+00:00"
-  },
-  {
-    "id": "1f46680f0273387649d9",
-    "headline": "ITAT Kolkata: NFAC Reassessment Before Section 151A Scheme Lacks Jurisdiction",
-    "summary": "ITAT Kolkata has held that reassessment proceedings conducted by NFAC before the Section 151A scheme was applicable lack jurisdiction. Section 151A governs faceless reassessment under the Income Tax Act, so the ruling affects taxpayers whose reassessments were initiated through NFAC before that scheme applied. Tax practitioners challenging NFAC reassessment notices on jurisdictional grounds should review this decision.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/nfac-reassessment-section-151a-scheme-lacks-jurisdiction-itat-kolkata.html",
-    "published_at": "2026-12-09T08:07:58+00:00",
-    "fetched_at": "2026-12-09T08:43:21.396222+00:00"
-  },
-  {
-    "id": "8636d15bf6272e88b557",
-    "headline": "ITAT Kolkata: NFAC Reassessment Before Section 151A Scheme Lacks Jurisdiction",
-    "summary": "The Income Tax Appellate Tribunal at Kolkata has held that reassessment proceedings conducted by the National Faceless Assessment Centre before the Section 151A scheme applied lack jurisdiction. The ruling gives taxpayers facing such NFAC reassessment notices a basis to challenge those proceedings. Practitioners handling faceless reassessment matters should check when notices were issued and whether Section 151A was in force.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0FXZzU2QklSZGo0bUZOZXNMcUNXU1haWUZMeXZCS1o2T2lOLWU3ZWlwM25FT3AzTmp3Yy1HZy00dk1BT2ZlWFd4UDJlZ0JISmduY0JsMTJiVE41elpXMnlJNVJxcVRHc0hHR0xrb0NycGtIUkxyRW9fZThqQXFmcHY5TUxjTXdXMTNJN3hJRWUzTktHTHdzWjVlT1B4QTNaV0x2V0hDVQ?oc=5",
-    "published_at": "2026-12-09T08:07:58+00:00",
-    "fetched_at": "2026-12-09T08:53:47.774582+00:00"
   }
 ]
