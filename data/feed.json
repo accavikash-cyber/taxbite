@@ -1,5 +1,25 @@
 [
   {
+    "id": "8e93007533d3886a1500",
+    "headline": "Dr Agarwal's Health Care GST Demand Cut to Rs 1.39 Lakh",
+    "summary": "Dr Agarwal's Health Care has received a GST assessment order under which the demand against it has been reduced from Rs 15.08 crore to Rs 1.39 lakh. The development affects healthcare providers and GST taxpayers facing assessment demands. Practitioners handling similar disputes may find the outcome useful for reference.",
+    "category": "GST/Indirect",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUm5qSHBzZmFYNVlTaWd2Zm5XSVNZcVpGN01QUWlXX1J3NlZQYmNMRnZ2SlZ3V29GVG56NHRPb2VvV2ZJSkMzX2lYbldtR0pPYzRkekdjS0E2WEtKQlRWQzJ2QTNlWUNTaUI2bXR4dWRyOVUxS1JMbktnTHZucEVINTBybTQ1eXZWcTRCblVXcklZRS0zeEhCVWpJNmZRNm05WTA2UHhVUFdjWklmU05nZUs3MGFVSDFJdlhMM3gwMy1xQXVIdUFGbm1yRkdyRUk?oc=5",
+    "published_at": "2026-12-10T05:51:07+00:00",
+    "fetched_at": "2026-12-10T05:53:26.884796+00:00"
+  },
+  {
+    "id": "2c52162791d371d45f08",
+    "headline": "CESTAT Delhi: Incorrect Classification Alone Does Not Justify Extended Service Tax Limitation",
+    "summary": "The CESTAT Delhi has held that a mere wrong classification of a service does not, by itself, justify invoking the extended limitation period for demanding service tax. Service providers facing show-cause notices based only on misclassification may challenge demands raised beyond the normal limitation window. The ruling reinforces that extended limitation requires proof of suppression, misstatement or fraud, not just an incorrect classification in returns.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/service-tax/mere-incorrect-classification-cannot-justify-extended-limitation-service-tax-cestat-delhi.html",
+    "published_at": "2026-12-10T05:50:56+00:00",
+    "fetched_at": "2026-12-10T05:53:23.601042+00:00"
+  },
+  {
     "id": "dc085a15a2e84ca464ac",
     "headline": "ITAT Hyderabad: Captive Software Service Providers Not Comparable With Diversified Companies",
     "summary": "The ITAT Hyderabad has held that captive software service providers cannot be compared with diversified companies for transfer pricing benchmarking. Captive providers mainly serve an associated enterprise, so their functional profile differs from diversified firms. Taxpayers and transfer pricing officers should consider this while selecting comparable companies in arm's length analysis of software service entities.",
@@ -58,6 +78,16 @@
     "link": "https://taxguru.in/corporate-law/no-negative-working-capital-adjustment-fully-funded-captive-service-providers-itat-bangalore.html",
     "published_at": "2026-12-10T05:26:01+00:00",
     "fetched_at": "2026-12-10T05:28:13.584596+00:00"
+  },
+  {
+    "id": "22bf5800a7d74556f0fd",
+    "headline": "ITAT Delhi: Reassessment Invalid Without Addition on Recorded Reopening Ground",
+    "summary": "ITAT Delhi held that a reassessment is invalid where no addition was made on the ground recorded for reopening. The ruling affects taxpayers facing reopened assessments and the practitioners defending them. Where the reasons recorded for reopening do not yield any addition, the reassessment cannot stand. The ruling is useful for practitioners challenging similar reopening notices under the Income Tax Act, as reported by TaxGuru.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/reassessment-invalid-without-addition-recorded-reopening-ground-itat-delhi.html",
+    "published_at": "2026-12-10T05:25:51+00:00",
+    "fetched_at": "2026-12-10T05:53:23.601468+00:00"
   },
   {
     "id": "5a5b2ac104777daa3942",
@@ -2968,35 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVI2dlE4eFUwTWxrWFZ6MTY0YzhadHFQUTYxLW9pWm1XZ2IwRDZZR256UjZrNWNvSFRuSzNzdFlaRlBUMXFaM2xTR2RDTWhSWEczNXg3ODktUDAwTUxTTS04a285Y2U0WHZySC1lam9qY0htZ3hjcDhaWTBieTNrb3lMTVFYYVJjS0dxa21HUWdHWi0wR21Ya1hjaEJOWkVTdVhNSkh5bUk4LTdJN1A2amFR?oc=5",
     "published_at": "2026-12-08T15:15:02+00:00",
     "fetched_at": "2026-12-08T15:22:01.177759+00:00"
-  },
-  {
-    "id": "7bfbba301c5baf6246ab",
-    "headline": "Delhi HC Rules Loan Against Mortgaged Personal Property Not Deemed Dividend",
-    "summary": "The Delhi High Court has held that a loan taken against mortgage of personal property is not to be treated as deemed dividend under the Income Tax Act. The ruling offers relief to shareholders and companies receiving such loans, since deemed dividend would otherwise be taxable in the recipient's hands. Practitioners advising on shareholder loans should review the decision before applying it to clients.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/loan-against-mortgage-personal-property-not-deemed-dividend-delhi-high-court.html",
-    "published_at": "2026-12-08T15:14:26+00:00",
-    "fetched_at": "2026-12-08T15:16:47.503659+00:00"
-  },
-  {
-    "id": "32435dad1c5623ecec2a",
-    "headline": "Loan Against Mortgage of Personal Property Not Deemed Dividend: Delhi HC",
-    "summary": "The Delhi High Court has held that a loan given against mortgage of a shareholder's personal property is not deemed dividend under the Income Tax Act. Shareholders and companies that extended or received such loans should note the ruling when assessing Section 2(22)(e) exposure. Tax practitioners handling deemed dividend disputes will find it useful, as it clarifies treatment of secured personal-property loans.",
-    "category": "Judgments",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM2I3ZVY5OFNTbTVfbUg5c0RCMzdQVjREcVlYSFBTYlZleEVLbU4zUTg3ZXBwOEpiTWczYVljeXdwa0tlOWdmampfVm9Cc3BZYTJSZnhQai1MV3RLOVBuT0hOZ0t5b095OE14YzNDNkE4ZVlXSmZHVFB6eFVHcFU1Z1BNQy01aFZZemtxOXJfWTUyMDd0U0ZxNklLZC1uRlpxWno3dlV0S1NLMmlfMjZwYw?oc=5",
-    "published_at": "2026-12-08T15:14:26+00:00",
-    "fetched_at": "2026-12-08T16:59:43.121602+00:00"
-  },
-  {
-    "id": "9de01b2f73e0328851b0",
-    "headline": "ITAT Surat Upholds Rs 2.49 Crore Bogus LTCG Addition, Deletes Rs 12.14 Crore Loan Addition",
-    "summary": "The Income Tax Appellate Tribunal at Surat has decided an assessee's appeal in two parts. It upheld the addition of Rs 2.49 crore treated as bogus long-term capital gains, but deleted the Rs 12.14 crore addition relating to loans. The ruling matters for taxpayers and practitioners handling capital gains and unexplained credit disputes, showing how tribunals separate genuine transactions from bogus ones.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/itat-surat-upholds-rs-2-49-crore-bogus-ltcg-addition-deletes-rs-12-14-crore-loan-addition.html",
-    "published_at": "2026-12-08T15:13:56+00:00",
-    "fetched_at": "2026-12-08T15:16:47.503732+00:00"
   }
 ]
