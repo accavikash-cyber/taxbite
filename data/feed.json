@@ -60,6 +60,16 @@
     "fetched_at": "2026-12-10T04:56:31.301273+00:00"
   },
   {
+    "id": "1cf7bf464bf0960b181b",
+    "headline": "Reconciled GST Turnover Mismatch Cannot Justify Section 69C Addition: ITAT Delhi",
+    "summary": "The ITAT Delhi has held that a turnover difference between GST returns and income tax records, once reconciled, cannot by itself justify an addition under Section 69C. The ruling matters for taxpayers facing unexplained expenditure additions based on GST data mismatches. Practitioners preparing reconciliations before assessment can rely on this position to defend such additions.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/reconciled-gst-turnover-mismatch-cannot-justify-section-69c-addition-itat-delhi.html",
+    "published_at": "2026-12-10T04:48:56+00:00",
+    "fetched_at": "2026-12-10T05:12:41.074659+00:00"
+  },
+  {
     "id": "970b67c14cf10e93e28a",
     "headline": "GST refund overhaul offers cash-flow boost to Indian drugmakers",
     "summary": "A reported overhaul of GST refund rules is set to offer a cash-flow boost to Indian drugmakers. Pharmaceutical companies that carry large input tax credit balances could see refunds reach them faster, easing working capital pressure. Finance and tax teams in the pharma sector may want to review their refund claims and related compliance steps.",
@@ -2988,15 +2998,5 @@
     "link": "https://taxguru.in/income-tax/ledger-accounts-establish-loan-repayment-itat-ranchi-deletes-cash-credit-addition.html",
     "published_at": "2026-12-08T15:03:15+00:00",
     "fetched_at": "2026-12-08T15:06:15.746238+00:00"
-  },
-  {
-    "id": "56445baedabaf9a019cc",
-    "headline": "ITAT Ranchi Deletes Unsecured Loan Addition as Repayment Was Undisputed by Revenue",
-    "summary": "The Income Tax Appellate Tribunal (ITAT) Ranchi has deleted an addition made on account of an unsecured loan. The tribunal relied on the fact that the Revenue did not dispute the repayment of the loan. The ruling is relevant to taxpayers and practitioners facing similar additions on unsecured loans where repayment is not contested by the assessing officer.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/itat-ranchi-deletes-unsecured-loan-addition-repayment-undisputed-revenue.html",
-    "published_at": "2026-12-08T15:02:00+00:00",
-    "fetched_at": "2026-12-08T15:06:15.746299+00:00"
   }
 ]
