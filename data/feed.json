@@ -1,5 +1,15 @@
 [
   {
+    "id": "cfbcd566995905800087",
+    "headline": "Advance Tax Payment Guidance Under Sections 403 to 408 of Income Tax Act, 2025",
+    "summary": "A TaxGuru explainer covers how taxpayers should pay advance tax under Sections 403 to 408 of the Income Tax Act, 2025 when annual income is not yet known. It addresses exemptions, instalment schedules, due dates and the method of calculating advance tax liability. Chartered accountants and tax practitioners can use it to plan instalment payments for clients with variable income.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/pay-advance-tax-annual-income-not.html",
+    "published_at": "2026-12-10T15:14:30+00:00",
+    "fetched_at": "2026-12-10T15:16:47.789176+00:00"
+  },
+  {
     "id": "881a4866eecda50aa557",
     "headline": "ITAT Bangalore allows Section 54F deduction despite delayed possession",
     "summary": "The ITAT Bangalore held that Section 54F deduction is allowed when full payment for a residential house is made before the ITR due date, even though possession was delayed. The ruling benefits individuals reinvesting long-term capital gains from sale of assets into a house with delayed possession. Practitioners should check payment timing against the return deadline.",
@@ -658,6 +668,16 @@
     "link": "https://taxguru.in/income-tax/section-13-1-violation-requires-proof-personal-benefit-person-itat-delhi.html",
     "published_at": "2026-12-10T12:16:54+00:00",
     "fetched_at": "2026-12-10T12:46:54.561446+00:00"
+  },
+  {
+    "id": "5cb44569f5b979a96a0e",
+    "headline": "Section 13(1)(c) Violation Requires Proof of Personal Benefit to Specified Person",
+    "summary": "The ITAT Delhi has held that a violation under Section 13(1)(c) of the Income Tax Act requires proof that a specified person actually received a personal benefit. The ruling matters for trusts and tax practitioners facing denial of exemption under Section 11 on this ground, so the department must prove that benefit, not presume it.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObGZSUjFqLU1BZ3V5bjZFZjdpeGJSM1o5UE9KcjFpU1BLb2ZQUW5ZM1VwMHhLeGRnY3NjZ1lraENmck9yZVYxaVRuYlZqd2pNWVo1QW9YaXp3TFFBcHRjQjBrdWJTc3ptQnN6ZWdXcHczREx0WnVDU2l4NjBzM1RDZ3VhNHBQOXg5dFA4cTZiajhPaW5VQW1OZlR2X0lNdzZLUE1iOXdRNEdkaTA?oc=5",
+    "published_at": "2026-12-10T12:16:54+00:00",
+    "fetched_at": "2026-12-10T15:16:53.916972+00:00"
   },
   {
     "id": "0603bf45d42811157636",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdjlDQkl5VktqVTRzWnFzMUZwQmQ2RlhnMTNEZ1VTdjdlV1NVRHIyZnBlQ1psV245N0s3MUhPNWFNRFBHSVlkSHBLc3BUcjZfdUpVOVRUZWlodTRnbGEtaXY5RVBkOHZhQzN4MVhRMVg2VE84VkhoMXNFQk8xWW9fcnVOVW15WjRnazNqdGJvRHdCMzMwQ1RaLUxmUnEwUUdiVHVYV2xJTDNWcWM?oc=5",
     "published_at": "2026-12-09T13:47:09+00:00",
     "fetched_at": "2026-12-09T13:48:56.535468+00:00"
-  },
-  {
-    "id": "93fe719f09e5762901da",
-    "headline": "CBDT withdraws 2009 India–Montenegro DTAA notification, saves past actions",
-    "summary": "The Central Board of Direct Taxes has withdrawn its 2009 notification relating to the India–Montenegro double taxation avoidance agreement. The withdrawal includes a saving clause, so actions already taken under the notification remain protected. Practitioners handling cross-border cases involving Montenegrin residents or income should review pending matters and past filings in light of this change.",
-    "category": "Direct Tax",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOV92cVM2TXpmRWNOR2dFV2ZJV0d1U3NXUWZlQXdNeUpjSXZ6VS1VckFzWjhVU1hUclJyRnhFYm5PZW83STVHSXRxbW02V2g5ZGxmVk1XUzJrVjVvVEJOakF6NnEtRzQzOW1YVTJZN2JQdDYyM3BTRDhuVlNZT293MmlRZnR5ZkVIT18xOENSZEppTlhTSWY0a055VVR6ckRGLWpnUUE4ODNtMEE?oc=5",
-    "published_at": "2026-12-09T13:47:08+00:00",
-    "fetched_at": "2026-12-09T13:48:54.895867+00:00"
-  },
-  {
-    "id": "e15286dc9b76a1061f64",
-    "headline": "Madras HC Rules Section 115JB MAT Inapplicable to Indian Overseas Bank",
-    "summary": "The Madras High Court dismissed the Revenue's appeals and held that Minimum Alternate Tax under Section 115JB does not apply to Indian Overseas Bank. The ruling matters for the bank and for tax professionals handling MAT computations for banking companies. Practitioners should review the full judgment before relying on it in similar matters.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOGgyLWJtTHhPQXdzcUxfREdULVB2dzJBTHlvb3REcXdCM1pzMFN2ZXRxX3RFaHRCTnVoUlEySm0xNnMwYVVwV1ltZG83MHIwSmNLdjZkV1J6LWs4UHlnd1RjSmNjeHRieXcwdm42SXB4QXRVWU9QOHFuUlVEblNETDFaMTVuMmhSeEZBNldaa2JINzVabEVKSm1GaGxjYWM?oc=5",
-    "published_at": "2026-12-09T13:47:06+00:00",
-    "fetched_at": "2026-12-09T13:48:56.534985+00:00"
   }
 ]
