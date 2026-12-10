@@ -1,5 +1,15 @@
 [
   {
+    "id": "5ffef5cadadd0ba3d09a",
+    "headline": "Machino Plastics seeks shareholder nod for two new directors via postal ballot",
+    "summary": "Machino Plastics has sought shareholder approval to appoint two new directors through a postal ballot, rather than at a general meeting. Under this process, shareholders vote by post on the resolutions, and company secretaries and compliance teams handling board changes should note the timeline. Company law compliance applies to the appointments.",
+    "category": "MCA/Company Law",
+    "source": "MCA",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQakxZZnYyTVJTcXV5aHlGRHVoWEJaN25SdmZjOW16Z3l0Wk85OFVrVk1TMHFQVkRObUdpMG5QWjNwcVMwMEpQc0hNcDFWMmpoUWotTkFKRWFmdHhvQUJrVldMM1pyWV9vaU5aRWNqd1pwQTlyN3BYMTB4bkV3M0xSR2FzLXliZGJUS2F2Q2lRanh4eEpEbnRtVjF2NGo2YTJTQzliTG9kZUItTXYtaXYzWDVTX3dFV2tJeXVQelBWRG1LZw?oc=5",
+    "published_at": "2026-12-10T06:07:38+00:00",
+    "fetched_at": "2026-12-10T06:08:26.383483+00:00"
+  },
+  {
     "id": "27e4a4b40ee7952e0123",
     "headline": "ITAT Bangalore: Finance Lease Interest Allowable as Revenue Expenditure, Principal Depreciable",
     "summary": "The Income Tax Appellate Tribunal, Bangalore, has held that under a finance lease, the interest component is allowable as revenue expenditure, while the principal component is eligible for depreciation. The ruling clarifies how lessees should treat lease payments in their returns. It matters to businesses and tax practitioners claiming deductions on assets acquired under finance leases, and to advisers handling such claims in assessments.",
@@ -8,6 +18,16 @@
     "link": "https://taxguru.in/income-tax/finance-lease-interest-allowable-revenue-expenditure-principal-eligible-depreciation-itat-bangalore.html",
     "published_at": "2026-12-10T06:00:50+00:00",
     "fetched_at": "2026-12-10T06:03:28.408590+00:00"
+  },
+  {
+    "id": "7c4dfda0b0dccecc9d8d",
+    "headline": "RBI Issues FAQs on Portfolio Investment Positions Reporting by Counterpart Economy",
+    "summary": "RBI has released FAQs on the Portfolio Investment Positions by Counterpart Economy, formerly CPIS, reporting for India. The FAQs cover filing through CIMS, the 7 July and 31 December deadlines, NIL reporting, valuation of overseas securities and the treatment of IFSC branches. Entities holding foreign portfolio investments, including those with IFSC branches, should review these points to meet their reporting obligations accurately and on time.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/rbi/portfolio-investment-positions-pipcounterpart-economy-formerly-cpis-india-faqs.html",
+    "published_at": "2026-12-10T05:57:24+00:00",
+    "fetched_at": "2026-12-10T06:08:21.252246+00:00"
   },
   {
     "id": "8e93007533d3886a1500",
@@ -38,6 +58,16 @@
     "link": "https://taxguru.in/income-tax/captive-software-service-providers-cannot-compared-diversified-companies-itat-hyderabad.html",
     "published_at": "2026-12-10T05:48:17+00:00",
     "fetched_at": "2026-12-10T05:48:23.637694+00:00"
+  },
+  {
+    "id": "ee83d25e15b24805d3db",
+    "headline": "Andhra Pradesh HC: GST Penalty Cannot Exceed Show-Cause Notice Proposal",
+    "summary": "The Andhra Pradesh High Court has held that a GST penalty cannot exceed the amount proposed in the show-cause notice. The ruling affects taxpayers facing GST demands and the officers adjudicating them, since it limits penalty orders to the quantum originally proposed. Practitioners should factor this into exposure assessments after a show-cause notice and challenge any penalty imposed above that figure.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-penalty-cannot-exceed-show-notice-proposal-andhra-pradesh-hc.html",
+    "published_at": "2026-12-10T05:48:16+00:00",
+    "fetched_at": "2026-12-10T06:08:21.252500+00:00"
   },
   {
     "id": "94e9341663e42432af4f",
@@ -2968,35 +2998,5 @@
     "link": "https://taxguru.in/income-tax/karnataka-hc-remands-franchise-fee-depreciation-issue-without-deciding-merits.html",
     "published_at": "2026-12-08T15:38:09+00:00",
     "fetched_at": "2026-12-08T15:42:20.236668+00:00"
-  },
-  {
-    "id": "c29c0cdd36b8f45c14b7",
-    "headline": "ITAT Delhi: Section 69A Not Applicable to Demonetisation Deposits From Recorded Cash Sales",
-    "summary": "The ITAT Delhi has held that Section 69A cannot be invoked to treat demonetisation-period bank deposits as unexplained money where they arise from cash sales duly recorded in the taxpayer's books. The ruling benefits assessees whose deposits were backed by regular sales records, and it matters to practitioners handling assessments and appeals involving cash deposits made during demonetisation.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-69a-inapplicable-demonetisation-deposits-recorded-cash-sales-itat-delhi.html",
-    "published_at": "2026-12-08T15:19:12+00:00",
-    "fetched_at": "2026-12-08T15:21:57.947296+00:00"
-  },
-  {
-    "id": "b3aff1a76316f94a75cc",
-    "headline": "ITAT Delhi: Section 69A Not Applicable to Demonetisation Deposits From Recorded Cash Sales",
-    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal has held that Section 69A cannot be invoked against demonetisation-period deposits that stem from recorded cash sales. The ruling offers relief to assessees who can show such deposits reflect sales already recorded in their books. Tax practitioners handling demonetisation-era assessments and unexplained money notices may find it useful in preparing submissions.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbUtDbUlwT3ZLeGZxVFRwTHNJSDl6c3ozNXJvQnBEZTFTNzdrRnl0OU03TXRPY3Z4ZFBpVXRQWmFVSHBhNFJ1YUwyQkZvYlFfaFJSMDdpSVhnQ3JJeW4xN0FScnkxaDNsUThjS3ItLUZyUUVmZkF4YzBrX3RFQmF3RF9HZC03X2lOaUVUVjVNVWpyVnBmNmUtZGVWQjZQQkRPZUZUR1pDcVBYdVh0b3J5NlYxcHY?oc=5",
-    "published_at": "2026-12-08T15:19:12+00:00",
-    "fetched_at": "2026-12-09T00:20:50.024450+00:00"
-  },
-  {
-    "id": "b7f90d455363d901839c",
-    "headline": "ITAT Surat: Section 69A Addition Invalid for Bank Deposits in Regular Books",
-    "summary": "The Surat bench of the Income Tax Appellate Tribunal held that an addition under Section 69A of the Income Tax Act is invalid where bank deposits are already recorded in the assessee's regular books of account. Section 69A deals with unexplained money, bullion, jewellery or other valuables found in the assessee's possession. Taxpayers with deposits fully reflected in regular books gain relief.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-69a-addition-invalid-bank-deposits-recorded-regular-books-account-itat-surat.html",
-    "published_at": "2026-12-08T15:17:50+00:00",
-    "fetched_at": "2026-12-08T15:21:57.947509+00:00"
   }
 ]
