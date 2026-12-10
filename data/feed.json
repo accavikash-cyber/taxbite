@@ -1,5 +1,15 @@
 [
   {
+    "id": "5739a88b66b3727af61b",
+    "headline": "Karnataka HC Quashes Service Tax Order Over Bona Fide Non-Participation",
+    "summary": "The Karnataka High Court has quashed a service tax order passed against a taxpayer who did not take part in the proceedings. The court found the non-participation was bona fide, meaning it occurred in good faith. This may help practitioners seeking to set aside ex parte service tax orders where non-participation was genuine.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/service-tax/karnataka-hc-quashes-service-tax-order-bona-fide-non-participation.html",
+    "published_at": "2026-12-10T12:18:41+00:00",
+    "fetched_at": "2026-12-10T12:21:18.689476+00:00"
+  },
+  {
     "id": "0603bf45d42811157636",
     "headline": "Sitharaman says all confiscated UK Scotch whisky imports will be returned",
     "summary": "Union Finance Minister Nirmala Sitharaman has stated that all Scotch whisky imports from the UK that were confiscated will be returned. The announcement concerns customs action on whisky consignments imported from the United Kingdom, affecting importers whose shipments were seized. Practitioners advising importers may need to track official notifications on how the returns will be processed.",
@@ -58,6 +68,16 @@
     "link": "https://taxguru.in/company-law/legal-heir-establish-succession-rights-seeking-company-restoration-nclat-delhi.html",
     "published_at": "2026-12-10T11:48:35+00:00",
     "fetched_at": "2026-12-10T11:50:38.788261+00:00"
+  },
+  {
+    "id": "21753768761d2a27a406",
+    "headline": "ITAT Kolkata: Scrutiny Assessment Invalid if Section 143(2) Notice Lacks Pecuniary Jurisdiction",
+    "summary": "The ITAT Kolkata has held that a scrutiny assessment is invalid where the notice issued under Section 143(2) lacked pecuniary jurisdiction. The decision concerns the validity of scrutiny assessments and the jurisdictional requirements attached to notices issued under Section 143(2). Taxpayers and practitioners handling scrutiny proceedings can use this ruling to test notice jurisdiction.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/scrutiny-assessment-invalid-section-143-2-notice-lacks-pecuniary-jurisdiction-itat-kolkata.html",
+    "published_at": "2026-12-10T11:44:17+00:00",
+    "fetched_at": "2026-12-10T12:21:18.689774+00:00"
   },
   {
     "id": "db564b680066d4871d7b",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/enhanced-section-115bbe-rate-not-retrospective-itat-delhi.html",
     "published_at": "2026-12-09T09:00:10+00:00",
     "fetched_at": "2026-12-09T09:39:25.082485+00:00"
-  },
-  {
-    "id": "ee0e9bf8a5ff25d8eb7a",
-    "headline": "ITAT Delhi: Enhanced Section 115BBE Rate Not Retrospective",
-    "summary": "The ITAT Delhi Bench has held that the enhanced tax rate under Section 115BBE is not retrospective in effect. Section 115BBE deals with tax on certain unexplained income and amounts found during income-tax proceedings. Assessees and tax practitioners handling disputes for earlier years may rely on this ruling when contesting higher rates applied under the amended provision.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2xMTzZESHpGeXB4bmFyMWtKa3JxeXI2MXEtdXdTeWN4ckJXS0Z1S3NWS2JVQ3FjeXFhS1pJSVRpQUFjRm5Mem03SHJ6bEMyMmxNMWR3Umsxdng1WDZEbEk3dGZnbjctUDVET0IwSDNRbE1CN1RfNTYzb05OV1Q4dWJlNVpLNDJ4RFIxdEQyZUlYT3Bkc3Nr?oc=5",
-    "published_at": "2026-12-09T09:00:10+00:00",
-    "fetched_at": "2026-12-09T09:49:34.232179+00:00"
-  },
-  {
-    "id": "e0713914c3ee6875fd1f",
-    "headline": "Selling inherited gold jewellery may trigger capital gains tax under Income Tax Act",
-    "summary": "Transferring ancestral gold jewellery can attract capital gains tax under the Income Tax Act. The liability depends on the cost of acquisition from the previous owner and the holding period. Inherited jewellery keeps its original cost value rather than being updated to current market rates. Taxpayers should keep documents proving ownership and valuation to respond properly to any income tax notice.",
-    "category": "Direct Tax",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/selling-ancestral-gold-jewellery-be-ready-for-income-tax-liabilities-know-these-tax-rules-to-avoid-a-tax-notice/articleshow/136586525.cms",
-    "published_at": "2026-12-09T08:54:29+00:00",
-    "fetched_at": "2026-12-09T08:58:40.378082+00:00"
   }
 ]
