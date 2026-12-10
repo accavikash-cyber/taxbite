@@ -1,8 +1,28 @@
 [
   {
+    "id": "f38d8b7a5d901033b165",
+    "headline": "No negative working capital adjustment for fully funded captive service providers: ITAT",
+    "summary": "The ITAT Bangalore has held that no negative working capital adjustment applies to fully funded captive service providers. The ruling matters for multinational groups operating captive service arrangements in India and for the tax advisers who handle their assessments. Practitioners reviewing such cases should read the full judgment for its reasoning.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/no-negative-working-capital-adjustment-fully-funded-captive-service-providers-itat-bangalore.html",
+    "published_at": "2026-12-10T05:26:01+00:00",
+    "fetched_at": "2026-12-10T05:28:13.584596+00:00"
+  },
+  {
+    "id": "5a5b2ac104777daa3942",
+    "headline": "ITAT Bangalore: Abnormal Forex Loss Must Be Excluded From Transfer Pricing Margins",
+    "summary": "The Appellate Tribunal (ITAT) Bangalore has held that abnormal foreign exchange loss must be excluded when computing margins for transfer pricing analysis. The ruling matters for companies with cross-border related-party transactions and the advisers handling them. Taxpayers facing transfer pricing adjustments may cite this decision to argue that unusual currency losses should not distort comparable profit margins.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/abnormal-forex-loss-excluded-transfer-pricing-margins-itat-bangalore.html",
+    "published_at": "2026-12-10T05:25:21+00:00",
+    "fetched_at": "2026-12-10T05:28:13.584801+00:00"
+  },
+  {
     "id": "3aa50cb3775259b084b5",
     "headline": "SC: Plaint Cannot Be Rejected When Limitation Depends on Disputed Facts",
-    "summary": "The Supreme Court has held that a plaint cannot be rejected at the threshold when limitation depends on disputed facts. Such issues must generally be decided after evidence is led at trial, not on a preliminary application. The ruling affects litigants and advocates facing applications to reject plaints on limitation grounds, confirming that courts should not dismiss suits early where factual disputes decide whether a claim is time-barred.",
+    "summary": "The Supreme Court has held that a plaint cannot be rejected at the threshold when limitation depends on facts still in dispute. Courts must not dismiss a suit on limitation grounds without first examining those contested facts. The ruling affects litigants, advocates and corporate parties facing early-stage rejection applications under the civil procedure framework.",
     "category": "Judgments",
     "source": "TaxGuru",
     "link": "https://taxguru.in/corporate-law/plaint-cannot-rejected-limitation-depends-disputed-facts-sc.html",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/fccb-issue-expenses-revenue-expenditure-bombay-high-court.html",
     "published_at": "2026-12-08T15:07:38+00:00",
     "fetched_at": "2026-12-08T15:11:16.285741+00:00"
-  },
-  {
-    "id": "f9a204f7e64810a05027",
-    "headline": "Bombay High Court: FCCB issue expenses are revenue expenditure",
-    "summary": "The Bombay High Court has held that expenses incurred on issuing Foreign Currency Convertible Bonds (FCCBs) are revenue expenditure, not capital expenditure. The ruling affects companies that raised funds through FCCBs and the tax practitioners advising them on how these issue costs are classified. Those handling related assessments should read the full judgment for its reasoning.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPckJBdUQ2ajkyQzZQTGJlcE1rekI0Wi1OWFdEdGNUN3YwT0lleDVUWTJqRVpoNklvanhkb0JodWVQdU5wdGQ4Nk9vSFhxNHdrODQ4RUpEem5tVEdwT2VwaVZqdGpSOHdQb3lGZm1NM1J2OG5PdlQtVnJWMzVhdnVWakt1VHpsZ2dlSnVYS2VlNmhWeHdEVDFV?oc=5",
-    "published_at": "2026-12-08T15:07:38+00:00",
-    "fetched_at": "2026-12-08T15:16:55.112540+00:00"
-  },
-  {
-    "id": "bc9dccc68dcf53a75d50",
-    "headline": "ITAT Hyderabad Rejects LIBOR Benchmarking for Rupee-Denominated CCD Interest",
-    "summary": "The Income Tax Appellate Tribunal, Hyderabad, has rejected LIBOR as a benchmark for arm's length interest on rupee-denominated compulsorily convertible debentures. The ruling affects companies with CCD transactions with associated enterprises, and their transfer pricing advisers handling such appeals. The source provides only this headline outcome, so the reasoning and the replacement benchmark cannot be confirmed from it.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/libor-benchmarking-rupee-denominated-ccd-interest-rejected-itat-hyderabad.html",
-    "published_at": "2026-12-08T15:06:38+00:00",
-    "fetched_at": "2026-12-08T15:11:16.285789+00:00"
   }
 ]
