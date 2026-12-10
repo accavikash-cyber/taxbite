@@ -50,6 +50,16 @@
     "fetched_at": "2026-12-10T11:35:41.108573+00:00"
   },
   {
+    "id": "335435e16533161a8133",
+    "headline": "ITAT Kolkata Holds Section 148 Notice by ACIT Without Pecuniary Jurisdiction Invalid",
+    "summary": "The Kolkata bench of the Income Tax Appellate Tribunal has held that a reassessment notice under Section 148 issued by an Assessing Officer lacking pecuniary jurisdiction is invalid. The ruling helps taxpayers facing reopened assessments, since notices from officers without the required monetary jurisdiction can be challenged. Practitioners should verify the assessing officer's jurisdiction when reviewing any Section 148 notice received by clients.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-148-notice-acit-lacking-pecuniary-jurisdiction-invalid-itat-kolkata.html",
+    "published_at": "2026-12-10T11:19:58+00:00",
+    "fetched_at": "2026-12-10T12:06:10.576975+00:00"
+  },
+  {
     "id": "7ac3b3e41c6070e09eef",
     "headline": "Delhi HC: Income Tax Refund Cannot Be Denied for Missing Challan",
     "summary": "The Delhi High Court has held that the income tax department cannot deny a refund merely because the taxpayer cannot produce the original challan. The ruling affects taxpayers and practitioners handling refund claims where the original challan is missing. Practitioners can cite this decision when responding to refund rejections based on missing challan documents.",
@@ -2988,15 +2998,5 @@
     "link": "https://taxguru.in/income-tax/cbdt-rescinds-2009-india-montenegro-dtaa-notification.html",
     "published_at": "2026-12-09T08:44:42+00:00",
     "fetched_at": "2026-12-09T08:48:31.587729+00:00"
-  },
-  {
-    "id": "3ea69f0c56517be15bf8",
-    "headline": "CBDT Rescinds 2009 India-Montenegro DTAA Notification",
-    "summary": "The Central Board of Direct Taxes has rescinded its 2009 notification giving effect to the India-Montenegro double taxation avoidance agreement. Taxpayers with income flowing between India and Montenegro, and their advisers, should note that the treaty notification no longer applies. Practitioners should check the official CBDT notification for the effective date before advising clients on treaty claims.",
-    "category": "Direct Tax",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTjVPaVJXR1IxWXJGck5QSTBmQ2FxeHVuUFRzSmdHUzNqZVBnbTEwR01mNDZTeXpmVGg3Rm1nem9BXzFSTWVXN0hVdTdjeVM5SEZ4TUYzZjl2aWpmbFB6Q3dibGtnM1F2eDhxQWdlRjJNWHBscloyb1dpVHlqQzNJZjBhVmYxTUhvaVBmRkdvRkNBdw?oc=5",
-    "published_at": "2026-12-09T08:44:42+00:00",
-    "fetched_at": "2026-12-09T08:53:46.343703+00:00"
   }
 ]
