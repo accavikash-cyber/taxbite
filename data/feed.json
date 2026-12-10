@@ -1,5 +1,25 @@
 [
   {
+    "id": "4de7a2e8dd9018ed7745",
+    "headline": "Schedule FA Guide for US RSUs, Peak Value and AY 2026-27 Deadlines",
+    "summary": "TaxGuru's guide explains reporting US RSUs in Schedule FA, including how to compute peak value of foreign assets. It covers SBI TT buying rates for currency conversion, Form 67 and revised ITR deadlines for Assessment Year 2026-27. Practitioners preparing returns for clients holding US restricted stock units can use it to check reporting steps and timelines for this year.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/schedule-fa-reporting-rsus-peak-sbi-exchange-rates-itr-deadlines-ay-2026-27.html",
+    "published_at": "2026-12-10T04:41:00+00:00",
+    "fetched_at": "2026-12-10T04:41:34.170371+00:00"
+  },
+  {
+    "id": "4c9a117b97f1d2547c10",
+    "headline": "GST Refund Reforms: Input Services and Capital Goods ITC Refund Rules Explained",
+    "summary": "A TaxGuru article explains recent GST refund reforms under Rule 89, covering refunds of input service credit and capital goods input tax credit. It outlines the 60-month refund mechanism, eligibility conditions and transitional restrictions. Taxpayers, including exporters and businesses with accumulated ITC, should review these changes to assess benefits and limitations before claiming refunds under the revised framework.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-refund-reforms-input-services-capital-goods-itc-refunds-benefits-limitations.html",
+    "published_at": "2026-12-10T04:37:24+00:00",
+    "fetched_at": "2026-12-10T04:41:34.170592+00:00"
+  },
+  {
     "id": "1363d9c94542911b504f",
     "headline": "Telangana HC: Unsigned GST orders challenged by appeal, not writ",
     "summary": "The Telangana High Court has held that unsigned GST assessment orders must be challenged through the statutory appeal, not a writ petition. The ruling affects GST taxpayers and practitioners dealing with assessment orders that lack a signature. Taxpayers facing such orders should pursue the appeal remedy available under GST law rather than approaching the High Court by writ.",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/corporate-law/stale-cheque-cannot-revived-without-drawers-consent-sc.html",
     "published_at": "2026-12-08T13:31:29+00:00",
     "fetched_at": "2026-12-08T13:32:54.911535+00:00"
-  },
-  {
-    "id": "fa0aa4fd6873c153e1d5",
-    "headline": "CIT(A) must hear jurisdictional objections and decide additions afresh: ITAT Panaji",
-    "summary": "The ITAT Panaji has held that the CIT(A) must first hear the assessee's jurisdictional objections before deciding the matter. Where additions were made, the CIT(A) must redecide them afresh after giving the assessee adequate opportunity of being heard. The ruling matters for taxpayers and practitioners contesting jurisdictional defects and additions in income tax appeals.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/cit-hear-jurisdictional-objections-deposit-additions-afresh-adequate-opportunity-itat-panaji.html",
-    "published_at": "2026-12-08T13:30:55+00:00",
-    "fetched_at": "2026-12-08T13:32:54.911765+00:00"
-  },
-  {
-    "id": "6ead2d950238aad5399c",
-    "headline": "CESTAT Chandigarh: Order-in-original service needs proof of actual delivery, not dispatch date",
-    "summary": "CESTAT Chandigarh has held that service of an order-in-original cannot be presumed merely from its dispatch date. Where there is no proof of actual delivery, the limitation period for an appeal cannot be counted from dispatch. Service tax litigants and their advocates should retain acknowledgements or tracking records proving actual receipt when computing appeal timelines.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONFJSbkJNYjQwRUtqOXpuNkxCYXpROGpyZjFFRC01TjdMcmlzZ090TXo0Rm43TXE1WFdRS2tvZVhEZ0xRa1p1SmdHdFhMWC0xQ2lvOWl0WmlPdlJKVHlHMFJIZ0l5c1R0UVB0enI2ajBvbzkxNWZrNjhVQ0xvSnBqY0FJZkNUbDhBR213Si01MGhCRVlibDd2eU5tazhOc0hWU1pSU1lyZE5XY0YxVm83SDZoR0FDRk1TYzdhTWE2V0JCcGN0aTFRdmduWUtCWWNIV2wzWDYyYlNlU3pyVmI4UFRKcWU0d28tMmtGMm41RVlGV1Q5X3lWVW5scC1vZXA5c19SYW94WQ?oc=5",
-    "published_at": "2026-12-08T13:28:00+00:00",
-    "fetched_at": "2026-12-08T13:38:24.910095+00:00"
   }
 ]
