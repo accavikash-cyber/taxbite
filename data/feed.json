@@ -1,5 +1,65 @@
 [
   {
+    "id": "1dffd9d9b2f39613cdd2",
+    "headline": "HP High Court: Non-compliance with Section 169 invalidates GST notices and orders",
+    "summary": "The Himachal Pradesh High Court has held that non-compliance with Section 169 of the GST law invalidates GST notices and consequential orders. The ruling affects taxpayers and practitioners facing GST proceedings where notices may not have been served as Section 169 requires. Advisers should check service of notices carefully before relying on them.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/non-compliance-section-169-invalidates-gst-notices-consequential-orders-hp-hc.html",
+    "published_at": "2026-12-10T12:51:03+00:00",
+    "fetched_at": "2026-12-10T12:51:54.485601+00:00"
+  },
+  {
+    "id": "e259eb4dfd0dac608f06",
+    "headline": "Orissa HC: OVAT Penalty Amendment Not Retrospective for Earlier Defaults",
+    "summary": "The Orissa High Court has held that an amendment reducing penalties under the Odisha Value Added Tax (OVAT) Act cannot be applied retrospectively to defaults committed before the amendment took effect. Odisha VAT dealers with earlier defaults therefore cannot claim the lower amended penalty rate for those periods.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/amendment-reducing-ovat-penalty-cannot-apply-retrospectively-earlier-defaults-orissa-hc.html",
+    "published_at": "2026-12-10T12:50:11+00:00",
+    "fetched_at": "2026-12-10T12:51:54.485873+00:00"
+  },
+  {
+    "id": "842da23cd4cc4a6ac4aa",
+    "headline": "Gujarat HC: Deficit Stamp Duty Penalty Invalid Without Impounding Original Instrument",
+    "summary": "The Gujarat High Court has held that a penalty for deficit stamp duty cannot be imposed unless the original instrument has first been impounded. The ruling affects parties to under-stamped instruments and the authorities assessing stamp duty on them. Practitioners handling stamp duty disputes should note that impounding the original document is a necessary precondition before penalty proceedings can validly proceed.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/deficit-stamp-duty-penalty-without-impounding-original-instrument-invalid-gujarat-hc.html",
+    "published_at": "2026-12-10T12:48:26+00:00",
+    "fetched_at": "2026-12-10T12:51:54.485916+00:00"
+  },
+  {
+    "id": "288e7a32d5282aead87f",
+    "headline": "ITAT Delhi: Actual Airfare and Hotel Reimbursements Not Subject to Section 195 TDS",
+    "summary": "The ITAT Delhi has held that reimbursement of actual airfare and hotel expenses does not attract TDS under Section 195 of the Income Tax Act. The ruling offers relief to payers reimbursing foreign service providers or employees for travel and accommodation costs incurred on their behalf. Tax practitioners advising on cross-border payments should review how this decision applies to their reimbursement arrangements.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/actual-airfare-hotel-reimbursements-not-attract-section-195-tds-itat-delhi.html",
+    "published_at": "2026-12-10T12:48:12+00:00",
+    "fetched_at": "2026-12-10T12:51:54.485962+00:00"
+  },
+  {
+    "id": "bf3d2620996defb672fc",
+    "headline": "ITAT Bangalore: No TDS on Eligible Interest Paid to Category II AIF",
+    "summary": "The Income Tax Appellate Tribunal in Bangalore has held that tax need not be deducted at source on eligible interest payments made to a Category II Alternative Investment Fund. Payers of interest to such funds, who may have assumed TDS applied, should review their withholding positions in light of this decision.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/no-tds-eligible-interest-payments-category-ii-alternative-investment-fund-itat-bangalore.html",
+    "published_at": "2026-12-10T12:47:45+00:00",
+    "fetched_at": "2026-12-10T12:51:54.485999+00:00"
+  },
+  {
+    "id": "e7e9b73fb43816ed29d5",
+    "headline": "ITAT Bangalore: No TDS on Eligible Interest Paid to Category II AIF",
+    "summary": "The Income Tax Appellate Tribunal in Bangalore has held that tax need not be deducted at source on eligible interest payments made to a Category II Alternative Investment Fund. The ruling affects payers making such interest payments and the AIFs receiving them, clarifying their TDS obligations. Practitioners advising fund managers, lenders and corporate borrowers should review how the decision applies to their arrangements.",
+    "category": "Judgments",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMEFYbThuWFhiNDcwVW4tbkVLUHQxbjN3dWE3dzJDSDBBOTVqOWlaaFVuSF9nRXUyY3VfZTVYeWRXaU1rNDNHakZTYUdYRV9lQWtWZFd0MGlXSzJUcVhLSEJTNWVSSEo4QU16TlJUeThaVGpWRk5jUkwybGdBb2VDODZ1TU5zblRKdy1vWldkRV84NTh4NGREMmZRb1dlVE9oTjhLbkEzQy1DZFJDcW9qZmM5NTBIWDhVd2M1czNxWFE?oc=5",
+    "published_at": "2026-12-10T12:47:45+00:00",
+    "fetched_at": "2026-12-10T12:51:59.305783+00:00"
+  },
+  {
     "id": "addbf22f8294e89a5716",
     "headline": "Calcutta HC Directs AO to Allow Cross-Examination as Ordered by ITAT",
     "summary": "The Calcutta High Court has directed the jurisdictional Assessing Officer to allow cross-examination as ordered by the Income Tax Appellate Tribunal (ITAT). The direction is an income tax judgment affecting assessees and their representatives in proceedings before that Assessing Officer. Tax professionals handling such matters should review the order closely.",
@@ -128,6 +188,16 @@
     "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9335-of-2026-drawn-against-shares-bazaar-private-limited-abecs9026n-defaulter-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106198.html",
     "published_at": null,
     "fetched_at": "2026-12-10T12:31:24.629689+00:00"
+  },
+  {
+    "id": "70334d43a94d9b907356",
+    "headline": "Pre-Amendment Section 55A(a) Bars DVO Reference to Reduce Valuer's FMV: ITAT Surat",
+    "summary": "The Income Tax Appellate Tribunal (ITAT) Surat has ruled that under pre-amendment Section 55A(a) of the Income Tax Act, the tax department cannot refer a valuation to the Departmental Valuation Officer (DVO) to reduce the fair market value already determined by a valuer. The ruling matters for taxpayers and practitioners handling disputed valuations under the pre-amendment regime.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/pre-amendment-section-55a-bars-dvo-reference-reduce-valuers-fmv-itat-surat.html",
+    "published_at": "2026-12-10T12:29:57+00:00",
+    "fetched_at": "2026-12-10T12:51:54.486131+00:00"
   },
   {
     "id": "5739a88b66b3727af61b",
@@ -2928,75 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQkV1dF90eXJEdl9UeFo2VXZSbVNBX1cxTHdlUjZmV1pSQ3FmeTd3dzdQa2w0Y3FOclNVQUI2clNDOWhTcU94Z0R2RUt6MGtOMXJyMjM2SWdTNnJZVUxOR1VZanBFVGtUZ21uVExCTGNvS1JNdVFsZkRqdGJFelBxcVdTcGx1anAxZDR3R2NqQ2tuTWFPQXFRNEhNNWEyLUhERHZZb3AtSHg2eEtsM2VoQ1ZEdDc3Ri1tWm5XZWRsTnR6Z0pGWVZhay1TRlFLa2xjdlQ2cElzS3ZWUUFyNWxkLWdnbU1kbTVldGhpcDN4a2I?oc=5",
     "published_at": "2026-12-09T10:40:10+00:00",
     "fetched_at": "2026-12-09T10:56:21.178956+00:00"
-  },
-  {
-    "id": "4f20228aa632eab59b21",
-    "headline": "KPI Green Energy Publishes Notice for January 4 EOGM",
-    "summary": "KPI Green Energy has published a notice for an extraordinary general meeting, or EOGM, scheduled on January 4. Shareholders are the group most affected, since they receive the notice and vote on the business it sets out. Compliance teams tracking listed company meetings should review the full notice for the agenda, voting arrangements and proposed resolutions.",
-    "category": "MCA/Company Law",
-    "source": "MCA",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZU1lMDVQMHF3TGc0ZllSVHZOTUNqbE9zenZJRDYzOEEtanJLaFdDbXFNRms2WXJBQmRoMTE2QXF2RUNTS2lTY0RQVmdXLXhNeDFXdk80NDhVWjFaX0dqOHB5NTAzamU0bmYtcjBIZEZ3RXhfR1dDTHdGLWFUMldBR3gwVUxkZHdTRXNzclI1YTJZV2s4WUprNU5JclpjbTN3SElLbGZmMA?oc=5",
-    "published_at": "2026-12-09T10:37:03+00:00",
-    "fetched_at": "2026-12-09T11:47:24.094107+00:00"
-  },
-  {
-    "id": "9de93e080c6c44ca95ab",
-    "headline": "ITAT Delhi: Land Acquisition Interest Exempt Under Section 10(37)",
-    "summary": "The ITAT Delhi has held that land acquisition interest under Section 28 is exempt under Section 10(37) of the Income Tax Act. Taxpayers who received such interest, and their advisers, should check whether the ruling applies to their facts before filing returns. Practitioners handling land acquisition matters should review the full order before advising clients.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/land-acquisition-interest-28-exempt-10-37-itat-delhi.html",
-    "published_at": "2026-12-09T10:36:13+00:00",
-    "fetched_at": "2026-12-09T11:21:59.738434+00:00"
-  },
-  {
-    "id": "460f520c8abe80309ff2",
-    "headline": "ITAT Delhi: Land Acquisition Interest Under Section 28 Exempt Under Section 10(37)",
-    "summary": "The Income Tax Appellate Tribunal (ITAT) Delhi has ruled that interest received on land acquisition, classed under section 28, is exempt under section 10(37). Section 10(37) covers capital gains from compulsory acquisition of agricultural land by individuals and HUFs, subject to conditions. Taxpayers receiving land acquisition interest should review the ruling's applicability.",
-    "category": "Judgments",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa0kzMTZpYTEwRWFLck51LTFOSHMtWEhqS3dsX01hdkZHTUNBbE9tR2JhRjctaElEWXU5X25HbmxFY1NNQUVDcjU2SnRtc3ZIQ1FjelN2ZEFNVHVYTmFxODIzOWVFUFB2N0RqUzJkLVNWLWJIWWlDc1VGak5PZDV1VUNkeGFRZDUzSkgtT2RwMVE?oc=5",
-    "published_at": "2026-12-09T10:36:13+00:00",
-    "fetched_at": "2026-12-09T11:27:06.300274+00:00"
-  },
-  {
-    "id": "ec50cf190d479a6a8cdd",
-    "headline": "GSTAT Allows Earlier Period ITC Availed in Refund Period Under Rule 89(4)",
-    "summary": "The Goods and Services Tax Appellate Tribunal has held that input tax credit on invoices from earlier periods, availed during the relevant refund period, can be included in net ITC for refund computation under Rule 89(4) of the CGST Rules. The ruling matters to exporters and registered taxpayers claiming GST refunds who availed such older-invoice credit during the refund period.",
-    "category": "GST/Indirect",
-    "source": "Taxscan",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQXVFNTNTMTFYRjVvbTRkMGFTcnp1a3BNOXNTeEs0ZmE4aFNwN3FzVXNhZ3RPVlZjNjlHV2JRX1pmd3hxWDE2SzEzdElaUzlvYTRmSWJZU3REVXVrSUpDdERydXA0MkJIS29UYU52UDczdjhqRnZ5MFRsOXM4RDZxSG5TZXBKS2x2U3NpRE11YXFrZXFkR2h2QnJ2TVhKVDhySzJFMlZtbVI5TWNEajY5dXdPb2YxMXhhYWJqNEtVd3ZFN1Y5RzR4dlNaUE5LUXpfaWVBU09wa3hZTDQ?oc=5",
-    "published_at": "2026-12-09T10:36:00+00:00",
-    "fetched_at": "2026-12-09T10:41:03.104038+00:00"
-  },
-  {
-    "id": "6d474ad5bcc6686d97f2",
-    "headline": "Delhi HC examines Section 153A addition based on Swiss account not seized during search",
-    "summary": "The Delhi High Court considered whether a document neither found nor seized during a search can support an income addition and notice under Section 153A. The case involves taxpayer Mr Dalmia, who received a Section 153A notice in October 2012 and re-declared income of Rs 20,73,131. In July 2013, the Assessing Officer issued a Section 142(1) notice seeking information on a Swiss bank account.",
-    "category": "Judgments",
-    "source": "ET Wealth Tax",
-    "link": "https://economictimes.indiatimes.com/wealth/tax/man-declared-rs-20-70-lakh-income-in-itr-but-tax-dept-found-undisclosed-swiss-bank-account-and-issued-notice-taxpayer-fought-back-and-won-in-delhi-hc-on-this-ground/articleshow/136556705.cms",
-    "published_at": "2026-12-09T10:35:52+00:00",
-    "fetched_at": "2026-12-09T10:51:03.004439+00:00"
-  },
-  {
-    "id": "838b6ba2a023e80cde33",
-    "headline": "Scotch whisky tariff row likely on Sitharaman-UK Chancellor meeting agenda",
-    "summary": "A tariff row over Scotch whisky is likely to figure in the meeting between Finance Minister Nirmala Sitharaman and the UK Chancellor on December 10. Reports indicate India is also moving on a related step. The dispute concerns customs tariffs on whisky imports, affecting importers, distributors and trade advisers. Watch the December 10 meeting for any duty movement.",
-    "category": "GST/Indirect",
-    "source": "Customs",
-    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPSDJWSmk0SjlramJ3MUhUdXJtTVpXMFU2SEhpQnJ3Nk4yeVdEMmNFOFdpVE1vNUp5dlJUQlpaYTFRNGpMYTNVR0xqcmNfeW9LaWkzVTdHUlBjZ1Z6alR1aTNaTVhQVTRfWU1uRlZtaTNtMWtid09YS0l6czdVam1IdWJPZHl4OEpVOHI5bktJV1RValR0UDBERVhERlh3aGYxbG9EeXgzRmVEXzlVcjVEV0F1dGxtcDBaS1VDekcwVTdXckZzUHFEWGoxM2JfTEVYZjlNd0o3RnVmREUtS3pTdUQ5elg5SldmRVNBamVZYm9sSlJhVUpoQ0lSU1FMQV9zcFRjRkVnVktHYVNJWjJpellod0U2UWw4b3fSAZ8CQVVfeXFMT3lwdGxfdm9CblhtUW14VTVobUcybFJWMVFaU2d4YmxpNXdiV3MxaURtQlRZRDFDbzlodVN2RFZkZTdWOWt2TW9GNVFPR0Z6UlpMb0JTa3BXcjB0dWZVYXBDNlVxSXlqMEJPYllvV0FqSUl2cm96QU10aXBIVjBEOE5VM3RSemRpRi13UjgtNFlKOHAtQmFCWUpPdmJJN1Ffc2tpMVVCZDJrX1h3S3RSREhUcWhVUGdCOTlaZUw0NzVyNXZlVklQd3k5emVIdDdxY3prT3RDY2g2ck1vNk1UT1BEb0lzbmdWWFJTNFViaFlpcVN6WXVJaUxuRGZxMkgtM3JmQlYzRWtnTFlBQjJNT3BoU2VxTVl6akJVVGxpbkk?oc=5",
-    "published_at": "2026-12-09T10:35:18+00:00",
-    "fetched_at": "2026-12-09T14:40:54.924159+00:00"
-  },
-  {
-    "id": "c2f9ddd2824fe19bbb15",
-    "headline": "CBDT Rescinds 2009 India-Montenegro DTAA Notification; Effective December 2026",
-    "summary": "The CBDT has rescinded its 2009 notification that had notified the India-Montenegro double taxation avoidance agreement, according to a StudyCafe report. The rescission takes effect from December 2026. Tax practitioners and corporate finance teams with Montenegro-linked income, payments or cross-border structures should review how the treaty position will change for those transactions from that date and plan accordingly.",
-    "category": "Direct Tax",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcnNmNmJDNHVHS3BmQlV1dkRSeFlrd1RLOXotTlpvem90QTdzT2JwYVhrM3VNenoxN0xLSGZkTjR1YUxieHZFQlZORDBNNGVOSUM2X2x2YmIwZHEtSXM4emNkYzVrS0xaTFVsd1ROdTZVc1dMTHlNbnNiMHkyNXNjREdVU3BGQVo0SUlranBJWnpJbVFSVFZqUTNLSFl6c2RRZU52ZTlwcVZvWGhDNlk4ekRHWHFybG5xclZDbQ?oc=5",
-    "published_at": "2026-12-09T10:30:21+00:00",
-    "fetched_at": "2026-12-09T10:31:14.364559+00:00"
   }
 ]
