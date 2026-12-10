@@ -1,5 +1,15 @@
 [
   {
+    "id": "27e4a4b40ee7952e0123",
+    "headline": "ITAT Bangalore: Finance Lease Interest Allowable as Revenue Expenditure, Principal Depreciable",
+    "summary": "The Income Tax Appellate Tribunal, Bangalore, has held that under a finance lease, the interest component is allowable as revenue expenditure, while the principal component is eligible for depreciation. The ruling clarifies how lessees should treat lease payments in their returns. It matters to businesses and tax practitioners claiming deductions on assets acquired under finance leases, and to advisers handling such claims in assessments.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/finance-lease-interest-allowable-revenue-expenditure-principal-eligible-depreciation-itat-bangalore.html",
+    "published_at": "2026-12-10T06:00:50+00:00",
+    "fetched_at": "2026-12-10T06:03:28.408590+00:00"
+  },
+  {
     "id": "8e93007533d3886a1500",
     "headline": "Dr Agarwal's Health Care GST Demand Cut to Rs 1.39 Lakh",
     "summary": "Dr Agarwal's Health Care has received a GST assessment order under which the demand against it has been reduced from Rs 15.08 crore to Rs 1.39 lakh. The development affects healthcare providers and GST taxpayers facing assessment demands. Practitioners handling similar disputes may find the outcome useful for reference.",
@@ -878,6 +888,16 @@
     "link": "https://taxguru.in/income-tax/section-143-1-adjustment-based-incorrect-itr-entries-requires-examination-itat-delhi.html",
     "published_at": "2026-12-09T12:16:12+00:00",
     "fetched_at": "2026-12-09T12:42:38.560574+00:00"
+  },
+  {
+    "id": "afda243d8265c8c625bb",
+    "headline": "ITAT Delhi: Section 143(1) Adjustment Based on Incorrect ITR Entries Needs Re-examination",
+    "summary": "The ITAT Delhi has held that an adjustment made under Section 143(1) based on incorrect entries in the income tax return must be re-examined. The ruling matters for taxpayers and practitioners facing intimations where processing adjustments rest on errors in filed return data. Practitioners should review the full order before relying on this ruling in a rectification or appeal.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeWkyVWNZZjYxbG8wb0YyWklPRi1tNm81M3lmZHFZejV5TlBIbjk5a2puUExORlZZU2t5UnJYVWxZeFlsMVFuNF9ia0NmR3pxWlQ0X0JRVG1pYkYtVTF0bUNrVlZIdk1LRjY3MjFHZWJISFFQcUVwSU5wQkkwV0dzTExFSFVsbnBITDJlV1o5ZGFmOTJLLTV0dGVDUlM5MHVmU3JfU0lNTzR2azFDQ3EzSmFWTTZUSUdpeFdB?oc=5",
+    "published_at": "2026-12-09T12:16:12+00:00",
+    "fetched_at": "2026-12-10T06:03:31.866341+00:00"
   },
   {
     "id": "054b2e4acbb2e2bff888",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/section-69a-addition-invalid-bank-deposits-recorded-regular-books-account-itat-surat.html",
     "published_at": "2026-12-08T15:17:50+00:00",
     "fetched_at": "2026-12-08T15:21:57.947509+00:00"
-  },
-  {
-    "id": "32ee33c12f99179e99e9",
-    "headline": "Delhi HC Deletes Section 69C Addition Where Goods Receipt and Payments Undisputed",
-    "summary": "The Delhi High Court has held that an addition under Section 69C of the Income-tax Act is invalid where receipt of goods and banking payments are undisputed. The ruling affects assessees facing unexplained expenditure additions based on purchases actually received and paid through banking channels. Practitioners handling assessments and appeals may rely on this decision to challenge similar disallowances in their submissions.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/section-69c-addition-invalid-receipt-goods-banking-payments-undisputed-delhi-hc.html",
-    "published_at": "2026-12-08T15:16:08+00:00",
-    "fetched_at": "2026-12-08T15:16:47.503223+00:00"
-  },
-  {
-    "id": "09ef56aff6b63e3b8806",
-    "headline": "Gujarat HC Upholds Fresh Opportunity to Prove Lenders' Identity Under Section 68",
-    "summary": "The Gujarat High Court has held that giving taxpayers a fresh opportunity to establish the identity of lenders under Section 68 of the Income Tax Act was justified. Section 68 deals with unexplained cash credits, so the ruling affects assessees whose lender identity is questioned. Practitioners handling such additions can cite the decision.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/notional-stock-valuation-investors-cannot-justify-section-69b-addition-itat-delhi.html",
-    "published_at": "2026-12-08T15:15:44+00:00",
-    "fetched_at": "2026-12-08T15:16:47.503506+00:00"
   }
 ]
