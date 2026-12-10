@@ -1,5 +1,15 @@
 [
   {
+    "id": "83f27288b7a9d88105c6",
+    "headline": "ITAT Delhi Rejects Unverified Pen Drive Evidence, Quashes Search-Based Additions",
+    "summary": "The Income Tax Appellate Tribunal, Delhi Bench, held that pen drive data relied on for search-based additions was inadmissible because it lacked the certificate required under Section 65B of the Indian Evidence Act. The tribunal therefore quashed those additions. The ruling matters for assessees facing search assessments and for officers relying on digital material seized during searches.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-delhi-rejects-unverified-pen-drive-evidence-section-65b-quashes-search-based-additions.html",
+    "published_at": "2026-12-10T06:48:50+00:00",
+    "fetched_at": "2026-12-10T06:50:39.711736+00:00"
+  },
+  {
     "id": "6f6d9e224701afff4181",
     "headline": "Ten Chhattisgarh HC GST and income tax rulings from 2026",
     "summary": "Ten Chhattisgarh High Court tax rulings from 2026 are compiled, covering GST notices, input tax credit, GST registration cancellation, arrest, income tax reassessment and statutory limitation. The roundup covers both GST and income tax matters decided by the court this year, for taxpayers and practitioners tracking these issues.",
@@ -120,6 +130,16 @@
     "fetched_at": "2026-12-10T06:24:19.952552+00:00"
   },
   {
+    "id": "caf5d7b15b96dbbe4533",
+    "headline": "Madras HC: NRI reassessment must be handled by International Taxation Circle",
+    "summary": "The Madras High Court has held that reassessment proceedings involving a non-resident Indian must be handled by the International Taxation Circle rather than the regular jurisdictional assessing officer. The ruling affects NRI taxpayers facing reopened assessments and the officers handling them. Practitioners should check which circle has jurisdiction before responding to such notices, since a proceeding before the wrong officer may be open to challenge.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/nri-reassessment-handled-international-taxation-circle-madras-hc.html",
+    "published_at": "2026-12-10T06:17:58+00:00",
+    "fetched_at": "2026-12-10T06:50:39.712233+00:00"
+  },
+  {
     "id": "cb60c760fbc2ba9cdc4a",
     "headline": "ITAT Mumbai: Section 35(1)(ii) Deduction Cannot Be Denied Without Corroborative Evidence",
     "summary": "The Income Tax Appellate Tribunal, Mumbai bench, has held that a deduction under Section 35(1)(ii) cannot be denied without corroborative evidence. The ruling indicates that assessing officers must consider supporting material before rejecting claims under this provision. Taxpayers claiming this deduction and practitioners defending such claims should note the position.",
@@ -138,6 +158,16 @@
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSk9HeUJTeHlhR0RKMURxRWFEeTBTSXo1SEktNk1ldjN6UzZicm9PQUN6aGp2UmdaNkVpeDE5MC1DeVhiMFhveG5yQkRWb2xYeHIwZnpyNEFqNzNuSTVUdDRNOGF0azFVSDVGWktuTEdPOHpVazFPcmp2U3Zkb2RlS1d3THBPQ1h4VDYxVGZfMUZFazZ3TmRHQkkwZ0oyOE9pRHo2QWtfbjBFTnBIaXdabkJ4M1Y4SFdi?oc=5",
     "published_at": "2026-12-10T06:10:07+00:00",
     "fetched_at": "2026-12-10T06:18:51.798062+00:00"
+  },
+  {
+    "id": "5f349a80704e9f8bafa3",
+    "headline": "SC: Fair Trial Requires Document Disclosure, Not Roving Enquiry",
+    "summary": "The Supreme Court has held that a fair trial requires disclosure of relevant documents to the accused, rather than a roving enquiry into the prosecution's material. The ruling matters for corporate law litigants facing proceedings where access to documents is sought. Practitioners should consult the original judgment to confirm its exact scope and reasoning.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/corporate-law/fair-trial-requires-document-disclosure-not-roving-enquiry-sc.html",
+    "published_at": "2026-12-10T06:09:36+00:00",
+    "fetched_at": "2026-12-10T06:50:39.712321+00:00"
   },
   {
     "id": "5ffef5cadadd0ba3d09a",
@@ -2968,35 +2998,5 @@
     "link": "https://taxguru.in/service-tax/no-service-tax-discounts-reimbursed-car-manufacturers-dealers-cestat-delhi.html",
     "published_at": "2026-12-08T16:21:22+00:00",
     "fetched_at": "2026-12-08T16:23:35.984136+00:00"
-  },
-  {
-    "id": "6ef4561dd9f65e80bfb0",
-    "headline": "CESTAT Kolkata: Customs Demand Unsustainable Without Challenging Bills of Entry Assessments",
-    "summary": "The Kolkata bench of CESTAT has held that a customs demand cannot be sustained unless the underlying bills of entry assessments are first challenged. The ruling affects importers and their advisers facing duty demands. Practitioners handling customs disputes should review pending demands against this principle.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/custom-duty/customs-demand-unsustainable-without-challenging-bills-entry-assessments-cestat-kolkata.html",
-    "published_at": "2026-12-08T15:52:35+00:00",
-    "fetched_at": "2026-12-08T15:52:58.627395+00:00"
-  },
-  {
-    "id": "8279807d859d5f04a9a3",
-    "headline": "CESTAT Chandigarh Quashes ₹5.94 Crore Customs Demand on Solar PV Aluminium Profiles",
-    "summary": "CESTAT Chandigarh has quashed a ₹5.94 crore customs demand concerning solar PV aluminium profiles. The tribunal's decision sets aside the demand, giving relief to the party concerned. Customs practitioners handling similar solar PV aluminium profile assessments can note this tribunal ruling when examining comparable demands and defending their clients' positions.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/custom-duty/cestat-chandigarh-quashes-rs-5-94-crore-customs-demand-solar-pv-aluminium-profiles.html",
-    "published_at": "2026-12-08T15:52:18+00:00",
-    "fetched_at": "2026-12-08T15:52:58.627603+00:00"
-  },
-  {
-    "id": "8f661d98b82ab220cf7b",
-    "headline": "SC Rules Imported Communication Modules Fall Under CTI 8517 70 90",
-    "summary": "The Supreme Court has held that imported communication modules are classifiable under Customs Tariff Item 8517 70 90. The ruling bears directly on importers, customs brokers and indirect tax advisers who handle consignments of such modules and must confirm their tariff classification. Teams dealing with similar imports should check how the classification affects duty payable on their consignments.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/custom-duty/imported-communication-modules-classifiable-cti-8517-70-90-supreme-court.html",
-    "published_at": "2026-12-08T15:51:38+00:00",
-    "fetched_at": "2026-12-08T15:52:58.627671+00:00"
   }
 ]
