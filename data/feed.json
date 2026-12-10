@@ -1,5 +1,15 @@
 [
   {
+    "id": "db564b680066d4871d7b",
+    "headline": "NCLT Chennai Says Income Tax Department Can Seek Restoration of Struck-off Company",
+    "summary": "NCLT Chennai has held that the Income Tax Department can apply for restoration of a company removed from the register, treating it as a statutory creditor with standing to seek revival. The ruling matters for tax officers pursuing dues from struck-off entities and for advocates handling restoration petitions. It may shape how pending assessments and demands are recovered from dissolved companies.",
+    "category": "MCA/Company Law",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/company-law/income-tax-department-seek-struck-off-company-restoration-statutory-creditor-nclt-chennai.html",
+    "published_at": "2026-12-10T11:39:29+00:00",
+    "fetched_at": "2026-12-10T11:40:31.825605+00:00"
+  },
+  {
     "id": "24f84b5fabf424048231",
     "headline": "ITAT Delhi Allows Section 80IA Deduction for Water Supply Subcontracting Work",
     "summary": "The Delhi Bench of the Income Tax Appellate Tribunal held that a deduction under Section 80IA is available for water supply infrastructure work carried out through subcontracting. The ruling benefits infrastructure developers who execute eligible projects via subcontractors. Tax practitioners advising such developers should review the order and assess its impact on pending assessments and claims.",
@@ -88,6 +98,16 @@
     "link": "https://taxguru.in/income-tax/government-grant-interest-taxable-unless-exemption-established-itat-delhi.html",
     "published_at": "2026-12-10T10:55:20+00:00",
     "fetched_at": "2026-12-10T11:20:27.363745+00:00"
+  },
+  {
+    "id": "808814ce045a1e941eb9",
+    "headline": "ITAT Delhi Upholds Section 263 Revision for Lack of Material Verification",
+    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal held that a revision order under Section 263 of the Income Tax Act was valid because the Assessing Officer did not verify material before completing the assessment. The ruling affects taxpayers facing Principal Commissioner revisions, and practitioners should check if the assessment record shows inquiry on the issues raised.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-263-revision-valid-lack-material-verification-itat-delhi.html",
+    "published_at": "2026-12-10T10:49:09+00:00",
+    "fetched_at": "2026-12-10T11:40:31.825958+00:00"
   },
   {
     "id": "7b1a3d43819d292d7ab1",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/sebi/whatsapp-launches-scam-alert-sebi-flags-investment-fraud.html",
     "published_at": "2026-12-09T08:43:33+00:00",
     "fetched_at": "2026-12-09T08:48:31.587819+00:00"
-  },
-  {
-    "id": "fbe1860573eac2460aad",
-    "headline": "Sale of entire industrial unit for lump sum attracts capital gains",
-    "summary": "Section 50B of the Income Tax Act applies when an entire industrial unit is sold for a lump-sum consideration, and such a sale attracts capital gains tax. Taxpayers and practitioners handling business transfers should note that the whole undertaking sold as one unit, rather than asset by asset, falls within this treatment, as reported by Live Law.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV25mMDFDVnZQbkI3Q2EtNGQyUzY2X1lRTWRIMl8wNHpWZFZkN1k0VTNQRWdhTkdxMERRU1BJNG5nWnJnNGl6RHNWcXJmN0JOcEp6cm9na1AzeURfcGVQYnNIS2tJQmNNVmdWb3J2VWhIX2d5T3hSV0FxQzdjQl9uTHNtWmM2aWNBeTI3V2VRTHY5Z1p2T3l6eWI5cGt5eHhvX1ZQTngtd0hHeWZQdkVDTWRIR3hsOWdyVlhudnRtdDl2REJiUU1iNUwtRDMzMDhsM1N6cVFvOWdRZXV3eGJlSXlYcXNRWVFKZ0dz0gHwAUFVX3lxTFB0Q09ZaHNKUFJJblZBXzlhTmYtcWxCY3FvWTljNzlYSjIxZWJyaEpBaldXOHRieEpGZjFtM0RueDBtZkpOZm5Md1l4bjVDdHh6NnN6M1RqTnVQdUxzNFhxUXlEUUlZdFNxV2Y3UGl0emZtbVNYa0JFTEFveE1RWndfWHhwTUh5cVVhVTVRenpMVENKOUVpbkVwaEs0MmhWT3NEY05uWFRUR3Z0X2JHLUtoZUxSMVBFc2U3bkpTYXNhSHhRNjJfNmludlVfYWJFZ2U0QkM5TVhOQ2h1RmNsVzdJaGJtSFJTZzJDMTFJazdsMA?oc=5",
-    "published_at": "2026-12-09T08:35:08+00:00",
-    "fetched_at": "2026-12-09T09:03:50.990274+00:00"
-  },
-  {
-    "id": "5b59c22ce07c6985c38f",
-    "headline": "Rule 8D Cannot Be Invoked Without Recording Satisfaction: ITAT Delhi",
-    "summary": "The ITAT Delhi has held that Rule 8D disallowance cannot be invoked unless the Assessing Officer first records satisfaction as required by law. The ruling matters for assessees facing expense disallowance linked to exempt income, and for practitioners challenging additions made without such recorded satisfaction. Appeals should check whether the officer documented that satisfaction before applying Rule 8D.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/rule-8d-cannot-invoked-without-recording-satisfaction-itat-delhi.html",
-    "published_at": "2026-12-09T08:35:00+00:00",
-    "fetched_at": "2026-12-09T09:23:52.429504+00:00"
   }
 ]
