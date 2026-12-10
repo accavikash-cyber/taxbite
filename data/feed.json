@@ -1,5 +1,15 @@
 [
   {
+    "id": "f93a5d0c462802a6028e",
+    "headline": "Delhi HC: GST notices sent to designated email remain valid after registration cancellation",
+    "summary": "The Delhi High Court has held that GST notices served on a taxpayer's designated email address remain valid even after registration is cancelled. The ruling affects taxpayers and advisors who may have stopped monitoring email after cancellation, since such notices can still be treated as duly served. Practitioners should check how notices are received for clients whose registrations were cancelled and act quickly on pending proceedings.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-notices-served-designated-email-valid-registration-cancellation-delhi-hc.html",
+    "published_at": "2026-12-10T10:59:09+00:00",
+    "fetched_at": "2026-12-10T11:04:49.764593+00:00"
+  },
+  {
     "id": "7b1a3d43819d292d7ab1",
     "headline": "CESTAT Kolkata: Service Tax Exemption Hinges on Recipient's Status",
     "summary": "The CESTAT Kolkata has held that eligibility for a service tax exemption is determined by the status of the service recipient, not the service provider. This means the recipient's status must be examined when claiming or denying the exemption. Practitioners reviewing such claims should check recipient status first before relying on the provider's classification.",
@@ -268,6 +278,16 @@
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeVJHd1lkb0poNUFSc1NLRnd4d0FLOHFvb0NKeUoyckZSZW1adDdIV2VUbElHTER4dXF1YkZqYXhyWmxwXzlLVmlnXzl4ZkhNZExKNmdSX25CcTZuaEc5S1J6WW9McWpqbFBIVG1nNGE0bHRudlZVVHVNak9yeXNTNDNwREw2ZUJXV1A3UFJMTEZBd25LdWNmZDFvVkxXeldn?oc=5",
     "published_at": "2026-12-10T08:36:57+00:00",
     "fetched_at": "2026-12-10T08:41:53.351476+00:00"
+  },
+  {
+    "id": "7966265b771428b0619d",
+    "headline": "ITAT Delhi Limits Purchase Addition to 3% Where Sales Accepted",
+    "summary": "The Income Tax Appellate Tribunal, Delhi, partly allowed an appeal and restricted an addition to 3% of the disputed purchases. The relief applies where the corresponding sales have been accepted by the tax authorities. The tribunal thus capped the disallowance at 3%, not the full amount of purchases questioned.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdFhOVmNHWTE4QjNsdzRMeUVuYkcyNlh2VEd3Z0dwbHVfZl80VExyYXBCUXhPUTV3VWxDdElmR3NCWFdwZnItYUg4U1ZyU21VOGV2RWlFV29Zc045d1prQnd0VzVDWEExNzVFT2lMR2tWTzRhUFVScS1aVWdyUEo4T2ZsdmhZU1FuUF9KM2dBNEV4WGhYOE9iRzhuRVdxQjhKby1DeGZxZw?oc=5",
+    "published_at": "2026-12-10T08:36:52+00:00",
+    "fetched_at": "2026-12-10T11:04:54.980921+00:00"
   },
   {
     "id": "6502a890dfe12d8c63a3",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0FXZzU2QklSZGo0bUZOZXNMcUNXU1haWUZMeXZCS1o2T2lOLWU3ZWlwM25FT3AzTmp3Yy1HZy00dk1BT2ZlWFd4UDJlZ0JISmduY0JsMTJiVE41elpXMnlJNVJxcVRHc0hHR0xrb0NycGtIUkxyRW9fZThqQXFmcHY5TUxjTXdXMTNJN3hJRWUzTktHTHdzWjVlT1B4QTNaV0x2V0hDVQ?oc=5",
     "published_at": "2026-12-09T08:07:58+00:00",
     "fetched_at": "2026-12-09T08:53:47.774582+00:00"
-  },
-  {
-    "id": "d3f64f2ca00723381211",
-    "headline": "Bombay HC Quashes 37-Year-Old Customs Prosecution After Exoneration on Merits",
-    "summary": "The Bombay High Court has quashed a customs prosecution pending for 37 years, after the accused was already exonerated on merits. The ruling holds that continuing a criminal case once the underlying adjudication has ended in favour of the person charged is not justified. Customs litigants and practitioners handling long-pending prosecutions should note the decision, which links adjudication outcomes to criminal proceedings.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/custom-duty/bombay-hc-quashes-37-year-customs-prosecution-exoneration-merits.html",
-    "published_at": "2026-12-09T08:04:57+00:00",
-    "fetched_at": "2026-12-09T08:08:26.733693+00:00"
-  },
-  {
-    "id": "63390ecc9ea86ad1e25b",
-    "headline": "Forbes India explains revised tax treaty rules for international investors",
-    "summary": "Forbes India has published an explainer on revised tax treaty rules and their meaning for international investors. It is linked to the CBDT and Income Tax framework, so cross-border investors and their advisers should track the underlying notifications. Advisers handling foreign portfolio or direct investments into India may need to review how revisions affect clients' treaty claims.",
-    "category": "Direct Tax",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUWt2bVhuZUdYeTBBR3FIMWJLX3Naay1DWWJyTnZCS2o5NUtmNzdzdjBIcS1DN05TdjBlSkI5UWRpTmlyeXBvZzBtUGI5bzlycnY3VDB4VG41WHhwa2R6eWRMay1kbm1iMC1vUDl6ZDloZmpkcFQwM3dWeHVacUdXdlk4Rm8tVm5YUVJVdlRXOTRrYWlGazhkVVY5UDd0djQ4WFVtX3RPbEllRTdnVzNPOWZiNHdWM2ZwMkZXRGpTdHNPT3BsOGQwV1VKVHNIWlpiSWlj0gHYAUFVX3lxTE05eWtPY1F2ZU1zZ1dmLWxVSlFjeHJtSDVJNVpTSHJPUlpMYzZVMmYtOFh2YVd6c01kZ0l2UFVjZE9ZenlNVHUyU0drM29Wc21HUHk0M2I2b1ozWnNRNFQ2TWpqU2Z4QlViZ3BrOHhMQkhqNXl2X1BnRGFLRjZfUDNrXzMxcGdtSVpmZUNRalRldC1lN3F0MzhuM2YwNGwwWG9sSkZhUVJtdzFmVm1GWXl4ZXYycTFEbDNlOE9PSVE3MEhyY1VaQ0FMZjdYb0lNUkd6SHk3UWxROA?oc=5",
-    "published_at": "2026-12-09T08:02:11+00:00",
-    "fetched_at": "2026-12-09T09:18:57.527748+00:00"
   }
 ]
