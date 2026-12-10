@@ -1,5 +1,25 @@
 [
   {
+    "id": "91b6682b05b307d89e4f",
+    "headline": "CBDT Revises Form 180A for Reporting of Interest Paid or Credited",
+    "summary": "The Central Board of Direct Taxes has issued a notification revising Form 180A, the form used for reporting interest paid or credited. Deductors and entities reporting interest payments under the Income Tax framework will need to follow the revised format. Practitioners should check the official notification for the exact changes before preparing their filings.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUHFVaU9nT3BYeUtEX0VUcVphYlE2TmNwNjNYbFNyTWFzVjQ0ZWFuZjlyTzlWLWVFbEtIZERXanFNLTYzV2E5NURSUVhVN082NEtZSnY4TXpjeFU4eXZDQ09WSFZvMDB3S2xqSU4yRndPNUlYYXluN0pFYVBLNU1WT0g1X1NuVmpZVXhGdGx3a2xZNk5Kek43VG5lQmNhdi10OV84UUF3?oc=5",
+    "published_at": "2026-12-10T08:53:52+00:00",
+    "fetched_at": "2026-12-10T09:01:40.606033+00:00"
+  },
+  {
+    "id": "c1f32fe167df3afe55e8",
+    "headline": "CESTAT Hyderabad waives Section 78 penalty after reverse charge tax paid",
+    "summary": "The CESTAT Hyderabad has granted waiver of penalty under Section 78 of the Finance Act, 1994, where service tax payable under reverse charge was subsequently paid. Service recipients who discharged reverse charge tax after demand may benefit from this relief. Practitioners handling pending reverse charge demands may use this position in their cases.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQQ1h1U3VtNUpWOGp3SWVhaGZYVldxdG9raXZhMk40dVdERkdqVVphZDloRHU2YXhWTDBQczRHYzZnZVdRZ3NlNy1qVDI4UXNsRGEtZ1RUMlFubVpraFRrbktta2s4eEZrUnhJUzI2Q21pVVZHMXNrTmlZLUxDUWdPTWU4MlJvTmVnWkxubXo4NUM1dVpRRGtEUVhMNHRlcUFxbENabzEwQTNDVGZXVUpQT1VMcDJnRkYyV0l6T28xa3dTVi1BSElLMk9CTGF1cFEyV21rZm1BdWhYa205OG9UNHRnVm5QMkdEa2RPTndWYjFBN3FreU10N1ozWDU1N2NLaXFESlJpUS0?oc=5",
+    "published_at": "2026-12-10T08:53:00+00:00",
+    "fetched_at": "2026-12-10T09:01:37.250544+00:00"
+  },
+  {
     "id": "3acb10e6c3e82bb97f2d",
     "headline": "CESTAT Bangalore sets aside club services service tax demand and waives penalties on renting",
     "summary": "CESTAT Bangalore held that a service tax demand on club services was not sustainable and waived penalties linked to retrospective amendments on renting of immovable property. The ruling gives relief to taxpayers facing demands for club services under the service tax regime. Practitioners and businesses dealing with club services or renting of property may find it useful when assessing similar pending demands and penalty proceedings.",
@@ -148,6 +168,16 @@
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPczdUaHo2bTU2SU1ocmp6Z0ZxQ0x3cDlLelhYY0o3OGN0dm1PMkIzMkZiT2xBbG5LOHBaT01RZEZ2dzF1UjltOUdKR2VIR2J4R1EyZnNmSVNFLTVHMkdJSUROeTU0cjZxWFJSU3BPYVRQZGxVbTZfQ3ltbFpJeWJBUkE3aklzQ2VXdmhhR21lc05OLVFHcDlLTzctaV9qeW1HX3Qwa001MWdmVmZwX0JWSE9pNVBIOGlzOUItOG5INjA2ZFFFTkpPNy1yaGEyTENZLUFhRkdjNVhfSWJtUkYxWVVjeWRCNW9aVkk0NnpsdDBMZV9SN1E?oc=5",
     "published_at": "2026-12-10T08:16:00+00:00",
     "fetched_at": "2026-12-10T08:36:54.661707+00:00"
+  },
+  {
+    "id": "245b803e7fb7575872f0",
+    "headline": "ITAT Mumbai Holds PCIT Approval Invalid for Reassessment Beyond Three Years",
+    "summary": "The Income Tax Appellate Tribunal, Mumbai, has held that a reassessment approval granted by the Principal Commissioner of Income Tax is invalid where reassessment is sought beyond three years from the end of the relevant assessment year. Assessing officers and taxpayers handling reopened assessments should check whether approvals were obtained within the statutory limit.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/pcit-approval-invalid-reassessment-years-itat-mumbai.html",
+    "published_at": "2026-12-10T08:14:14+00:00",
+    "fetched_at": "2026-12-10T09:01:36.651746+00:00"
   },
   {
     "id": "ac3907c51c2e100bea93",
@@ -2968,35 +2998,5 @@
     "link": "https://taxguru.in/company-law/director-removal-cannot-granted-mechanically-interim-stage-nclt-bengaluru.html",
     "published_at": "2026-12-09T06:30:54+00:00",
     "fetched_at": "2026-12-09T06:32:48.389292+00:00"
-  },
-  {
-    "id": "2f7313940adaca5fb819",
-    "headline": "ITAT Delhi: Section 14A Does Not Apply to AOP Profit Share",
-    "summary": "ITAT Delhi has held that Section 14A, which disallows expenditure attributable to exempt income, does not apply to a share of profit from an association of persons covered under Sections 67A and 86. Members of an AOP claiming expenses against such profit share should note this position. Practitioners handling AOP member assessments should review affected computations.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-14a-inapplicable-aop-profit-share-covered-67a-86-itat-delhi.html",
-    "published_at": "2026-12-09T06:25:55+00:00",
-    "fetched_at": "2026-12-09T06:53:33.081556+00:00"
-  },
-  {
-    "id": "278e996ce4c4bc01f8bf",
-    "headline": "ITAT Delhi: Section 14A Inapplicable to AOP Profit Share Under 67A, 86",
-    "summary": "The ITAT Delhi has held that Section 14A does not apply to profit share received by an Association of Persons covered under Sections 67A and 86. The ruling affects taxpayers and tax practitioners handling AOP income. Practitioners should review how such profit share is treated when computing disallowances in assessments.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLUR2RjFDcHpwcUJISXhBZWxrTmpkYnRGZmYwVjVoT0htNFVzOFNnZF9ZWERSSEh6Z0w3bjRhN2RtaFVCOTdYMFZFa1NidGFnSkdpcFdtXzNhSkNJdGNpVTBONGZvdFdoejBMZ0dsTVdQOGRweFlOWXg5Nm9YeE5pZWItbE5GS3Npd0szT09mckJEZFlBVGlqSEc1R0FFSWFmWWR0QQ?oc=5",
-    "published_at": "2026-12-09T06:25:55+00:00",
-    "fetched_at": "2026-12-09T07:08:43.837230+00:00"
-  },
-  {
-    "id": "f5dadc7fe39134dcde03",
-    "headline": "GSTAT Bhopal: HDPE-Based Warp Knit Fabrics Classifiable Under Chapter 60",
-    "summary": "The GST Appellate Tribunal (GSTAT) Bhopal has held that warp knit fabrics based on HDPE are classifiable under Chapter 60 of the tariff. Manufacturers, traders and advisers dealing with HDPE-based knitted fabrics should note this classification position when determining GST rates and invoicing for such goods, since the classification directly affects the applicable rate.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/hdpe-based-warp-knit-fabrics-classifiable-chapter-60-gstat-bhopal.html",
-    "published_at": "2026-12-09T06:20:46+00:00",
-    "fetched_at": "2026-12-09T06:22:03.300557+00:00"
   }
 ]
