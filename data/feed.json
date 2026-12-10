@@ -1,5 +1,25 @@
 [
   {
+    "id": "0c38deff0cf4081c4aec",
+    "headline": "Karnataka HC Upholds Bad Debt Deduction Claimed by Vijaya Bank",
+    "summary": "The Karnataka High Court has upheld a bad debt deduction claimed by Vijaya Bank under the Income Tax Act. The ruling affects the bank and tax practitioners handling bad debt claims for banking companies, as it confirms the bank's entitlement to the deduction. Readers can review the full judgment through the TaxGuru link for the bench's reasoning and how the decision applies to similar lender claims.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/karnataka-hc-upholds-bad-debt-deduction-claimed-vijaya-bank.html",
+    "published_at": "2026-12-10T05:31:53+00:00",
+    "fetched_at": "2026-12-10T05:33:21.887390+00:00"
+  },
+  {
+    "id": "54e8d3ace69aa263a6e1",
+    "headline": "CESTAT Allahabad Quashes Service Tax Demands for Violation of Judicial Discipline",
+    "summary": "The CESTAT Allahabad bench has quashed service tax demands, holding that they amount to a violation of judicial discipline. TaxGuru reports the decision, which concerns service tax demands and judicial discipline. Practitioners handling service tax demands before the Allahabad bench may wish to review the full order for its reasoning and application to their cases.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/service-tax/cestat-quashes-service-tax-demands-violation-judicial-discipline-cestat-allahabad.html",
+    "published_at": "2026-12-10T05:30:35+00:00",
+    "fetched_at": "2026-12-10T05:33:21.887646+00:00"
+  },
+  {
     "id": "f38d8b7a5d901033b165",
     "headline": "No negative working capital adjustment for fully funded captive service providers: ITAT",
     "summary": "The ITAT Bangalore has held that no negative working capital adjustment applies to fully funded captive service providers. The ruling matters for multinational groups operating captive service arrangements in India and for the tax advisers who handle their assessments. Practitioners reviewing such cases should read the full judgment for its reasoning.",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/captive-software-providers-cannot-compared-diversified-companies-itat-hyderabad.html",
     "published_at": "2026-12-08T15:11:50+00:00",
     "fetched_at": "2026-12-08T15:16:47.503897+00:00"
-  },
-  {
-    "id": "6fc5b586d93e7a0c85e8",
-    "headline": "ITAT Hyderabad: Foreign Currency Benchmark Needed for Notional Interest on AE Receivables",
-    "summary": "The Income Tax Appellate Tribunal, Hyderabad bench, has ruled that notional interest on receivables from associated enterprises (AEs) must be computed using a foreign currency benchmark. The decision matters for transfer pricing practitioners and companies with overseas group receivables, since it affects how arm's length interest is determined on such balances.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/foreign-currency-benchmark-required-notional-interest-ae-receivables-itat-hyderabad.html",
-    "published_at": "2026-12-08T15:10:30+00:00",
-    "fetched_at": "2026-12-08T15:11:16.285488+00:00"
-  },
-  {
-    "id": "7cbbefb7d2eca4e84a3c",
-    "headline": "Bombay High Court Holds FCCB Issue Expenses Are Revenue Expenditure",
-    "summary": "The Bombay High Court has held that expenses incurred on issuing Foreign Currency Convertible Bonds (FCCBs) are revenue expenditure rather than capital in nature. The ruling affects companies that raised FCCBs and their tax advisers, since it governs how such issue costs are treated in income tax computation. Practitioners should review the full judgment on TaxGuru to confirm the reasoning before applying it.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/fccb-issue-expenses-revenue-expenditure-bombay-high-court.html",
-    "published_at": "2026-12-08T15:07:38+00:00",
-    "fetched_at": "2026-12-08T15:11:16.285741+00:00"
   }
 ]
