@@ -1,5 +1,15 @@
 [
   {
+    "id": "eb94617670902e5ff099",
+    "headline": "GST e-invoicing extends to RCM self-invoices and service imports from 1 January 2027",
+    "summary": "From 1 January 2027, GST e-invoicing will extend to reverse charge mechanism self-invoices and imports of services. Taxpayers issuing or receiving such documents must understand applicability rules, IRN generation and related compliance steps before the date. Businesses that account for reverse charge liability on services, including those importing services from overseas suppliers, should prepare their invoicing systems in advance of the effective date.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/reverse-charge-meets-invoicing-1-january-2027.html",
+    "published_at": "2026-12-10T04:08:36+00:00",
+    "fetched_at": "2026-12-10T04:11:19.221308+00:00"
+  },
+  {
     "id": "9420baab839a5076517e",
     "headline": "GST Cancellation 2026: Stock and Capital Goods ITC Reversal under Section 29(5)",
     "summary": "Taxpayers whose GST registration is cancelled automatically must address liability on stock and capital goods under Section 29(5) and Rule 44. Input tax credit reversal and the GSTR-10 final return are covered, with a worked example illustrating the computation. It is useful for registered persons, chartered accountants and tax practitioners handling cancellation compliance.",
@@ -2988,15 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWkFpM3FraDJNXzFoaENDcW5sQ2dyS1JKc2kta28tX09vM2dZMVo1MzItejZkcGxxcjNlU1RXaEdyZlJqLXN3VDV5UWRFcENSR25LZFU0czFkNnlMQUlIUzRhZUdVMU5PWkk3WUVKMWlyd2dlMkJhM1hVTWRqb1FZbm1ESWJVOVo2U1VhdjBsSHZqZlZfRGt2alhZejdtc21PRFIyZDNBWTdjSU5BSXI0a0VtcVRJQmpTb3pOXzVDMndKWklhTVRNb2I1QXZwSXVUdTZBOVFFNWk0NThyZUNkc0NRa0dyMm12UnN2YTRNOVkzdms4eGFxUmZn?oc=5",
     "published_at": "2026-12-08T13:26:00+00:00",
     "fetched_at": "2026-12-09T13:07:48.494957+00:00"
-  },
-  {
-    "id": "da9efad39dabc1bce25e",
-    "headline": "CESTAT Bangalore: Joint owners of rented property not clubbed as AOP for service tax threshold",
-    "summary": "The CESTAT Bangalore has held that joint owners of rented property cannot be clubbed together as an association of persons for service tax purposes. Each joint owner is separately entitled to the small-scale exemption threshold under Notification 6/2005-ST. This ruling affects landlords who co-own let-out property and the tax practitioners advising them on rental service tax liability.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcm1PRXYwdFZwSUtaRjJOLXJIN3JaQlllVTJnV1lPblhNZXpZSVNSQm1uRU9EVlE0dEI3cGY0bW5MVXZ6U2YyZ2FVcWhJYTJBVklTeWxHWjRGMTF3eC1Mek5JYnFMaGxHbVpGZm1ILTNXT0VVakVzcjVLZEF0WG84MnJjalR4eGt1endkMlZFN1FWbFJKSmZycWhMTGloUXRWNHR4c2M3LU1Na2RtU1B6NzBTa09oQ0dYS1FQcTB6bGJPNTVHZUxZcEU5Q042akZrOEZKMzY1Nll3OEZsUFBTOTFwUmMzWGdpLWdqRHdIaml6QlFnQ0pvSWxnNWo5Y2JPUDVYcDZPTUdQX0UzeG1IVw?oc=5",
-    "published_at": "2026-12-08T13:25:00+00:00",
-    "fetched_at": "2026-12-09T13:02:48.733511+00:00"
   }
 ]
