@@ -1,5 +1,15 @@
 [
   {
+    "id": "600856e85e5fefe2649a",
+    "headline": "CESTAT upholds Section 114AA penalty for intentional export destination port mis-declaration",
+    "summary": "The CESTAT New Delhi has sustained a penalty under Section 114AA of the Customs Act against an exporter found to have intentionally mis-declared the destination port of export. The ruling confirms that deliberate false declarations attract the penalty. Exporters, customs brokers and advisers should ensure port and destination details match actual shipment particulars, since inaccurate declarations can invite personal penalty exposure.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSHBWT1llRWZnN281TS1POHlsZlQwYXd1ODAxa0llWDRaYmppd2hvS3QxdzBvYUVpU3h0RDZ1bGhkdWxXMk10Y1hhRE5COU1nM2JhcDB5azRxRVFWWXRYbzk2T2hUZDc3UXlFZE9vSTI4eWdIQ0Zaa0pFX3BRSVQtTVZDUTVkZ2xINTlVMjZKTDhKMmpRTDQ4bmZOcXRNTnB2YlE0Z1NtbFlxZURWUzZ0Q0VxZ2lhTVVCcUIxellDNkVlM3lqaFA3SFRoMFFTQldYN0Uxc1ZSeDlYcWZYSWg0bkJzMS1WaGlRMzd5MnhEWFFRb0hxV2c?oc=5",
+    "published_at": "2026-12-10T07:09:00+00:00",
+    "fetched_at": "2026-12-10T07:15:34.014621+00:00"
+  },
+  {
     "id": "ca6e77df1c4cc2d1a82f",
     "headline": "CBDT Revises Form 180A Interest Reporting for New Development Bank",
     "summary": "The CBDT has revised Form 180A through Notification 166/2026, changing how the New Development Bank must report interest. The revision requires the bank to disclose total interest paid or credited in India. Income tax compliance teams and advisers handling reporting for this institution should review the revised form requirements and update their filing processes accordingly to ensure accurate disclosure of interest amounts.",
@@ -21,8 +31,8 @@
   },
   {
     "id": "448d1d662a16b22747bb",
-    "headline": "ITAT Delhi: Assessment Without Section 127 Transfer Order Is Void",
-    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal held that an assessment completed without a valid Section 127 transfer order is void for lack of jurisdiction. The ruling affects assessees and practitioners challenging assessments where the transfer of a case between Assessing Officers was not properly documented. Practitioners should verify whether a Section 127 order exists before relying on an assessment passed by a different officer.",
+    "headline": "ITAT Delhi: Assessment Without Section 127 Transfer Order Void for Lack of Jurisdiction",
+    "summary": "The Delhi Income Tax Appellate Tribunal has held that an assessment made without a valid transfer order under Section 127 is void for lack of jurisdiction. The ruling affects assessees whose cases were transferred between assessing officers without proper orders. Practitioners should verify transfer records in pending matters where jurisdiction may be questioned.",
     "category": "Judgments",
     "source": "TaxGuru",
     "link": "https://taxguru.in/income-tax/assessment-without-section-127-transfer-order-void-lack-jurisdiction-itat-delhi.html",
@@ -40,9 +50,19 @@
     "fetched_at": "2026-12-10T07:10:35.990158+00:00"
   },
   {
+    "id": "d10c8706f324f7ab3ec6",
+    "headline": "ITAT Delhi Holds Domestic Transfer Pricing Reference Invalid After Section 92BA(i) Omission",
+    "summary": "The Delhi bench of the Income Tax Appellate Tribunal has held that a domestic transfer pricing reference is invalid because Section 92BA(i) of the Income-tax Act has been omitted. The ruling affects assessing officers who initiated such references after the amendment and taxpayers facing them. Practitioners should review pending references and assessment orders relying on the omitted provision, as the reasoning may support challenges.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWdzc1Q5NUtpNHVoakRCWEQ5ODdaZ2xuUlpRam1ETEpoUFFHWkdaUzBlaVpjcThIQm1ZLU9sMWxDV3hwQVdNcTlnTUg1SE9IdzNTY1BuQ3k5N0Zxd2xrbG0tYjNUYVdzU1VCelh2TGxUbVJKZURVTkduanBDX21maHNfSC0yREJubFNKcGR6VVdpbGgwS0dlU0xPbFZUcDIwQjRxNk5HZEEyZzdyaHBISw?oc=5",
+    "published_at": "2026-12-10T07:05:13+00:00",
+    "fetched_at": "2026-12-10T07:15:38.791274+00:00"
+  },
+  {
     "id": "8e8dbedbb957c9bde6d5",
     "headline": "CESTAT: Interest on delayed service tax refund runs from three months after application",
-    "summary": "The CESTAT New Delhi has held that interest on a delayed service tax refund is payable from the expiry of three months from the date of the refund application. The ruling affects assessees with pending service tax refund claims. Where the refund is not sanctioned within three months, interest for the delay accrues from that point onward. Tax professionals should factor this timeline into pending refund matters.",
+    "summary": "The CESTAT New Delhi has held that interest on a delayed service tax refund is payable from the expiry of three months from the date of the refund application. The ruling fixes the starting point for calculating interest on delayed refunds, which matters for assessees and tax practitioners pursuing Service Tax refund claims. Taxpayers with pending refund applications may rely on this position when seeking interest for delayed sanction.",
     "category": "Judgments",
     "source": "CAclubindia",
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaFRNTEZ6eUV4SW9mbEpLWjVQVjZPSVJaYUFpNk91RWhyejEyNDI2c0JMdEpVVWFHamNjZTlIa3N0aG01dXN2TTBPSnlHalRnMjVzYUpoYk1adEtsbUNXOHMyN05TNVFSSmJsVDVpRG9KZ0FVMEhGUTctWUpYVUNsZGlTNWZKbHdybEJWRXBpdUV2SUJ4WUQweFVjcHh1bVhpM3EzU052QTZVTlU2d3YwbW1QV2VvQmJRMXZySXJZNEFMdnM3ejgyWGxOQ0lQYzNCd1g3WGtLV19iTlJxZF92Qlp5djJKQk1fYzUwRkFWYXFuZXM?oc=5",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS0QxdlZkTXFsSkN6TzNVRzFnMXF0SXQ2cGFaYkNnbWdVSG1iNGoyc0VzVlhHVUg1NGZYaWNzZkhlSXRsTGlzWng0blhsWTVIU3JleVBxbmtickpDUVROdnZJaDZ4aTN2RG8xLU1BSUpScXlnS2hjU1lDVGE1QzhHcGtoMW53VU5NRWM3WWFIajRLVVd1UE42SE90RjA3NnRBdGc0bmQtek9ZaU81TU83cDRwSERDNXczZTJmaG5R?oc=5",
     "published_at": "2026-12-08T22:27:40+00:00",
     "fetched_at": "2026-12-09T10:10:12.032583+00:00"
-  },
-  {
-    "id": "208d02284200a319980b",
-    "headline": "Go Digit reschedules 10th AGM to August 18 for shareholder votes",
-    "summary": "Go Digit General Insurance has rescheduled its 10th Annual General Meeting to August 18 so shareholders can cast their votes. The revised date affects shareholders, directors and company secretarial teams tracking the insurer's governance calendar. Compliance professionals advising the company should update their meeting timelines, notices and voting arrangements to reflect the new date.",
-    "category": "MCA/Company Law",
-    "source": "MCA",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaHZUOU83dU82NWs1Q1JzWEZMLWV4LU9BZkxkXzRHUmtManFzY1hRcHBHcTRDU2x4ZG9RSExwRWd2VU9tZkZ1UkM5QjBkRG9qZ25hNnJxVHJoNzllVjB6cWRUTzRaRUxQZi1od3diRk9BWGo5VV9JV0JMZ2Y3bDI5U3BRRDR5UzhMeC10bTZsc2lLaVBvV2ZJeVJ3SHM3UTBWVFRmVm1lS1dRWlIwc0ViSFpraG1fSnRuR2NXUGcyZWI2RGpOcjZRTXE2S2VjMkVpelRvZFFVZEs0N1VGcFVYNkhLUQ?oc=5",
-    "published_at": "2026-12-08T21:27:21+00:00",
-    "fetched_at": "2026-12-09T12:42:42.066740+00:00"
-  },
-  {
-    "id": "3628bf61bed7d2ab40a7",
-    "headline": "Tiger Global verdict prompts government to clarify tax treaty rules",
-    "summary": "The government is under pressure to clarify tax treaty rules following the Tiger Global verdict. The ruling has raised questions for offshore investors about how treaty protections apply to capital gains from Indian investments. Tax practitioners and corporate finance teams advising clients with similar holdings will be watching for official guidance on the issue.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNakxHdjludV9fbDJOeVpGc0R0T3NUZ2lILWNMN3B3eDUxdy1LWE4wd2pydnVvSE9kMzctellDckxJRmpwMGhSN19vUFJwYjZ2bEt1ako4OW44d2RTWHV6OHMzT205RURWQXZjQUMzSEtEeHMxdE1GRjBxaFQzQnhkaW5UVlMxT1pOTWxZLWVSdlpLcmJCV1o1MU5YOEFsYjUwSmhmcWYwMUt1RFhPOHlWRnQ2SERXWVY1T2l2OWRQM2w4UDRGcHRqSHZXWXQweTVWbm13MzdVWGdhQzdnYjlZOXZMZVlmdXhfbmZxOTN6ZUhDVDFoakVmdUNrb2t5UnFpRmpzbNIBhAJBVV95cUxNakxHdjludV9fbDJOeVpGc0R0T3NUZ2lILWNMN3B3eDUxdy1LWE4wd2pydnVvSE9kMzctellDckxJRmpwMGhSN19vUFJwYjZ2bEt1ako4OW44d2RTWHV6OHMzT205RURWQXZjQUMzSEtEeHMxdE1GRjBxaFQzQnhkaW5UVlMxT1pOTWxZLWVSdlpLcmJCV1o1MU5YOEFsYjUwSmhmcWYwMUt1RFhPOHlWRnQ2SERXWVY1T2l2OWRQM2w4UDRGcHRqSHZXWXQweTVWbm13MzdVWGdhQzdnYjlZOXZMZVlmdXhfbmZxOTN6ZUhDVDFoakVmdUNrb2t5UnFpRmpzbA?oc=5",
-    "published_at": "2026-12-08T17:27:00+00:00",
-    "fetched_at": "2026-12-08T18:56:49.635668+00:00"
   }
 ]
