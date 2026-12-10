@@ -1,5 +1,25 @@
 [
   {
+    "id": "cfbfdf195a756b908a67",
+    "headline": "Delhi HC: VAT Refund Officers Cannot Withhold Refunds Beyond Jurisdiction",
+    "summary": "The Delhi High Court held that VAT refund officers cannot reopen assessments without jurisdiction to withhold refunds. The court directed payment of the refunds along with statutory interest. The ruling affects taxpayers facing delayed or withheld VAT refunds. Practitioners may cite this decision when seeking release of pending refunds.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/gst-vat-refunds-withheld-exercise-powers-jurisdiction.html",
+    "published_at": "2026-12-10T06:28:01+00:00",
+    "fetched_at": "2026-12-10T06:29:21.463247+00:00"
+  },
+  {
+    "id": "f173fe7e3400d1c029cd",
+    "headline": "Section 234B Interest Demand After Updated Return: Rectification Remedies",
+    "summary": "This TaxGuru piece addresses Section 234B interest demands that arise after an updated return is filed under Section 139(8A). It covers how taxpayers can check for excess interest, the role of tax payments made under Section 140B, relevant ITAT rulings, and remedies available through CPC rectification. Relevant to taxpayers and practitioners handling such demands.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-234b-interest-demand-updated-return-rectification-remedies.html",
+    "published_at": "2026-12-10T06:24:19+00:00",
+    "fetched_at": "2026-12-10T06:29:21.463486+00:00"
+  },
+  {
     "id": "fec4e7890ecb5cb0970e",
     "headline": "ITAT Mumbai: Rs 61 Crore IPL Franchise Fee Is Revenue Expenditure",
     "summary": "The Income Tax Appellate Tribunal, Mumbai bench, has held that the Rs 61 crore IPL franchise fee paid by Mumbai Indians is revenue expenditure rather than capital expenditure. The ruling concerns how the franchise fee is characterised for tax purposes. Tax practitioners advising sports franchise operators may find this ruling useful.",
@@ -2978,25 +2998,5 @@
     "link": "https://taxguru.in/income-tax/pre-amendment-mat-inapplicable-banks-karnataka-hc.html",
     "published_at": "2026-12-08T15:39:34+00:00",
     "fetched_at": "2026-12-08T15:42:20.236330+00:00"
-  },
-  {
-    "id": "fa9861810b7d57d6df77",
-    "headline": "Karnataka HC Rules Pre-Amendment MAT Provisions Do Not Apply to Banks",
-    "summary": "The Karnataka High Court has held that Minimum Alternate Tax provisions as they stood before the amendment cannot be applied to banks. The ruling benefits banking companies facing MAT demands for years before the amendment. Tax practitioners advising bank clients should review pending assessments and appeals where MAT was levied, and consider relying on this reasoning.",
-    "category": "Judgments",
-    "source": "CBDT / Income Tax",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY2dUdU5KLVdCakR1bTNsOFItZUdXZE96TlEzR1lPXzdCS21tdXRFT3B4YkxyUWpwcklkdENqRGx1a252OVZhbVJsM3dKNGhUbmFhYUl5VHZ0X3piY3pCOTBkRWFtYUZSVFhsc2drMzl1YTVvcmtpTEhKdXd2YVlodWxCT3YybXZNN2laZQ?oc=5",
-    "published_at": "2026-12-08T15:39:34+00:00",
-    "fetched_at": "2026-12-08T15:47:25.734120+00:00"
-  },
-  {
-    "id": "c988ce6cbf9b4387750a",
-    "headline": "Madras HC Holds Section 115JB MAT Inapplicable to Indian Overseas Bank",
-    "summary": "The Madras High Court has held that Section 115JB, the Minimum Alternate Tax provision, does not apply to Indian Overseas Bank. The ruling matters for banks, tax advisers and practitioners handling MAT computations and disputes. The decision is reported by TaxGuru, and the full judgment should be checked for its reasoning and assessment years before relying on it.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/section-115jb-mat-inapplicable-indian-overseas-bank-madras-hc.html",
-    "published_at": "2026-12-08T15:39:14+00:00",
-    "fetched_at": "2026-12-08T15:42:20.236573+00:00"
   }
 ]
