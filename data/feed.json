@@ -1,5 +1,65 @@
 [
   {
+    "id": "ca6e77df1c4cc2d1a82f",
+    "headline": "CBDT Revises Form 180A Interest Reporting for New Development Bank",
+    "summary": "The CBDT has revised Form 180A through Notification 166/2026, changing how the New Development Bank must report interest. The revision requires the bank to disclose total interest paid or credited in India. Income tax compliance teams and advisers handling reporting for this institution should review the revised form requirements and update their filing processes accordingly to ensure accurate disclosure of interest amounts.",
+    "category": "Direct Tax",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/cbdt-revises-interest-reporting-requirement-form-180a-development-bank.html",
+    "published_at": "2026-12-10T07:06:55+00:00",
+    "fetched_at": "2026-12-10T07:10:35.989886+00:00"
+  },
+  {
+    "id": "9e38a2f3a59835b1df67",
+    "headline": "CBDT Revises Form 180A Interest Reporting Requirement for New Development Bank",
+    "summary": "The Central Board of Direct Taxes has revised the interest reporting requirement in Form 180A for the New Development Bank. Tax practitioners and the bank's compliance teams should check the revised wording before preparing relevant returns. The revision concerns reporting of interest, a specific item within the form, so affected filers should update their workflows.",
+    "category": "Direct Tax",
+    "source": "CBDT / Income Tax",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONUYzNS1QV1dqVElkanJLVUxKOGJ4RGh0V3NQbFBQblZadFdTS0pOckRuWkQ5QVJPMGxET2FhVkI0MzhPeDVQeFFtWDdZaHU1MlVXREhkM0t3bmlCOEM4OEZyb2NJb2J6bGd4bVdNS2RfYnlxZkJWbWF3cEt6VXpha2RjSTVVYmxYQTBHdnlhNi1YWDZzMVEyVTA5cC13bkpGMlMwNFZoZkc?oc=5",
+    "published_at": "2026-12-10T07:06:55+00:00",
+    "fetched_at": "2026-12-10T07:10:41.229269+00:00"
+  },
+  {
+    "id": "448d1d662a16b22747bb",
+    "headline": "ITAT Delhi: Assessment Without Section 127 Transfer Order Is Void",
+    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal held that an assessment completed without a valid Section 127 transfer order is void for lack of jurisdiction. The ruling affects assessees and practitioners challenging assessments where the transfer of a case between Assessing Officers was not properly documented. Practitioners should verify whether a Section 127 order exists before relying on an assessment passed by a different officer.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/assessment-without-section-127-transfer-order-void-lack-jurisdiction-itat-delhi.html",
+    "published_at": "2026-12-10T07:05:51+00:00",
+    "fetched_at": "2026-12-10T07:10:35.990091+00:00"
+  },
+  {
+    "id": "fd8133f2d04fac33ca0c",
+    "headline": "ITAT Delhi Holds Domestic TP Reference Invalid After Section 92BA(i) Omission",
+    "summary": "The Delhi Income Tax Appellate Tribunal has held that a domestic transfer pricing reference was invalid because Section 92BA(i) of the Income-tax Act had been omitted. Taxpayers and assessing officers relying on such references should review pending matters. The ruling highlights how the statutory omission affects the validity of domestic transfer pricing references and the assessments built on them.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/domestic-transfer-pricing-reference-invalid-omission-section-92ba-itat-delhi.html",
+    "published_at": "2026-12-10T07:05:13+00:00",
+    "fetched_at": "2026-12-10T07:10:35.990158+00:00"
+  },
+  {
+    "id": "8e8dbedbb957c9bde6d5",
+    "headline": "CESTAT: Interest on delayed service tax refund runs from three months after application",
+    "summary": "The CESTAT New Delhi has held that interest on a delayed service tax refund is payable from the expiry of three months from the date of the refund application. The ruling affects assessees with pending service tax refund claims. Where the refund is not sanctioned within three months, interest for the delay accrues from that point onward. Tax professionals should factor this timeline into pending refund matters.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOaFRNTEZ6eUV4SW9mbEpLWjVQVjZPSVJaYUFpNk91RWhyejEyNDI2c0JMdEpVVWFHamNjZTlIa3N0aG01dXN2TTBPSnlHalRnMjVzYUpoYk1adEtsbUNXOHMyN05TNVFSSmJsVDVpRG9KZ0FVMEhGUTctWUpYVUNsZGlTNWZKbHdybEJWRXBpdUV2SUJ4WUQweFVjcHh1bVhpM3EzU052QTZVTlU2d3YwbW1QV2VvQmJRMXZySXJZNEFMdnM3ejgyWGxOQ0lQYzNCd1g3WGtLV19iTlJxZF92Qlp5djJKQk1fYzUwRkFWYXFuZXM?oc=5",
+    "published_at": "2026-12-10T07:05:00+00:00",
+    "fetched_at": "2026-12-10T07:10:36.584319+00:00"
+  },
+  {
+    "id": "746716f6fa314c8424ff",
+    "headline": "CESTAT: Land development rights transfer excluded from service tax as immovable property",
+    "summary": "CESTAT New Delhi has held that transfer of land development rights is excluded from service tax as immovable property. The ruling affects developers, builders and landowners facing service tax demands on such transfers. Tax practitioners handling service tax disputes on development rights may want to review the decision for pending matters.",
+    "category": "Judgments",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMFhHR296SWVUZHBDd2ptZkNfaXItT3BtMzZsMVg5SVRoWUIxeXA4enFoTGdDcHV6d0JXbnRQNmJuZmpWSTZZSGxRTTZZLVcxaU1qM1ZuX1ZZaFF4UWp5RHFKbWEwaE1VY0VySVBKN0lMbGpaNTVKdzFlTm9kcWtGOC1WNndWRUtJeld4elJjcjF4Y1AxYW1sY3RZaXltS2dodV9JNGR3eDRDdUdwaUF3N2NhcmRDVzlGVTdQWWR3aUtkelVwNEN5elQxZHdWY2p4Q2RZakY5cUdwN3pzMGtjc204ZDhCd2VSU3MtQTZkR3p4Zw?oc=5",
+    "published_at": "2026-12-10T07:05:00+00:00",
+    "fetched_at": "2026-12-10T07:10:36.584832+00:00"
+  },
+  {
     "id": "af0a36d9288b97330353",
     "headline": "ITAT Delhi Deletes Section 69C Addition Based on Mere Documents Lacking Expenditure Evidence",
     "summary": "The Delhi Bench of the Income Tax Appellate Tribunal held that a Section 69C addition for unexplained expenditure cannot stand when it rests only on documents without evidence that the expenditure was incurred. The ruling offers relief to assessees facing similar additions and reinforces that tax authorities must produce concrete proof of spending before making them.",
@@ -12,7 +72,7 @@
   {
     "id": "8582d258bf59711aff87",
     "headline": "Delhi HC: No Customs interest on delayed refund where three-month period order unchallenged",
-    "summary": "The Delhi High Court has held that interest on a delayed customs refund is not payable where the order fixing the three-month refund period was left unchallenged. Importers and customs litigators should note that accepting such an order without appeal can bar later claims for interest. The ruling turns on the timing of refund sanction under customs law, so adverse refund-period orders should be challenged within time if interest is to be pursued.",
+    "summary": "The Delhi High Court has held that interest is not payable on a delayed customs refund where the order fixing the three-month refund period was left unchallenged. The ruling affects importers and their advisers seeking interest on customs refunds paid beyond the statutory timeline. Practitioners handling customs refund claims should check whether the relevant order was challenged before pursuing interest on delayed refunds.",
     "category": "Judgments",
     "source": "CAclubindia",
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbWExT3lLVVhkRkMzT05TNXRpNUdWaGZDMC0xTzNtejNhRlpidVpJM0VId0JibDF1R1ZDUjVjd1FUMEF5dndZWHRqYlJ4ZVpNMlhfN1JPN2JqNWpnUXpnWlR6QWcwRGhISEw3Z1dNOWoyOF90RFpsQ19oS2hkLTJBM2VHZXZ3Zk5aUGdDODZEcHZvRzlwci01NC1nUVJham41XzdvOGJrZDJzeTNKN1NNWTBlVlBiYXV4Qmc4dGRScTE4RVlMb29EbXZZYk90U2YyWnFob1ZQWklUMDQ4Y0pfbVFRUU5IYWhBaC1ZMEpsUnMwaVE?oc=5",
@@ -38,6 +98,16 @@
     "link": "https://taxguru.in/income-tax/demonetisation-cash-deposits-cannot-taxed-due-increased-sales-itat-delhi.html",
     "published_at": "2026-12-10T06:50:56+00:00",
     "fetched_at": "2026-12-10T06:55:38.974673+00:00"
+  },
+  {
+    "id": "5956caa7c67b0b6277a5",
+    "headline": "ITAT Delhi: Demonetisation Cash Deposits Not Taxable Merely Due to Increased Sales",
+    "summary": "The Income Tax Appellate Tribunal, Delhi, has held that cash deposits made during demonetisation cannot be taxed merely because the assessee's sales increased. The ruling helps assessees facing additions on demonetisation-period cash deposits. Tax practitioners handling such appeals may rely on it to challenge additions resting only on a rise in turnover.",
+    "category": "Judgments",
+    "source": "Judgments",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORnoxU3pEalJDbnRsRjZlVFY4ZW9PY3g0STloYnBEOEZQbEhZc2tLRFFnaHZhSUdLQWpyQ1Rld053eXRqSEFvOHpPWkR4ZDJCRUI4WTVmd1JtY1g4RG1fdnl0QU15WU1VX21qUUJHRldXYU1KSTRWei1Ga250S1ZMbG5WeFlzZ0QtbTRWMnEtandfVFEyb1FWSExkYVFOaFBWcnpPdjBCaE5weEk?oc=5",
+    "published_at": "2026-12-10T06:50:56+00:00",
+    "fetched_at": "2026-12-10T07:10:42.771244+00:00"
   },
   {
     "id": "de49912fd041cf598f82",
@@ -2928,75 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNakxHdjludV9fbDJOeVpGc0R0T3NUZ2lILWNMN3B3eDUxdy1LWE4wd2pydnVvSE9kMzctellDckxJRmpwMGhSN19vUFJwYjZ2bEt1ako4OW44d2RTWHV6OHMzT205RURWQXZjQUMzSEtEeHMxdE1GRjBxaFQzQnhkaW5UVlMxT1pOTWxZLWVSdlpLcmJCV1o1MU5YOEFsYjUwSmhmcWYwMUt1RFhPOHlWRnQ2SERXWVY1T2l2OWRQM2w4UDRGcHRqSHZXWXQweTVWbm13MzdVWGdhQzdnYjlZOXZMZVlmdXhfbmZxOTN6ZUhDVDFoakVmdUNrb2t5UnFpRmpzbNIBhAJBVV95cUxNakxHdjludV9fbDJOeVpGc0R0T3NUZ2lILWNMN3B3eDUxdy1LWE4wd2pydnVvSE9kMzctellDckxJRmpwMGhSN19vUFJwYjZ2bEt1ako4OW44d2RTWHV6OHMzT205RURWQXZjQUMzSEtEeHMxdE1GRjBxaFQzQnhkaW5UVlMxT1pOTWxZLWVSdlpLcmJCV1o1MU5YOEFsYjUwSmhmcWYwMUt1RFhPOHlWRnQ2SERXWVY1T2l2OWRQM2w4UDRGcHRqSHZXWXQweTVWbm13MzdVWGdhQzdnYjlZOXZMZVlmdXhfbmZxOTN6ZUhDVDFoakVmdUNrb2t5UnFpRmpzbA?oc=5",
     "published_at": "2026-12-08T17:27:00+00:00",
     "fetched_at": "2026-12-08T18:56:49.635668+00:00"
-  },
-  {
-    "id": "1ada202917d7463abe42",
-    "headline": "RBI Proposes Enhanced Loan Interest Rate Disclosures for Commercial Banks",
-    "summary": "The RBI has released a draft sixth amendment proposing standardised disclosure of loan interest rates, annual percentage rate (APR), benchmarks and microfinance terms by commercial banks. If finalised, the requirements take effect from 1 April 2027, affecting banks and their borrowers, including microfinance customers. Banks and lenders should review the draft and prepare systems for the new disclosure formats.",
-    "category": "SEBI/RBI",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/rbi/rbi-draft-sixth-amendment-2026-enhanced-loan-interest-rate-disclosure-requirements.html",
-    "published_at": "2026-12-08T17:23:44+00:00",
-    "fetched_at": "2026-12-08T17:24:43.404862+00:00"
-  },
-  {
-    "id": "3dec04ea1210e5f762d6",
-    "headline": "Breach of Warranty and MAE as Grounds to Refuse Closing",
-    "summary": "TaxGuru explains how breaches of warranties and material adverse effect (MAE) clauses can serve as grounds for a buyer refusing to close an acquisition under Indian law. The piece covers buyer termination rights, indemnification and materiality thresholds in mergers and acquisitions. Relevant for corporate finance teams and advocates reviewing deal documentation.",
-    "category": "MCA/Company Law",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/company-law/breach-warranty-material-adverse-effect-grounds-refusing-close.html",
-    "published_at": "2026-12-08T17:22:15+00:00",
-    "fetched_at": "2026-12-08T17:24:43.405113+00:00"
-  },
-  {
-    "id": "b463b72554a75404e6ef",
-    "headline": "GST Section 130 Cannot Be Invoked Automatically For Missing Delivery Challan",
-    "summary": "A TaxGuru analysis explains that confiscation under GST Section 130 cannot be invoked automatically when a delivery challan is missing. It covers the interplay of Sections 129 and 130, detention of goods, judicial safeguards against overreach, applicable penalties, and the appellate remedies available to taxpayers facing such action. The piece is useful for GST practitioners handling detention and confiscation proceedings in transit cases.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gst-section-130-cannot-invoked-automatically-missing-delivery-challan.html",
-    "published_at": "2026-12-08T17:18:47+00:00",
-    "fetched_at": "2026-12-08T17:19:43.024889+00:00"
-  },
-  {
-    "id": "f71ae31ac2b7a1b96b59",
-    "headline": "GST Update December 2026: RCM Self-Invoice IRN and 14-Digit E-Way Bill Changes",
-    "summary": "GST changes for December 2026 make an IRN mandatory for reverse charge mechanism self-invoices, and introduce 14-digit e-way bill numbers. Taxpayers will also need ERP systems compliant with these requirements from January 2027. Metro Rail transport is covered in the same update. Registered businesses, logistics operators and finance teams handling reverse charge purchases should review their invoicing and e-way bill processes now to avoid non-compliance.",
-    "category": "GST/Indirect",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/goods-and-service-tax/gst-update-december-2026-rcm-invoicing-bill-rules.html",
-    "published_at": "2026-12-08T17:11:02+00:00",
-    "fetched_at": "2026-12-08T17:14:31.512168+00:00"
-  },
-  {
-    "id": "41e231c9fe21548d7db4",
-    "headline": "ITAT Delhi Allows Anand NVH Products Appeal on SBLC Transfer Pricing and Scientific Research",
-    "summary": "The Income Tax Appellate Tribunal, Delhi Bench, has allowed the appeal filed by Anand NVH Products on two issues: transfer pricing treatment of standby letters of credit (SBLC) and deduction for scientific research expenditure. The ruling matters to companies with SBLC arrangements involving overseas associated enterprises, and to taxpayers claiming scientific research deductions.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTk9jMjMyWVpxcnBjSzkwQm9hNm02NU5nNG1uSE8zVkRGT2pqQ21GODlSeWgzUFZocVAxS1BIQThmVDRwaTBCQ3o1eWpaR0NQUUozMmNTZzNpNnRCT29zaHdxVmhNNGV2bFFuVzhQUkhkUUNuWFJVN0t1aWJoRGp1X0pTLXg1Y0JnNGY5STJRZVdZRWY0aW1UVW5fdnhLNzhOdVJCclRFX0E?oc=5",
-    "published_at": "2026-12-08T16:49:40+00:00",
-    "fetched_at": "2026-12-08T17:40:56.307978+00:00"
-  },
-  {
-    "id": "f6136648c8715bd4a82e",
-    "headline": "ITAT Delhi Quashes Section 263 Revision Orders for AYs 2015-16 to 2018-19",
-    "summary": "The ITAT Delhi allowed all four appeals and quashed Section 263 revision orders for assessment years 2015-16 to 2018-19. The tribunal held that the revisions could not stand without a finding on whether the Section 153D approval was properly granted. Practitioners handling pre-assessment approval issues in revision proceedings should note that the Commissioner's orders in each appeal have been set aside.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdmFEd3U2MkpPNlItMjI1RzY4MnZ6ekRabWU3Rm9iek5fQ1hpQW9hazY5dHRaRjZUM1hIdWF1ekJxVzJqSjJwMVVwNnVEckZQd2dXNUFfVTRQS21mN1pOeXhQNnFaVWZjcGFLVkRKNGxUaEgxTU00U3I0Z1dMV3NQN0tLU3dPeVpMTVI1SHFkS19fNHJkd1h5NWR6ZHhSZVdvaUtwVWVmMHhYWGhL?oc=5",
-    "published_at": "2026-12-08T16:49:40+00:00",
-    "fetched_at": "2026-12-09T01:30:26.762366+00:00"
-  },
-  {
-    "id": "c0581dddd9390c8ed6de",
-    "headline": "Advance Lifestyles appoints IMCA & Co as statutory auditor",
-    "summary": "Advance Lifestyles has appointed IMCA & Co as its statutory auditor, as reported by scanx.trade. Under Section 139 of the Companies Act, 2013, a company's statutory auditor is appointed by shareholders at the annual general meeting for a term of five years. Companies and auditors should check that the appointment and related filings comply with the Act's requirements.",
-    "category": "Audit/ICAI",
-    "source": "ICAI",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPalJXRDVBQkNyaGRfWXd3UVpqWV9vRlRma0lXQUpzUmh6MnFENXFOcklUZWxWdE45SlhRRXBFVHYtdmVNOWJrQk5IU2NvM0xEaXBNV1k3Sy1RRi13RThZT2dUc0FEMDhtd09nOGhrVmVyWjc1U0poeldITVdmNXNfeGJXVzVQLXY1bXA4V3hEbWxxUXFRWW9LOXl2VGc2M1pWQWNkQy1CdzFGcHNybURkX0dfa2JETUMzWDhBazVR?oc=5",
-    "published_at": "2026-12-08T16:43:30+00:00",
-    "fetched_at": "2026-12-08T20:09:09.307546+00:00"
   }
 ]
