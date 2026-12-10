@@ -1,5 +1,25 @@
 [
   {
+    "id": "ced31f45c44e5d636301",
+    "headline": "SEBI completes recovery certificate against Priyanka Jain in Vedic Ayurveda matter",
+    "summary": "SEBI has announced completion of Recovery Certificate No. 9318 of 2026, dated November 05, 2026, issued to Priyanka Jain, a defaulter with PAN BAZPJ9596E. The matter concerns Vedic Ayurveda Ltd, formerly known as KD Leisures Ltd. Practitioners tracking SEBI recovery proceedings against individuals and listed companies may wish to note this closure.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9318-of-2026-dated-november-05-2026-issued-to-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-_106205.html",
+    "published_at": null,
+    "fetched_at": "2026-12-10T14:30:48.701502+00:00"
+  },
+  {
+    "id": "588ccdf4896945f9fa5c",
+    "headline": "SEBI releases defaulter Priyanka Jain in Vedic Ayurveda recovery matter",
+    "summary": "SEBI has issued a release order closing recovery action against Priyanka Jain, listed as a defaulter under PAN BAZPJ9596E, in the matter of Vedic Ayurveda Ltd, formerly known as KD Leisures Ltd. The release relates to Certificate No. 9318 of 2026 issued under recovery proceedings. Compliance teams tracking SEBI recovery matters should note the release.",
+    "category": "SEBI/RBI",
+    "source": "SEBI",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-under-certificate-no-9318-of-2026-_106207.html",
+    "published_at": null,
+    "fetched_at": "2026-12-10T14:30:48.701129+00:00"
+  },
+  {
     "id": "db8c62abe9931a653c73",
     "headline": "Delhi HC: VAT Refund Officer Cannot Exercise Assessment or Revisionary Powers",
     "summary": "The Delhi High Court has ruled that a VAT refund officer cannot exercise assessment or revisionary powers. The ruling clarifies the limits of refund officers' authority, which matters for practitioners handling VAT refund claims and related orders. Practitioners may check whether any assessment or revision order in their matters was passed by an officer lacking such powers.",
@@ -2978,25 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPblM3ckVuaVlPY2xhaFJQSTJ5OV84RnRTbnl0VjV1Z1ppTlpDdmFlaUMySXFDckQ3ME44SEc4TmpyWjBicVRxQjRsTjdwcUc3Z0ltYVpPbEtlOHl2c3ROY0FtUnlXNEk1aDB6aEVHeHh3eG5YMFhaQlJjMFNrRHF3ZUNHUzFBX1FVekw3LUZJNkxMcXBHNWZBX244RlNFeGRuQVVjWm53?oc=5",
     "published_at": "2026-12-09T13:47:02+00:00",
     "fetched_at": "2026-12-09T13:48:56.537348+00:00"
-  },
-  {
-    "id": "b26c3a3f5ff3fee3dc1e",
-    "headline": "Karnataka HC: Inter-bank service charges are not commission or brokerage under Section 194H",
-    "summary": "The Karnataka High Court dismissed the Revenue's appeal and held that inter-bank service charges do not qualify as commission or brokerage under Section 194H of the Income-tax Act. Consequently, TDS under Section 194H is not attracted on such charges. The ruling benefits banks and payers treating these charges as outside this TDS provision, and offers a precedent for practitioners advising on similar payments.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVU9Icl8zWmt6VGVKbndmbmVRSUpxcGZpNW9zS3FFcVMtSzVpUmY5REdUaGVnMy1tblpYQkx2RXVaOXM4VDdFZ1VFU21MSjhpSGh3YTdrN0dBalp1alZWN0JqUlhtcjl2a0MyTV82dXQ4dVROR0VmajB6TG5JS1ViVjRCSFdOX0FNeEI5UFk2RHZZb1J0LUkydkllXzEtY0EwVTJDMks0OVNpU2M?oc=5",
-    "published_at": "2026-12-09T13:46:59+00:00",
-    "fetched_at": "2026-12-09T13:48:56.537057+00:00"
-  },
-  {
-    "id": "3cadcdc1cf5ea9fe3ec0",
-    "headline": "ITAT Delhi Quashes Four Reassessments for Lack of Pecuniary Jurisdiction",
-    "summary": "The Delhi Bench of the Income Tax Appellate Tribunal quashed four reassessment orders because the officers lacked pecuniary jurisdiction and the notices were time-barred. Applying CBDT Instruction No. 1/2011, the tribunal held that such jurisdictional defects cannot be cured under section 292BB. The ruling matters for taxpayers facing reopened assessments and for practitioners challenging notices issued beyond prescribed limits.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/income-tax/reopening-without-pecuniary-jurisdiction-cannot-cured-292bb-itat-delhi.html",
-    "published_at": "2026-12-09T13:36:31+00:00",
-    "fetched_at": "2026-12-09T13:38:12.007235+00:00"
   }
 ]
