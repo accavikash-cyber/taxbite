@@ -1,5 +1,35 @@
 [
   {
+    "id": "8a9b6cf444f5619af7ce",
+    "headline": "ITAT Chennai Holds BSNL VRS Ex-Gratia Exempt Under Section 10(10C)",
+    "summary": "The Income Tax Appellate Tribunal in Chennai has held that ex-gratia payments received under a BSNL Voluntary Retirement Scheme qualify for exemption under Section 10(10C) of the Income Tax Act. The ruling affects former BSNL employees who opted for VRS and the tax practitioners advising them on how such payments should be treated in returns and assessments.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/bsnl-vrs-gratia-qualifies-section-10-10c-exemption-itat-chennai.html",
+    "published_at": "2026-12-10T09:30:33+00:00",
+    "fetched_at": "2026-12-10T09:31:21.763959+00:00"
+  },
+  {
+    "id": "89481a3a2f3d673d65ec",
+    "headline": "ITAT Mumbai: Trade-related forex gains are operating income for transfer pricing",
+    "summary": "The Income Tax Appellate Tribunal, Mumbai, has held that foreign exchange gains from trade-related transactions must be treated as operating income for transfer pricing. This affects multinational groups, since classifying these gains as operating rather than non-operating changes how profit margins are computed and benchmarked under the arm's length analysis. Practitioners handling transfer pricing assessments should review forex gain classification in comparable sets and margin calculations.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/trade-related-foreign-exchange-gains-operating-income-transfer-pricing-itat-mumbai.html",
+    "published_at": "2026-12-10T09:29:58+00:00",
+    "fetched_at": "2026-12-10T09:31:21.764182+00:00"
+  },
+  {
+    "id": "556d8496289b6f8dd848",
+    "headline": "ACGL seeks member approval for Deloitte appointment via postal ballot",
+    "summary": "ACGL has sought its members' approval for the appointment of Deloitte through a postal ballot, asking shareholders to vote remotely instead of at a meeting. Audit teams and company secretaries should note the shareholder process involved. Members should review the postal ballot notice and proposed resolution before casting their votes.",
+    "category": "MCA/Company Law",
+    "source": "MCA",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZElxRU5pT0FIeHFoYmlmX1pTbTdpeHJYT0hPNFc2SVh4cDgyT3p1WE9ZcHJYRGlDUVNyU2FXWmk4OFduN3pyY3hBZjQ1RmtkeGwwR21TcUhxWVdESTZURnFFRGpMblRDTW9KcEs3MnBpTWhxX2djNmM2b0ZuaVI5Mlo2SWQzakNWQmFfWFduT29ZaTBjelozUWw4ekpzN0ZpSmt2czRvdUVVYmc1RXdfd1RyYzJNN0FUZEcyU1d1dw?oc=5",
+    "published_at": "2026-12-10T09:28:15+00:00",
+    "fetched_at": "2026-12-10T09:31:27.315978+00:00"
+  },
+  {
     "id": "91b6682b05b307d89e4f",
     "headline": "CBDT Revises Form 180A for Reporting of Interest Paid or Credited",
     "summary": "The Central Board of Direct Taxes has issued a notification revising Form 180A, the form used for reporting interest paid or credited. Deductors and entities reporting interest payments under the Income Tax framework will need to follow the revised format. Practitioners should check the official notification for the exact changes before preparing their filings.",
@@ -128,6 +158,26 @@
     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZmdhU1duN1hZSzMtd2hTdnhoMXdBcGVmNmJseHN2YkxYcktSbWw2SVpTNjhKTzZGOS1IRVpvNkczVml2UGhic3NMYzFFa1Z2MUZpYVVGcUkxY1hwcEQ3eVF2TUxEZ29iUlVnenEwd1hOcXBFS09Kdk1SdEkxX0RzRUNCcTdibEF0QWMxeGFhM0JmbmVBZC1TUlMzWHF2YVN1eDdSXzJ1Zy1mWlVpeG1YWkU2WVlYMGVFaEVMTUdSamZLTlkxOVpiSlNWRFhQZU5WU0l5Sm5oaFhlbW1Nak5NRnhwR3dJQ21FbkJfbDlXZXU4LWdad0wtMFNR?oc=5",
     "published_at": "2026-12-10T08:34:00+00:00",
     "fetched_at": "2026-12-10T08:41:49.507690+00:00"
+  },
+  {
+    "id": "41429166670acdf2a996",
+    "headline": "ITAT Mumbai: No Section 12AB Renewal Refusal Solely for Missing Trust Deed",
+    "summary": "The ITAT Mumbai bench has held that renewal of registration under Section 12AB cannot be refused solely because a trust deed is not available. It affects trusts and institutions seeking renewal of their registration under this section. Tax practitioners handling renewal applications for such entities should note this when a trust deed is missing from the file.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/section-12ab-renewal-cannot-refused-solely-trust-deed-itat-mumbai.html",
+    "published_at": "2026-12-10T08:29:17+00:00",
+    "fetched_at": "2026-12-10T09:31:21.764221+00:00"
+  },
+  {
+    "id": "3ed898341346f864af77",
+    "headline": "ITAT Mumbai Restricts Corporate Guarantee Commission to 0.50%, Directs Item-Wise CSR Examination",
+    "summary": "The Income Tax Appellate Tribunal in Mumbai has restricted the commission payable on corporate guarantees to 0.50 per cent. The tribunal also directed the Assessing Officer to examine CSR expenditure item by item. The decision affects companies giving corporate guarantees to group entities and their tax advisers handling transfer pricing and disallowance issues on such charges and CSR claims.",
+    "category": "Judgments",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/income-tax/itat-mumbai-restricts-corporate-guarantee-commission-0-50-percent-directs-item-wise-csr-examination.html",
+    "published_at": "2026-12-10T08:19:14+00:00",
+    "fetched_at": "2026-12-10T09:31:21.764255+00:00"
   },
   {
     "id": "ec3c4fe947832e401bc6",
@@ -2948,55 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcnp4bXFGRW4yYWcxQ2NneWlxRjlPYlctMjdKOEhRY0x6ZTF1TGxEOTl0UDNidDBRUEJlYTJEMzFWcDFQY29NUzZaZlY4Uks1ckk2bm9qNGhvNlVxOHpENks4b3ZveWJYbEtZYVA4V1RiZmRXbVhQYk9maUZMeHBzVElxTnFpRW1xZWk4UE1qZXl2aXdHc2g2Zl9qNS1XWk9hdnlXZFBLdDEzRzJOSlE?oc=5",
     "published_at": "2026-12-09T06:40:15+00:00",
     "fetched_at": "2026-12-09T06:43:31.445001+00:00"
-  },
-  {
-    "id": "326a3286d4fc3dbfd13c",
-    "headline": "ITAT Mumbai Orders Benchmarking of Foreign Currency Loans and Remands Section 14A Disallowance",
-    "summary": "The Mumbai bench of the Income Tax Appellate Tribunal allowed an assessee's appeal and directed that interest on foreign currency loans be benchmarked using LIBOR or EURIBOR. The tribunal also remanded the Section 14A disallowance for fresh consideration. The ruling affects companies with foreign currency borrowings and transfer pricing exposure, along with tax teams handling Section 14A disputes.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSjdmVTFRbjRkZE4tN1I1emM1QUpvVnhoWGdBVVduVHhrdW55TWltN0ZnMlhjZ0JuYWlkeGkxTEJ5VThIbnRhR2FPblo0Tm9DamVBVmlrVnFqQUZYVExfQmM4UU52WXZlcDNpQnlvNTBQelR1WmtpSkhGaF9FNUNrdldzQnZ6VDBXTlhVZ2p2Nzh4N2pwbzhzbVRJZFhpOWtRZEV2VUZmVEVtUQ?oc=5",
-    "published_at": "2026-12-09T06:40:11+00:00",
-    "fetched_at": "2026-12-09T06:43:31.445464+00:00"
-  },
-  {
-    "id": "27d0b8741ef65a0f5f6f",
-    "headline": "ITAT Kolkata Quashes Reassessment Based on Borrowed Satisfaction, Allows Assessee's Appeal",
-    "summary": "The Kolkata bench of the Income Tax Appellate Tribunal has quashed a reassessment order that rested on borrowed satisfaction, meaning the reopening relied on another officer's findings rather than the assessing officer's own satisfaction. The assessee's appeal was allowed. The ruling matters for tax practitioners handling reassessment proceedings, since reopening notices must reflect the assessing officer's independent satisfaction.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONUk2NFZsMDBwOGRKNEU5X3d1RUZFZDF5REpScTExbnYyc1cyNHp4TEV3UjRBMzdaU1phLUR1VUU2ZkNBM2d5S19jV2Q5M01hQ3BYMHdJOG9Mc0xCVUpHZC1vNks5MEpqYWhjNlBNMGQ0ZjVVRkZaOFpLajNLdUxXVVdXMjhTc1lwSjl1Mk1vVUlyU1dlVm9ZYVZXSDV5YVBXaE83RUY5cw?oc=5",
-    "published_at": "2026-12-09T06:40:11+00:00",
-    "fetched_at": "2026-12-09T06:43:31.445853+00:00"
-  },
-  {
-    "id": "68a44158d3198de94b37",
-    "headline": "ITAT Quashes Section 153C Proceedings as Deemed Search Date Falls After 1 April 2021",
-    "summary": "The Income Tax Appellate Tribunal allowed an appeal and held that Section 153C proceedings were invalid because the deemed date of search fell after 1 April 2021. The ruling may defeat assessments initiated on this basis against third parties or non-searched persons. Taxpayers facing similar 153C notices should examine the search date timeline and raise this jurisdictional objection early.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWmxsWmg5SFpaV1B5WmdBU1VMY3F0UnQyMlhEQ0hudVh0WDZFbWVpaHhrUm5ISTJTR3VGTFZYWDZhTXpwT1JTa0hGZG00SDFXQUdOYlV3RDNfcUJQMUZqeUtuMmwtU3B0STVMRS03ME1NWE1vaDE3dTE5dExPdnk4dXcxb1IwWHlkMWFjM0VQSW9FTDdUQmdrb2ZEUDc1V05kUVpqXy0xUFNMV3hwVUE?oc=5",
-    "published_at": "2026-12-09T06:40:05+00:00",
-    "fetched_at": "2026-12-09T06:43:31.445690+00:00"
-  },
-  {
-    "id": "81b06d340772c59b514b",
-    "headline": "ITAT Ahmedabad: Rs. 70 Crore Received for Relinquishing Right to Sue Not Taxable",
-    "summary": "The Ahmedabad Bench of the ITAT held that Rs. 70 crore received for relinquishing a right to sue is not taxable as capital gains. The tribunal also held the amount was not chargeable under the Minimum Alternate Tax provisions. The ruling matters for taxpayers and advisors handling settlement receipts tied to litigation rights.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQenY5ZmlSNDY3Z3VBN212VmtYcmhYd250YUp2TmNxREJHN2QtbGN3SEVyN3RueGRDTEx6S3gzSTEtMWN6ZHEzUHp3cE1kamNpaWtTRGQ1UWxLRERJRFdkdGxJTmEwYnlneUVMNUxDTjRrY3BlcENDc00wVHRVYVdxdlZHUmFnRHN3S0ZJaHkzZHZ1WUt2X2FWY1RqZEc5UkhFb2JwN0cyc3N6UQ?oc=5",
-    "published_at": "2026-12-09T06:40:04+00:00",
-    "fetched_at": "2026-12-09T06:58:47.254474+00:00"
-  },
-  {
-    "id": "d9a2ee59b1ed37418caf",
-    "headline": "ITAT Mumbai Allows Accrual Deduction of Premium on Zero Coupon Convertible Bonds",
-    "summary": "The Income Tax Appellate Tribunal, Mumbai, held that proportionate premium on zero coupon convertible bonds is deductible on an accrual basis. It also set aside a Section 14A disallowance because the Assessing Officer failed to record proper satisfaction before making it. The ruling affects companies issuing or holding such bonds and taxpayers facing Section 14A adjustments on exempt income.",
-    "category": "Judgments",
-    "source": "Judgments",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSGJzNjl4MlVFNU5JSERqdnBFb3lOakxRU1U2LXlaXzdqaGZTY0s5SVpqYmVuZFFBREN4TXB0Z0hOSDVGQ3VyTnBEcDFCTmNfX0pXSVNrQ0c1UXphb202bk5WSW9kZGpJMV91VE5EYlV5WG1EbmM5VW4zTE5uQjFUTkNjTHY1THFHNmlfWVBkeV9vcmxUQkZBZmtmekZ0U2c?oc=5",
-    "published_at": "2026-12-09T06:40:02+00:00",
-    "fetched_at": "2026-12-09T07:33:32.580651+00:00"
   }
 ]
