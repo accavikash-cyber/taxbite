@@ -1,5 +1,15 @@
 [
   {
+    "id": "f05e8913d9611eeeecb9",
+    "headline": "SEBI Extends Merchant Bankers' SBU Compliance Deadline to June 30, 2027",
+    "summary": "SEBI has extended the compliance deadline for Merchant Bankers to set up a Separate Business Unit (SBU) until June 30, 2027. The regulator has also deferred the revised format for the Half-Yearly Report (HYR) that merchant bankers must file. The move gives merchant banking entities and their compliance teams additional time to align internal structures and reporting with the revised requirements under SEBI's framework.",
+    "category": "SEBI/RBI",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/sebi/sebi-extends-merchant-bankers-sbu-compliance-deadline-june-30-2027-defers-revised-hyr.html",
+    "published_at": "2026-12-10T04:42:16+00:00",
+    "fetched_at": "2026-12-10T04:46:31.550198+00:00"
+  },
+  {
     "id": "4de7a2e8dd9018ed7745",
     "headline": "Schedule FA Guide for US RSUs, Peak Value and AY 2026-27 Deadlines",
     "summary": "TaxGuru's guide explains reporting US RSUs in Schedule FA, including how to compute peak value of foreign assets. It covers SBI TT buying rates for currency conversion, Form 67 and revised ITR deadlines for Assessment Year 2026-27. Practitioners preparing returns for clients holding US restricted stock units can use it to check reporting steps and timelines for this year.",
@@ -2988,15 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMUM0MThGakRib0o0SEFNVXVDNU84WENmUnkwREpvdmlvUTBJTmJ1VFlNY2YtRWZ1akp0amh5TzNPOHFyeW5KTFVUXzJPRHhrdlBxY2lBdWdOTVNXUFdSR2kyMEdhM2lRMkZWMHNBVngzbFV3cmkzMDRGRm01bzFNaFlCRXpiVE5OdmVjWWhMbzk5ajVkZVVyZTFjbHRHVXRxajZ2LVhrYWxlRFY2YjZiTWhLQmlCSlR0NUJEWXpGQS1iZ1FHREoxUdIBzgFBVV95cUxQTVRjSEpBdHpiWmpVcTJleHdtQkZxOTJXVGxya1FJUHNHLTB5MUJ2eU1iSExiWXdUVkRoUDFncG5xVHowZldneW1KbnBvQkVubkdvMEd2WElhWkdlRXVGa012SnBjaWFYRDVMOEdXTWhxZ2U4WEphY1VLSnZOZU01bVpia0IxeTM5NDhqWUEyQmhKZE5HT3otODZCMlhDS0EzLVBiNEpLZ0ZieElHTDJqR1BMeTZsa1FxcC1GVm1iWUpIT1VENTJ2dFJvY2hUQQ?oc=5",
     "published_at": "2026-12-08T14:06:08+00:00",
     "fetched_at": "2026-12-09T09:44:27.680628+00:00"
-  },
-  {
-    "id": "40f6700bc325dd75c0d0",
-    "headline": "Supreme Court: Stale Cheque Cannot Be Revived Without Drawer's Consent",
-    "summary": "The Supreme Court has ruled that a stale cheque cannot be revived without the consent of the drawer, the person who issued it. Holders of old cheques who seek to present them again must first obtain the drawer's agreement, since reviving one unilaterally is not permitted. The ruling matters for lenders, corporates and practitioners handling cheque-based recoveries.",
-    "category": "Judgments",
-    "source": "TaxGuru",
-    "link": "https://taxguru.in/corporate-law/stale-cheque-cannot-revived-without-drawers-consent-sc.html",
-    "published_at": "2026-12-08T13:31:29+00:00",
-    "fetched_at": "2026-12-08T13:32:54.911535+00:00"
   }
 ]
