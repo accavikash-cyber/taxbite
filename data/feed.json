@@ -1,5 +1,25 @@
 [
   {
+    "id": "93b339e07be2aba3f405",
+    "headline": "Comparative Guide on Serving Income Tax and GST Notices Under Legal Provisions",
+    "summary": "A TaxGuru guide compares how income tax and GST notices must be served, covering Rule 232, Section 169, DIN requirements, electronic communication, and CPC procedures. It also discusses relevant judicial precedents on service of notices. Practitioners handling assessments, demands, or GST proceedings can use it to check whether notices were validly served and to understand the governing provisions across both regimes.",
+    "category": "Other",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/service-tax-notices-income-tax-gst-cpc-legal-provisions-judicial-principles.html",
+    "published_at": "2026-12-10T04:12:17+00:00",
+    "fetched_at": "2026-12-10T04:16:15.605661+00:00"
+  },
+  {
+    "id": "fd736436b9e99fd08063",
+    "headline": "HSN Classification Under GST: Six General Rules of Interpretation",
+    "summary": "TaxGuru has published an explainer on the Harmonized System of Nomenclature under GST laws. It walks through the six General Rules of Interpretation that guide tariff classification under both GST and Customs. The article also covers HSN codes, relevant judicial principles and practical examples. Relevant to indirect tax professionals classifying goods.",
+    "category": "GST/Indirect",
+    "source": "TaxGuru",
+    "link": "https://taxguru.in/goods-and-service-tax/harmonized-system-nomenclature-hsn-gst-laws.html",
+    "published_at": "2026-12-10T04:11:20+00:00",
+    "fetched_at": "2026-12-10T04:16:15.605713+00:00"
+  },
+  {
     "id": "eb94617670902e5ff099",
     "headline": "GST e-invoicing extends to RCM self-invoices and service imports from 1 January 2027",
     "summary": "From 1 January 2027, GST e-invoicing will extend to reverse charge mechanism self-invoices and imports of services. Taxpayers issuing or receiving such documents must understand applicability rules, IRN generation and related compliance steps before the date. Businesses that account for reverse charge liability on services, including those importing services from overseas suppliers, should prepare their invoicing systems in advance of the effective date.",
@@ -8,6 +28,26 @@
     "link": "https://taxguru.in/goods-and-service-tax/reverse-charge-meets-invoicing-1-january-2027.html",
     "published_at": "2026-12-10T04:08:36+00:00",
     "fetched_at": "2026-12-10T04:11:19.221308+00:00"
+  },
+  {
+    "id": "999b35ce4ee7a6655b3a",
+    "headline": "GST e-Invoicing for RCM Self-Invoices from 1 January 2027",
+    "summary": "GST e-invoicing will apply to self-invoices issued under the reverse charge mechanism (RCM) from 1 January 2027. A TaxGuru article examines how this requirement applies and the compliance steps involved. Taxpayers who raise RCM self-invoices, across practices and corporate finance teams, should review the applicability position before that date.",
+    "category": "GST/Indirect",
+    "source": "CBIC / GST",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ3pNbTBXWjloSWduYk1ETWRqRHp1V0xIWlcyUVpFc0oyR1E3UjZpU2doS1plZHlScktHdHNuTnUtbVFRY0dPckhKWVQ4eVFaMXhiSkdHalNKMGY3aFZGbjg4UWtFR0NtOEIweHJBVWk1RF85bFVad21sQ2FPY0d3VVVtTXpzem5uLVRoM2x0QWNwWkxicmc?oc=5",
+    "published_at": "2026-12-10T04:08:36+00:00",
+    "fetched_at": "2026-12-10T04:16:19.849571+00:00"
+  },
+  {
+    "id": "4cc62a654f283bea36b3",
+    "headline": "SpiceJet Employees Face Salary Delays, 14-Month PF Dues and 21-Month TDS Default",
+    "summary": "Reports say SpiceJet employees are facing delayed salaries, provident fund dues outstanding for 14 months, and a 21-month TDS default. For tax professionals, the case highlights that TDS deducted from payments must be deposited with the government within prescribed timelines, and prolonged non-deposit can attract interest and penalties under the Income-tax Act for the deductor company.",
+    "category": "Direct Tax",
+    "source": "CAclubindia",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTVFoS0U5R1dWa2ZBcmJUVWwxcHZobnktb0xMSm5GQUVZSU9jbl9qN0RlZ3g1Q2FmVTZFR2szdGljVXdYNXVuQTg3dk9IU3hKQWNUV1UxcFhBSFBBaEx1LWVUWlBUSEJVczhtQ1pqVlpSTGtTa05SakRyYWJDYUVNazY4djdFbGR0UXhfbjFpbURQemJwd0dFTGtuUGIxd2lGei1ITnFPTnJuN2JoRnhuTDdodVlweXVac2JXZzZ0aw?oc=5",
+    "published_at": "2026-12-10T04:07:00+00:00",
+    "fetched_at": "2026-12-10T04:16:16.275154+00:00"
   },
   {
     "id": "9420baab839a5076517e",
@@ -2958,45 +2998,5 @@
     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZGJGNjBiUEtFMlRjNFd3Vk8zdDc4Z2IzTmd3dGdWZ2pvamFlYXdpWXlYLWN5N2toVzlxUDRWRXVUMEJFRE13Ry1McUhZYndhbGw5VjA1Z1Nsc29jbkR2OTVUV2FCR05LN2FhX0twd3lYVmhpeFVZVnA1c2hrS3FaVl92TWR2U2pGWXgzUU84bWwyRnBpZHY4eUIwM2VpMDREUTBmYlNvbjZoOXpaXy1QSXE3dEU4SW9TMHgwMFRpYjM5TV9ZVG9SV1JXS0ZtLWlSaUtwNV9LWk9SazlDR01pZ1FrMmh3RFI0eFdMYlVjaWEzWkhX?oc=5",
     "published_at": "2026-12-08T13:27:00+00:00",
     "fetched_at": "2026-12-09T10:51:02.424820+00:00"
-  },
-  {
-    "id": "dbfcc10769cbde131b62",
-    "headline": "CESTAT: Sanctioned Notification No. 56/2002-CE refund not recoverable via Section 11A SCN",
-    "summary": "CESTAT Chandigarh has ruled that a refund sanctioned under Notification No. 56/2002-CE cannot be recovered through a Section 11A show cause notice where the sanction was not appealed. The decision matters for central excise assessees who received such refunds and for departmental officers planning recovery proceedings. Practitioners should check whether the sanction was appealed before advising on recovery.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUUhDUWIyejd1bzdFMFZtUU1yOHpqanRVa2lIa2F6M1JUZkozQ1pQS29DOWp1TW5DWGJuaTAzNnpVQWZkMXNIR2MyWGlFODVFLThlMUJxX2pCQ2FLdExsM1hQQi1kOU1RNm5KbDRjMnpiV3ladHpvYU0xbURGMHVackhsOXExZjlRazFleWpSODlSMGp5eWF0RmhzQVkySEVTS2t4cE9LQzctYm5vMm43c2NobVNaRHlzeFhvem1ITTNTb25uREJEYlhrT0NRLWw5MUJsU0ZsUWw2WmZPSlJPc1RvdWtnX2t5azF6THJfaks1UmN0d2RXbkUxTjBjejBXWC1SR296MA?oc=5",
-    "published_at": "2026-12-08T13:27:00+00:00",
-    "fetched_at": "2026-12-09T11:42:09.345559+00:00"
-  },
-  {
-    "id": "6298c51be775026250dc",
-    "headline": "CESTAT Chandigarh: BIS registration lapse before QCO deferment is procedural breach, release on fine",
-    "summary": "CESTAT Chandigarh held that failing to obtain BIS registration before a Quality Control Order deferment was a procedural breach without mens rea. Importers facing customs action for such lapses may be released on payment of fine instead of facing confiscation. Customs practitioners handling QCO-covered goods should note the ruling's reasoning on intent when reviewing pending matters.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNLTlHNmlaYkRLSkx4YkVmOUg4S0JpQU1JN19jbnRXYjlJY1FLOTJuZVczeEQ2dy1CM0YzWFByQTY3YWtfQ3U3b0JnMi1tdWdUOE5uUGMxeml6SUptR2J3RTd1ajVpbmpoMnlISDNpdWhxVTVvbWkxc1Q0SHY5NWtzelhqZEY0MHhfWTA3ME9MOEI1QjRHOXdMR0tZSjZRNmpha09iVnZWU0NlVm5WdHRNdEUyZWZaRE5sem1OUUZ0NmYxYnFjZjhGVzBHcjBKYmUwTWMwSmptRWlpMjZNemNYLW9BemFjVlFuSC04QlNCMFJMRmlEUHNwM1NPY1BpOEtNcUlr?oc=5",
-    "published_at": "2026-12-08T13:27:00+00:00",
-    "fetched_at": "2026-12-09T13:12:51.978940+00:00"
-  },
-  {
-    "id": "44eb32cdf40e957e719e",
-    "headline": "CESTAT Chandigarh: Department Cannot Take Contrary Stand On CENVAT Credit",
-    "summary": "The CESTAT Chandigarh has held that the Central Excise department cannot take a contrary stand on CENVAT credit it allowed in earlier and subsequent periods. Assessees whose credit claims were accepted in one period can rely on this consistency principle when the department disputes the same credit in another. Practitioners handling excise matters should keep this in mind.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcXhiM1hlbFdHN3NnV2ZpUEVDam10SnM3LTdwN1N4SHBfb0hhRUNlUERjemlNaGZOMDFUd25sRHE0Q1M2c2JvUTIzaGVvYXBEQW81YUp2ZExsUGRYSWVTVGRYNHQ2ZFVVS0wxMVNCaklLX2Y1RWI1SHhWeWNMUW1kQU1lLTBhR3VESHhOd3p0Z191MHRFRERTcEh0aHp3UUNRMUdZVzlLdkRULTItUzFmTnJOWEpzaVJSd0otb0hFbDVzcW1VNXc1aWJSMkY0VlkxQ29odEthUkJVUjBIcVJUa2lad0dYZ2l0djRNY3B2V08zUmlHbXRVYVJHbU9NSkFXMW51dmJFMnk?oc=5",
-    "published_at": "2026-12-08T13:27:00+00:00",
-    "fetched_at": "2026-12-09T13:18:06.729302+00:00"
-  },
-  {
-    "id": "c1e302caeda50e83d7d8",
-    "headline": "CESTAT Hyderabad: Education Cess on Clean Energy Cess exempt under Notifications 28/2010-CE and 29/2010-CE",
-    "summary": "The CESTAT Hyderabad has held that Notification Nos. 28/2010-CE and 29/2010-CE exempt Education Cess levied on Clean Energy Cess, but do not extend the exemption to countervailing duty (CVD). The ruling matters for importers and manufacturers who paid Education Cess on Clean Energy Cess and are assessing refund claims, as well as customs practitioners advising on these notifications.",
-    "category": "Judgments",
-    "source": "CAclubindia",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWkFpM3FraDJNXzFoaENDcW5sQ2dyS1JKc2kta28tX09vM2dZMVo1MzItejZkcGxxcjNlU1RXaEdyZlJqLXN3VDV5UWRFcENSR25LZFU0czFkNnlMQUlIUzRhZUdVMU5PWkk3WUVKMWlyd2dlMkJhM1hVTWRqb1FZbm1ESWJVOVo2U1VhdjBsSHZqZlZfRGt2alhZejdtc21PRFIyZDNBWTdjSU5BSXI0a0VtcVRJQmpTb3pOXzVDMndKWklhTVRNb2I1QXZwSXVUdTZBOVFFNWk0NThyZUNkc0NRa0dyMm12UnN2YTRNOVkzdms4eGFxUmZn?oc=5",
-    "published_at": "2026-12-08T13:26:00+00:00",
-    "fetched_at": "2026-12-09T13:07:48.494957+00:00"
   }
 ]
